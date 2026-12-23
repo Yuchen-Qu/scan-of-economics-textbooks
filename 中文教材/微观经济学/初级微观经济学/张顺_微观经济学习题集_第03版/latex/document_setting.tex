@@ -1,0 +1,247 @@
+\usepackage{chngcntr}  % 计数器管理
+\usepackage{xcolor}% 颜色支持
+%--------------------------页面设置--------------------------------%
+\usepackage{geometry}
+\geometry{b5paper,left=1.8cm,right=1.5cm,top=2cm,bottom=2cm}%设置页边距
+\raggedbottom%修改为垂直方向顶部对齐，默认为垂直方向分散对齐
+
+%------------------------电子文档和超链接--------------------------%
+\usepackage{hyperref}%电子文档和超链接宏包
+\hypersetup{
+    CJKbookmarks = true,%支持中文书签
+    colorlinks = true,%使用彩色链接
+    citecolor = blue,%引用标记颜色
+    linkcolor = black,%内部普通链接的颜色
+    urlcolor = blue,%url链接的颜色
+    breaklinks = true%允许在链接处换行
+}
+
+%--------------------------设置目录------------------------------%
+\usepackage[titles]{tocloft} % 使用 tocloft 宏包控制目录格式
+
+% 1. 取消 chapter 标题的加粗
+\renewcommand{\cftchapfont}{\normalfont} % 取消加粗
+\renewcommand{\cftchappagefont}{\normalfont} % 取消页码加粗（可选）
+
+% 2. 添加点线连接到页码
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}} % 使用点线连接
+
+% 4. 设置目录显示深度
+\setcounter{tocdepth}{1}% 设置目录显示深度为 1
+%-----------------------章节标题设置-----------------------------%
+\ctexset{
+    % Section 配置 (课后习题详解/精编习题/精编习题参考答案)
+    section = {
+        format = \centering\bfseries\large,
+        name = {},
+        number = \relax,
+        beforeskip = 2ex plus 0.5ex minus 0.2ex,
+        afterskip = 1ex plus 0.3ex
+    },
+    % Subsection 配置 (题型分类)
+    subsection = {
+        format = \bfseries\raggedright,
+        name = {（,）},
+        number = \chinese{subsection},
+        aftername = ,
+        beforeskip = 1ex plus 0.2ex minus 0.1ex,
+        afterskip = 1ex plus 0.2ex,
+        indent = 2em,
+    }
+}
+%-------------------------表格------------------------------%
+\usepackage{tabularx,array}
+\usepackage{multirow}
+\usepackage{tabularray}
+\usepackage{booktabs}
+
+%-------------------------图片------------------------------%
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, calc, intersections}
+\usetikzlibrary{positioning}
+%-------------------------编号------------------------------%
+\usepackage{enumitem}
+\setlist[itemize]{
+  itemsep=0pt,
+  parsep=0pt,
+  topsep=0pt,
+  partopsep=0pt,
+  leftmargin=4em,
+  itemindent=0em,
+}
+\setlist[enumerate]{
+  itemsep=0pt,
+  parsep=0pt,
+  topsep=0pt,
+  partopsep=0pt,
+  leftmargin=4em,
+  itemindent=0em,
+}
+
+%--------------------特殊数字、符号---------------------------%
+\usepackage{circledsteps}
+\newcommand{\khcircle}[1]{%
+  \Circled[fill color=white, inner color=black]{#1}%
+}
+\usepackage{pifont}
+
+%-----------------------罗马数字-----------------------------%
+\makeatletter
+\newcommand{\rmnum}[1]{\romannumeral #1}
+\newcommand{\Rmnum}[1]{\expandafter\@slowromancap\romannumeral #1@}
+\makeatother
+
+%-----------------------数学公式-----------------------------%
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\let\mathbbalt\mathbb
+\usepackage{amsbsy}
+\usepackage{cases}
+\newfontfamily\zfh{SimSun}
+
+%-----------------------定理环境-----------------------------%
+\usepackage{amsthm}
+\theoremstyle{plain}
+\newtheorem{theorem}{\indent 定理}[section]
+\newtheorem{lemma}[theorem]{\indent 引理}
+\newtheorem{proposition}[theorem]{\indent 命题}
+\newtheorem{corollary}[theorem]{\indent 推论}
+\theoremstyle{definition}
+\newtheorem{definition}{\indent 定义}[section]
+\newtheorem{example}{\indent 例题}[chapter]
+\newtheorem{exercise}{\indent 练习}[chapter]
+\theoremstyle{remark}
+\newtheorem*{remark}{\indent 注}
+\newtheorem*{note}{\indent 注意}
+
+%-------------------师生版本控制-----------------------%
+\usepackage{comment}
+\newif\ifshowanswers
+\showanswerstrue       % 教师版：显示答案+题目加粗
+%\showanswersfalse     % 学生版：隐藏答案+常规题目
+
+%---------------普通题目question环境设置------------------%
+\newcounter{question}
+\renewcommand{\thequestion}{\arabic{question}}
+\counterwithin*{question}{subsection}
+
+\newcounter{term}
+\renewcommand{\theterm}{\arabic{term}}
+\counterwithin*{term}{subsection}
+
+\newenvironment{question}{%
+  \refstepcounter{question}%
+  \par\noindent\hspace{2em}%
+  \ifshowanswers
+    \textbf{\thequestion.}%
+    \begingroup\bfseries\ignorespaces
+  \else
+    \thequestion.\hspace{0.5em}\ignorespaces
+  \fi
+}{%
+  \ifshowanswers\endgroup\fi
+  \par\smallskip
+}
+
+%-----------------名词解释类别题目环境-----------------------%
+% 教师版环境
+\newenvironment{ExplanationofTermsTeacher}{%
+  \refstepcounter{term}%
+  \par\noindent\hspace{2em}%
+  \textbf{\theterm.}%
+  \begingroup\bfseries\ignorespaces
+}{%
+  \endgroup%
+  \par\smallskip
+}
+
+% 学生版环境
+\newenvironment{ExplanationofTermsStudent}{%
+  \par\noindent\hspace{2em}%
+  \ignorespaces
+}{%
+  \par\smallskip
+}
+
+% 根据 showanswers 设置排除对应环境
+\ifshowanswers
+  \excludecomment{ExplanationofTermsStudent}
+\else
+  \excludecomment{ExplanationofTermsTeacher}
+  \excludecomment{answer}
+\fi
+
+%-------------------答案环境设置-----------------------%
+\theoremstyle{definition}
+\newtheoremstyle{inline}
+  {0pt}{0pt}
+  {\normalfont}
+  {2em}
+  {\kaishu}
+  {：}
+  {0.1em}
+  {}
+
+\ifshowanswers
+  \theoremstyle{inline}
+  \newtheorem*{explanation}{解析}
+  \newtheorem*{answer}{答}
+  \newtheorem*{solution}{解}
+  \RenewDocumentEnvironment{proof}{O{\kaishu 证明}}
+    {
+    \par
+    \noindent
+    \hspace{2em}
+    #1：
+    \normalfont
+    \ignorespaces
+    }
+    {
+    \par
+    \nobreak
+    \hfill
+    \qedsymbol
+    }
+\else
+  \excludecomment{explanation}
+  \excludecomment{answer}
+  \excludecomment{solution}
+  \excludecomment{proof}
+\fi
+
+\AtBeginDocument{\ignorespacesafterend}
+
+%--------------相关试题relatedquestion环境-------------------%
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+\newtcolorbox{relatedquestion}[1][]{
+  enhanced,
+  breakable,
+  left=0pt,
+  right=0pt,
+  top=3pt,
+  bottom=3pt,
+  before skip=6pt,
+  after skip=6pt,
+  colframe=gray!60,
+  coltitle=black,
+  arc=4pt,
+  boxrule=1.2pt,
+  fonttitle=\bfseries,
+  title={\normalfont\textbf{相关试题}},
+  parbox=false,
+  before upper={\hspace{2em}},
+  #1
+}
+%----------------------选择题宏包----------------------------%
+\usepackage{tasks}
+\settasks{
+  label = {\Alph*.},
+  item-indent = 4em,
+  label-width = 1.5em,
+  label-offset = 0pt,
+  item-format = {},
+  before-skip = 0pt plus 2pt,
+  after-skip = 0pt plus 2pt
+}

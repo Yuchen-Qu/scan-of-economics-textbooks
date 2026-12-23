@@ -1,0 +1,17 @@
+# 中文教材：源码按字节保真，统一 LF（Windows 的 autocrlf 会把检出改成 CRLF，破坏哈希复核）
+中文教材/** text eol=lf
+英文教材/** text eol=lf
+真题/** text eol=lf
+# 图片是二进制，禁止任何文本归一化
+中文教材/**/*.png binary
+中文教材/**/*.jpg binary
+中文教材/**/*.jpeg binary
+中文教材/**/*.pdf binary
+英文教材/**/*.png binary
+英文教材/**/*.jpg binary
+英文教材/**/*.jpeg binary
+英文教材/**/*.pdf binary
+真题/**/*.png binary
+真题/**/*.jpg binary
+真题/**/*.jpeg binary
+真题/**/*.pdf binary

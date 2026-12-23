@@ -1,0 +1,3050 @@
+% 来源：张顺《微观经济学习题集》第3版，第2章 第一部分 课后习题详解
+\chapter{需求、供给和均衡价格}
+\section{第一部分 课后习题详解}
+
+% ============================================================
+\subsection{简答题}
+% ============================================================
+
+% ---------- 简答题 1 ----------
+\begin{question}
+下列各事件对 $x$ 商品的需求有何影响？
+
+（1）$x$ 商品的生产厂商投入大量资金做广告宣传。
+
+（2）生产 $x$ 商品的工人的工资增加了。
+
+（3）$y$ 商品是 $x$ 商品的替代品，$y$ 商品的价格下降了。
+
+（4）消费者的收入增加了。
+\end{question}
+
+\begin{answer}
+（1）$x$ 商品的生产厂商投入大量资金做广告宣传，会提高商品的知名度和消费者对商品的偏好，导致在每一价格下，消费者对 $x$ 商品的需求量增加，使需求曲线向右移动。
+
+（2）生产 $x$ 商品的工人的工资增加了，对 $x$ 商品的需求没有直接影响，需求曲线不变，但是工人的工资增加，增加了生产成本，使供给曲线向左移动，需求不变而供给减少，导致均衡价格上升，均衡数量减少。
+
+（3）$y$ 商品是 $x$ 商品的替代品，$y$ 商品的价格下降了，$x$ 商品相对贵了，消费者会用 $y$ 商品替代 $x$ 商品，导致在每一价格下，消费者对 $x$ 商品的需求量都减少，使需求曲线向左移动。
+
+（4）若 $x$ 商品是正常品，消费者的收入增加了，在每一价格下，消费者对 $x$ 商品的需求量增加，使需求曲线向右移动；若 $x$ 商品是劣等品（低档品），则在每一价格下，消费者对 $x$ 商品的需求量都减少，使需求曲线向左移动。
+\end{answer}
+
+% ---------- 简答题 2 ----------
+\begin{question}
+下列事件对棉花供给有何影响？
+
+（1）气候恶劣导致棉花歉收。
+
+（2）种植棉花所需的化肥的价格上升。
+
+（3）政府对种植棉花的农户实施优惠政策。
+
+（4）棉花价格上升。
+\end{question}
+
+\begin{answer}
+（1）棉花的供给曲线会左移。因为恶劣气候导致棉花歉收，在棉花价格不变的情况下，棉花的供给量会减少，从而棉花的供给曲线左移。
+
+（2）棉花的供给曲线会左移。因为化肥价格上升使得棉花的生产成本上升、利润下降，在任一价格水平下，农户都会缩小棉花种植面积，导致棉花供给量下降，从而棉花的供给曲线左移。
+
+（3）棉花的供给曲线会右移。因为政府对种植棉花农户实施的优惠政策将激励农户的生产积极性，在任何价格水平下，农户都会扩大棉花种植面积，导致棉花供给量增加，从而棉花的供给曲线右移。
+
+（4）棉花的供给曲线不变。棉花的价格与供给量组合点沿着给定的供给曲线移动。当棉花价格上升时，在特定价格下，农户对棉花的供给量增加了，棉花的价格与供给量组合点沿着给定的供给曲线向右上方移动，棉花的供给曲线不变。
+\end{answer}
+
+% ---------- 简答题 3 ----------
+\begin{question}
+已知某一时期内商品的需求函数为 $Q^d = 50 - 5P$，供给函数为 $Q^s = -10 + 5P$。
+
+（1）求均衡价格 $P_e$ 和均衡数量 $Q_e$，并作出几何图形。
+
+（2）假定供给函数不变，由于消费者的收入水平提高，需求函数变为 $Q^d = 60 - 5P$。求出相应的均衡价格 $P_e$ 和均衡数量 $Q_e$，并作出几何图形。
+
+（3）假定需求函数不变，由于生产技术水平提高，供给函数变为 $Q^s = -5 + 5P$。求出相应的均衡价格 $P_e$ 和均衡数量 $Q_e$，并作出几何图形。
+
+（4）利用（1）、（2）和（3），说明静态分析和比较静态分析的联系与区别。
+
+（5）利用（1）、（2）和（3），说明需求变动和供给变动对均衡价格与均衡数量的影响。
+\end{question}
+
+\begin{answer}
+（1）根据均衡价格决定模型，可得：
+\[
+\begin{cases}
+Q^d = 50 - 5P \\
+Q^s = -10 + 5P \\
+Q^d = Q^s
+\end{cases}
+\]
+解之得：$P_e = 6$，$Q_e = 20$，如图 2-1 中的 $E_1$ 点所示。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+    % 坐标轴
+    \draw[->] (-2,0) -- (9,0) node[right] {$Q$};
+    \draw[->] (0,-0.5) -- (0,7) node[above] {$P$};
+    \node[below left] at (0,0) {$O$};
+
+    % 原始需求曲线 Q^d = 50 - 5P
+    \draw[thick, domain=0:50, samples=50] plot (\x/10, {10 - 0.2*\x});
+    \node at (4.5,6.5) {$Q^d = 50 - 5P$};
+
+    % 新需求曲线 Q^d = 60 - 5P
+    \draw[thick, domain=0:60, samples=50] plot (\x/10, {12 - 0.2*\x});
+    \node at (5.5,7.5) {$Q^d = 60 - 5P$};
+
+    % 供给曲线 Q^s = -10 + 5P
+    \draw[thick, domain=0:60, samples=50] plot (\x/10, {2 + 0.2*\x});
+    \node at (6,3.5) {$Q^s = -10 + 5P$};
+
+    % 均衡点 E1 (Q=20, P=6)
+    \filldraw (2,6) circle (2pt) node[above right] {$E_1$};
+    \draw[dashed] (0,6) -- (2,6) -- (2,0);
+    \node[left] at (0,6) {$6$};
+    \node[below] at (2,0) {$20$};
+
+    % 均衡点 E2 (Q=25, P=7)
+    \filldraw (2.5,7) circle (2pt) node[above right] {$E_2$};
+    \draw[dashed] (0,7) -- (2.5,7) -- (2.5,0);
+    \node[left] at (0,7) {$7$};
+    \node[below] at (2.5,0) {$25$};
+
+    % 箭头表示需求曲线右移
+    \draw[->, thick] (3.5,5) -- (4.5,5);
+\end{tikzpicture}
+\caption{需求曲线右移，均衡点从 $E_1$ 移动到 $E_2$}
+\label{fig02:需求曲线右移均衡点变化}
+\end{figure}
+
+（2）
+\[
+\begin{cases}
+Q^d = 60 - 5P \\
+Q^s = -10 + 5P \\
+Q^d = Q^s
+\end{cases}
+\]
+解之得：$P_e = 7$，$Q_e = 25$，如图 2-1 中的 $E_2$ 点所示。
+
+（3）
+\[
+\begin{cases}
+Q^d = 50 - 5P \\
+Q^s = -5 + 5P \\
+Q^d = Q^s
+\end{cases}
+\]
+解之得：$P_e = 5.5$，$Q_e = 22.5$，如图 2-2 中的 $E_2$ 点所示。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+    % 坐标轴
+    \draw[->] (-2,0) -- (9,0) node[right] {$Q$};
+    \draw[->] (0,-0.5) -- (0,7) node[above] {$P$};
+    \node[below left] at (0,0) {$O$};
+
+    % 需求曲线 Q^d = 50 - 5P
+    \draw[thick, domain=0:50, samples=50] plot (\x/10, {10 - 0.2*\x});
+    \node at (4.5,6.5) {$Q^d = 50 - 5P$};
+
+    % 原始供给曲线 Q^s = -10 + 5P
+    \draw[thick, domain=0:60, samples=50] plot (\x/10, {2 + 0.2*\x});
+    \node at (6,3.5) {$Q^s = -10 + 5P$};
+
+    % 新供给曲线 Q^s = -5 + 5P
+    \draw[thick, domain=0:60, samples=50] plot (\x/10, {1 + 0.2*\x});
+    \node at (6,2.5) {$Q^s = -5 + 5P$};
+
+    % 均衡点 E1 (Q=20, P=6)
+    \filldraw (2,6) circle (2pt) node[above left] {$E_1$};
+    \draw[dashed] (0,6) -- (2,6) -- (2,0);
+    \node[left] at (0,6) {$6$};
+    \node[below] at (2,0) {$20$};
+
+    % 均衡点 E2 (Q=22.5, P=5.5)
+    \filldraw (2.25,5.5) circle (2pt) node[below right] {$E_2$};
+    \draw[dashed] (0,5.5) -- (2.25,5.5) -- (2.25,0);
+    \node[left] at (0,5.5) {$5.5$};
+    \node[below] at (2.25,0) {$22.5$};
+
+    % 箭头表示供给曲线右移
+    \draw[->, thick] (4,3) -- (5,3);
+\end{tikzpicture}
+\caption{供给曲线右移，均衡点变化}
+\label{fig02:供给曲线右移均衡点变化}
+\end{figure}
+
+（4）所谓静态分析是考察在既定条件下某一经济事物在经济变量的相互作用下所实现的均衡状态及其特征。也可以说，静态分析是在一个经济模型中根据给定的外生变量求解内生变量的一种分析方法。以（1）为例，均衡点 $E_1$ 就是一个体现了静态分析特征的点，它是在给定的供求力量的相互作用下所达到的一个均衡点。在此，供求力量分别用给定的供给函数 $Q^s = -10 + 5P$ 和需求函数 $Q^d = 50 - 5P$ 表示，均衡点 $E_1$ 所具有的特征是：均衡价格为 $P_e = 6$ 时，有 $Q^s = Q^d = Q_e = 20$；当均衡数量 $Q_e = 20$ 时，有 $P^s = P^d = P_e = 6$。也可以这样来理解静态分析：在外生变量，即需求函数中的参数（50 和 $-5$）以及供给函数中的参数（$-10$ 和 5）给定的条件下求出的内生变量分别为 $P_e = 6$ 和 $Q_e = 20$。
+
+类似地，静态分析的基本要点在（2）和（3）中的每一个单独的均衡点都得到了体现。
+
+比较静态分析是考察当原有的条件发生变化时，原有的均衡状态会发生什么变化，并分析新旧均衡状态。也可以说，比较静态分析是考察在一个经济模型中外生变量发生变化时对内生变量的影响，并分析比较由不同数值的外生变量所决定的内生变量的不同数值。以（2）为例，在图 2-1 中从均衡点 $E_1$ 到 $E_2$ 就是一种比较静态分析。它表示当需求增加即需求函数发生变化时对均衡点的影响。比较新旧两个均衡点 $E_1$ 和 $E_2$ 可以清楚地看到：由于需求增加导致需求曲线右移，最后使均衡价格由 6 上升到 7，均衡数量由 20 增加到 25。也可以这样理解比较静态分析：在供给函数保持不变的前提下，由于需求函数的外生变量，即其中一个参数由 50 上升为 60，从而内生变量的数值发生变化，均衡价格由 6 上升到 7，均衡数量由 20 增加到 25。
+
+类似地，利用（3）也可以说明比较静态分析的基本要点。
+
+（5）由（1）和（2）可见，当消费者收入水平提高导致需求增加，即表现为需求曲线右移时，均衡价格提高了，均衡数量增加了。由（1）和（3）可见，当技术水平提高导致供给增加，即表现为供给曲线右移时，均衡价格下降了，均衡数量增加了。总之，一般而言：\textbf{需求的变动引起均衡价格与均衡数量同方向变动；供给的变动引起均衡价格与均衡数量反方向变动。}
+\end{answer}
+
+% ---------- 简答题 4 ----------
+\begin{question}
+假定某社区的音乐会门票价格是由市场力量决定的，其需求与供给情况如表 \ref{tab02:需求与供给表} 所示。
+
+\begin{table}[htbp]
+    \centering
+    \caption{需求与供给表}
+    \begin{tabular}{|c|c|c|}
+    \hline
+    价格（元） & 需求量（张） & 供给量（张） \\
+    \hline
+    20 & 1\,400 & 800 \\
+    \hline
+    40 & 1\,100 & 800 \\
+    \hline
+    60 & 800 & 800 \\
+    \hline
+    80 & 500 & 800 \\
+    \hline
+    100 & 200 & 800 \\
+    \hline
+    \end{tabular}
+    \label{tab02:需求与供给表}
+\end{table}
+
+（1）画出相应的需求曲线和供给曲线。你发现供给曲线有什么特点？为什么？
+
+（2）音乐会门票的均衡价格和均衡数量各是多少？
+
+（3）该社区明年将增加一批新居民，这批新居民对社区音乐会门票的需求情况如表 \ref{tab02:新增居民的需求表} 所示。
+
+\begin{table}[htbp]
+    \centering
+    \caption{新增居民的需求表}
+    \begin{tabular}{|c|c|}
+    \hline
+    价格（元） & 需求量（张） \\
+    \hline
+    20 & 840 \\
+    \hline
+    40 & 660 \\
+    \hline
+    60 & 480 \\
+    \hline
+    80 & 300 \\
+    \hline
+    100 & 120 \\
+    \hline
+    \end{tabular}
+    \label{tab02:新增居民的需求表}
+\end{table}
+
+绘制将新老居民合在一起计算出的社区音乐会门票需求表。新的均衡价格和均衡数量各是多少？
+
+（4）为了更好地满足新老居民对文化生活的需求，社区决定扩建音乐厅，由此将音乐会门票的供给增加到 1\,280 张。届时，音乐会门票的均衡价格和均衡数量又将各是多少？
+\end{question}
+
+\begin{answer}
+（1）根据初中知识，可以求得表中需求量在需求曲线 $Q^d = 1700 - 15P$ 上，供给量在供给曲线 $Q^s = 800$ 上。由表 \ref{tab02:需求与供给表} 绘制的需求曲线和供给曲线如图 2-3 所示。
+
+从图 2-3 中可以看到，需求曲线斜率为负，反映了需求曲线的一般特征，表示随着音乐会门票价格的提高，居民欣赏音乐会的需求下降。而供给曲线却是一条垂线，其呈现出供给曲线的一种特殊形状。其原因主要是音乐厅的座位是固定的 800 个，也就是说，无论票价是多少，音乐厅可以提供的座位总是 800 个。
+
+（2）无论是从以上的需求与供给表（即表 \ref{tab02:需求与供给表}）中还是从需求曲线和供给曲线图（即图 2-3）中都可以清楚地看到，音乐会门票的均衡价格为每张 60 元，均衡数量为 800 张。
+
+（3）新老居民合计的需求与供给表由表 \ref{tab02:新老居民合计的需求与供给表} 给出。
+
+\begin{table}[htbp]
+    \centering
+    \caption{新老居民合计的需求与供给表}
+    \begin{tabular}{|c|c|c|}
+    \hline
+    价格（元） & 需求量（张） & 供给量（张） \\
+    \hline
+    20 & 2\,240 & 800 \\
+    \hline
+    40 & 1\,760 & 800 \\
+    \hline
+    60 & 1\,280 & 800 \\
+    \hline
+    80 & 800 & 800 \\
+    \hline
+    100 & 320 & 800 \\
+    \hline
+    \end{tabular}
+    \label{tab02:新老居民合计的需求与供给表}
+\end{table}
+
+根据新老居民合计的需求与供给表中的数据可以发现，由于新居民加入使得音乐会门票的需求增加了，但音乐厅的座位供给并没有发生任何变化，所以，在需求增加而供给不变的情况下，最终音乐会门票的均衡价格上升为每张 80 元，而均衡数量仍然保持原来的 800 张。
+
+（4）为了更好地满足新老居民对文化生活的需求，社区决定扩建音乐厅，将音乐厅的座位增加到 1\,280 个，由此可以得到音乐厅扩建后新老居民合计的需求与供给表（见表 \ref{tab02:音乐厅扩建后新老居民合计的需求与供给表}）。音乐厅扩建后，随着音乐会门票供给的增加，届时音乐会门票的均衡价格会下降，恢复到原来的价格每张 60 元，而均衡数量上升到 1\,280 张。
+
+\begin{table}[htbp]
+    \centering
+    \caption{音乐厅扩建后新老居民合计的需求与供给表}
+    \begin{tabular}{|c|c|c|}
+    \hline
+    价格（元） & 需求量（张） & 供给量（张） \\
+    \hline
+    20 & 2\,240 & 1\,280 \\
+    \hline
+    40 & 1\,760 & 1\,280 \\
+    \hline
+    60 & 1\,280 & 1\,280 \\
+    \hline
+    80 & 800 & 1\,280 \\
+    \hline
+    100 & 320 & 1\,280 \\
+    \hline
+    \end{tabular}
+    \label{tab02:音乐厅扩建后新老居民合计的需求与供给表}
+\end{table}
+\end{answer}
+
+% ---------- 简答题 5 ----------
+\begin{question}
+每逢春节来临，一些新鲜蔬菜的价格就会有所上升，譬如蒜苗、西红柿、黄瓜、豆角等。试利用供求曲线图说明其原因。
+\end{question}
+
+\begin{answer}
+蔬菜价格上涨的供求分析如图 2-4 所示。
+
+在图 2-4 中，新鲜蔬菜原有的需求曲线 $D_1$ 和供给曲线 $S_1$ 相交形成的均衡价格和均衡数量分别为 $P_1$ 和 $Q_1$。每逢春节来临，从需求的角度讲，人们对新鲜蔬菜的需求量都会有所增加，尤其是一些比较高档的新鲜蔬菜，这种需求量的增加发生在新鲜蔬菜的任何价格水平。在图中，这种新鲜蔬菜需求的增加表现为需求曲线由原来的 $D_1$ 右移到 $D_2$。
+
+从供给的角度讲，春节时处于冬季，冬季的新鲜蔬菜基本产自种植大棚。相对于蔬菜的大田种植，蔬菜的大棚生产有两个基本特征：一是生产成本高；二是产量非常有限。这两个因素均导致新鲜蔬菜的供给量大幅度减少。类似地，这种供给量的减少也发生在新鲜蔬菜的任何价格水平。在图中，这种新鲜蔬菜供给的减少表现为新鲜蔬菜的供给曲线以较大的幅度由原来的 $S_1$ 左移到 $S_2$。
+
+综合以上供求两方面的分析，很显然，在春节期间，在新鲜蔬菜的需求有所增加和供给大幅减少的双重作用下，新鲜蔬菜的市场价格上升了，在图中表现为新鲜蔬菜的均衡价格由原来的 $P_1$ 上升为春节期间的 $P_2$，而均衡数量由原来的 $Q_1$ 减少为春节期间的 $Q_2$。
+\end{answer}
+
+% ---------- 简答题 6 ----------
+\begin{question}
+图 2-5 中有三条线性的需求曲线 $AB$、$AC$、$AD$。
+
+（1）比较 $b$、$c$、$d$ 三点的需求的价格点弹性的大小。
+
+（2）比较 $a$、$f$、$e$ 三点的需求的价格点弹性的大小。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+    % 坐标轴
+    \draw[->] (0,0) -- (8,0) node[right] {$Q$};
+    \draw[->] (0,0) -- (0,6) node[above] {$P$};
+    \node[below left] at (0,0) {$O$};
+
+    % 点 A 在 P 轴上
+    \coordinate (A) at (0,5);
+    \node[left] at (A) {$A$};
+
+    % 三条需求曲线从 A 点出发
+    % 曲线 AB（最陡）
+    \draw[thick] (A) -- (2,0);
+    \node[below] at (2,0) {$B$};
+
+    % 曲线 AC（中等）
+    \draw[thick] (A) -- (4.5,0);
+    \node[below] at (4.5,0) {$C$};
+
+    % 曲线 AD（最平缓）
+    \draw[thick] (A) -- (7,0);
+    \node[below] at (7,0) {$D$};
+
+    % 点 a, b, c 在不同曲线上（同一水平线）
+    \coordinate (a) at (0.8,3.5);
+    \coordinate (b) at (2.2,3.5);
+    \coordinate (c) at (3.5,3.5);
+    \filldraw (a) circle (1.5pt) node[below] {$a$};
+    \filldraw (b) circle (1.5pt) node[below] {$b$};
+    \filldraw (c) circle (1.5pt) node[below] {$c$};
+
+    % 点 e, f（在同一条曲线上）
+    \coordinate (f) at (1.5,4.2);
+    \coordinate (e) at (0.5,4.7);
+    \filldraw (f) circle (1.5pt) node[above right] {$f$};
+    \filldraw (e) circle (1.5pt) node[above] {$e$};
+
+    % 虚线
+    \draw[dashed] (0,3.5) -- (c);
+    \draw[dashed] (a) -- (0.8,0);
+
+    % F, G 点标记
+    \node[left] at (0,3.5) {$F$};
+    \node[below] at (0.8,0) {$G$};
+\end{tikzpicture}
+\caption{三条线性需求曲线上的点弹性比较}
+\label{fig02:三条线性需求曲线上的点弹性比较}
+\end{figure}
+\end{question}
+
+\begin{answer}
+（1）根据求需求的价格点弹性的几何方法，可以很方便地推知：分别处于三条不同的线性需求曲线上的 $b$、$c$、$d$ 三点的需求的价格点弹性是相等的。其理由在于，这三点的弹性系数都是 $\frac{FO}{AF}$。
+
+（2）根据求需求的价格点弹性的几何方法，同样可以很方便地推知：分别处于三条不同的线性需求曲线上的 $a$、$f$、$e$ 三点的需求的价格点弹性是不相等的，且有 $e_d^a < e_d^f < e_d^e$，其理由在于：
+
+在 $a$ 点有：$e_d^a = -\frac{dQ}{dP} \cdot \frac{P}{Q} = \frac{GB}{OF} \cdot \frac{OF}{OG} = \frac{GB}{OG}$
+
+在 $f$ 点有：$e_d^f = -\frac{dQ}{dP} \cdot \frac{P}{Q} = \frac{GC}{FG} \cdot \frac{FG}{OG} = \frac{GC}{OG}$
+
+在 $e$ 点有：$e_d^e = -\frac{dQ}{dP} \cdot \frac{P}{Q} = \frac{GD}{eG} \cdot \frac{eG}{OG} = \frac{GD}{OG}$
+
+在以上三式中，由于 $GB < GC < GD$，所以 $e_d^a < e_d^f < e_d^e$。
+\end{answer}
+
+% ---------- 简答题 7 ----------
+\begin{question}
+利用图 2-6 比较需求的价格点弹性的大小。
+
+（1）在图 2-6（a）中，两条线性需求曲线 $D_1$ 和 $D_2$ 相交于 $a$ 点。试问：在交点这两条直线型需求曲线的需求的价格点弹性相等吗？
+
+（2）在图 2-6（b）中，两条曲线型需求曲线 $D_1$ 和 $D_2$ 相交于 $a$ 点。试问：在交点 $a$，这两条曲线型需求曲线的需求的价格点弹性相等吗？
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+    % 子图 (a)：线性需求曲线
+    \begin{scope}[xshift=0cm]
+        \draw[->] (0,0) -- (5,0) node[below left] {$Q$};
+        \draw[->] (0,0) -- (0,5) node[below left] {$P$};
+        \node[below left] at (0,0) {$O$};
+
+        % D1 较平缓
+        \draw[thick] (0,4) -- (4,0);
+        \node at (4.2,0.8) {$D_1$};
+
+        % D2 较陡峭
+        \draw[thick] (0,4) -- (2,0);
+        \node at (2.2,0.8) {$D_2$};
+
+        % 交点 a
+        \filldraw (1.6,2.4) circle (2pt) node[below right] {$a$};
+
+        \node at (2,-1) {(a)};
+    \end{scope}
+
+    % 子图 (b)：曲线型需求曲线
+    \begin{scope}[xshift=6cm]
+        \draw[->] (-0.5,0) -- (5,0) node[right] {$Q$};
+        \draw[->] (0,-0.5) -- (0,5) node[above] {$P$};
+        \node[below left] at (0,0) {$O$};
+
+        % D1 曲线（较平缓）
+        \draw[thick, domain=0:4, samples=50] plot (\x, {4 - 0.5*\x - 0.1*\x*\x});
+        \node at (4.2,1.5) {$D_1$};
+
+        % D2 曲线（较陡峭）
+        \draw[thick, domain=0:2.5, samples=50] plot (\x, {4 - 1.2*\x - 0.2*\x*\x});
+        \node at (2.7,0.8) {$D_2$};
+
+        % 交点 a
+        \filldraw (1.3,2.2) circle (2pt) node[below right] {$a$};
+
+        % 切线
+        \draw[dashed] (0.5,3.5) -- (3,1);
+        \draw[dashed] (0.8,4) -- (2.2,0.5);
+
+        \node at (2,-1) {(b)};
+    \end{scope}
+\end{tikzpicture}
+\caption{两条需求曲线在交点处的弹性比较}
+\label{fig02:两条需求曲线在交点处的弹性比较}
+\end{figure}
+\end{question}
+
+\begin{answer}
+（1）因为需求的价格点弹性的定义公式为 $e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q}$，此公式的第一项等于需求曲线某一点斜率的绝对值的倒数，又因为在图 2-6（a）中，线性需求曲线 $D_1$ 的斜率的绝对值小于线性需求曲线 $D_2$ 的斜率的绝对值，即需求曲线 $D_1$ 的斜率值大于需求曲线 $D_2$ 的斜率值，所以，在两条线性需求曲线 $D_1$ 和 $D_2$ 的交点 $a$，在 $P$ 和 $Q$ 给定的前提下，需求曲线 $D_1$ 的点弹性大于需求曲线 $D_2$ 的点弹性。
+
+（2）需求的价格点弹性的定义公式为 $e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q}$，此公式的第一项等于需求曲线某一点的斜率的绝对值的倒数，而曲线型需求曲线上某一点的斜率可以用过该点的切线的斜率来表示。在图 2-6（b）中，需求曲线 $D_2$ 过 $a$ 点的切线 $AB$ 的斜率的绝对值小于需求曲线 $D_1$ 过 $a$ 点的切线 $FG$ 的斜率的绝对值，所以，根据在解答（1）中的道理可推知，在交点 $a$，在 $P$ 和 $Q$ 给定的前提下，需求曲线 $D_2$ 的点弹性大于需求曲线 $D_1$ 的点弹性。
+\end{answer}
+
+% ============================================================
+\subsection{计算题}
+% ============================================================
+
+% ---------- 计算题 1 ----------
+\begin{question}
+假定表 \ref{tab02:某商品的需求表} 是需求函数 $Q^d = 500 - 100P$ 在一定价格范围内的需求表。
+
+\begin{table}[htbp]
+    \centering
+    \caption{某商品的需求表}
+    \begin{tabular}{|c|c|c|c|c|c|}
+    \hline
+    价格（元） & 1 & 2 & 3 & 4 & 5 \\
+    \hline
+    需求量 & 400 & 300 & 200 & 100 & 0 \\
+    \hline
+    \end{tabular}
+    \label{tab02:某商品的需求表}
+\end{table}
+
+（1）求出价格 2 元和 4 元之间的需求的价格弧弹性。
+
+（2）根据给出的需求函数，求 $P = 2$ 元时的需求的价格点弹性。
+
+（3）根据该需求函数或需求表作出几何图形，利用几何方法求出 $P = 2$ 元时的需求的价格点弹性。它与（2）的结果相同吗？
+\end{question}
+
+\begin{solution}
+（1）根据需求的价格弧弹性的定义，可得：
+\[
+e_d = -\frac{\Delta Q}{\Delta P} \cdot \frac{\frac{P_1+P_2}{2}}{\frac{Q_1+Q_2}{2}} = -\frac{100-300}{4-2} \times \frac{\frac{2+4}{2}}{\frac{300+100}{2}} = \frac{200}{2} \times \frac{3}{200} = \frac{3}{2}
+\]
+
+（2）由需求的价格点弹性的定义，可得：
+\[
+e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q} = -(-100) \times \frac{2}{300} = \frac{2}{3}
+\]
+
+（3）根据图 2-7，在 a 点即 $P = 2$ 时，需求的价格点弹性为：
+\[
+e_d = \frac{GB}{OG} = \frac{200}{300} = \frac{2}{3}
+\]
+
+或者
+\[
+e_d = \frac{FO}{AF} = \frac{2}{3}
+\]
+
+显然，用几何方法求出的 $P = 2$ 时的需求的价格点弹性和（2）中根据定义公式计算出的结果是一样的。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+    % 坐标轴
+    \draw[->] (-0.5,0) -- (6,0) node[right] {$Q$};
+    \draw[->] (0,-0.5) -- (0,6) node[above] {$P$};
+    \node[below left] at (0,0) {$O$};
+
+    % 需求曲线 Q^d = 500 - 100P
+    \draw[thick, domain=0:5, samples=50] plot (\x, {5 - \x});
+    \node at (5.5,0.5) {$Q^d = 500 - 100P$};
+
+    % 点 a (Q=300, P=2)
+    \coordinate (a) at (3,2);
+    \filldraw (a) circle (2pt) node[above right] {$a$};
+
+    % 虚线到坐标轴
+    \draw[dashed] (0,2) -- (a) -- (3,0);
+
+    % 标记
+    \node[left] at (0,2) {$2$};
+    \node[left] at (0,5) {$5$};
+    \node[below] at (3,0) {$300$};
+    \node[below] at (5,0) {$500$};
+
+    % A, B, F, G 标记
+    \node[above left] at (0,5) {$A$};
+    \node[below] at (5,0) {$B$};
+    \node[left] at (0,2) {$F$};
+    \node[below] at (3,0) {$G$};
+\end{tikzpicture}
+\caption{需求曲线与几何法求点弹性}
+\label{fig02:需求曲线与几何法求点弹性}
+\end{figure}
+\end{solution}
+
+% ---------- 计算题 2 ----------
+\begin{question}
+假定表 \ref{tab02:某商品的供给表} 是供给函数 $Q^s = -2 + 2P$ 在一定价格范围内的供给表。
+
+\begin{table}[htbp]
+    \centering
+    \caption{某商品的供给表}
+    \begin{tabular}{|c|c|c|c|c|c|}
+    \hline
+    价格（元） & 2 & 3 & 4 & 5 & 6 \\
+    \hline
+    供给量 & 2 & 4 & 6 & 8 & 10 \\
+    \hline
+    \end{tabular}
+    \label{tab02:某商品的供给表}
+\end{table}
+
+（1）求出价格 3 元和 5 元之间的供给的价格弧弹性。
+
+（2）根据给出的供给函数，求 $P = 3$ 元时的供给的价格点弹性。
+
+（3）根据该供给函数或供给表作出几何图形，利用几何方法求出 $P = 3$ 元时的供给的价格点弹性。它与（2）的结果相同吗？
+\end{question}
+
+\begin{solution}
+（1）由供给的价格弧弹性的定义，得：
+\[
+e_s = \frac{\Delta Q}{\Delta P} \cdot \frac{\frac{P_1+P_2}{2}}{\frac{Q_1+Q_2}{2}} = \frac{4}{2} \times \frac{\frac{3+5}{2}}{\frac{4+8}{2}} = 2 \times \frac{4}{6} = \frac{4}{3}
+\]
+
+（2）由供给的价格点弹性的定义，得：
+\[
+e_s = \frac{dQ}{dP} \cdot \frac{P}{Q} = 2 \times \frac{3}{4} = \frac{3}{2}
+\]
+
+（3）根据图 2-8，在 a 点即 $P = 3$ 时，供给的价格点弹性为：
+\[
+e_s = \frac{AB}{OB} = \frac{6}{4} = \frac{3}{2}
+\]
+
+显然，用几何方法求出的 $P = 3$ 时供给的价格点弹性和（2）中根据定义公式计算出的结果是一样的。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+    % 坐标轴
+    \draw[->] (-1,0) -- (5,0) node[right] {$Q$};
+    \draw[->] (0,-0.5) -- (0,5) node[above] {$P$};
+    \node[below left] at (0,0) {$O$};
+
+    % 供给曲线 Q^s = -2 + 2P
+    \draw[thick, domain=0:4, samples=50] plot (\x, {1 + 0.5*\x});
+    \node at (4.5,3.5) {$Q^s = -2 + 2P$};
+
+    % 点 a (Q=4, P=3)
+    \coordinate (a) at (2,3);
+    \filldraw (a) circle (2pt) node[above right] {$a$};
+
+    % 虚线到坐标轴
+    \draw[dashed] (0,3) -- (a) -- (2,0);
+
+    % 标记
+    \node[left] at (0,3) {$3$};
+    \node[below] at (2,0) {$4$};
+    \node[below] at (-0.8,0) {$-2$};
+
+    % A, B 标记
+    \node[below left] at (-0.8,1) {$A$};
+    \node[below] at (4,0) {$B$};
+\end{tikzpicture}
+\caption{供给曲线与几何法求点弹性}
+\label{fig02:供给曲线与几何法求点弹性}
+\end{figure}
+\end{solution}
+
+% ---------- 计算题 3 ----------
+\begin{question}
+假定某消费者关于某种商品的消费数量 $Q$ 与收入 $M$ 之间的函数关系为 $M = 100Q^2$。求：当收入 $M = 6400$ 时的需求的收入点弹性。
+\end{question}
+
+\begin{solution}
+由 $M = 100Q^2$ 得 $Q = \sqrt{\frac{M}{100}} = \frac{1}{10}M^{1/2}$，因此：
+\[
+\frac{dQ}{dM} = \frac{1}{10} \times \frac{1}{2} M^{-1/2} = \frac{1}{20\sqrt{M}}
+\]
+\[
+e_M = \frac{dQ}{dM} \cdot \frac{M}{Q} = \frac{1}{20\sqrt{M}} \cdot \frac{M}{\frac{1}{10}M^{1/2}} = \frac{1}{20\sqrt{M}} \cdot \frac{10\sqrt{M}}{1} = \frac{1}{2}
+\]
+
+即：实际上不论收入是多少，该消费者关于该种商品的需求的收入点弹性恒为 $\frac{1}{2}$。
+\end{solution}
+
+% ---------- 计算题 4 ----------
+\begin{question}
+假定需求函数为 $Q = M \cdot P^{-N}$，其中 $M$ 表示收入，$P$ 表示商品价格，$N$（$N > 0$）为常数。求：需求的价格点弹性和需求的收入点弹性。
+\end{question}
+
+\begin{solution}
+由已知条件 $Q = MP^{-N}$，可得：
+\[
+e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q} = -M \cdot (-N) \cdot P^{-N-1} \cdot \frac{P}{MP^{-N}} = N \cdot \frac{MP^{-N}}{MP^{-N}} = N
+\]
+\[
+e_M = \frac{dQ}{dM} \cdot \frac{M}{Q} = P^{-N} \cdot \frac{M}{MP^{-N}} = 1
+\]
+
+由此可见，一般地，对于幂指数需求函数 $Q(P) = MP^{-N}$ 而言，其需求的价格点弹性总等于幂指数的绝对值 $N$。而对于线性需求函数 $Q(M) = MP^{-N}$ 而言，其需求的收入点弹性总是等于 1。
+\end{solution}
+
+% ---------- 计算题 5 ----------
+\begin{question}
+假定某商品市场上有 100 个消费者，其中，60 个消费者购买该市场 $\frac{1}{3}$ 的商品，且每个消费者的需求的价格弹性均为 3；另外 40 个消费者购买该市场 $\frac{2}{3}$ 的商品，且每个消费者的需求的价格弹性均为 6。问：按 100 个消费者合计的需求的价格弹性系数是多少？
+\end{question}
+
+\begin{solution}
+假设整个市场的价格为 $P$，100 个消费者购买的商品总量为 $Q$。
+
+根据已知：$e_{di} = -\frac{dQ_i}{dP} \cdot \frac{P}{Q_i} = 3$，$\frac{dQ_i}{dP} = -3 \cdot \frac{Q_i}{P}$，其中 $i = 1, 2, 3, \ldots, 60$；
+
+$e_{dj} = -\frac{dQ_j}{dP} \cdot \frac{P}{Q_j} = 6$，$\frac{dQ_j}{dP} = -6 \cdot \frac{Q_j}{P}$，其中 $j = 1, 2, 3, \ldots, 40$。
+
+且 $\sum_{i=1}^{60} Q_i = \frac{1}{3}Q$，$\sum_{j=1}^{40} Q_j = \frac{2}{3}Q$。
+
+假设 100 人总的需求价格弹性系数为：
+\[
+e_d = -\frac{d\left(\sum_{i=1}^{60} Q_i + \sum_{j=1}^{40} Q_j\right)}{dP} \cdot \frac{P}{\left(\sum_{i=1}^{60} Q_i + \sum_{j=1}^{40} Q_j\right)}
+\]
+\[
+= \left(3 \cdot \frac{\sum_{i=1}^{60} Q_i}{P} + 6 \cdot \frac{\sum_{j=1}^{40} Q_j}{P}\right) \cdot \frac{P}{Q} = 3 \times \frac{1}{3} + 6 \times \frac{2}{3} = 1 + 4 = 5
+\]
+\end{solution}
+
+% ---------- 计算题 6 ----------
+\begin{question}
+假定某消费者的需求的价格弹性 $e_d = 1.3$，需求的收入弹性 $e_M = 2.2$。求：
+
+（1）在其他条件不变的情况下，商品价格下降 2\% 对需求数量的影响。
+
+（2）在其他条件不变的情况下，消费者收入提高 5\% 对需求数量的影响。
+\end{question}
+
+\begin{solution}
+（1）$e_d = -\frac{\Delta Q/Q}{\Delta P/P}$，故 $\frac{\Delta Q}{Q} = -e_d \cdot \frac{\Delta P}{P} = 1.3 \times 2\% = 2.6\%$，商品的需求数量增加 2.6\%。
+
+（2）$e_M = \frac{\Delta Q/Q}{\Delta M/M}$，故 $\frac{\Delta Q}{Q} = e_M \cdot \frac{\Delta M}{M} = 2.2 \times 5\% = 11\%$，商品的需求数量增加 11\%。
+\end{solution}
+
+% ---------- 计算题 7 ----------
+\begin{question}
+假定在某市场上 A、B 两厂商是生产同种有差异的产品的竞争者；该市场对 A 厂商的需求曲线为 $P_A = 200 - Q_A$，对 B 厂商的需求曲线为 $P_B = 300 - 0.5Q_B$；两厂商目前的销售量分别为 $Q_A = 50$，$Q_B = 100$。
+
+（1）目前 A、B 两厂商的需求的价格弹性 $e_{dA}$ 和 $e_{dB}$ 各是多少？
+
+（2）如果 B 厂商降价使得 B 厂商的需求量增加为 $Q_B' = 160$，同时使竞争对手 A 厂商的需求量减少为 $Q_A' = 40$，那么，A 厂商的需求的交叉价格弹性 $e_{AB}$ 是多少？
+
+（3）如果 B 厂商追求销售收入最大化，那么，你认为 B 厂商的降价是一个正确的行为选择吗？
+\end{question}
+
+\begin{solution}
+（1）$P_A = 200 - Q_A$，所以当 $Q_A = 50$ 时，$P_A = 150$。
+
+$P_B = 300 - 0.5Q_B$，所以当 $Q_B = 100$ 时，$P_B = 250$。
+
+根据需求的价格弹性的定义，得：
+\[
+e_{dA} = -\frac{dQ_A}{dP_A} \cdot \frac{P_A}{Q_A} = -(-1) \times \frac{150}{50} = 3
+\]
+\[
+e_{dB} = -\frac{dQ_B}{dP_B} \cdot \frac{P_B}{Q_B} = -(-2) \times \frac{250}{100} = 5
+\]
+
+（2）当 $Q_B' = 160$ 时，$P_B' = 220$，则 A 厂商的需求的交叉价格弹性为：
+\[
+e_{AB} = \frac{\Delta Q_A}{\Delta P_B} \cdot \frac{P_B}{Q_A} = \frac{40 - 50}{220 - 250} \times \frac{250}{50} = \frac{-10}{-30} \times 5 = \frac{5}{3}
+\]
+
+（3）因为 B 厂商的需求的价格弹性为 5，大于 1，属于需求富有弹性的商品，所以，为追求销售收入最大化，降价是一个正确的选择。
+\end{solution}
+
+% ---------- 计算题 8 ----------
+\begin{question}
+假定某商品的需求的价格弹性为 1.6，现售价格为 $P = 4$。问：该商品的价格下降多少，才能使得销售量增加 10\%？
+\end{question}
+
+\begin{solution}
+根据已知条件和需求的价格弹性公式，有：
+\[
+e_d = -\frac{\Delta Q/Q}{\Delta P/P} = -\frac{10\%}{\Delta P/4}
+\]
+
+由上式解得 $\Delta P = -0.25$。也就是说，当该商品的价格下降 0.25，售价为 $P = 3.75$ 时，销售量将会增加 10\%。
+\end{solution}
+
+% ---------- 计算题 9 ----------
+\begin{question}
+假定小李的两个消费场景如下：
+
+（1）当话剧门票价格为 120 元时，小李打算买两张话剧门票。但事实上话剧门票价格上涨为 180 元，于是小李决定放弃看话剧。求小李关于话剧门票需求的价格弹性。
+
+（2）小李在某公司上班，公司附近只有一家可供用餐的快餐店。当每份套餐的价格为 8 元时，小李每天中午都在该快餐店用餐；当每份套餐的价格上涨为 12 元时，他仍然每天中午都在该快餐店用餐。求小李关于快餐需求的价格弹性。
+
+（3）对小李的两个消费场景而言，为什么（1）和（2）结果相差甚远？
+\end{question}
+
+\begin{solution}
+（1）由需求的价格弧弹性的定义，得：
+\[
+e_d = -\frac{\Delta Q}{\Delta P} \cdot \frac{\frac{P_1+P_2}{2}}{\frac{Q_1+Q_2}{2}} = -\frac{0-2}{180-120} \times \frac{\frac{120+180}{2}}{\frac{2+0}{2}} = \frac{2}{60} \times \frac{150}{1} = 5
+\]
+
+（2）小李在该快餐店的用餐量基本不受每份套餐的价格影响，由此可得 $\Delta Q = 0$，由需求的价格弧弹性的定义，得 $e_d = 0$。
+
+（3）看话剧对于小李而言对生活影响不大，非生活必需品，故价格对需求的影响比较大，需求的价格弹性为 5。而快餐需求的价格弹性接近于零的原因是每天吃一顿午餐为生活需要，且附近只有一家可供用餐的快餐店，没有替代品可供选择。故对小李的两个消费场景而言，需求的价格弹性相差甚远。
+\end{solution}
+
+% ============================================================
+\subsection{论述题}
+% ============================================================
+
+% ---------- 论述题 1 ----------
+\begin{question}
+利用图阐述需求的价格弹性的大小与厂商的销售收入之间的关系，并举例说明。
+\end{question}
+
+\begin{answer}
+厂商的销售收入等于商品的价格乘以销售量，即 $TR = P \cdot Q$。厂商的销售量等于需求量，因此厂商的销售收入又可以改写为 $TR = P \cdot Q^d$。由此出发，我们便可分析在不同的需求价格弹性的条件下价格变化对需求量的影响，进而谈论相应的销售收入的变化。下面利用图 \ref{fig02:需求弹性与销售收入的关系} 给予简要说明。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.7]
+    % 子图 (a)：富有弹性 (e_d > 1)
+    \begin{scope}[xshift=0cm]
+        \draw[->] (-0.5,0) -- (5,0) node[right] {$Q$};
+        \draw[->] (0,-0.5) -- (0,5) node[above] {$P$};
+        \node[below left] at (0,0) {$O$};
+
+        % 平坦的需求曲线
+        \draw[thick] (0,4) -- (4.5,1);
+        \node at (4.8,1.3) {$D$};
+
+        % 点 A 和 B
+        \coordinate (A) at (1,3.3);
+        \coordinate (B) at (3.5,1.8);
+        \filldraw (A) circle (1.5pt) node[above] {$A$};
+        \filldraw (B) circle (1.5pt) node[right] {$B$};
+
+        % 虚线
+        \draw[dashed] (0,3.3) -- (A) -- (1,0);
+        \draw[dashed] (0,1.8) -- (B) -- (3.5,0);
+
+        \node[left] at (0,3.3) {$P_1$};
+        \node[left] at (0,1.8) {$P_2$};
+        \node[below] at (1,0) {$Q_1$};
+        \node[below] at (3.5,0) {$Q_2$};
+
+        \node at (2,-1) {(a) $e_d > 1$};
+    \end{scope}
+
+    % 子图 (b)：缺乏弹性 (e_d < 1)
+    \begin{scope}[xshift=6cm]
+        \draw[->] (-0.5,0) -- (5,0) node[right] {$Q$};
+        \draw[->] (0,-0.5) -- (0,5) node[above] {$P$};
+        \node[below left] at (0,0) {$O$};
+
+        % 陡峭的需求曲线
+        \draw[thick] (0,4.5) -- (2,0.5);
+        \node at (2.3,0.8) {$D$};
+
+        % 点 A 和 B
+        \coordinate (A) at (0.8,3);
+        \coordinate (B) at (1.5,1.5);
+        \filldraw (A) circle (1.5pt) node[above] {$A$};
+        \filldraw (B) circle (1.5pt) node[right] {$B$};
+
+        % 虚线
+        \draw[dashed] (0,3) -- (A) -- (0.8,0);
+        \draw[dashed] (0,1.5) -- (B) -- (1.5,0);
+
+        \node[left] at (0,3) {$P_1$};
+        \node[left] at (0,1.5) {$P_2$};
+        \node[below] at (0.8,0) {$Q_1$};
+        \node[below] at (1.5,0) {$Q_2$};
+
+        \node at (2,-1) {(b) $e_d < 1$};
+    \end{scope}
+
+    % 子图 (c)：单位弹性 (e_d = 1)
+    \begin{scope}[xshift=12cm]
+        \draw[->] (-0.5,0) -- (5,0) node[right] {$Q$};
+        \draw[->] (0,-0.5) -- (0,5) node[above] {$P$};
+        \node[below left] at (0,0) {$O$};
+
+        % 45度需求曲线（单位弹性）
+        \draw[thick] (0,4) -- (4,0);
+        \node at (4.3,0.3) {$D$};
+
+        % 45度线
+        \draw[dashed] (0,4.5) -- (4.5,0);
+        \node at (4.8,4.8) {$45°$};
+
+        % 点 A 和 B
+        \coordinate (A) at (1,3);
+        \coordinate (B) at (3,1);
+        \filldraw (A) circle (1.5pt) node[above] {$A$};
+        \filldraw (B) circle (1.5pt) node[right] {$B$};
+
+        % 虚线
+        \draw[dashed] (0,3) -- (A) -- (1,0);
+        \draw[dashed] (0,1) -- (B) -- (3,0);
+
+        \node[left] at (0,3) {$P_1$};
+        \node[left] at (0,1) {$P_2$};
+        \node[below] at (1,0) {$Q_1$};
+        \node[below] at (3,0) {$Q_2$};
+
+        \node at (2,-1) {(c) $e_d = 1$};
+    \end{scope}
+\end{tikzpicture}
+\caption{需求弹性与销售收入的关系}
+\label{fig02:需求弹性与销售收入的关系}
+\end{figure}
+
+在图 \ref{fig02:需求弹性与销售收入的关系}（a）中有一条平坦的需求曲线，它表示该商品的需求是富有弹性的，即 $e_d > 1$。观察该需求曲线上的 A、B 两点，显然，较小的价格下降比例导致了较大的需求量增加比例。于是有：降价前的销售收入 $TR_1 = P_1 \cdot Q_1$ 相当于矩形 $OP_1AQ_1$ 的面积，而降价后的销售收入 $TR_2 = P_2 \cdot Q_2$ 相当于矩形 $OP_2BQ_2$ 的面积，且 $TR_1 < TR_2$。也就是说，对于富有弹性的商品而言，价格与销售收入呈反方向变动关系。
+
+类似地，在图 \ref{fig02:需求弹性与销售收入的关系}（b）中有一条陡峭的需求曲线，它表示该商品的需求是缺乏弹性的，即 $e_d < 1$。观察该需求曲线上的 A、B 两点，显然，较大的价格下降比例却导致了一个较小的需求量增加比例。于是，降价前的销售收入 $TR_1 = P_1 \cdot Q_1$（相当于矩形 $OP_1AQ_1$ 的面积）大于降价后的销售收入即 $TR_2 = P_2 \cdot Q_2$（相当于矩形 $OP_2BQ_2$ 的面积），即 $TR_1 > TR_2$。也就是说，对于缺乏弹性的商品而言，价格与销售收入呈同方向变动关系。
+
+在图 \ref{fig02:需求弹性与销售收入的关系}（c）中需求曲线上 A、B 两点之间的需求的价格弹性为 $e_d = 1$（按中点公式计算）。由图可见，降价前、后的销售收入没有发生变化，即 $TR_1 = TR_2$，它们分别相当于两块面积相等的矩形的面积（即矩形 $OP_1AQ_1$ 和矩形 $OP_2BQ_2$ 的面积相等）。这就是说，对于具有单位弹性的商品而言，价格变化对厂商的销售收入无影响。
+\end{answer}
+
+% ---------- 论述题 2 ----------
+\begin{question}
+利用图 2-10 简要说明微观经济学的理论体系框架。
+\end{question}
+
+\begin{answer}
+（1）关于微观经济学的理论体系框架。
+
+微观经济学通过对个体经济单位的经济行为的研究，说明现代西方经济学中市场机制的运行和作用，以及改善这种运行的途径。也可以简单地说，微观经济学是通过对个体经济单位的研究来说明市场机制的资源配置作用的。市场机制也可以称为价格机制，其基本的要素是需求、供给和均衡价格。
+
+以需求、供给和均衡价格为出发点，微观经济学通过效用论研究消费者追求效用最大化的行为，并由此推导出消费者的需求曲线，进而得到市场的需求曲线。生产论、成本论和市场论主要研究生产者追求利润最大化的行为，并由此推导出生产者的供给曲线，进而得到市场的供给曲线。运用市场的需求曲线和供给曲线，就可以决定市场的均衡价格，并进一步理解在所有的个体经济单位追求各自经济利益的过程中，一个经济社会如何在市场价格机制的作用下，实现经济资源的优化配置。其中，从经济资源配置的效果角度讲，完全竞争市场最优，垄断市场最差，而垄断竞争市场比较接近完全竞争市场，寡头市场比较接近垄断市场。至此，微观经济学便完成了对图 2-10 上半部分所涉及的关于产品市场的内容的研究。为了更完整地研究价格机制对资源配置的作用，市场论又将考察的范围从产品市场扩展至生产要素市场。生产要素的需求方面的理论，从生产者追求利润最大化的行为出发，推导出生产要素的需求曲线；生产要素的供给方面的理论，从消费者追求效用最大化的角度出发，推导出生产要素的供给曲线。据此，进一步说明生产要素市场均衡价格的决定及其资源配置的效率问题。这样，微观经济学便完成了对图 2-10 下半部分所涉及的关于生产要素市场的内容的研究。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % 定义节点位置
+    \node[draw, rectangle, rounded corners, minimum width=3cm, minimum height=1.2cm] (product) at (0,3) {\shortstack{产品市场\\咖啡的价格，茶叶的\\价格，糖的价格，\\等等}};
+
+    \node[draw, rectangle, rounded corners, minimum width=2.5cm, minimum height=1.5cm] (consumer) at (-4,3) {\shortstack{消费者的产品需求}};
+
+    \node[draw, rectangle, rounded corners, minimum width=2.5cm, minimum height=1.5cm] (firm) at (4,3) {\shortstack{企业的产品供给}};
+
+    \node[draw, rectangle, rounded corners, minimum width=2.5cm, minimum height=1.8cm] (consumer_factor) at (-4,0) {\shortstack{居民户\\相对效用决\\定的偏好或\\无差异曲线}};
+
+    \node[draw, rectangle, rounded corners, minimum width=2.5cm, minimum height=1.8cm] (firm_factor) at (4,0) {\shortstack{企业\\生产函数把\\投入和产出\\联系起来}};
+
+    \node[draw, rectangle, rounded corners, minimum width=3cm, minimum height=1.2cm] (factor) at (0,0) {\shortstack{生产要素市场\\劳动的工资，\\土地的地租，\\机器的租金，等等}};
+
+    % 箭头
+    \draw[->, thick] (consumer) -- (product);
+    \draw[->, thick] (product) -- (firm);
+    \draw[->, thick] (consumer_factor) -- (consumer);
+    \draw[->, thick] (firm) -- (firm_factor);
+    \draw[->, thick] (firm_factor) -- (factor);
+    \draw[->, thick] (factor) -- (consumer_factor);
+
+    % S/D 标记
+    \node at (0.3,2.3) {$S$};
+    \node at (-0.3,2.3) {$D$};
+    \node at (0.3,0.7) {$S$};
+    \node at (-0.3,0.7) {$D$};
+
+    % 外部标签
+    \node[below] at (-4,-0.9) {消费者的生产要素供给};
+    \node[below] at (4,-0.9) {企业的生产要素需求};
+\end{tikzpicture}
+\caption{产品市场和生产要素市场的循环流动图}
+\label{fig02:产品市场和生产要素市场的循环流动图}
+\end{figure}
+
+在以上讨论了单个产品市场和单个生产要素市场的均衡价格决定及其作用之后，一般均衡论讨论了一个经济社会中所有的单个市场的均衡价格决定问题，其结论是：在完全竞争经济中，存在着一组价格（$P_1, P_2, \ldots, P_n$），使得经济中所有的 $n$ 个市场同时实现供求相等的均衡状态。这样，微观经济学便完成了对其核心思想即"看不见的手"原理的证明。
+
+在上面实证研究的基础上，微观经济学又进入了规范研究部分，即福利经济学。福利经济学的一个主要命题是：完全竞争的一般均衡就是帕累托最优状态。也就是说，在帕累托最优的经济效率的意义上，微观经济学进一步肯定了完全竞争市场经济的配置资源的作用。
+
+在讨论了市场机制的作用以后，微观经济学又讨论了市场失灵问题。市场失灵产生的主要原因包括不完全竞争、外部影响、公共物品和不完全信息。为了克服市场失灵导致的资源配置的无效率，微观经济学又讨论和提出了相应的微观经济政策。
+
+（2）关于微观经济学的核心思想。
+
+微观经济学的核心思想主要是论证资本主义的市场经济能够实现有效率的资源配置。通常用英国古典经济学家亚当·斯密在其 1776 年出版的《国富论》一书中提出的、以后又被称为"看不见的手"原理的那一段话来表述微观经济学的核心思想，其原文为："每个人都试图应用他的资本，来使其生产品得到最大的价值。一般来说，他并不企图增进公共福利，也不知道他所增进的公共福利有多少，他所追求的仅仅是他个人的安乐、个人的利益。但当他这样做的时候，就会有一双看不见的手引导他去达到另一个目标，而这个目标绝不是他所追求的东西。由于他追逐自己的利益，他经常促进了社会利益，其效果比他真正想促进社会利益时所得到的效果更大。"
+\end{answer}
+
+% 第二部分 精编习题
+% 来源：张顺《微观经济学习题集》第3版，第2章
+
+\section{第二部分 精编习题}
+
+% ============================================================
+% （一）名词解释
+% ============================================================
+\subsection{名词解释}
+
+\begin{ExplanationofTermsTeacher}
+  经济人
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+经济人是指以利己为动机去从事经济活动的主体，是微观经济学的最基本假定。"经济人"在一切经济活动中的行为都是合乎理性的，即以相对最小的代价去获取最大的经济利益。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求定理
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求定理是指一般在其他因素既定的条件下，某种商品的价格与其需求量呈反方向变动关系。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求曲线
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求曲线是指一般表示商品的价格和需求量之间反方向变动关系的曲线。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  供给定理
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+供给定理是指一般在其他因素不变的条件下，某种商品的价格越低，其供给量越小；相反，某种商品的价格越高，其供给量越大。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  供给曲线
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+供给曲线是指一般表示商品的价格和供给量之间同方向变动关系的曲线。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  均衡价格
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+均衡价格是指商品的市场需求量和市场供给量相等时的价格。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求量的变动
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求量的变动是指是指在其他条件不变时，由商品的价格变动引起的该商品需求数量的变动，在图形上表现为点沿着同一条需求曲线运动。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求的价格弹性
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求的价格弹性是指在一定时期内一种商品需求量的变动对于该商品价格变动的反应程度。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  供给的价格弹性
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+供给的价格弹性是指在一定时期内一种商品供给量的变动对于该商品价格变动的反应程度。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求的交叉价格弹性
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求的交叉价格弹性是指在一定时期内一种商品需求量的变动对于相关商品价格变动的反应程度。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求的收入弹性
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求的收入弹性是指在一定时期内消费者对某种商品需求量的变动对于消费者收入量变动的反应程度。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  恩格尔定律
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+恩格尔定律是指在一个家庭或国家中，食品支出在收入中所占的比重随着收入的增加而减小。用弹性概念表述为：对一个家庭或国家而言，富裕程度越高，食品支出的收入弹性越小，反之，越大。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  需求的变动
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+需求的变动是指在商品价格不变的条件下，由其他因素变动所引起的该商品需求数量的变动，在图形上表现为需求曲线位置的移动。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  吉芬品
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+吉芬品是指价格与需求量呈同方向变动关系的商品。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  支持价格
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+支持价格又称最低限价，是指政府为了支持某一产品的生产而对该产品的价格规定的一个高于均衡价格的最低价格。如：农产品价格维持制度规定的收购粮农余粮的粮食价格、最低工资。
+\end{answer}
+
+\begin{ExplanationofTermsStudent}
+  \begin{tasks}[label = \arabic*.](3)
+    \task 经济人
+    \task 需求定理
+    \task 需求曲线
+    \task 供给定理
+    \task 供给曲线
+    \task 均衡价格
+    \task 需求量的变动
+    \task 需求的价格弹性
+    \task 供给的价格弹性
+    \task 需求的交叉价格弹性
+    \task 需求的收入弹性
+    \task 恩格尔定律
+    \task 需求的变动
+    \task 吉芬品
+    \task 支持价格
+  \end{tasks}
+\end{ExplanationofTermsStudent}
+
+% ============================================================
+% （二）单项选择题
+% ============================================================
+\subsection{单项选择题}
+
+\begin{question}
+在得出某棉花种植农户的供给曲线时，下列除哪一个因素以外其余均保持为常数？（\quad）
+\begin{tasks}(1)
+  \task 土壤的肥沃程度
+  \task 技术水平
+  \task 棉花的种植面积
+  \task 棉花的价格
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  供给曲线表示在商品本身价格之外的各种因素保持不变的情况下，商品的供给量与价格之间的关系。在推导供给曲线时，需要将土壤的肥沃程度、技术水平、种植面积等因素保持不变，只有商品本身的价格作为自变量沿着横坐标变化。因此，棉花的价格不应保持为常数，它正是供给曲线要表示的内容——价格与供给量之间的对应关系。
+\end{explanation}
+
+\begin{question}
+在某一时期内彩色电视机的需求曲线向左平移的原因可以是（\quad）。
+\begin{tasks}(1)
+  \task 彩色电视机的价格上升
+  \task 消费者对彩色电视机的预期价格上升
+  \task 消费者对彩色电视机的预期价格下降
+  \task 消费者的收入水平提高
+  \task 黑白电视机的价格上升
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  需求曲线的平移是由价格以外的因素变动引起的。选项A（彩色电视机价格上升）会导致需求量沿需求曲线向下移动，而非需求曲线平移；选项B（预期价格上升）会使当前需求增加，需求曲线右移；选项D（收入增加）对正常品会使需求曲线右移；选项E（黑白电视机价格上升）作为替代品会使彩色电视机需求增加，需求曲线右移。只有选项C（消费者预期价格下降）会使消费者减少当前购买，等待价格下降后再购买，从而导致需求曲线向左平移。
+\end{explanation}
+
+\begin{question}
+某月内，X 商品的替代品的价格上升和互补品的价格上升，分别引起 X 商品的需求变动量为 50 单位和 80 单位，则在它们的共同作用下该月 X 商品的需求数量（\quad）。
+\begin{tasks}(1)
+  \task 增加 30 单位
+  \task 减少 30 单位
+  \task 增加 130 单位
+  \task 减少 130 单位
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  替代品价格上升会导致X商品的需求增加（替代效应），引起需求曲线右移，增加50单位；互补品价格上升会导致X商品的需求减少（互补效应），引起需求曲线左移，减少80单位。两种效应共同作用下，X商品的需求变动量为 50 - 80 = -30 单位，即需求数量减少30单位。
+\end{explanation}
+
+\begin{question}
+如果一条线性需求曲线与一条曲线型需求曲线相切，则在切点处两条需求曲线的需求价格弹性系数（\quad）。
+\begin{tasks}(1)
+  \task 不相同
+  \task 相同
+  \task 可能相同，也可能不相同
+  \task 根据切点的位置而定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求价格弹性系数公式为 $e_d = -\dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$。当两条需求曲线相切时，在切点处它们具有相同的 $P$ 和 $Q$ 值，且由于相切，两条曲线在该点具有相同的斜率，即 $dQ/dP$ 相同。因此，根据弹性公式，两条曲线在切点处的需求价格弹性系数必然相同。
+\end{explanation}
+
+\begin{question}
+假定玉米市场的需求是缺乏弹性的，玉米的产量等于销售量且等于需求量，恶劣的气候条件使玉米产量下降 20\%，在这种情况下（\quad）。
+\begin{tasks}(1)
+  \task 玉米生产者的收入减少，因为玉米产量下降 20\%
+  \task 玉米生产者的收入增加，因为玉米价格上升低于 20\%
+  \task 玉米生产者的收入增加，因为玉米价格上升超过 20\%
+  \task 玉米生产者的收入减少，因为玉米价格上升低于 20\%
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  需求缺乏弹性意味着需求量变动的百分比小于价格变动的百分比。气候导致玉米产量下降20%，供给曲线左移。由于需求缺乏弹性，供给减少会引起价格较大幅度上升，即价格上升的百分比大于20%。生产者收入 = 价格 × 销售量，价格上升带来的收入增加超过了产量下降带来的收入减少，因此生产者的总收入增加。例如：原价格P=100，产量Q=100，收入=10000；产量下降20%后Q=80，若价格上升25%至P=125，则收入=10000，实际持平；若价格上升更多，则收入增加。
+\end{explanation}
+
+\begin{question}
+当两种商品中一种商品的价格发生变化时，这两种商品的需求量都同时增加或减少，则这两种商品的需求的交叉价格弹性系数为（\quad）。
+\begin{tasks}(1)
+  \task 正
+  \task 负
+  \task 0
+  \task 1
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求的交叉价格弹性系数衡量一种商品的价格变动对另一种商品需求量的影响。当一种商品价格上涨时，若另一种商品需求量减少，说明两者是互补品（如汽油与汽车、打印纸与墨盒），互补品的交叉价格弹性系数为负。若一种商品价格上涨时另一种商品需求量也增加，说明两者是替代品，交叉价格弹性系数为正。题目中两种商品需求量同方向变动，符合互补品特征，因此交叉价格弹性系数为负。
+\end{explanation}
+
+\begin{question}
+当羽毛球拍的价格下降时，对羽毛球的需求量将（\quad）。
+\begin{tasks}(1)
+  \task 减少
+  \task 不变
+  \task 增加
+  \task 视具体情况而定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  羽毛球拍与羽毛球是互补品关系。互补品的价格与另一种商品的需求量呈反方向变动。当羽毛球拍价格下降时，对羽毛球拍的需求量会增加。由于是互补品，羽毛球拍需求量的增加会带动羽毛球的需求量增加。因此，羽毛球拍价格下降会导致羽毛球的需求量增加。
+\end{explanation}
+
+\begin{question}
+在出租车租金上涨后，对公共汽车服务的（\quad）。
+\begin{tasks}(1)
+  \task 需求下降
+  \task 需求增加
+  \task 需求量下降
+  \task 需求量增加
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  出租车与公共汽车是替代品关系。当出租车租金（价格）上涨时，消费者会减少对出租车的使用，转而增加对替代品公共汽车的需求。这会导致公共汽车的需求曲线向右移动，即需求增加。注意区分"需求"与"需求量"：需求增加是指需求曲线右移，表示在任何价格水平下消费者都愿意购买更多；需求量增加是指沿着需求曲线向上移动，由出租车价格本身变化引起。题目中出租车价格上涨会引起公共汽车的"需求"增加，而非"需求量"增加。
+\end{explanation}
+
+\begin{question}
+均衡价格一定会随着（\quad）。
+\begin{tasks}(1)
+  \task 需求与供给的增加而上升
+  \task 需求的增加和供给的减少而上升
+  \task 需求的减少和供给的增加而上升
+  \task 需求和供给的减少而上升
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  根据供求定理：供给不变时，需求增加会导致均衡价格和均衡数量同方向上升；需求不变时，供给增加会导致均衡价格下降、均衡数量上升。当需求增加和供给减少同时发生时，两种效应叠加：需求增加推动价格上升，供给减少也推动价格上升，因此均衡价格一定会上升。而均衡数量的变化则取决于两种效应的相对强度，无法确定。
+\end{explanation}
+
+\begin{question}
+已知某种商品的需求是富有弹性的，在其他条件不变的情况下，生产者要想获得更多的收益，应该（\quad）。
+\begin{tasks}(1)
+  \task 适当降低价格
+  \task 适当提高价格
+  \task 保持价格不变
+  \task 不断地降低价格
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  对于需求富有弹性的商品，降价会使销售收入增加。因为需求价格弹性 $e_d > 1$ 时，价格下降一定百分比引起的需求量增加百分比更大。总收益 $TR = P \times Q$，当 $e_d > 1$ 时，$\dfrac{dTR}{dP} = Q(1 - |e_d|) < 0$，说明价格与总收益呈反向变动关系，因此适当降低价格会使总收益增加。但并非不断降价就好，因为当价格降到一定程度后可能进入单位弹性或缺乏弹性区间。
+\end{explanation}
+
+\begin{question}
+已知一条线性需求曲线，Q 点为 AB 线段的中点，如图 2-11 所示，则（\quad）。
+\begin{tasks}(1)
+  \task b 点的需求价格弹性等于 c 点的需求价格弹性
+  \task b 点的需求价格弹性大于 1
+  \task b 点的需求价格弹性小于 1
+  \task b 点的需求价格弹性等于 1
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  对于线性需求曲线上的点，需求价格弹性随位置不同而变化。在需求曲线的中点（即AB线段的中点Q），弹性系数等于1；在中点以上（如b点），弹性系数大于1，需求富有弹性；从中点向下移动，弹性逐渐减小，在中点以下（如c点），弹性系数小于1，需求缺乏弹性。因此，b点的需求价格弹性大于1。
+\end{explanation}
+
+\begin{question}
+在其他条件不变的情况下，某种商品的需求量（\quad）。
+\begin{tasks}(1)
+  \task 随着替代商品价格的提高而减少
+  \task 随着替代商品价格的提高而增加
+  \task 随着偏好的改善而减少
+  \task 随着互补品价格的下降而减少
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  替代品是指两种商品可以互相代替满足同一种需要。当某种商品的替代品价格上涨时，消费者会减少对替代品的购买，转而增加对该商品的购买，因此该商品需求量增加。选项A错误，因为替代品价格提高会导致该商品需求增加而非减少；选项C错误，偏好改善会增加需求而非减少；选项D错误，互补品价格下降会导致该商品需求增加而非减少。
+\end{explanation}
+
+\begin{question}
+对西红柿的需求的变化可能是由于（\quad）。
+\begin{tasks}(1)
+  \task 消费者认为西红柿价格太高了
+  \task 西红柿的收成增加
+  \task 消费者预期西红柿将降价
+  \task 种植西红柿的技术有了改进
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  "需求的变化"是指需求曲线的位移，由价格以外的因素变动引起。选项A"消费者认为价格太高"反映的是价格对需求量的影响，属于需求量沿需求曲线的变动；选项B"收成增加"和选项D"技术改进"都是影响供给的因素，会引起供给曲线移动，而非需求曲线移动。只有选项C"消费者预期西红柿将降价"是影响需求预期的因素，会导致消费者当前购买意愿降低，使需求曲线向左移动。
+\end{explanation}
+
+\begin{question}
+某种商品沿着供给曲线运动是由于（\quad）。
+\begin{tasks}(1)
+  \task 此商品价格的变化
+  \task 互补品价格的变化
+  \task 生产技术条件的变化
+  \task 生产这种商品的成本的变化
+  \task 产量的变化
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  沿着供给曲线运动与供给曲线的位移需要严格区分：沿着供给曲线运动是由商品本身价格变化引起的，对应的是供给量变化；供给曲线位移是由价格以外的因素（如生产技术、生产成本、相关商品价格、厂商预期等）变化引起的，会导致整个供给曲线移动。选项B、C、D、E都是价格以外的因素，会导致供给曲线位移，而非沿供给曲线运动。
+\end{explanation}
+
+\begin{question}
+某消费者的收入下降，而他对某商品的需求却增加，该商品为（\quad）。
+\begin{tasks}(1)
+  \task 奢侈品
+  \task 劣等品
+  \task 替代品
+  \task 互补品
+  \task 以上均不正确
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  根据需求收入弹性的定义：$e_M = \dfrac{\Delta Q}{Q} / \dfrac{\Delta M}{M}$。当消费者的收入下降时，对某商品的需求却增加，说明需求量与收入呈反方向变动，其需求收入弹性小于0。需求收入弹性小于0的商品称为劣等品（或低档品），如某些低价食品、二手商品等。奢侈品的需求收入弹性大于1，正常品的需求收入弹性在0到1之间。
+\end{explanation}
+
+\begin{question}
+需求完全无弹性可以用（\quad）。
+\begin{tasks}(1)
+  \task 一条与横轴平行的线表示
+  \task 一条与纵轴平行的线表示
+  \task 一条向右下方倾斜的线表示
+  \task 一条向右上方倾斜的线表示
+  \task 一条向左上方倾斜的线表示
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求完全无弹性表示无论价格如何变化，需求量都固定不变。在坐标系中，横轴表示需求量 $Q$，纵轴表示价格 $P$。若不管价格怎么变化需求量都不变，意味着 $Q$ 是常数，这对应一条垂直于横轴（$Q$ 轴）的直线，即与纵轴平行的线。选项A"与横轴平行"表示价格不变，与完全无弹性不符；选项C、D、E都是常见的向右下方或右上方倾斜的曲线，与完全无弹性的特征不符。
+\end{explanation}
+
+\begin{question}
+若某产品的供给弹性无穷大，当该产品的需求增加时，则（\quad）。
+\begin{tasks}(1)
+  \task 均衡价格和均衡产量同时增加
+  \task 均衡价格和均衡产量同时减少
+  \task 均衡产量增加但价格不变
+  \task 均衡价格上升但产量不变
+  \task 均衡产量增加，但价格下降
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  供给弹性无穷大意味着供给曲线是一条水平线，表示在该既定价格下，厂商愿意提供任意数量的商品。当需求增加（需求曲线右移）时，新的均衡点出现在更高的需求曲线与同一条水平供给曲线的交点上。由于供给曲线是水平的，需求增加只会导致均衡数量增加，均衡价格保持不变。这体现了完全竞争市场中单个厂商的行为特征——价格由市场决定，厂商只是价格的接受者。
+\end{explanation}
+
+\begin{question}
+图 2-12 中 A 点的需求价格弹性的绝对值为（\quad）。
+\begin{tasks}(1)
+  \task $1/3$
+  \task $2/3$
+  \task $1$
+  \task $3/2$
+  \task 无法确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  根据求需求价格点弹性的几何方法，对于线性需求曲线，在需求曲线的中点处，弹性系数等于1。在图2-12中，A点位于需求曲线的中点位置。根据几何关系，需求价格弹性的公式为 $e_d = -\dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$，在线性需求曲线的中点，由于 $\dfrac{P}{Q} = \dfrac{1}{|dQ/dP|}$，因此弹性系数等于1。
+\end{explanation}
+
+\begin{question}
+如果某商品的市场供给曲线为一条通过原点的直线，那么该商品供给的价格点弹性（\quad）。
+\begin{tasks}(1)
+  \task 不确定
+  \task 等于斜率值
+  \task 总是为 1
+  \task 总是为 $-1$
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  假设供给曲线通过原点，其供给函数为 $Q = kP$（$k > 0$ 为供给曲线的斜率）。供给价格弹性公式为 $e_s = \dfrac{dQ}{dP} \cdot \dfrac{P}{Q} = k \cdot \dfrac{P}{kP} = 1$。因此，当供给曲线为通过原点的直线时，供给价格点弹性恒等于1，与价格水平无关。注意：供给价格弹性取正值表示供给量与价格同方向变动。
+\end{explanation}
+
+\begin{question}
+下列五种商品中需求的价格弹性最小的是（\quad）。
+\begin{tasks}(1)
+  \task 食盐
+  \task 衣服
+  \task 化妆品
+  \task 小汽车
+  \task 项链
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  影响需求价格弹性的因素之一是商品对消费者的重要程度和生活必需程度。食盐是生活必需品，消费者对其需求强度大且稳定，受价格变化影响较小，因此需求价格弹性最小。相比之下，衣服、化妆品、小汽车、项链等都属于非必需品或有较高替代性的商品，其需求价格弹性相对较大。
+\end{explanation}
+
+\begin{question}
+食盐的需求的价格弹性（\quad）。
+\begin{tasks}(1)
+  \task 完全无弹性
+  \task 缺乏弹性
+  \task 富有弹性
+  \task 完全弹性
+  \task 单位弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  注：食盐作为生活必需品，其需求价格弹性应该是缺乏弹性（选项B），而非富有弹性。需求富有弹性的商品通常是奢侈品或有较多替代品的商品。食盐作为生活必需品，消费者的需求强度大且稳定，受价格变化影响较小，因此通常被认为是缺乏弹性的。
+\end{explanation}
+
+\begin{question}
+在得出某种商品的个人需求曲线时，下列因素除（\quad）外均保持为常数。
+\begin{tasks}(1)
+  \task 个人收入
+  \task 其余商品的价格
+  \task 个人偏好
+  \task 所考虑商品的价格
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  个人需求曲线表示在个人收入、其他商品价格、个人偏好等条件保持不变的情况下，个人对某种商品的需求量与其价格之间的对应关系。在推导需求曲线时，需要将个人收入、其余商品的价格、个人偏好等因素保持不变，只有所考虑商品本身的价格作为自变量沿着横坐标变化。因此，所考虑商品的价格不应保持为常数，它正是需求曲线要表示的内容。
+\end{explanation}
+
+\begin{question}
+以下（\quad）可能使消费者的需求价格弹性较大。
+\begin{tasks}(1)
+  \task 商品用途狭窄
+  \task 商品对消费者十分重要
+  \task 商品消费支出占总支出的份额大
+  \task 消费者调节消费量时间短
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  影响需求价格弹性的因素主要有：（1）商品的可替代程度：替代品越多、可替代程度越高，弹性越大；选项A"用途狭窄"意味着替代品少，弹性较小。（2）商品对消费者的重要程度：必需品弹性小，奢侈品弹性大；选项B"十分重要"通常是必需品，弹性较小。（3）商品消费支出在总支出中所占比重：比重越大，消费者对价格变化越敏感，弹性越大；选项C符合。（4）调整消费时间的长短：时间越长，消费者越能调整消费行为，弹性越大；选项D"时间短"则弹性较小。
+\end{explanation}
+
+\begin{question}
+如果商品 A 和商品 B 是可相互替代的，则 A 的价格下降将造成（\quad）。
+\begin{tasks}(1)
+  \task A 的需求曲线向右移动
+  \task A 的需求曲线向左移动
+  \task B 的需求曲线向右移动
+  \task B 的需求曲线向左移动
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  替代品是指两种商品可以互相代替满足同一种需要。当商品A的价格下降时，消费者会增加对商品A的购买（沿A的需求曲线向下移动），同时会减少对替代品商品B的购买。这会导致商品B的需求曲线向左移动。选项A和B描述的是A商品自身价格变化引起的需求量沿曲线变动，而非需求曲线位移；选项C"B的需求曲线向右移动"则与替代效应的方向相反。
+\end{explanation}
+
+\begin{question}
+一个商品价格下降对其互补品最直接的影响是（\quad）。
+\begin{tasks}(1)
+  \task 互补品的需求曲线向右移动
+  \task 互补品的需求曲线向左移动
+  \task 互补品的供给曲线向右移动
+  \task 互补品的价格上升
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  互补品是指两种商品共同满足同一种欲望，如网球拍与网球、汽油与汽车。当一种商品（如汽油）的价格下降时，对另一种商品（如汽车）的需求会增加。这会导致互补品的需求曲线向右移动。选项B"向左移动"与互补品关系相反；选项C是供给曲线的变化，不是直接由需求变化引起的；选项D"互补品价格上升"是需求增加后的最终结果，而非最直接的影响。
+\end{explanation}
+
+\begin{question}
+下列（\quad）度量沿着需求曲线的移动而不是需求曲线本身的移动。
+\begin{tasks}(1)
+  \task 需求的价格弹性
+  \task 需求的收入弹性
+  \task 需求的交叉弹性
+  \task 需求的预期价格弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  需求价格弹性衡量的是商品本身价格变化引起的需求量变化，即沿需求曲线的移动程度，其公式为 $e_d = -\dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$。而需求的收入弹性、交叉弹性和预期价格弹性衡量的是价格以外的因素（收入、其他商品价格、预期价格等）变化引起的需求变化，即需求曲线本身的位移。只有需求价格弹性是沿着既定的需求曲线变动的。
+\end{explanation}
+
+\begin{question}
+若 X 和 Y 两产品需求的交叉弹性是 $-2.3$，则（\quad）。
+\begin{tasks}(1)
+  \task X 和 Y 是替代品
+  \task X 和 Y 是正常品
+  \task X 和 Y 是劣等品
+  \task X 和 Y 是互补品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  需求的交叉价格弹性衡量一种商品价格变化对另一种商品需求量的影响。当交叉弹性为负值时（如 -2.3），表示两种商品呈互补关系，即一种商品价格上升会导致另一种商品需求量减少，如汽油与汽车、打印纸与墨盒。当交叉弹性为正值时，表示两种商品呈替代关系。选项B"正常品"和选项C"劣等品"是根据需求收入弹性划分的商品类型，与交叉弹性无关。
+\end{explanation}
+
+\begin{question}
+如果某商品的需求富有弹性，则该商品价格上升（\quad）。
+\begin{tasks}(1)
+  \task 会使该商品销售收益增加
+  \task 该商品销售收益不变
+  \task 会使该商品销售收益下降
+  \task 销售收益可能增加也可能下降
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  对于需求富有弹性的商品，价格与总收益呈反向变动关系。当 $e_d > 1$ 时，$\dfrac{dTR}{dP} = Q(1 - |e_d|) < 0$，说明价格上升会导致总收益减少。这是因为：富有弹性意味着需求量变化的百分比大于价格变化的百分比，价格上升一定百分比引起的需求量减少百分比更大，因此总收益 = 价格 × 需求量会下降。
+\end{explanation}
+
+\begin{question}
+若需求曲线为向下倾斜的直线，则当价格从高到低不断下降时，卖者的总收益（\quad）。
+\begin{tasks}(1)
+  \task 不断增加
+  \task 在开始时趋于增加，达到最大值后趋于减少
+  \task 在开始时趋于减少，达到最小值后趋于增加
+  \task 不断减少
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  对于线性需求曲线，总收益 $TR = P \times Q$ 随价格变化的关系如下：在需求曲线的高价区域（富有弹性区域），降价会使总收益增加；在需求曲线的低价区域（缺乏弹性区域），降价会使总收益减少；在中点（单位弹性处），总收益达到最大值。因此，当价格从高到低不断下降时，卖者的总收益在开始时趋于增加，达到最大值后趋于减少。
+\end{explanation}
+
+\begin{question}
+政府为了扶持农业，对农产品规定了高于其均衡价格的支持价格。政府为了维持支持价格，应该采取的相应措施是（\quad）。
+\begin{tasks}(1)
+  \task 增加对农产品的税收
+  \task 实行农产品配给制
+  \task 收购过剩的农产品
+  \task 对农产品生产者予以补贴
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  支持价格是政府为扶持某一产品生产而规定的高于均衡价格的最低价格。当政府规定支持价格后，由于价格高于均衡价格，生产者的供给量会大于消费者的需求量，出现产品过剩。为了维持支持价格体系，政府需要收购过剩的农产品，以维持市场的供求平衡。选项A"增加税收"会减少供给，与维持支持价格目的相反；选项B"配给制"是解决短缺的措施；选项D"补贴"是支持生产的方式，但不能解决过剩问题。
+\end{explanation}
+
+\begin{question}
+直线型供给曲线斜率为正且延长线与横轴的交点位于坐标原点的左边，其供给价格弹性（\quad）。
+\begin{tasks}(1)
+  \task 等于 0
+  \task 等于 1
+  \task 大于 1
+  \task 小于 1
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  供给价格弹性公式为 $e_s = \dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$。对于线性供给曲线 $Q = a + bP$（$b > 0$），当供给曲线延长线与横轴交点在原点左边时，说明 $a < 0$，即供给曲线在纵轴的截距为正。在这种情况下，任意 $P > 0$ 时，$Q = a + bP > bP$，因此 $\dfrac{P}{Q} < \dfrac{1}{b}$。但实际上，在正常的供给区域（$Q > 0$），$a$ 是负值，这意味着 $\dfrac{P}{Q} > \dfrac{P}{bP} = \dfrac{1}{b}$。可以证明此时 $e_s > 1$。
+\end{explanation}
+
+\begin{question}
+政府把价格限制在均衡水平以下可能导致（\quad）。
+\begin{tasks}(1)
+  \task 供给短缺
+  \task 大量积压
+  \task 买者按低价买到了希望购买的商品数量
+  \task 无法确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  当政府把价格限制在均衡水平以下时，形成的是最高限价（限制价格）。由于价格被压在均衡价格之下，商品的市场价格低于均衡价格，生产者的生产积极性降低，供给量减少；而消费者需求增加，导致需求量大于供给量，出现供给短缺现象。选项B"大量积压"是价格高于均衡价格时的结果；选项C"买者按低价买到了希望购买的商品数量"描述的是理想状态，但实际由于短缺，消费者往往无法买到希望购买的数量。
+\end{explanation}
+
+\begin{question}
+在需求和供给同时减少的情况下（\quad）。
+\begin{tasks}(1)
+  \task 均衡价格和均衡交易量都将下降
+  \task 均衡价格将下降，均衡交易量的变化无法确定
+  \task 均衡价格的变化无法确定，均衡交易量将减少
+  \task 均衡价格将上升，均衡交易量将下降
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  需求减少导致均衡价格下降和均衡数量减少；供给减少导致均衡价格上升和均衡数量减少。当需求和供给同时减少时，两种效应在均衡数量上叠加确定性地减少；但在价格上，需求减少使价格下降，供给减少使价格上升，两种效应相反，因此均衡价格的变化无法确定，取决于两种力量的相对强弱。
+\end{explanation}
+
+\begin{question}
+已知当某种商品的均衡价格是 1 元的时候，均衡交易量为 1\,000 单位。现假定买者收入的增加使这种商品的需求增加了 400 单位，那么，在新的价格水平上，买者的购买量最可能的是（\quad）。
+\begin{tasks}(1)
+  \task 1\,000 单位
+  \task 多于 1\,000 单位但小于 1\,400 单位
+  \task 1\,400 单位
+  \task 以上均不对
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求增加会导致需求曲线右移。在原来的价格（1元）下，消费者需求量会增加，但由于供给曲线向右上方倾斜，均衡点会沿着供给曲线移动到新的均衡点。在新的均衡下，价格会上升（需求增加推动价格上升），而均衡数量会大于原来的1000单位。但由于价格上升会抑制一部分需求，因此均衡数量不会达到1400单位，而是介于1000到1400单位之间。
+\end{explanation}
+
+\begin{question}
+当汽油的价格上升时，对小汽车的需求量将（\quad）。
+\begin{tasks}(1)
+  \task 减少
+  \task 保持不变
+  \task 增加
+  \task 以上无一正确
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  汽油与小汽车是互补品关系。互补品的价格与另一种商品的需求量呈反方向变动。当汽油价格上升时，使用汽车的成本增加，消费者会减少对汽车的需求，因此小汽车的需求量将减少。注意区分"需求"与"需求量"：这里是由互补品价格变化引起的汽车需求减少，是需求曲线左移，而非沿着需求曲线移动。
+\end{explanation}
+
+\begin{question}
+当牛肉的价格急剧上升时，对羊肉的需求量将（\quad）。
+\begin{tasks}(1)
+  \task 减少
+  \task 保持不变
+  \task 增加
+  \task 不确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  牛肉与羊肉是替代品关系。替代品的价格与另一种商品的需求量呈同方向变动。当牛肉价格急剧上升时，消费者会减少对牛肉的购买，转而增加对替代品羊肉的购买，因此羊肉的需求量将增加。这是替代效应发生作用的结果。
+\end{explanation}
+
+\begin{question}
+正常品的需求曲线是一条（\quad）。
+\begin{tasks}(1)
+  \task 向右下方倾斜的曲线
+  \task 向左下方倾斜的曲线
+  \task 垂线
+  \task 水平线
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  需求定理表明：商品价格上升，需求量减少；商品价格下降，需求量增加。这一定理反映在需求曲线上，就是需求曲线向右下方倾斜（斜率为负）。正常品是指需求收入弹性大于0的商品，其需求曲线同样符合需求定理，表现为向右下方倾斜的曲线。选项B"向左下方倾斜"与需求定理相反；选项C"垂线"表示需求完全无弹性；选项D"水平线"表示需求完全弹性。
+\end{explanation}
+
+\begin{question}
+需求不变时供给的变动引起（\quad）。
+\begin{tasks}(1)
+  \task 均衡价格和均衡数量同方向变动
+  \task 均衡价格反方向变动，均衡数量同方向变动
+  \task 均衡价格与均衡数量反方向变动
+  \task 均衡价格有可能保持不变
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  根据供求定理：当需求不变时，供给增加会导致均衡价格下降和均衡数量增加；供给减少会导致均衡价格上升和均衡数量减少。因此，供给的变动引起均衡价格反方向变动，均衡数量同方向变动。注意"供给的变动"与"供给量的变动"的区别：供给变动是供给曲线位移，由价格以外因素引起；供给量变动是沿着供给曲线移动，由价格本身变化引起。
+\end{explanation}
+
+\begin{question}
+民航机票经常打折促销，这说明飞机旅行需求（\quad）。
+\begin{tasks}(1)
+  \task 富有价格弹性
+  \task 单位弹性
+  \task 价格弹性不足
+  \task 缺乏收入弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  民航机票经常打折促销，说明航空公司采用"薄利多销"的定价策略，即通过降低价格来吸引更多旅客，从而增加总收益。这只有在需求富有弹性的情况下才有效，因为当 $e_d > 1$ 时，价格下降一定百分比会引起需求量更大幅度的增加，从而使总收益（价格 × 需求量）增加。如果需求缺乏弹性或单位弹性，打折反而可能导致总收益减少或不变。
+\end{explanation}
+
+\begin{question}
+下面（\quad）会导致粮食制品的均衡价格上升。
+\begin{tasks}(1)
+  \task 居民收入的下降
+  \task 替代品牛奶价格的下降
+  \task 良好的气候条件
+  \task 替代品鸡蛋价格的上升
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  根据供求分析：替代品（鸡蛋）价格上升会导致粮食制品的需求增加（消费者转向购买相对便宜的替代品），需求曲线右移，均衡价格上升。选项A"居民收入下降"会导致对正常品需求减少，均衡价格下降；选项B"替代品牛奶价格下降"会导致粮食制品需求减少，均衡价格下降；选项C"良好气候条件"会增加粮食供给，均衡价格下降。
+\end{explanation}
+
+\begin{question}
+若需求曲线为正双曲线（如：需求曲线为 $Q = \dfrac{K}{P}$，$K > 0$），则商品价格的上升将引起买者在商品上的总花费（\quad）。
+\begin{tasks}(1)
+  \task 减少
+  \task 不变
+  \task 增加
+  \task 上述均可能
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  买者在商品上的总花费为 $P \times Q$。对于需求曲线 $Q = \dfrac{K}{P}$，总花费 $TR = P \times Q = P \times \dfrac{K}{P} = K$，是一个常数，与价格 $P$ 无关。这是一种特殊的函数形式，其需求价格弹性恒等于1（单位弹性），因此无论价格如何变化，买者的总花费始终保持不变。
+\end{explanation}
+
+\begin{question}
+假定某商品的价格从 3 元降到 2 元，需求量将从 9 单位增加到 11 单位，则该商品卖者的收益将（\quad）。
+\begin{tasks}(1)
+  \task 保持不变
+  \task 增加
+  \task 减少
+  \task 增减不确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  卖者收益即总收益 $TR = P \times Q$。原总收益 $TR_1 = 3 \times 9 = 27$ 元；新总收益 $TR_2 = 2 \times 11 = 22$ 元。价格下降33.3\%，需求量仅增加22.2\%，说明需求价格弹性 $e_d < 1$（缺乏弹性）。对于缺乏弹性的商品，降价会导致总收益减少，因为需求量增加的幅度小于价格下降的幅度。
+\end{explanation}
+
+\begin{question}
+微观经济学是经济学的一个分支，主要研究（\quad）。
+\begin{tasks}(1)
+  \task 市场经济
+  \task 个体行为
+  \task 总体经济活动
+  \task 失业和通货膨胀等
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  微观经济学与宏观经济学是经济学的两大分支。微观经济学以单个经济主体（消费者、生产者、企业等）为研究对象，研究其经济决策行为，如消费者如何选择商品以实现效用最大化、生产者如何选择投入要素以实现利润最大化等。而总体经济活动、失业和通货膨胀等属于宏观经济学的研究范畴。
+\end{explanation}
+
+\begin{question}
+（\quad）是引导资源配置的主要信号。
+\begin{tasks}(1)
+  \task 生产
+  \task 消费
+  \task 价格
+  \task 分配
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  在市场经济中，价格是引导资源配置的主要信号和机制。价格反映商品的稀缺程度和资源的机会成本：当某种商品价格上涨时，表明该商品相对稀缺，会引导资源向该商品生产部门流动；当价格下跌时，表明该商品相对充裕，会引导资源流出。价格通过传递信息、提供激励和配置资源三大功能，在市场经济中发挥着核心作用。
+\end{explanation}
+
+\begin{question}
+若市场需求减少大于市场供给减少，则市场价格（\quad）。
+\begin{tasks}(1)
+  \task 上升
+  \task 下降
+  \task 不变
+  \task 不确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求减少会导致均衡价格下降，供给减少会导致均衡价格上升。当需求减少的幅度大于供给减少的幅度时，需求减少效应占主导，均衡价格下降。例如，假设原来的均衡价格为P0，当需求和供给都减少时，如果需求减少的量更多，需求曲线左移的幅度大于供给曲线左移的幅度，导致新的均衡价格低于原来的P0。
+\end{explanation}
+
+\begin{question}
+若某商品价格上升 10\%，能使消费者的消费支出减少 1\%，则该商品的需求价格弹性属于（\quad）。
+\begin{tasks}(1)
+  \task 单一弹性
+  \task 缺乏弹性
+  \task 富有弹性
+  \task 不确定
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  消费者的消费支出等于价格乘以需求量。当价格上升10\%时，如果需求量保持不变，消费支出应增加10\%。但实际消费支出减少1\%，这意味着需求量的下降幅度（大约9\%）小于价格上升幅度（10\%），因此需求价格弹性 $e_d < 1$，属于缺乏弹性。缺乏弹性意味着需求量变动的百分比小于价格变动的百分比。
+\end{explanation}
+
+\begin{question}
+如果一种商品需求量变动的比率大于价格变动的比率，那么该商品的需求价格弹性属于（\quad）。
+\begin{tasks}(1)
+  \task 缺乏弹性
+  \task 富有弹性
+  \task 单位弹性
+  \task 完全弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求价格弹性公式为 $e_d = \dfrac{|\Delta Q / Q|}{|\Delta P / P|}$。当需求量变动的比率大于价格变动的比率时，即 $\dfrac{|\Delta Q / Q|}{|\Delta P / P|} > 1$，说明 $e_d > 1$，属于富有弹性（也称高弹性）。富有弹性意味着价格变动一定百分比会引起需求量更大百分比的变动。
+\end{explanation}
+
+\begin{question}
+如果一种商品需求量变动的比率小于价格变动的比率，那么该商品的需求价格弹性属于（\quad）。
+\begin{tasks}(1)
+  \task 缺乏弹性
+  \task 富有弹性
+  \task 单位弹性
+  \task 完全弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  根据需求价格弹性公式 $e_d = \dfrac{|\Delta Q / Q|}{|\Delta P / P|}$。当需求量变动的比率小于价格变动的比率时，即 $\dfrac{|\Delta Q / Q|}{|\Delta P / P|} < 1$，说明 $e_d < 1$，属于缺乏弹性（也称低弹性）。缺乏弹性意味着价格变动一定百分比只能引起需求量较小百分比的变动，生活必需品通常属于缺乏弹性的商品。
+\end{explanation}
+
+\begin{question}
+如果一种商品需求量变动的比率等于价格变动的比率，那么该商品的需求价格弹性属于（\quad）。
+\begin{tasks}(1)
+  \task 缺乏弹性
+  \task 富有弹性
+  \task 单位弹性
+  \task 完全弹性
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  根据需求价格弹性公式 $e_d = \dfrac{|\Delta Q / Q|}{|\Delta P / P|}$。当需求量变动的比率等于价格变动的比率时，即 $\dfrac{|\Delta Q / Q|}{|\Delta P / P|} = 1$，说明 $e_d = 1$，属于单位弹性（也称单一弹性）。单位弹性意味着价格变动一定百分比会引起需求量同等百分比的变动，此时总收益（价格乘以需求量）保持不变。
+\end{explanation}
+
+\begin{question}
+对于需求富有弹性的商品，下列说法正确的是（\quad）。
+\begin{tasks}(1)
+  \task 降低价格会增加厂商的销售收入
+  \task 降低价格会减少厂商的销售收入
+  \task 提高价格会增加厂商的销售收入
+  \task 提高价格不会改变厂商的销售收入
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  对于需求富有弹性（$e_d > 1$）的商品，价格与销售收入呈反向变动关系。这是因为：当厂商降低价格时，需求量增加的百分比大于价格下降的百分比，销售收入（$TR = P \times Q$）增加；当厂商提高价格时，需求量减少的百分比大于价格上升的百分比，销售收入减少。因此，"薄利多销"策略适用于需求富有弹性的商品。
+\end{explanation}
+
+\begin{question}
+对于需求缺乏弹性的商品，下列说法正确的是（\quad）。
+\begin{tasks}(1)
+  \task 降低价格会增加厂商的销售收入
+  \task 降低价格会减少厂商的销售收入
+  \task 提高价格会减少厂商的销售收入
+  \task 提高价格不会改变厂商的销售收入
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  对于需求缺乏弹性（$e_d < 1$）的商品，价格与销售收入呈同向变动关系。这是因为：当厂商降低价格时，需求量增加的百分比小于价格下降的百分比，销售收入减少；当厂商提高价格时，需求量减少的百分比小于价格上升的百分比，销售收入增加。因此，对于需求缺乏弹性的商品，不宜采用降价策略来增加销售收入。
+\end{explanation}
+
+\begin{question}
+对于需求价格弹性是单位弹性的商品，下列说法正确的是（\quad）。
+\begin{tasks}(1)
+  \task 降低价格会增加厂商的销售收入
+  \task 降低价格会减少厂商的销售收入
+  \task 提高价格会增加厂商的销售收入
+  \task 提高价格不会改变厂商的销售收入
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  对于需求单位弹性（$e_d = 1$）的商品，价格变动一定百分比会引起需求量同等百分比的反方向变动。假设价格为 $P$，需求量为 $Q$，总收益 $TR = P \times Q$。当价格上升 $\Delta P$ 时，需求量下降 $\Delta Q$，且 $\dfrac{\Delta Q}{Q} = \dfrac{\Delta P}{P}$，可以证明 $TR = P \times Q$ 保持不变。因此，提高或降低价格都不会改变厂商的销售收入。
+\end{explanation}
+
+\begin{question}
+政府为了扶持农业，对农产品采取了支持价格，下列说法正确的是（\quad）。
+\begin{tasks}(1)
+  \task 农产品支持价格高于其均衡价格
+  \task 农产品支持价格低于其均衡价格
+  \task 农产品支持价格等于其均衡价格
+  \task 以上都不对
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  支持价格（最低限价）是政府为扶持某一行业发展而规定的高于均衡价格的最低价格。对于农产品而言，政府为了保护农民利益，防止"谷贱伤农"，会设定支持价格。当支持价格高于均衡价格时，会导致农产品供给量大于需求量，出现过剩，政府通常需要收购过剩产品来维持支持价格体系。
+\end{explanation}
+
+\begin{question}
+均衡价格随着（\quad）。
+\begin{tasks}(1)
+  \task 需求和供给的增加而上升
+  \task 需求和供给的减少而上升
+  \task 需求的减少和供给的增加而上升
+  \task 需求的增加和供给的减少而上升
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  根据供求定理：需求增加会使均衡价格上升，供给减少也会使均衡价格上升。当这两种情况同时发生时，均衡价格必然上升。而其他选项中：需求和供给同时增加或减少时，均衡价格变化不确定；需求减少和供给增加时，均衡价格下降。
+\end{explanation}
+
+\begin{question}
+供给不变时需求的变动会引起（\quad）。
+\begin{tasks}(1)
+  \task 均衡价格和均衡数量同方向变动
+  \task 均衡价格反方向变动，均衡数量同方向变动
+  \task 均衡价格同方向变动，均衡数量反方向变动
+  \task 均衡价格有可能保持不变
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  根据供求定理，当供给不变时，需求增加会使需求曲线向右移动，导致均衡价格上升、均衡数量增加；需求减少会使需求曲线向左移动，导致均衡价格下降、均衡数量减少。因此，均衡价格和均衡数量都与需求变动同方向变动。
+\end{explanation}
+
+\begin{question}
+已知当某种商品的均衡价格是 10 元的时候，均衡交易量为 1\,000 单位。现假定供给增加，那么买者的购买量最可能是（\quad）。
+\begin{tasks}(1)
+  \task 1\,000 单位
+  \task 多于 1\,000 单位
+  \task 少于 1\,000 单位
+  \task 以上均不对
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  当供给增加时，供给曲线向右移动。在原来的均衡价格（10元）下，会出现供过于求的情况，价格会下降。新的均衡点会在更低的价格和更高的数量处形成。因此，买者的购买量会多于原来的1000单位。
+\end{explanation}
+
+\begin{question}
+下面哪一项会导致石油的均衡价格上升？（\quad）。
+\begin{tasks}(1)
+  \task 太阳能、风能等新能源生产成本大幅下降
+  \task 石油主产区爆发局部战争
+  \task 在非洲发现了一片特大储量的油田
+  \task 以上均不对
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  石油主产区爆发局部战争会影响石油的供给，导致供给曲线向左移动。供给减少会使均衡价格上升。选项A新能源成本下降会减少对石油的需求，使均衡价格下降；选项C发现新油田会增加石油供给，使均衡价格下降。
+\end{explanation}
+
+\begin{question}
+若商品 X 和商品 Y 需求的交叉弹性是 2，则（\quad）。
+\begin{tasks}(1)
+  \task 商品 X 和商品 Y 互为替代品
+  \task 商品 X 和商品 Y 是正常品
+  \task 商品 X 和商品 Y 是劣等品
+  \task 商品 X 和商品 Y 互为互补品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择A。
+
+  需求的交叉价格弹性为正值（如2），表示两种商品呈替代关系。替代品是指可以互相代替满足同一种需要的商品，如牛肉和羊肉、可口可乐和百事可乐。当X商品价格上升时，消费者会减少对X的购买，转而增加对Y商品的购买，因此Y商品的需求量与X商品的价格呈同方向变动，交叉弹性为正。
+\end{explanation}
+
+\begin{question}
+若某商品需求的收入弹性大于 1，则该商品可能为（\quad）。
+\begin{tasks}(1)
+  \task 正常品
+  \task 劣等品
+  \task 奢侈品
+  \task 必需品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择C。
+
+  需求收入弹性大于1的商品被称为奢侈品或高档品。奢侈品是指消费者收入增加时，对其需求量增加的幅度大于收入增加的幅度的商品，如高档服装、豪华汽车、出国旅游等。必需品的需求收入弹性在0到1之间，劣等品的需求收入弹性小于0。
+\end{explanation}
+
+\begin{question}
+若某商品需求的收入弹性小于 0，则该商品可能为（\quad）。
+\begin{tasks}(1)
+  \task 正常品
+  \task 劣等品
+  \task 奢侈品
+  \task 必需品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求收入弹性小于0的商品被称为劣等品或低档品。劣等品是指消费者收入增加时，对其需求量反而减少的商品，如廉价食品、二手商品、公共交通等。当消费者收入提高后，他们会转向购买质量更好的替代品，导致对劣等品的需求减少。
+\end{explanation}
+
+\begin{question}
+若商品 X 和商品 Y 需求的交叉弹性是 0，则（\quad）。
+\begin{tasks}(1)
+  \task 商品 X 和商品 Y 互为替代品
+  \task 商品 X 和商品 Y 是正常品
+  \task 商品 X 和商品 Y 互为互补品
+  \task 商品 X 和商品 Y 不存在相关关系
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择D。
+
+  需求的交叉价格弹性为0，表示两种商品不存在相关关系，即一种商品价格的变动不会影响另一种商品的需求量。这两种商品可能是完全无关的商品，如汽车和铅笔、面包和电视等。交叉弹性为正表示替代品关系，为负表示互补品关系。
+\end{explanation}
+
+\begin{question}
+假定供给函数 $Q^s = -2 + 2P$，则 $P = 3$ 元时供给的价格点弹性为（\quad）。
+\begin{tasks}(1)
+  \task $1$
+  \task $1.5$
+  \task $2$
+  \task $3$
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  供给价格点弹性公式为 $e_s = \dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$。首先求导得 $\dfrac{dQ}{dP} = 2$；当 $P = 3$ 时，$Q = -2 + 2 \times 3 = 4$。代入公式：$e_s = 2 \times \dfrac{3}{4} = 1.5$。
+\end{explanation}
+
+\begin{question}
+假定需求函数 $Q^d = 500 - 100P$，则 $P = 4$ 元时需求的价格点弹性为（\quad）。
+\begin{tasks}(1)
+  \task $2$
+  \task $4$
+  \task $6$
+  \task $8$
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择B。
+
+  需求价格点弹性公式为 $e_d = -\dfrac{dQ}{dP} \cdot \dfrac{P}{Q}$。首先求导得 $\dfrac{dQ}{dP} = -100$，取绝对值为100；当 $P = 4$ 时，$Q = 500 - 100 \times 4 = 100$。代入公式：$e_d = 100 \times \dfrac{4}{100} = 4$。
+\end{explanation}
+
+% ============================================================
+% （三）多项选择题
+% ============================================================
+\subsection{多项选择题}
+
+\begin{question}
+下列因素中会使需求曲线移动的是（\quad）。
+\begin{tasks}(1)
+  \task 购买者（消费者）的收入发生变化
+  \task 商品本身价格下降
+  \task 其他有关商品的价格下降
+  \task 消费者的偏好发生变化
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ACD。
+
+  需求曲线的移动（即需求变动）是由价格以外的因素引起的。选项A（收入变化）会导致需求曲线移动：收入增加使正常品需求曲线右移，劣等品需求曲线左移。选项C（其他商品价格变化）会导致需求曲线移动：替代品价格下降使该商品需求曲线左移，互补品价格下降使该商品需求曲线右移。选项D（偏好变化）会导致需求曲线移动：偏好增强使需求曲线右移。选项B（商品本身价格下降）只会引起需求量沿需求曲线向下移动，不会使需求曲线移动。
+\end{explanation}
+
+\begin{question}
+在某一时期可口可乐的需求曲线向右平移的原因是（\quad）。
+\begin{tasks}(1)
+  \task 百事可乐的价格上升
+  \task 消费者的收入水平上升
+  \task 消费者对可口可乐的预期价格上升
+  \task 消费者认为可口可乐可以延缓人的衰老
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  需求曲线向右平移表示需求增加。选项A（百事可乐价格上升）：百事可乐是可口可乐的替代品，替代品价格上升会使可口可乐需求增加。选项B（收入水平上升）：可口可乐作为正常品，收入增加会使需求增加。选项C（预期价格上升）：消费者预期未来价格上升会增加当前需求。选项D（消费者认为可口可乐有健康功效）：这会增强消费者偏好，使需求增加。四个选项都会导致可口可乐需求曲线向右平移。
+\end{explanation}
+
+\begin{question}
+如果一种物品的价格高于均衡价格，下列说法错误的有（\quad）。
+\begin{tasks}(1)
+  \task 存在过剩，而且价格将上升
+  \task 存在过剩，而且价格将下降
+  \task 存在短缺，而且价格将上升
+  \task 存在短缺，而且价格将下降
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ACD。
+
+  当价格高于均衡价格时，供给量大于需求量，存在过剩。市场机制会促使价格下降：生产者为了销售过剩产品会降低价格，消费者也会因为价格过高而减少购买。因此选项B（存在过剩，价格将下降）是正确的说法。题目要求选择错误的说法，故选择ACD：选项A错误（价格应下降而非上升）；选项C错误（不存在短缺，价格应下降）；选项D错误（不存在短缺）。
+\end{explanation}
+
+\begin{question}
+影响某种商品的需求价格弹性的因素有（\quad）。
+\begin{tasks}(1)
+  \task 该商品的可替代程度
+  \task 商品对消费者的重要程度
+  \task 商品的消费支出在总支出中所占的比重
+  \task 调整消费时间的长短
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  需求价格弹性受多种因素影响：选项A（可替代程度）：替代品越多、可替代程度越高，弹性越大；选项B（重要程度）：生活必需品弹性小，奢侈品弹性大；选项C（支出比重）：支出占总支出比重越大，弹性越大；选项D（调整时间）：时间越长，消费者越能调整消费行为，弹性越大。四个选项都是影响需求价格弹性的重要因素。
+\end{explanation}
+
+\begin{question}
+若某商品需求的收入弹性为正，则该商品可能为（\quad）。
+\begin{tasks}(1)
+  \task 正常品
+  \task 奢侈品
+  \task 劣等品
+  \task 必需品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABD。
+
+  需求收入弹性为正表示需求量随收入增加而增加，这类商品称为正常品。正常品又分为：必需品（收入弹性在0到1之间）和奢侈品（收入弹性大于1）。选项C（劣等品）的需求收入弹性小于0，即需求量随收入增加而减少，不符合题意。因此正确选项为ABD。
+\end{explanation}
+
+\begin{question}
+下列关于"需求价格弹性与企业总收益的关系"的说法中，正确的是（\quad）。
+\begin{tasks}(1)
+  \task 当 $e_d > 1$，即需求富有弹性时，销售收入与价格反向变动
+  \task 当 $e_d < 1$，即需求缺乏弹性时，销售收入与价格同向变动
+  \task 当 $e_d = 1$ 时，销售收入和价格没有关系
+  \task 当 $e_d = 0$ 时，降价使销售收入同比例于价格的下降而减少
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  根据需求价格弹性与总收益的关系：当 $e_d > 1$（富有弹性）时，降价使需求量增加的幅度大于价格下降幅度，总收益增加，即销售收入与价格反向变动（选项A正确）；当 $e_d < 1$（缺乏弹性）时，降价使需求量增加的幅度小于价格下降幅度，总收益减少，即销售收入与价格同向变动（选项B正确）；当 $e_d = 1$（单位弹性）时，价格变动百分比等于需求量变动百分比，总收益不变（选项C正确）；当 $e_d = 0$（完全无弹性）时，需求量固定不变，总收益与价格同比例变动，降价使销售收入同比例减少（选项D正确）。
+\end{explanation}
+
+\begin{question}
+下列事件中，使产品 X 的供给增加的有（\quad）。
+\begin{tasks}(1)
+  \task 生产 X 的技术有重大革新
+  \task 生产 X 的人工和原材料价格下降了
+  \task 预计产品 X 的价格会上升
+  \task 在产品 X 的行业内，企业数目减少了
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABC。
+
+  供给增加是指供给曲线向右移动，由价格以外的因素引起。选项A（技术革新）：技术进步提高生产效率，降低成本，使供给增加；选项B（生产成本下降）：人工和原材料价格下降降低生产成本，使供给增加；选项C（预期价格上升）：生产者预期未来价格上升可能会增加当前生产以获取更高利润，使供给增加；选项D（企业数目减少）：生产能力下降，使供给减少。因此正确选项为ABC。
+\end{explanation}
+
+\begin{question}
+影响需求的因素包括（\quad）。
+\begin{tasks}(1)
+  \task 收入
+  \task 偏好
+  \task 相关商品的价格
+  \task 消费者的预期
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  需求受多种非价格因素影响：选项A（收入）：收入变化会影响消费者的购买能力，正常品需求随收入增加而增加，劣等品则相反；选项B（偏好）：消费者偏好增强会增加需求；选项C（相关商品价格）：替代品价格上升会增加该商品需求，互补品价格上升会减少该商品需求；选项D（预期）：消费者预期未来价格上升会增加当前需求。四个选项都是影响需求的重要因素。
+\end{explanation}
+
+\begin{question}
+影响供给的因素包括（\quad）。
+\begin{tasks}(1)
+  \task 生产要素的价格
+  \task 生产技术
+  \task 相关商品的价格
+  \task 厂商对未来的预期
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  供给受多种非价格因素影响：选项A（生产要素价格）：要素价格上升会增加生产成本，使供给减少；选项B（生产技术）：技术进步提高生产效率，降低成本，使供给增加；选项C（相关商品价格）：替代品价格上升会使生产者转向生产替代品，减少该商品供给；选项D（厂商预期）：厂商预期未来价格上升会减少当前供给，囤积产品等待更高价格。四个选项都是影响供给的重要因素。
+\end{explanation}
+
+\begin{question}
+下列哪种情况发生时，消费者对蘑菇的需求曲线会向左侧移动？（\quad）
+\begin{tasks}(1)
+  \task 世界卫生组织发布一份报告称，食用这种蘑菇会致癌
+  \task 另一种蘑菇价格下降了
+  \task 消费者的收入增加了（此种蘑菇是生活必需品）
+  \task 消费者预期该种蘑菇的价格会上涨
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择AB。
+
+  需求曲线向左移动表示需求减少。选项A（发布致癌报告）：会使消费者偏好减弱，需求减少，曲线左移；选项B（另一种蘑菇价格下降）：另一种蘑菇是替代品，替代品价格下降会使消费者转向购买替代品，该种蘑菇需求减少，曲线左移；选项C（收入增加）：蘑菇作为必需品，收入增加会使需求增加（尽管幅度较小），曲线右移；选项D（预期价格上涨）：消费者会增加当前购买，需求增加，曲线右移。因此正确选项为AB。
+\end{explanation}
+
+\begin{question}
+下列关于"供求定理"的论述中，正确的是（\quad）。
+\begin{tasks}(1)
+  \task 供给不变，需求的变动引起均衡价格同方向变动
+  \task 供给不变，需求的变动引起均衡数量同方向变动
+  \task 需求不变，供给的变动引起均衡价格反方向变动
+  \task 需求不变，供给的变动引起均衡数量同方向变动
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABCD。
+
+  供求定理描述了需求和供给变动对均衡价格和数量的影响：选项A和B（供给不变时）：需求增加使需求曲线右移，均衡价格上升、均衡数量增加；需求减少使需求曲线左移，均衡价格下降、均衡数量减少，即均衡价格和数量都与需求同方向变动；选项C和D（需求不变时）：供给增加使供给曲线右移，均衡价格下降、均衡数量增加；供给减少使供给曲线左移，均衡价格上升、均衡数量减少，即均衡价格与供给反方向变动，均衡数量与供给同方向变动。四个选项都是正确的。
+\end{explanation}
+
+\begin{question}
+适用于"薄利多销"或"降价促销"定价策略的商品有（\quad）。
+\begin{tasks}(1)
+  \task 食盐
+  \task 手机
+  \task 小汽车
+  \task 胰岛素
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择BC。
+
+  "薄利多销"策略适用于需求富有弹性（$e_d > 1$）的商品，即降价能使总收益增加。选项A（食盐）：生活必需品，需求缺乏弹性，降价会减少总收益；选项B（手机）：非必需品，替代品多，需求富有弹性，适合薄利多销；选项C（小汽车）：高档耐用品，需求富有弹性，适合薄利多销；选项D（胰岛素）：药品，需求缺乏弹性甚至完全无弹性，降价不会明显增加需求量。因此正确选项为BC。
+\end{explanation}
+
+\begin{question}
+关于需求的交叉价格弹性的下列说法中，正确的包括（\quad）。
+\begin{tasks}(1)
+  \task 若两种商品需求的交叉价格弹性小于 0，则这两种商品互为替代品
+  \task 若两种商品需求的交叉价格弹性小于 0，则这两种商品互为互补品
+  \task 若两种商品需求的交叉价格弹性大于 0，则这两种商品互为替代品
+  \task 若两种商品需求的交叉价格弹性等于 0，则这两种商品互不相关
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择BCD。
+
+  需求的交叉价格弹性衡量一种商品需求量对另一种商品价格变动的反应程度。选项A错误：交叉弹性小于0表示两种商品是互补品（如汽车和汽油），一种商品价格上升会减少另一种商品的需求；选项B正确：交叉弹性小于0表示互补关系；选项C正确：交叉弹性大于0表示替代关系（如牛肉和羊肉），一种商品价格上升会增加另一种商品的需求；选项D正确：交叉弹性等于0表示两种商品无关。
+\end{explanation}
+
+\begin{question}
+关于需求的收入弹性的下列说法中，正确的包括（\quad）。
+\begin{tasks}(1)
+  \task 若某种商品需求的收入弹性小于 0，则这种商品是劣等品
+  \task 若某种商品需求的收入弹性大于 1，则这种商品是奢侈品
+  \task 若某种商品需求的收入弹性大于 0 小于 1，则这种商品是正常品
+  \task 若某种商品需求的收入弹性大于 0，则这种商品是劣等品
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择ABC。
+
+  需求收入弹性衡量需求量对收入变动的反应程度。选项A正确：收入弹性小于0表示收入增加时需求量减少，这类商品是劣等品；选项B正确：收入弹性大于1表示需求量增加幅度大于收入增加幅度，这类商品是奢侈品；选项C正确：收入弹性在0到1之间表示需求量随收入增加而增加但幅度较小，这类商品是必需品（属于正常品）；选项D错误：收入弹性大于0的商品是正常品，不是劣等品。
+\end{explanation}
+
+\begin{question}
+关于恩格尔定律的下列说法中，正确的包括（\quad）。
+\begin{tasks}(1)
+  \task 其他条件不变，随着收入水平的提高，食品支出占消费总支出的比重有下降趋势
+  \task 收入水平越低的家庭，其食品支出的比重越低
+  \task 一个家庭或国家，富裕程度越高，食品支出的收入弹性越小
+  \task 收入水平较高的家庭，其食品支出的比重较高
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择AC。
+
+  恩格尔定律指出，随着收入水平提高，食品支出占总支出的比重（恩格尔系数）会下降。选项A正确：这是恩格尔定律的核心内容；选项B错误：收入越低的家庭，恩格尔系数越高，食品支出比重越大；选项C正确：富裕程度越高，食品支出的收入弹性越小（食品支出增长慢于收入增长）；选项D错误：收入较高的家庭，恩格尔系数较低，食品支出比重较小。
+\end{explanation}
+
+\begin{question}
+政府把价格限制在均衡水平以下可能导致（\quad）。
+\begin{tasks}(1)
+  \task 大量积压
+  \task 商品短缺，供不应求
+  \task 买者按低价能够买到希望购买的商品数量
+  \task 黑市交易
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择BD。
+
+  政府把价格限制在均衡水平以下称为价格上限（最高限价）。此时价格低于均衡价格，需求量大于供给量，出现短缺。选项A错误：大量积压是价格高于均衡价格时的现象；选项B正确：价格上限导致供不应求；选项C错误：由于短缺，买者无法按低价买到希望购买的全部数量；选项D正确：短缺会催生黑市交易，消费者愿意支付高于限价的价格购买商品。
+\end{explanation}
+
+\begin{question}
+在需求和供给同时减少的情况下，（\quad）。
+\begin{tasks}(1)
+  \task 均衡价格的变化无法确定
+  \task 均衡价格将下降，均衡交易量的变化无法确定
+  \task 均衡价格将上升，均衡交易量将减少
+  \task 均衡交易量将减少
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择AD。
+
+  需求减少使需求曲线左移，导致均衡价格下降、均衡数量减少；供给减少使供给曲线左移，导致均衡价格上升、均衡数量减少。两者共同作用：均衡数量一定减少（选项D正确）；但均衡价格变化取决于需求和供给减少的幅度：若需求减少幅度大于供给减少幅度，均衡价格下降；若供给减少幅度大于需求减少幅度，均衡价格上升；若幅度相等，均衡价格不变。因此均衡价格变化无法确定（选项A正确）。
+\end{explanation}
+
+\begin{question}
+政府限价，则（\quad）。
+\begin{tasks}(1)
+  \task 政府把价格限制在均衡水平以下可能导致商品短缺，供不应求
+  \task 政府把价格限制在均衡水平以上可能导致商品过剩，供大于求
+  \task 政府把价格限制在均衡水平以上可能导致商品短缺，供不应求
+  \task 政府把价格限制在均衡水平以下可能导致商品过剩，供大于求
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择AB。
+
+  政府限价包括价格上限和价格下限两种形式。选项A正确：价格上限（限制在均衡水平以下）会使需求量大于供给量，导致短缺；选项B正确：价格下限（限制在均衡水平以上）会使供给量大于需求量，导致过剩；选项C错误：价格上限才会导致短缺，价格下限导致过剩；选项D错误：价格下限才会导致过剩，价格上限导致短缺。
+\end{explanation}
+
+\begin{question}
+下列事件中，使我国大豆供给曲线左移的有（\quad）。
+\begin{tasks}(1)
+  \task 大豆种植技术有重大革新
+  \task 大豆种植成本大幅度提高
+  \task 农民预期大豆价格会大幅下降
+  \task 东北地区发生严重干旱
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择BCD。
+
+  供给曲线左移表示供给减少。选项A（技术革新）：技术进步提高生产效率，使供给增加，曲线右移；选项B（成本提高）：种植成本上升减少利润，使供给减少，曲线左移；选项C（预期价格下降）：农民会减少当前供给，囤积等待更高价格，使供给减少，曲线左移；选项D（严重干旱）：自然灾害影响产量，使供给减少，曲线左移。因此正确选项为BCD。
+\end{explanation}
+
+\begin{question}
+（有效）需求的条件包括（\quad）。
+\begin{tasks}(1)
+  \task 供给能力
+  \task 供给愿望
+  \task 需求能力
+  \task 需求愿望
+\end{tasks}
+\end{question}
+\begin{explanation}
+  选择CD。
+
+  有效需求是指消费者既有购买愿望又有购买能力的需求。选项C（需求能力）：指消费者拥有足够的货币支付能力；选项D（需求愿望）：指消费者对商品有购买欲望。选项A（供给能力）和B（供给愿望）是供给的条件，不是需求的条件。因此正确选项为CD。
+\end{explanation}
+
+% ============================================================
+% （四）判断题
+% ============================================================
+\subsection{判断题}
+
+\begin{question}
+商品价格的下降导致需求曲线的位置发生移动，使该商品的需求量上升。
+\end{question}
+\begin{explanation}
+错误。商品价格的下降只会导致需求量沿着既定的需求曲线向下移动，而不会引起需求曲线位置的移动。
+\end{explanation}
+
+\begin{question}
+照相机与胶卷互为互补品，如果照相机降价，胶卷的需求就会增加。
+\end{question}
+\begin{explanation}
+正确。对于互补品来说，一种商品的价格下降，另一种商品的需求就会增加。
+\end{explanation}
+
+\begin{question}
+猪排与牛排互为替代品，如果猪排降价，对牛排的需求就会增加。
+\end{question}
+\begin{explanation}
+错误。对于替代品来说，一种商品的价格下降，由于替代效应的作用，对另一种商品的需求量就会减少。
+\end{explanation}
+
+\begin{question}
+消费者偏好的改变，引起需求在某条需求曲线上向上或向下移动。
+\end{question}
+\begin{explanation}
+错误。消费者偏好的改变，属于价格以外的其他因素的变动，只会引起需求曲线向左或向右移动。
+\end{explanation}
+
+\begin{question}
+如果观察到面粉价格上升了，那么就可以预期到面包的供给曲线将向左移动。
+\end{question}
+\begin{explanation}
+正确。面粉是生产面包的原料，面粉价格上升使生产面包的成本上升，在面包价格不变的情况下，将导致面包的供给曲线向左移动。
+\end{explanation}
+
+\begin{question}
+需求的变动会引起均衡价格和均衡数量反方向变动。
+\end{question}
+\begin{explanation}
+错误。需求的变动会引起均衡价格和均衡数量同方向变动。
+\end{explanation}
+
+\begin{question}
+一般说来，生活必需品的需求价格弹性比奢侈品的需求价格弹性要小。
+\end{question}
+\begin{explanation}
+正确。一般而言，消费者对生活必需品的需求强度大且比较稳定，受价格变化影响较小，因而需求弹性较小；对奢侈品的需求强度小且不稳定，受价格影响较大，因而需求弹性较大。
+\end{explanation}
+
+\begin{question}
+当商品的需求价格弹性小于 1 时，降低销售价格会使总收益增加。
+\end{question}
+\begin{explanation}
+错误。当商品的需求价格弹性小于 1 时，需求量变动的百分比小于价格变动的百分比，这意味着价格下降所引起的销售收益减少量必定大于需求量增加所引起的销售收益增加量。即当商品的需求价格弹性小于 1 时，降低销售价格会使总收益减少。
+\end{explanation}
+
+\begin{question}
+需求的价格弹性可以由需求曲线的斜率单独表示。
+\end{question}
+\begin{explanation}
+错误。需求的价格弹性既与需求曲线的斜率有关，又与价格、需求量有关。
+\end{explanation}
+
+\begin{question}
+需求具有完全弹性是指价格的变化对总收益没有影响。
+\end{question}
+\begin{explanation}
+错误。需求具有完全弹性表示在既定的价格水平上，需求量是无限的，价格一旦高于既定的价格，需求量即变为 0，其总收益也就降低为 0。
+\end{explanation}
+
+\begin{question}
+某种商品越是容易被替代，其需求也就越缺乏弹性。
+\end{question}
+\begin{explanation}
+错误。一般说来，一种商品的替代品越多，可替代程度越高，价格变动对其需求量的影响就越大，其需求弹性也就越大；反之，则需求弹性越小。
+\end{explanation}
+
+\begin{question}
+如果价格和总收益同方向变化，那么需求是富有弹性的。
+\end{question}
+\begin{explanation}
+错误。如果价格和总收益同方向变化，则需求是缺乏弹性的。因为当商品的需求价格弹性小于 1 时，需求量变动的百分比小于价格变动的百分比，这意味着价格上升引起的销售收益增加量必定大于需求量下降所引起的销售收益的减少量。即价格上升，则总收益增加。
+\end{explanation}
+
+\begin{question}
+长期供给一般比短期供给更缺乏弹性。
+\end{question}
+\begin{explanation}
+错误。一般而言，在短期内厂商来不及调整生产规模以适应价格的变化，因此弹性较小；而在长期内厂商能够比较从容地调整生产规模以适应价格的变化，因此弹性较大。
+\end{explanation}
+
+\begin{question}
+如果供给富有弹性，那么即使需求只有很少增加，对交易量的影响也会较大。
+\end{question}
+\begin{explanation}
+正确。如果供给富有弹性，那么供给曲线将比较平坦，此时需求的较小增加，即需求曲线向右移动较小的距离，会使交易量有较大增加。
+\end{explanation}
+
+\begin{question}
+垂直的供给曲线表明供给弹性为零。
+\end{question}
+\begin{explanation}
+正确。如果供给曲线是垂直的，则表明无论价格如何变动，供给量都为一个常量，即供给弹性为零。
+\end{explanation}
+
+\begin{question}
+商品的需求弹性越大，政府从这些商品中征收的税就越多。
+\end{question}
+\begin{explanation}
+错误。商品的需求弹性越大，价格变动对其需求量的影响越大。如果政府提高税收，则这必将引起需求量的较大下降，使政府从这些商品中征收的税反而减少。
+\end{explanation}
+
+\begin{question}
+如果一种商品的需求的收入弹性为负，那么这种商品需求曲线的斜率一定为负。
+\end{question}
+\begin{explanation}
+错误。劣等品的需求的收入弹性为负，而劣等品中的吉芬品的需求曲线的斜率则为正值。
+\end{explanation}
+
+\begin{question}
+需求曲线为直线时，在单位弹性点上总收益最大。
+\end{question}
+\begin{explanation}
+正确。在单位弹性点的上方，需求弹性大于 1，此时价格降低收益增加；在单位弹性点的下方，需求弹性小于 1，此时价格提高收益增加。只有在单位弹性点上总收益最大。
+\end{explanation}
+
+\begin{question}
+互补品的需求交叉弹性系数为负值。
+\end{question}
+\begin{explanation}
+正确。商品的需求交叉弹性是指一种商品的需求量变动对另一种商品价格变动的反应程度，其弹性系数是一种商品需求量变动的百分比与另一种商品价格变动的百分比之比。对于互补品来说，一种商品的需求量与另一种商品的价格呈反方向变动关系，所以互补品的需求交叉弹性系数为负值。
+\end{explanation}
+
+\begin{question}
+商品的需求交叉弹性等于 0，说明两种商品为不相关商品。
+\end{question}
+\begin{explanation}
+正确。需求交叉弹性为0表示一种商品的需求量不会随着另一种商品价格的变动而变动，说明这两种商品之间没有相关关系，是不相关商品。
+\end{explanation}
+
+\begin{question}
+微观经济学是研究整体经济现象的学科。
+\end{question}
+\begin{explanation}
+错误。微观经济学是研究个体经济单位，如单个消费者、生产者和某个商品的市场的学科。宏观经济学才是研究整体经济现象的学科。
+\end{explanation}
+
+\begin{question}
+如果价格高于均衡价格，会出现供小于求。
+\end{question}
+\begin{explanation}
+错误。如果价格高于均衡价格，会出现供大于求。
+\end{explanation}
+
+\begin{question}
+在均衡价格处需求数量与供给数量相等。
+\end{question}
+\begin{explanation}
+正确。均衡价格是商品的市场需求量和市场供给量相等时的价格，因此在均衡价格处需求数量与供给数量相等。
+\end{explanation}
+
+\begin{question}
+在产品和劳务有很多相近的替代品时需求的价格弹性比较大。
+\end{question}
+\begin{explanation}
+正确。替代品多，价格变动时替代与被替代的可能性较大，需求价格弹性也大。
+\end{explanation}
+
+\begin{question}
+如果某种商品的需求价格弹性大于 3，那么厂商提价会使厂商的总收益增加。
+\end{question}
+\begin{explanation}
+错误。富有弹性的商品的价格与总收益呈反向变动关系。需求价格弹性大于3说明商品富有弹性，提价会导致需求量大幅下降，总收益减少。
+\end{explanation}
+
+\begin{question}
+政府对某种商品限定的最高价格低于均衡价格，会导致该商品的供给出现过剩。
+\end{question}
+\begin{explanation}
+错误。政府对某种商品限定的最高价格低于均衡价格，会导致该商品的供给不足。
+\end{explanation}
+
+\begin{question}
+如果铅笔和钢笔互为替代品，铅笔价格上升将引起钢笔的需求减少。
+\end{question}
+\begin{explanation}
+错误。铅笔价格上升将引起钢笔的需求增加。
+\end{explanation}
+
+\begin{question}
+若一种物品缺乏需求价格弹性，那么其价格的上升将增加厂商的总收益。
+\end{question}
+\begin{explanation}
+正确。缺乏需求价格弹性的商品，需求量变动的百分比小于价格变动的百分比。价格上升时，需求量减少的幅度小于价格上升的幅度，因此总收益增加。
+\end{explanation}
+
+\begin{question}
+政府对环保行业的税收优惠会导致环保行业产品供给的增加。
+\end{question}
+\begin{explanation}
+正确。政府对环保行业的税收优惠会降低企业成本，激励企业增加生产，从而导致环保行业产品供给的增加。
+\end{explanation}
+
+\begin{question}
+粮食的需求价格弹性比较大，而化妆品的需求价格弹性比较小。
+\end{question}
+\begin{explanation}
+错误。粮食的需求价格弹性比较小，而化妆品的需求价格弹性比较大。
+\end{explanation}
+
+\begin{question}
+气候不好会导致农产品减产，因此一定会使农民的农业收入下降。
+\end{question}
+\begin{explanation}
+错误。气候不好会导致农产品减产，但是一般而言价格上升幅度大于产量下降幅度，因此农民的农业收入不一定下降。
+\end{explanation}
+
+\begin{question}
+微观经济学通过对个体经济单位的研究来说明市场机制的资源配置作用。
+\end{question}
+\begin{explanation}
+正确。微观经济学以单个经济单位为研究对象，通过分析个体经济行为和市场交互，来说明市场机制如何实现资源配置。
+\end{explanation}
+
+\begin{question}
+微观经济学的一个基本假设条件是合乎理性的人的假设。
+\end{question}
+\begin{explanation}
+正确。理性人假设是微观经济学的基本假设之一，假设经济主体在做出决策时总是以追求自身利益最大化为目标。
+\end{explanation}
+
+\begin{question}
+一个经济社会不可能提供所有居民希望享用的全部产品和劳务。
+\end{question}
+\begin{explanation}
+正确。由于资源的稀缺性，任何经济社会都无法满足所有居民的全部需求，必须进行资源配置以实现最大的社会福利。
+\end{explanation}
+
+\begin{question}
+如果一种商品需求量变动的比率等于价格变动的比率，那么该商品缺乏需求价格弹性。
+\end{question}
+\begin{explanation}
+错误。如果一种商品需求量变动的比率等于价格变动的比率，那么该商品的需求价格弹性是单位弹性。
+\end{explanation}
+
+\begin{question}
+英国古典经济学家亚当$\cdot$斯密在 1776 年出版了《国富论》。
+\end{question}
+\begin{explanation}
+正确。亚当·斯密于1776年出版的《国富论》是现代经济学的奠基之作。
+\end{explanation}
+
+\begin{question}
+在其他条件不变时，商品的价格变动会引起该商品需求数量的变动，在图形上表现为点沿着同一条需求曲线运动。
+\end{question}
+\begin{explanation}
+正确。需求量的变动是指在其他条件不变时，由商品的价格变动引起的该商品需求数量的变动，在图形上表现为点沿着同一条需求曲线运动。
+\end{explanation}
+
+\begin{question}
+恩格尔定律是指，在一个家庭或国家中，食品支出在收入中所占的比重随着收入的增加而减小。
+\end{question}
+\begin{explanation}
+正确。恩格尔定律指出，随着收入的增加，食品支出占总收入的比例会下降。
+\end{explanation}
+
+\begin{question}
+市场需求是在每一价格水平下全部个人需求数量的加总。
+\end{question}
+\begin{explanation}
+正确。市场需求曲线是由所有单个消费者的需求曲线在水平方向上相加得到的。
+\end{explanation}
+
+\begin{question}
+需求不变，供给的变动引起均衡价格的反方向变动和均衡数量的同方向变动。
+\end{question}
+\begin{explanation}
+正确。根据供求定律，当需求不变时，供给增加会导致均衡价格下降、均衡数量增加；供给减少会导致均衡价格上升、均衡数量减少。
+\end{explanation}
+
+\begin{question}
+需求的收入弹性大于 1 的产业，会随着社会总收入的增加而发展，如汽车业（$e_M = 3$），房地产业（$e_M = 1.5$），餐饮业（$e_M = 1.4$）。
+\end{question}
+\begin{explanation}
+正确。收入决定需求，需求决定产业发展，所以需求的收入弹性大于 1 的产业，会随着社会总收入的增加而发展。
+\end{explanation}
+
+\begin{question}
+需求的收入弹性小于 1 或为负的产业，例如，传统农业（$e_M = 0.32$），会增长缓慢，甚至衰落。
+\end{question}
+\begin{explanation}
+正确。需求的收入弹性小于1表示需求增长速度慢于收入增长速度，收入弹性为负表示随着收入增加需求反而减少，这类产业增长会比较缓慢，甚至可能衰落。
+\end{explanation}
+
+% ============================================================
+% （五）简答题
+% ============================================================
+\subsection{简答题}
+
+\begin{question}
+影响需求数量的因素有什么？
+\end{question}
+\begin{explanation}
+影响需求数量的因素有商品自身的价格、消费者的收入、相关商品或劳务的价格、预期价格、消费者的偏好、人口的数量与结构、国家的信贷和税收政策等。
+\end{explanation}
+
+\begin{question}
+影响供给数量的因素有什么？
+\end{question}
+\begin{explanation}
+影响供给数量的因素有商品自身的价格，相关商品的价格，生产成本，生产技术，国家的财政、货币、产业政策，厂商预期，国内外市场需求等。
+\end{explanation}
+
+\begin{question}
+什么是均衡价格？它是如何形成的？
+\end{question}
+\begin{explanation}
+均衡价格指某种商品或劳务的需求量和供给量、需求价格和供给价格分别相等时的市场价格。设某市场是完全竞争市场，根据需求定理和供给定理，若均衡状态遭到破坏，某商品市场的价格高于均衡价格，供给将增加，需求则减少，供给超过需求，出现过剩的供给，这样必然会引起供给者之间的激烈竞争，产生一个把价格压低的力量。价格的下降导致需求量增加、供给量减少，供给和需求的差额逐渐缩小，直到达到均衡。相反，当市场价格低于均衡价格时，需求将增加，供给则减少，需求超过供给，出现需求过度，这必然会引起需求者之间的竞争，产生一个把价格提高的力量。价格的上升导致供给量增加、需求量减少，供求差额逐渐缩小，直至达到均衡。
+\end{explanation}
+
+\begin{question}
+如果考虑提高生产者的收入，那么对农产品以及电视机、录像机这类高档消费品应采取提价还是降价的方法？为什么？
+\end{question}
+\begin{explanation}
+对农产品，应采取提价的办法；对电视机、录像机这类高档消费品则应采取降价的办法。根据需求的价格弹性与销售总收入之间的关系，我们知道，对需求富有弹性的商品来说，其销售总收入与价格反方向变动，即销售总收入随着价格的提高而减少，随着价格的降低而增加；而对需求缺乏弹性的商品来说，其销售总收入与价格同方向变动，即销售总收入随着价格的提高而增加，随着价格的降低而减少。所以，为了提高生产者的收入，对农产品这类需求缺乏弹性的必需品应该采取提价的办法，而对电视机、录像机这类需求富有弹性的高档消费品应该采取降价的办法。
+\end{explanation}
+
+\begin{question}
+某城市大量运输的需求的价格弹性估计为 1.6。城市管理者问你，为了增加大量运输的收入，运输价格应该提高还是应该降低，你应当怎样回答？
+\end{question}
+\begin{explanation}
+运输价格应该降低。因为大量运输的需求的价格弹性约为1.6，即其需求富有弹性。而根据需求的价格弹性与销售者的收入之间的关系，我们知道，若某种商品或劳务的需求是富有弹性的，则降低价格将为销售者带来较多的收入，而提高价格会使销售者的收入较之前减少。因此，这里为了增加富有弹性的大量运输的收入，应当降低运输价格。
+\end{explanation}
+
+\begin{question}
+有人说，气候不好对农民不利，因为农业会歉收。但有人说，气候不好对农民有利，因为农业歉收以后谷物要涨价，收入会增加。对这两种议论你有何评价？
+\end{question}
+\begin{explanation}
+气候不好对农民是否有利要看农民的总收入在气候不好的情况下如何变动。显然，气候不好的直接影响是农业歉收，即农产品的供给减少，这表现为农产品供给曲线向左上方移动。假如此时市场对农产品的需求状况不发生变化，即需求曲线固定不动，那么农产品供给的减少将导致均衡价格的上升。由于一般对农产品的需求缺乏弹性，根据需求的价格弹性与销售总收入之间的关系可知，此时农民的总收入将随着均衡价格的上升而增加。故在需求状况不因气候不好而发生变化，并且对农产品的需求缺乏弹性的情况下，气候不好引致的农业歉收对农民增加收入是有利的。当然，若需求状况同时也发生变化，或者需求不是缺乏弹性的，那么农民将不会因为气候不好而获得更多的收入。若本地区产量减少十分多，其他产区产量不减少，市场又是开放的，减产确实会减少本地区农民的收入。故对这个问题的回答依赖于对需求价格弹性系数、需求状况和行业状况的分析，不能笼统作出判断。
+\end{explanation}
+
+\begin{question}
+"谷贱伤农"的道理何在？为什么 20 世纪 70 年代石油输出国组织要限制石油产量？
+\end{question}
+\begin{explanation}
+（1）"谷贱伤农"是指农产品获得丰收不仅不能使农民从中获益，反而还会因农产品价格下降而导致农民收入降低。这是由农产品缺乏需求弹性所致，缺乏需求弹性的商品的总收益与价格同方向变动。
+
+（2）同样的道理，由于各国对石油的需求在短期内缺乏弹性，因而石油输出国组织限制石油产量可使得石油价格提高，从而销售收入相应地会增加。
+\end{explanation}
+
+\begin{question}
+列表比较微观经济学与宏观经济学。
+\end{question}
+\begin{explanation}
+微观经济学与宏观经济学的比较如表所示。
+
+\begin{table}[htbp]
+  \centering
+  \caption{微观经济学与宏观经济学的比较}
+  \begin{tabular}{|c|c|c|}
+  \hline
+   & 微观经济学 & 宏观经济学 \\
+  \hline
+  研究对象 & 单个经济个体 & 国民经济整体 \\
+  \hline
+  理论依据 & 主要是新古典经济学 & 凯恩斯经济学 \\
+  \hline
+  中心理论 & 价格理论 & 国民收入决定理论 \\
+  \hline
+  解决问题 & 资源配置 & 资源利用 \\
+  \hline
+  前提假设 & 完全信息，完全理性 & 市场失灵，政府有能力调控经济 \\
+  \hline
+  分析方法 & 个量分析方法 & 总量分析方法 \\
+  \hline
+  主要目标 & 个体利益最大 & 社会福利最大 \\
+  \hline
+  \end{tabular}
+\end{table}
+\end{explanation}
+
+\begin{question}
+图示需求曲线点弹性的几种情况。
+\end{question}
+\begin{explanation}
+需求曲线点弹性的几种情况如图所示。
+\end{explanation}
+
+\begin{question}
+影响需求价格弹性的因素有哪些？
+\end{question}
+\begin{explanation}
+（1）商品的可替代性。可替代程度大，则 $e_d$ 大；可替代程度小，则 $e_d$ 小。
+
+（2）商品用途的广泛性。用途广泛，则 $e_d$ 大；用途少，则 $e_d$ 小。
+
+（3）需求重要程度。需求重要程度大，则 $e_d$ 小；需求重要程度小，则 $e_d$ 大。
+
+（4）商品支出在总支出中所占的比例。所占的比例大，则 $e_d$ 大；所占的比例小，则 $e_d$ 小。
+
+（5）消费者调节需求量的时间长短。调节时间长，则 $e_d$ 大；调节时间短，则 $e_d$ 小。
+\end{explanation}
+
+\begin{question}
+简述需求价格弹性与总收益之间的关系。
+\end{question}
+\begin{explanation}
+（1）$e_d < 1$，总收益与价格同向变化：价格上升使总收益增加，价格下降使总收益减少。
+
+（2）$e_d > 1$，总收益与价格反向变化：价格上升使总收益减少，价格下降使总收益增加。
+
+（3）$e_d = 1$，价格变动与总收益无关。
+\end{explanation}
+
+\begin{question}
+简述需求弹性和供给弹性与税收负担的关系。
+\end{question}
+\begin{explanation}
+（1）在供给弹性固定时，增加征税，需求缺乏弹性的消费者比需求富有弹性的消费者负担的税收多。
+
+（2）需求弹性小于供给弹性，消费者负担的税收多。
+
+（3）需求弹性大于供给弹性，生产者负担的税收多。
+\end{explanation}
+
+\begin{question}
+根据需求交叉弹性对商品关系进行分类。
+\end{question}
+\begin{explanation}
+（1）$e_{xy} > 0$，商品关系为互为替代品。Y 商品 P 上升引起 X 商品 Q 上升，说明商品 X 和 Y 之间的关系为替代关系。
+
+（2）$e_{xy} < 0$，商品关系为互为互补品。Y 商品 P 上升引起 X 商品 Q 下降，说明商品 X 和 Y 之间的关系为互补关系。
+
+（3）$e_{xy} = 0$，商品关系为不相关的商品，即一种产品价格的变化不影响另一种产品的需求。如茶叶与食盐之间的关系，既不相互替代，也不相互补充。
+\end{explanation}
+
+\begin{question}
+结合你了解的知识说明国家为什么始终重视第一产业——农业的发展，以及如何保持农业的稳定发展。
+\end{question}
+\begin{explanation}
+国家始终重视农业发展的原因：（1）农业是国民经济的基础。农业对社会经济发展有以下贡献：食品贡献、原料贡献、资本贡献、劳动贡献和外汇贡献。（2）农业又是一个薄弱的产业。需求价格弹性小，存在谷贱伤农的现象。需求收入弹性小。符合发散型蛛网模型，会出现产量与价格的大幅度波动。
+
+保持农业稳定发展的对策如下：以保护价收购农民余粮，实行农产品价格支持制度；对种粮农民进行补贴；发展期货市场，稳定农产品价格；实行土地轮作制度，调控产量；进行农产品深加工，生产需求收入弹性大的商品。
+\end{explanation}
+
+\begin{question}
+分析以下句子的准确性："需求曲线越陡峭，需求价格弹性就越小；需求曲线越平坦，需求价格弹性就越大。"
+\end{question}
+\begin{explanation}
+这句话不准确。
+
+（1）需求价格弹性系数为 $e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q}$，其为斜率绝对值的倒数乘以 $\frac{P}{Q}$，需求曲线越陡峭，斜率的绝对值越大，斜率绝对值的倒数越小，造成需求价格弹性系数越小。对于过同一点的不同需求曲线而言，"需求曲线越陡峭，需求价格弹性就越小；需求曲线越平坦，需求价格弹性就越大"。这句话正确。
+
+（2）需求价格弹性涉及弧弹性和点弹性。对于弧弹性而言，需求曲线越陡峭，需求价格弹性就越小；需求曲线越平坦，需求价格弹性就越大。这句话基本正确。
+
+（3）对于点弹性，相同需求曲线上每点的点弹性都不同。点在需求曲线上的位置越偏上，点弹性越大，正常线性需求曲线上的点的点弹性值为0到无穷大，所以对于点弹性而言，"需求曲线越陡峭，需求价格弹性就越小；需求曲线越平坦，需求价格弹性就越大"这一表述不正确。
+\end{explanation}
+
+\begin{question}
+简述需求量的变动与需求的变动的关系。
+\end{question}
+\begin{explanation}
+需求的变动是指在商品自身价格不变的条件下，由于其他因素（如消费者收入、偏好、预期等相关商品价格的变动等）的变化引起的需求的相应变动，表现为需求曲线的左右平移。需求量的变动是指在其他条件不变时，商品自身价格变动所引起的需求量的相应变动，表现为沿着同一条需求曲线上的移动。
+\end{explanation}
+
+\begin{question}
+简述供给量的变动与供给的变动的关系。
+\end{question}
+\begin{explanation}
+供给的变动是指在商品自身价格不变的条件下，由于其他因素（如生产成本、技术水平、预期等相关商品价格的变动等）的变化引起的供给的相应变动，表现为供给曲线的左右平移。供给量的变动是指在其他条件不变时，商品自身价格变动所引起的供给量的相应变动，表现为沿着同一条供给曲线上的移动。
+\end{explanation}
+
+\begin{question}
+影响供给价格弹性的因素有哪些？
+\end{question}
+\begin{explanation}
+（1）商品的可替代程度。可替代程度越大，供给弹性越大；可替代程度越小，供给弹性越小。
+
+（2）商品原料的储备情况。原料储备越充足，供给弹性越大；原料储备越匮乏，供给弹性越小。
+
+（3）商品生产的成本变化情况。生产成本变化越小，供给弹性越大；生产成本变化越大，供给弹性越小。
+
+（4）调整生产时间长短。调整时间越长，供给弹性越大；调整时间越短，供给弹性越小。
+
+（5）厂商的性质。不同类型的厂商，生产规模变动的难易程度不同，其供给弹性也不同。
+\end{explanation}
+
+\begin{question}
+根据需求收入弹性如何对商品进行分类？
+\end{question}
+\begin{explanation}
+根据需求收入弹性的大小，可将商品分为：
+
+（1）$e_M > 1$，奢侈品。需求量变动的百分比大于收入变动的百分比，如娱乐、教育等。
+
+（2）$e_M < 1$，必需品。需求量变动的百分比小于收入变动的百分比，如食品、日用品等。
+
+（3）$e_M = 1$，单位弹性。需求量与收入同比例变动。
+
+（4）$e_M < 0$，劣等品。需求量随收入增加而减少，如低档食品、低档服装等。
+\end{explanation}
+
+\begin{question}
+简述最高限价政策可能产生的经济影响及解决弊端的思路。
+\end{question}
+\begin{explanation}
+最高限价是指政府规定某种商品的价格最高不能超过某个水平，是政府为限制某些商品和要素价格上涨而制定的价格政策。最高限价会导致商品的市场价格低于均衡价格，抑制生产者生产积极性，导致供给减少；同时会刺激需求增加，导致黑市交易盛行。政府解决最高限价弊端的思路包括：对商品的消费者实行配给制度；政府对商品的经营者给予补贴；政府向市场投放替代商品。
+\end{explanation}
+
+\begin{question}
+用图表表示需求和供给变动对均衡价格和均衡数量的影响。
+\end{question}
+\begin{explanation}
+需求和供给变动对均衡价格和均衡数量的影响如下表所示：
+
+\begin{table}[htbp]
+  \centering
+  \caption{需求和供给变动对均衡的影响}
+  \begin{tabular}{|c|c|c|c|c|}
+  \hline
+  变动类型 & 需求变动方向 & 供给变动方向 & 均衡价格 & 均衡数量 \\
+  \hline
+  \multirow{2}{*}{需求变动} & 增加 & 不变 & 上升 & 增加 \\
+  \cline{4-5}
+  & 减少 & 不变 & 下降 & 减少 \\
+  \hline
+  \multirow{2}{*}{供给变动} & 不变 & 增加 & 下降 & 增加 \\
+  \cline{4-5}
+  & 不变 & 减少 & 上升 & 增加 \\
+  \hline
+  \end{tabular}
+\end{table}
+\end{explanation}
+
+\begin{question}
+分析政府向生产者（销售商）征收销售税 $T$ 的税收负担问题。
+\end{question}
+\begin{explanation}
+政府向生产者征收销售税，会使厂商的生产成本上升，在同样的价格条件下，厂商愿意供给的商品数量减少，供给曲线向左上方移动。如果需求曲线不变，供给曲线左移会使均衡价格上升、均衡数量减少。消费者承担的税收份额取决于需求曲线和供给曲线的相对弹性：需求弹性越小，消费者承担越多；供给弹性越小，生产者承担越多。
+\end{explanation}
+
+\begin{question}
+分析政府向消费者征收消费税 $T$ 的税收负担问题。向消费者和销售者征收定额税的后果是否相同？
+\end{question}
+\begin{explanation}
+政府向消费者征收消费税，会使消费者在购买商品时实际支付的价格高于市场价格，需求曲线向下移动。如果供给曲线不变，需求曲线下移会使均衡价格下降、均衡数量减少。消费者承担的税收份额同样取决于需求曲线和供给曲线的相对弹性。向消费者和销售者征收定额税的后果相同：两种情况下，税收负担都取决于需求弹性和供给弹性的相对大小，弹性越小的一方承担越多税收。
+\end{explanation}
+
+% ============================================================
+% （六）计算题
+% ============================================================
+\subsection{计算题}
+
+\begin{question}
+某商品价格为 9 美元时，需求量为 11；价格为 11 美元时，需求量为 9。请计算：
+
+（1）$P = 9$，$Q^d = 11$ 作为基数时的需求弹性。
+
+（2）$P = 11$，$Q^d = 9$ 作为基数时的需求弹性。
+\end{question}
+\begin{solution}
+  （1）$e_d = -\frac{\Delta Q}{\Delta P} \cdot \frac{P}{Q} = -\frac{9-11}{11-9} \times \frac{9}{11} = \frac{2}{2} \times \frac{9}{11} = \frac{9}{11}$
+
+  （2）$e_d = -\frac{\Delta Q}{\Delta P} \cdot \frac{P}{Q} = -\frac{11-9}{9-11} \times \frac{11}{9} = \frac{2}{2} \times \frac{11}{9} = \frac{11}{9}$
+\end{solution}
+
+\begin{question}
+某人对消费品 X 的需求函数为 $P = 100 - \sqrt{Q}$，计算价格 $P = 60$ 时的需求价格弹性系数。
+\end{question}
+\begin{solution}
+  由 $P = 100 - \sqrt{Q}$，得 $Q = (100 - P)^2$。
+
+  \[
+  \frac{dQ}{dP} = -2(100 - P)
+  \]
+
+  \[
+  e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q} = 2(100 - P) \cdot \frac{P}{(100 - P)^2} = \frac{2P}{100 - P}
+  \]
+
+  当 $P = 60$ 时：
+
+  \[
+  e_d = \frac{2 \times 60}{100 - 60} = \frac{120}{40} = 3
+  \]
+\end{solution}
+
+\begin{question}
+在英国，对新汽车的需求价格弹性为 $e_d = 1.2$，需求的收入弹性 $e_M = 3$，计算：
+
+（1）其他条件不变，价格提高 3\% 对需求的影响。
+
+（2）其他条件不变，收入增加 2\% 对需求的影响。
+
+（3）假设价格提高 8\%，收入增加 10\%，1980 年新汽车的销售量为 800 万辆，利用有关弹性系数的数据估计 1981 年新汽车的销售量。
+\end{question}
+\begin{solution}
+  由题设，$e_d = 1.2$，$e_M = 3$。
+
+  （1）由于 $e_d = -\frac{\Delta Q/Q}{\Delta P/P}$，故 $\frac{\Delta Q}{Q} = -e_d \cdot \frac{\Delta P}{P} = -1.2 \times 3\% = -3.6\%$，即价格提高 3\% 将导致需求减少 3.6\%。
+
+  （2）由于 $e_M = \frac{\Delta Q/Q}{\Delta M/M}$，故 $\frac{\Delta Q}{Q} = e_M \cdot \frac{\Delta M}{M} = 3 \times 2\% = 6\%$，即收入增加 2\% 将导致需求增加 6\%。
+
+  （3）由 $\frac{\Delta P}{P} = 8\%$，$\frac{\Delta M}{M} = 10\%$ 及 $Q = 800$，得：
+
+  \[
+  Q' = \left(-e_d \cdot \frac{\Delta P}{P} + e_M \cdot \frac{\Delta M}{M} + 1\right) \times Q
+  \]
+
+  \[
+  = (-1.2 \times 8\% + 3.0 \times 10\% + 1) \times 800
+  \]
+
+  \[
+  = (-0.096 + 0.3 + 1) \times 800
+  \]
+
+  \[
+  = 1.204 \times 800 = 963.2 \text{（万辆）}
+  \]
+\end{solution}
+
+\begin{question}
+设汽油的需求价格弹性为 0.15，其价格现为每加仑 1.2 美元，试问汽油价格上涨多少才能使其消费量减少 10\%？
+\end{question}
+\begin{solution}
+  由题设，$e_d = 0.15$，$P = 1.2$，假设汽油价格上涨才能使其消费量减少 10\%，则由点弹性公式可得：
+
+  \[
+  e_d = -\frac{\Delta Q/Q}{\Delta P/P} = -\frac{(-10\%)}{\Delta P/1.2} = \frac{0.12}{\Delta P} = 0.15
+  \]
+
+  解得 $\Delta P = \frac{0.12}{0.15} = 0.8$（美元）。
+\end{solution}
+
+\begin{question}
+设供给函数为 $S = 2 + 3P$，需求函数为 $D = 10 - P$。
+
+（1）求解市场均衡价格与均衡数量。
+
+（2）求在此均衡点的供给弹性与需求弹性。
+
+（3）若征收从量税 $t = 1$，求此时新的均衡价格与均衡数量。
+
+（4）求消费者和厂商各承担了多少税收份额。
+
+（5）用图来表示上述结论。
+\end{question}
+\begin{solution}
+  （1）由市场均衡条件 D = S，得：$10 - P = 2 + 3P$，解得均衡价格 $P_0 = 2$，均衡数量 $Q_0 = 2 + 3P = 8$。
+
+  （2）在此均衡点的供给弹性：
+
+  \[
+  e_s = \frac{dQ}{dP} \cdot \frac{P}{Q} = 3 \times \frac{2}{8} = 0.75
+  \]
+
+  在此均衡点的需求弹性：
+
+  \[
+  e_d = -\frac{dQ}{dP} \cdot \frac{P}{Q} = 1 \times \frac{2}{8} = 0.25
+  \]
+
+  （3）若征收从量税 $t = 1$，造成供给曲线向左上方平移，竖直移动距离为 1，即供给曲线变为：
+
+  \[
+  S' = 2 + 3(P - 1) = 3P - 1
+  \]
+
+  由市场均衡条件 $S' = D$，即 $3P - 1 = 10 - P$，解得新的均衡价格和均衡数量分别是：$P^* = 2.75$，$Q^* = 7.25$。
+
+  （4）由于消费税的征收实质上导致了均衡价格的上升，从而就每一单位商品的消费税而言，消费者承担的值为价格上升值，即 $P^* - P_0 = 0.75$，生产者承担的值为 $1 - 0.75 = 0.25$，所以消费者承担了 3/4 的税收份额，生产者承担了 1/4 的税收份额。
+
+  （5）上述结论如图 \ref{fig02:从量税的税收分摊} 所示。
+
+  \begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[>=Stealth, scale=0.9]
+      % 坐标轴
+      \draw[->] (-0.5,0) -- (6,0) node[right] {$Q$};
+      \draw[->] (0,-0.5) -- (0,6) node[above] {$P$};
+      \node[below left] at (0,0) {$O$};
+
+      % 需求曲线 D
+      \draw[thick, name path=D] (0,5) -- (5,1);
+      \node at (5.3,1) {$D$};
+
+      % 原始供给曲线 S
+      \draw[thick, name path=S] (0,1) -- (5,4);
+      \node at (5.3,4) {$S$};
+
+      % 征税后的供给曲线 S'（向左上方平移）
+      \draw[thick, name path=Sp] (0,2) -- (4.5,5);
+      \node at (4.8,5.3) {$S'$};
+
+      % 原始均衡点
+      \path[name intersections={of=D and S, by=E}];
+      \filldraw (E) circle (2pt);
+      \draw[dashed] (0,0 |- E) -- (E) -- (E |- 0,0);
+      \node[left] at (0,0 |- E) {$2$};
+      \node[below] at (E |- 0,0) {$8$};
+
+      % 新均衡点
+      \path[name intersections={of=D and Sp, by=Ep}];
+      \filldraw (Ep) circle (2pt);
+      \draw[dashed] (0,0 |- Ep) -- (Ep) -- (Ep |- 0,0);
+      \node[left] at (0,0 |- Ep) {$2.75$};
+      \node[below] at (Ep |- 0,0) {$7.25$};
+  \end{tikzpicture}
+  \caption{从量税的税收分摊}
+  \label{fig02:从量税的税收分摊}
+  \end{figure}
+\end{solution}

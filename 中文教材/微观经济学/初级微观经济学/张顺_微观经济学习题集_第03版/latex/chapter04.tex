@@ -1,0 +1,1579 @@
+% 第四章 生产技术
+\chapter{生产技术}
+
+\section{第一部分 课后习题详解}
+
+\subsection{简答题}
+
+\begin{question}
+已知生产函数 $Q=\min\{5L, 2K\}$。
+
+（1）求产量 $Q=50$ 时的等产量曲线，并在图中画出该等产量曲线；
+
+（2）求该生产函数的边际技术替代率；
+
+（3）讨论该生产函数的规模报酬情况。
+\end{question}
+
+\begin{answer}
+（1）生产函数 $Q=\min\{5L, 2K\}$ 是固定投入比例的生产函数，其等产量曲线如图\ref{fig04:isoquant}所示为直角形状，且在直角点两要素的固定投入比例为 $K:L=5:2$。
+
+当产量 $Q=50$ 时，有 $5L=2K=50$，即 $L=10$，$K=25$。相应的 $Q=50$ 的等产量曲线如图\ref{fig04:isoquant}所示。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,8) node[above] {$K$};
+\draw[thick] (2,5) -- (2,7) node[above] {$Q=50$};
+\draw[thick] (2,5) -- (8,5);
+\filldraw (2,5) circle (2pt) node[below left] {$(10,25)$};
+\node at (1,2.5) {不可行};
+\node at (5,6) {不可行};
+\node at (5,3) {可行};
+\end{tikzpicture}
+\caption{等产量曲线}
+\label{fig04:isoquant}
+\end{figure}
+
+（2）由于该生产函数为固定投入比例的生产函数，即 $L$ 与 $K$ 之间没有替代关系，所以，边际技术替代率 $MRTS_{LK}=0$。
+
+（3）因为 $Q=f(L,K)=\min\{5L, 2K\}$，$f(\lambda L, \lambda K)=\min\{5\lambda L, 2\lambda K\}=\lambda\min\{5L, 2K\}$，所以该生产函数呈现出规模报酬不变的特征。
+\end{answer}
+
+\begin{question}
+已知柯布-道格拉斯生产函数为 $Q=AL^\alpha K^\beta$，其中 $\alpha, \beta > 0$。请讨论该生产函数的规模报酬情况。
+\end{question}
+
+\begin{answer}
+因为 $Q=f(L,K)=AL^\alpha K^\beta$，可得：
+$$f(\lambda L, \lambda K)=A(\lambda L)^\alpha(\lambda K)^\beta=\lambda^{\alpha+\beta}AL^\alpha K^\beta$$
+
+所以，当 $\alpha+\beta>1$ 时，该生产函数是规模报酬递增的；当 $\alpha+\beta=1$ 时，该生产函数是规模报酬不变的；当 $\alpha+\beta<1$ 时，该生产函数是规模报酬递减的。
+\end{answer}
+
+\begin{question}
+如果一个生产函数呈规模报酬不变，那么，该生产函数的边际技术替代率是否一定是不变的？为什么？
+\end{question}
+
+\begin{answer}
+规模报酬和边际技术替代率是两个不同的概念。规模报酬这一概念用来分析当全部生产要素同比例变化时导致的产量变化情况。如果产量变化的比例等于全部生产要素变化的比例，这种情况被称为规模报酬不变。边际技术替代率是指在产量给定的条件下，增加一单位要素所能替代的另一种要素的数量。事实上，在生产函数具有规模报酬不变的性质时，其边际技术替代率可以不变，也可以递减。
+
+例如，线性生产函数 $Q=f(L,K)=\alpha L+\beta K$，具有规模报酬不变的性质，它的边际技术替代率是不变的常数。对柯布-道格拉斯生产函数 $Q=AL^\alpha K^\beta$ 来说，当 $\alpha+\beta=1$ 时，它具有规模报酬不变的性质，但它的边际技术替代率是递减的。固定投入比例的生产函数 $Q(L,K)=\min\{aL, bK\}$ 也具有规模报酬不变的性质，但在其等产量曲线的水平部分有 $MRTS=0$，在其等产量曲线的垂直部分有 $MRTS=\infty$。
+
+由此可见，规模报酬不变与边际技术替代率是涉及生产技术的两个不同概念，两者之间没有直接的联系。
+\end{answer}
+
+\begin{question}
+如何区分固定投入比例的生产函数与具有规模报酬不变特征的生产函数？
+\end{question}
+
+\begin{answer}
+固定投入比例的生产函数又称里昂惕夫生产函数，其反映了这样一种生产技术，即在任何产量水平上，各种生产要素使用量之间的比例是固定不变的。在两种生产要素的情况下，固定投入比例生产函数的一般形式 $Q(L,K)=\min\{aL, bK\}$，即有固定的生产要素投入比例。
+
+规模报酬不变是指当所有要素使用量都按同一比例变化时，产量变化的比例等于全部要素使用量变化的比例。对固定投入的比例生产函数来说，当所有的要素使用量按相同比例变化时有 $Q(\lambda L, \lambda K)=\min\{a\lambda L, b\lambda K\}=\min\{\lambda(aL), \lambda(bK)\}=\lambda Q(L,K)$，所以，固定投入比例的生产函数具有规模报酬不变的性质。
+
+除了固定投入比例的生产函数之外，其他形式的生产函数也可以呈现规模报酬不变的特征，例如，线性生产函数 $Q=f(L,K)=\alpha L+\beta K$、柯布-道格拉斯生产函数 $Q=AL^\alpha K^\beta$ 当 $\alpha+\beta=1$ 时等，都具有规模报酬不变的性质。
+
+总之，固定投入比例的生产函数具有规模报酬不变的性质，但规模报酬不变的生产函数可以是固定投入比例生产函数，也可以是其他形式的生产函数。
+\end{answer}
+
+\subsection{计算题}
+
+\begin{question}
+已知生产函数 $Q=f(L,K)=2KL-0.5L^2-0.5K^2$，假定厂商目前处于短期生产，且 $K=10$。
+
+（1）写出在短期生产中劳动的总产量 $TP_L$ 函数、劳动的平均产量 $AP_L$ 函数和劳动的边际产量 $MP_L$ 函数。
+
+（2）分别计算当劳动的总产量 $TP_L$、劳动的平均产量 $AP_L$ 和劳动的边际产量 $MP_L$ 各自达到最大值时厂商的劳动投入量。
+
+（3）何时有 $AP_L=MP_L$？它的值又是多少？
+\end{question}
+
+\begin{solution}
+（1）把 $K=10$ 代入生产函数，得短期劳动的总产量函数为：
+$$TP_L=f(L,K)=2\times 10L-0.5L^2-0.5\times 10^2=20L-0.5L^2-50$$
+
+劳动的平均产量函数为：
+$$AP_L=\frac{TP_L}{L}=\frac{20L-0.5L^2-50}{L}=20-0.5L-\frac{50}{L}$$
+
+劳动的边际产量函数为：
+$$MP_L=(TP_L)'=(20L-0.5L^2-50)'=20-L$$
+
+（2）当 $MP_L=0$，即 $20-L=0 \Rightarrow L=20$ 时，$TP_L$ 达到最大值。
+
+令 $AP_L'=0$，即 $AP_L'=20-L$，当 $L=10$ 时，$AP_L$ 达到最大值。
+
+$(MP_L)'=(20-L)'=-1$，说明 $MP_L$ 始终处于递减阶段，所以 $L=0$ 时，$MP_L$ 最大。
+
+（3）$AP_L=MP_L \Rightarrow L=10$，把 $L=10$ 代入 $AP_L$ 和 $MP_L$ 函数得：
+$$AP_L=20-0.5L-\frac{50}{L}=20-5-5=10，MP_L=20-L=20-10=10$$
+
+即 $L=10$ 时，$AP_L$ 达到最大值，$AP_L=MP_L=10$。
+\end{solution}
+
+\begin{question}
+已知生产函数为 $Q=\min\{2L, 3K\}$。
+
+（1）当产量 $Q=36$ 时，$L$ 与 $K$ 值分别是多少？
+
+（2）如果生产要素的价格分别为 $P_L=2$，$P_K=5$，则生产480单位产量时的最小成本是多少？
+\end{question}
+
+\begin{solution}
+（1）生产函数为 $Q=\min\{2L, 3K\}$ 表示该函数是一个固定投入比例的生产函数，所以，厂商进行生产时，总有 $Q=2L=3K$。
+
+因为已知产量 $Q=36$，则 $2L=3K=36$，所以，$L=18$，$K=12$。
+
+（2）由 $Q=2L=3K=480$，可得：$L=240$，$K=160$。
+
+生产480单位产量的最小成本为 $C=2\times 240+5\times 160=480+800=1280$。
+\end{solution}
+
+\begin{question}
+假设某企业的短期生产函数为 $Q=35L+8L^2-L^3$。
+
+（1）求该企业的平均产量函数和边际产量函数。
+
+（2）如果企业使用的生产要素的数量为 $L=6$，是否处于短期生产要素的合理投入区间？为什么？
+\end{question}
+
+\begin{solution}
+（1）平均产量函数：$AP(L)=Q/L=35+8L-L^2$；边际产量函数：$MP(L)=Q'(L)=35+16L-3L^2$。
+
+（2）首先需要确定生产要素 $L$ 的合理投入区间。
+
+在生产要素 $L$ 的合理投入区间的左端，有 $AP=MP$，于是，有 $35+8L-L^2=35+16L-3L^2$。解得 $L=0$ 和 $L=4$。$L=0$ 不合理，舍去，故取 $L=4$。
+
+令 $MP=0$，即 $35+16L-3L^2=0$，$(5+3L)(7-L)=0$，解得 $L=-5/3$ 和 $L=7$。$L=-5/3$ 不合理，舍去，故取 $L=7$。
+
+由此可得，生产要素 $L$ 的合理投入区间为 $[4, 7]$。因此，企业对生产要素 $L$ 的使用量为6是处于短期生产要素的合理投入区间的。
+\end{solution}
+
+\begin{question}
+已知生产函数 $Q=AL^{1/2}K^{1/2}$。判断：
+
+（1）在长期生产中，该生产函数的规模报酬属于哪一种类型？
+
+（2）在短期生产中，该生产函数是否受边际报酬递减规律的支配？
+\end{question}
+
+\begin{solution}
+（1）$f(\lambda L, \lambda K)=A(\lambda L)^{1/2}(\lambda K)^{1/2}=\lambda AL^{1/2}K^{1/2}=\lambda f(L,K)$，所以，在长期生产中，该生产函数属于规模报酬不变的生产函数。
+
+（2）假定资本投入量不变，用 $\bar{K}$ 表示，劳动（$L$）投入量可变，则劳动的边际产量为：
+$$MP_L=\frac{\partial Q}{\partial L}=\frac{1}{2}AL^{-1/2}\bar{K}^{1/2}$$
+$$\frac{dMP_L}{dL}=-\frac{1}{4}AL^{-3/2}\bar{K}^{1/2}<0$$
+
+说明：当资本使用量既定时，随着使用的劳动量的增加，劳动的边际产量递减。
+
+同理，$MP_K=\frac{\partial Q}{\partial K}=\frac{1}{2}AL^{1/2}K^{-1/2}$，
+$$\frac{dMP_K}{dK}=-\frac{1}{4}AL^{1/2}K^{-3/2}<0$$
+
+说明：当劳动使用量既定时，随着使用的资本量的增加，资本的边际产量递减。
+
+综上，该生产函数受边际报酬递减规律的支配。
+\end{solution}
+
+\begin{question}
+令生产函数 $f(L,K)=\alpha_0+\alpha_1(LK)^{1/2}+\alpha_2 K+\alpha_3 L$，其中 $0\leq\alpha_i\leq 1$，$i=0,1,2,3$。
+
+（1）当满足什么条件时，该生产函数表现出规模报酬不变的特征？
+
+（2）证明：在规模报酬不变的情况下，相应的边际产量是递减的。
+\end{question}
+
+\begin{solution}
+（1）根据规模报酬不变的定义 $f(\lambda L, \lambda K)=\lambda f(L,K)$ 有：
+$$f(\lambda L, \lambda K)=\alpha_0+\alpha_1(\lambda L)^{1/2}(\lambda K)^{1/2}+\alpha_2(\lambda K)+\alpha_3(\lambda L)$$
+$$=\alpha_0+\lambda\alpha_1(LK)^{1/2}+\lambda\alpha_2 K+\lambda\alpha_3 L$$
+$$=\lambda[\alpha_0+\alpha_1(LK)^{1/2}+\alpha_2 K+\alpha_3 L]+(1-\lambda)\alpha_0$$
+$$=\lambda f(L,K)+(1-\lambda)\alpha_0$$
+
+由上式可见：当 $\alpha_0=0$ 时，对于任何的 $\lambda>0$，均有 $f(\lambda L, \lambda K)=\lambda f(L,K)$ 成立，即当 $\alpha_0=0$ 时，该生产函数表现出规模报酬不变的特征。
+
+（2）在规模报酬不变，即 $\alpha_0=0$ 时，生产函数可以写成：
+$$f(L,K)=\alpha_1(LK)^{1/2}+\alpha_2 K+\alpha_3 L$$
+
+相应地，劳动与资本的边际产量分别为：
+$$MP_L(L,K)=\frac{\partial f(L,K)}{\partial L}=\frac{1}{2}\alpha_1 L^{-1/2}K^{1/2}+\alpha_3$$
+$$MP_K(L,K)=\frac{\partial f(L,K)}{\partial K}=\frac{1}{2}\alpha_1 L^{1/2}K^{-1/2}+\alpha_2$$
+
+由此可得：
+$$\frac{\partial MP_L(L,K)}{\partial L}=-\frac{1}{4}\alpha_1 L^{-3/2}K^{1/2}<0$$
+$$\frac{\partial MP_K(L,K)}{\partial K}=-\frac{1}{4}\alpha_1 L^{1/2}K^{-3/2}<0$$
+
+显然，劳动和资本的边际产量是递减的。
+\end{solution}
+
+\begin{question}
+假定某厂商的短期生产函数为 $Q=f(L,K)$，给定生产要素价格 $P_L$、$P_K$ 和产品价格 $P$，且利润 $\pi>0$。
+
+证明：该厂商在短期生产的第I阶段不存在利润最大化点。
+\end{question}
+
+\begin{solution}
+该厂商的短期生产函数反映的产量关系如图\ref{fig04:three_stages}所示。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,6) node[above] {$Q$};
+\draw[thick,domain=0:9] plot (\x,{0.1*\x*(12-\x)});
+\draw[dashed] (3,0) -- (3,2.7);
+\draw[dashed] (6,0) -- (6,3.6);
+\node[below] at (3,0) {$L_2$};
+\node[below] at (6,0) {$L_3$};
+\node at (1.5,1) {第I阶段};
+\node at (4.5,3) {第II阶段};
+\node at (7.5,1) {第III阶段};
+\end{tikzpicture}
+\caption{短期生产函数的三阶段}
+\label{fig04:three_stages}
+\end{figure}
+
+$L_2$ 为第I阶段的右界点，$L$ 为可变投入，$K$ 为不变投入，在该区域有 $L<L_2$。由题意，单位产品的价格 $P$ 和单位生产要素的价格 $P_L$ 及 $P_K$ 都不随产量 $Q$ 的变化而变化。则利润为：
+$$\pi=PQ-(LP_L+KP_K)$$
+$$\frac{d\pi}{dL}=P\frac{dQ}{dL}-P_L$$
+
+因为 $\pi>0$，因此可得：
+$$PQ>LP_L+KP_K$$
+
+上式两边同时除以 $LP_L$，得：
+$$\frac{Q}{L}>\frac{P_L}{P}+\frac{KP_K}{LP_L}$$
+
+即 $AP_L>\frac{P_L}{P}+\frac{KP_K}{LP_L}$
+
+又因为处于第I阶段，此时 $L<L_2$，$MP_L>AP_L$，所以得：
+$$MP_L>AP_L>\frac{P_L}{P}+\frac{KP_K}{LP_L}>\frac{P_L}{P}$$
+
+即 $\frac{dQ}{dL}>\frac{P_L}{P}$，所以 $P\frac{dQ}{dL}>P_L$，$\frac{d\pi}{dL}=P\frac{dQ}{dL}-P_L>0$。
+
+这表明利润 $\pi$ 将随着可变投入 $L$ 的增加而增加，且在第I阶段中这一趋势将一直保持到其右界点（即 $L=L_2$ 时），所以在第I阶段中不存在使利润最大的点。
+\end{solution}
+
+\begin{question}
+已知某厂商的固定投入比例的生产函数为 $Q=\min\{2L, 3K\}$。
+
+（1）令 $P_L=1$，$P_K=3$。求厂商为了生产120单位产量所使用的 $K$、$L$ 值以及最小成本。如果要素价格变化为 $P_L=4$，$P_K=2$，厂商为了生产120单位产量所使用的 $K$、$L$ 值以及最小成本又是多少？请予以比较与说明。
+
+（2）令 $P_L=4$，$P_K=3$。求 $C=180$ 时的 $K$、$L$ 值以及最大产量。
+\end{question}
+
+\begin{solution}
+（1）$2L=3K=120$，解得：$L=60$，$K=40$，当 $P_L=1$，$P_K=3$ 时，最小成本 $C=60+3\times 40=180$。
+
+当 $P_L=4$，$P_K=2$ 时，生产120单位产量所使用的 $K$、$L$ 值也要满足 $2L=3K=120$，即 $L=60$，$K=40$。最小成本 $C=60\times 4+40\times 2=320$。
+
+虽然生产要素价格变了，但是固定投入比例的生产函数反映生产要素之间的比例是固定的、不存在替代关系，生产要素之间的比例是由生产技术决定的，是技术问题而非经济问题，不受生产要素价格的影响。所以生产一定产量所需要的生产要素数量不变。但是生产要素价格的变化会影响成本。
+
+（2）由已知可得方程组：
+$$\begin{cases} 4L+3K=180 \\ 2L=3K \end{cases}$$
+
+解得 $L=30$，$K=20$。
+
+所以，最大产量 $Q=2L=3K=60$。
+\end{solution}
+
+\subsection{论述题}
+
+\begin{question}
+用图说明短期生产函数 $Q=f(L,\bar{K})$ 的 $TP_L$ 曲线、$AP_L$ 曲线和 $MP_L$ 曲线的特征及其相互之间的关系。
+\end{question}
+
+\begin{answer}
+（1）总产量曲线 $TP_L$、边际产量曲线 $MP_L$ 和平均产量曲线 $AP_L$ 都是先呈上升趋势，达到本身的最大值以后，再呈下降趋势（见图\ref{fig04:curves_relation}）。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,6) node[above] {$Q$};
+\draw[thick,domain=0:9] plot (\x,{0.1*\x*(12-\x)}) node[right] {$TP_L$};
+\draw[thick,domain=0:6] plot (\x,{0.4*(6-\x)}) node[right] {$MP_L$};
+\draw[thick,domain=0.5:9] plot (\x,{0.1*(12-\x)}) node[right] {$AP_L$};
+\draw[dashed] (3,0) -- (3,2.7);
+\draw[dashed] (6,0) -- (6,3.6);
+\node[below] at (3,0) {$L_2$};
+\node[below] at (6,0) {$L_3$};
+\end{tikzpicture}
+\caption{短期生产函数的三条产量曲线的关系}
+\label{fig04:curves_relation}
+\end{figure}
+
+（2）首先，总产量与边际产量的关系如下：
+
+① $MP_L=TP_L'(L,\bar{K})$，$TP_L(L,\bar{K})=\int MP_L dL$。
+
+② $MP_L$ 等于 $TP_L$ 上对应点的斜率，边际产量曲线是总产量曲线上各点的斜率值所构成的曲线。
+
+③ $MP_L=0$ 时，$TP_L$ 最大；边际产量曲线与横轴相交。$MP_L>0$ 时，$TP_L$ 递增；$MP_L<0$ 时，$TP_L$ 递减。
+
+其次，平均产量与边际产量的关系如下：
+$$AP_L'(L)=\frac{L\cdot TP_L'-TP_L}{L^2}=\frac{MP_L-AP_L}{L}$$
+
+① 若 $MP_L>AP_L$，则 $AP_L$ 递增。边际产量大于平均产量时，平均产量上升。
+
+② 若 $MP_L<AP_L$，则 $AP_L$ 递减。边际产量小于平均产量时，平均产量下降。
+
+③ 若 $MP_L=AP_L$，则 $AP_L$ 最大。$MP_L$ 与 $AP_L$ 交于 $AP_L$ 的最高点。
+
+最后，总产量与平均产量的关系如下：
+
+① $AP_L=\frac{TP_L}{L}$
+
+② 原点与 $TP_L$ 上任一点的连线的斜率值都等于该点的 $AP_L$。
+
+③ 从原点出发，与 $TP_L$ 相切的射线，切点对应的 $AP_L$ 最大。
+\end{answer}
+
+\begin{question}
+假定某厂商的生产技术给定，在该生产技术下可以采用四种生产方法来生产2000单位产量，如表\ref{tab04:production_methods}所示。
+\end{question}
+
+\begin{table}[htbp]
+\centering
+\caption{不同生产方法的要素投入}
+\label{tab04:production_methods}
+\begin{tabular}{ccc}
+\hline
+生产方法 & 劳动使用量 & 资本使用量 \\
+\hline
+方法A & 100 & 600 \\
+方法B & 160 & 500 \\
+方法C & 165 & 700 \\
+方法D & 90 & 700 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{question}
+（1）请剔除表\ref{tab04:production_methods}中明显无效率的生产方法。
+
+（2）"生产方法B是有效率的。因为它所使用的资源总量最少，只有660单位。"你认为这种说法正确吗？为什么？
+
+（3）在（1）中剔除了明显无效率的生产方法后，你能在余下的生产方法中找出有效率的生产方法吗？请说明理由。
+\end{question}
+
+\begin{answer}
+（1）方法C在技术上明显是无效率的，与方法A和方法B相比，它使用的资本与劳动的数量都较多，而产量相同；同样，与方法D相比，它使用的资本数量相等，但使用的劳动较多且产量相同。所以厂商不会选择C这种生产方法。
+
+（2）这种说法不对，与方法A和方法D相比，方法B耗用的资本数较多，而劳动数较少。判断技术上的效率不能以耗用资源的总数为尺度。
+
+（3）要判断哪种生产方法在经济上是有效率的，必须知道劳动及资本的价格，根据 $TC=LP_L+KP_K$ 分别计算其耗用的总成本，成本最低者就是在经济上有效率的生产方法。
+\end{answer}
+
+\section{第二部分 精编习题}
+
+\subsection{名词解释}
+
+\begin{ExplanationofTermsTeacher}
+  生产函数
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+表示在一定时期内，在技术水平不变的情况下，生产中所使用的各种生产要素的数量与所能生产的最大产量之间的关系。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  固定投入比例的生产函数
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是指在每一个产量水平上任何一对要素投入量之间的比例都是固定的生产函数，也称里昂惕夫生产函数。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  生产的短期
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+指生产者来不及调整全部生产要素的数量，至少有一种生产要素的数量是固定不变的时间周期。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  生产的长期
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+指生产者可以调整全部生产要素的数量的时间周期。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  总产量
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是指与一定的可变要素的投入量相对应的最大产量。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  平均产量
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是总产量与所使用的可变要素投入量之比。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  边际产量
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是增加一单位可变要素投入量所增加的产量。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  边际报酬递减规律
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+在技术水平不变的条件下，在连续等量地把一种可变生产要素增加到其他一种或几种数量不变的生产要素的过程中，当这种可变生产要素的投入量小于某一特定值时，增加该要素投入所带来的边际产量是递增的；当这种可变要素的投入量连续增加并超过这个特定值时，增加该要素投入所带来的边际产量是递减的。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  等产量曲线
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是在技术水平不变的条件下生产同一产量的两种生产要素投入量的所有不同组合的轨迹。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  边际技术替代率递减规律
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+在维持产量不变的前提下，当一种生产要素的投入量不断增加时，每一单位的这种生产要素所能替代的另一种生产要素的数量是递减的。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  规模报酬
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是指在其他条件不变的情况下，企业内部各种生产要素按相同比例变化时所带来的产量变化。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  交易成本
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+是指围绕交易契约所发生的成本，包括签订契约、监督和执行契约所发生的成本，也包括事先未写进契约但交易发生时的一些偶然因素所带来的成本。
+\end{answer}
+
+\begin{ExplanationofTermsTeacher}
+  生产要素的合理投入区间
+\end{ExplanationofTermsTeacher}
+\begin{answer}
+对于一种要素可变的短期生产函数，平均产量最大点之间和总产量最大点之间的第二区域是生产要素的合理投入区间；对于两种要素可变的长期生产函数，两条脊线之间的区域是生产要素的合理投入区间。
+\end{answer}
+
+\begin{ExplanationofTermsStudent}
+  \begin{tasks}[label = \arabic*.](3)
+    \task 生产函数
+    \task 固定投入比例的生产函数
+    \task 生产的短期
+    \task 生产的长期
+    \task 总产量
+    \task 平均产量
+    \task 边际产量
+    \task 边际报酬递减规律
+    \task 等产量曲线
+    \task 边际技术替代率递减规律
+    \task 规模报酬
+    \task 交易成本
+    \task 生产要素的合理投入区间
+  \end{tasks}
+\end{ExplanationofTermsStudent}
+
+\subsection{单项选择题}
+
+\begin{question}
+生产函数表示（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 一定数量的投入至少能生产多少产品
+\task 生产一定数量的产品，最多要投入多少生产要素
+\task 投入与产出的关系
+\task 以上都对
+\end{tasks}
+\begin{explanation}
+选择C。生产函数表示投入与产出的关系。
+\end{explanation}
+
+\begin{question}
+如果连续地增加某种生产要素，在总产量达到最大值时，边际产量曲线与（　　）相交。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量曲线
+\task 纵轴
+\task 横轴
+\task 总产量曲线
+\end{tasks}
+\begin{explanation}
+选择C。总产量达到最大值时，边际产量为零，边际产量曲线与横轴相交。
+\end{explanation}
+
+\begin{question}
+在总产量、平均产量和边际产量的变化过程中，下列首先发生的是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 边际产量下降
+\task 平均产量下降
+\task 总产量下降
+\task B和C
+\end{tasks}
+\begin{explanation}
+选择A。在总产量、平均产量和边际产量的变化过程中，边际产量首先下降。
+\end{explanation}
+
+\begin{question}
+边际报酬（收益）递减规律发生作用的前提条件是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 连续地投入某种生产要素而保持其他生产要素不变
+\task 生产技术不变
+\task 按比例同时增加各种生产要素
+\task A和B
+\end{tasks}
+\begin{explanation}
+选择D。边际报酬递减规律发生作用的前提条件是连续地投入某种生产要素而保持其他生产要素不变，且生产技术不变。
+\end{explanation}
+
+\begin{question}
+当总产量下降时（　　）。
+\end{question}
+\begin{tasks}(1)
+\task AP为零
+\task AP为负
+\task MP小于零
+\task MP递减
+\end{tasks}
+\begin{explanation}
+选择C。当总产量下降时，边际产量小于零。
+\end{explanation}
+
+\begin{question}
+等产量曲线（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 说明了为生产一个给定的产量投入要素的各种可能的组合
+\task 除非得到了所有要素的价格，否则不能画出该曲线
+\task 表明了投入与产出的关系
+\task 表示无论投入数量怎样变化，产量都是一定的
+\end{tasks}
+\begin{explanation}
+选择A。等产量曲线说明了为生产一个给定的产量投入要素的各种可能的组合。
+\end{explanation}
+
+\begin{question}
+生产的第II阶段（　　）开始于 $AP_L$ 开始下降处。
+\end{question}
+\begin{tasks}(1)
+\task 总是
+\task 绝不是
+\task 经常是
+\task 有时是
+\end{tasks}
+\begin{explanation}
+选择A。生产的第II阶段总是开始于 $AP_L$ 开始下降处。
+\end{explanation}
+
+\begin{question}
+等产量曲线上某一点的切线的斜率绝对值等于（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 预算线的斜率
+\task 边际替代率
+\task 边际技术替代率
+\task 边际报酬
+\end{tasks}
+\begin{explanation}
+选择C。等产量曲线上某一点的切线的斜率绝对值等于边际技术替代率。
+\end{explanation}
+
+\begin{question}
+若厂商增加使用一单位的劳动、减少两单位的资本，仍能生产相同的产量，则 $MRTS_{LK}$ 是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 1/2
+\task 2
+\task 1
+\task 4
+\end{tasks}
+\begin{explanation}
+选择B。若厂商增加使用一单位的劳动、减少两单位的资本，仍能生产相同的产量，则 $MRTS_{LK}=2$。
+\end{explanation}
+
+\begin{question}
+在生产有效区域里，等产量曲线（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 凸向原点
+\task 不能相交
+\task 斜率为负
+\task 以上都对
+\end{tasks}
+\begin{explanation}
+选择D。在生产有效区域里，等产量曲线凸向原点、不能相交、斜率为负。
+\end{explanation}
+
+\begin{question}
+规模报酬递减是在（　　）情况下发生的。
+\end{question}
+\begin{tasks}(1)
+\task 连续地投入某种生产要素而保持其他生产要素不变
+\task 按比例连续增加各种生产要素
+\task 不按比例连续增加各种生产要素
+\task 上述都正确
+\end{tasks}
+\begin{explanation}
+选择B。规模报酬递减是在按比例连续增加各种生产要素情况下发生的。
+\end{explanation}
+
+\begin{question}
+已知在等产量曲线的某一点上，以生产要素X替代Y的边际技术替代率是2，这意味着（　　）。
+\end{question}
+\begin{tasks}(1)
+\task $MP_X/MP_X=2$
+\task $MP_X/MP_Y=2$
+\task $AP_X/AP_X=2$
+\task $Q_Y/Q_X=2$
+\task $P_X/P_Y=2$
+\end{tasks}
+\begin{explanation}
+选择B。边际技术替代率 $MRTS_{XY}=MP_X/MP_Y$。
+\end{explanation}
+
+\begin{question}
+当生产函数 $Q=f(L,K)$ 的 $AP_L$ 为正且递减时，$MP_L$ 可以是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 递减且为正
+\task 递减且为负
+\task 为零
+\task 以上均正确
+\end{tasks}
+\begin{explanation}
+选择D。当 $AP_L$ 为正且递减时，$MP_L$ 可以递减且为正、递减且为负、或为零。
+\end{explanation}
+
+\begin{question}
+生产函数为 $Q=L+2K+5$，则有（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 规模报酬递增
+\task 规模报酬不变
+\task 规模报酬递减
+\task 劳动的边际产量递减
+\end{tasks}
+\begin{explanation}
+选择C。生产函数 $Q=L+2K+5$ 呈规模报酬递减。
+\end{explanation}
+
+\begin{question}
+若生产函数为 $Q=100L^{0.4}K^{0.6}$，则L对K的边际技术替代率为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task $2K/(3L)$
+\task $3K/(2L)$
+\task $2L/(3K)$
+\task $3L/(2K)$
+\end{tasks}
+\begin{explanation}
+选择A。对于 $Q=100L^{0.4}K^{0.6}$，$MRTS_{LK}=\frac{MP_L}{MP_K}=\frac{2K}{3L}$。
+\end{explanation}
+
+\begin{question}
+如果规模报酬不变，增加20\%的劳动量，但保持资本数量不变，则总产量将（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 增加20\%
+\task 减少20\%
+\task 增加大于20\%
+\task 增加小于20\%
+\end{tasks}
+\begin{explanation}
+选择D。如果规模报酬不变，增加20\%的劳动量但保持资本数量不变，总产量将增加小于20\%。
+\end{explanation}
+
+\begin{question}
+企业在生产中采用了最低成本的生产技术，劳动对资本的边际技术替代率为0.4，资本的边际产量为5，则劳动的边际产量为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 2
+\task 1
+\task 3
+\task 5
+\end{tasks}
+\begin{explanation}
+选择A。$MP_L=MRTS_{LK}\times MP_K=0.4\times 5=2$。
+\end{explanation}
+
+\begin{question}
+直角形等产量曲线代表的典型生产函数类型为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 柯布-道格拉斯生产函数
+\task 里昂惕夫生产函数
+\task 固定替代比例的生产函数
+\task 生产要素完全替代的生产函数
+\end{tasks}
+\begin{explanation}
+选择B。直角形等产量曲线代表的典型生产函数类型为里昂惕夫生产函数。
+\end{explanation}
+
+\begin{question}
+生产上的短期是指（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 一年或者更短的时间
+\task 至少有一种生产要素不变
+\task 所有投入要素都不变
+\task 所有投入要素都是可变的
+\end{tasks}
+\begin{explanation}
+选择B。生产上的短期是指至少有一种生产要素不变。
+\end{explanation}
+
+\begin{question}
+生产上的长期是指（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 所有投入要素都可变
+\task 生产资料投入可变，其他要素不变
+\task 所有投入要素都不变
+\task 人力资本投入可变，其他要素不变
+\end{tasks}
+\begin{explanation}
+选择A。生产上的长期是指所有投入要素都可变。
+\end{explanation}
+
+\begin{question}
+一般短期生产函数的 $MP_L$ 相交于（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 总产量的最高点
+\task 平均产量的最高点
+\task 平均产量的最低点
+\task 总产量等于零的点
+\end{tasks}
+\begin{explanation}
+选择B。一般短期生产函数的 $MP_L$ 相交于平均产量的最高点。
+\end{explanation}
+
+\begin{question}
+一般对于短期生产函数，从原点出发的射线与 $TP_L$ 相切，对应（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量最小
+\task 平均产量最大
+\task 边际产量最大
+\task 总产量等于零
+\end{tasks}
+\begin{explanation}
+选择B。从原点出发的射线与 $TP_L$ 相切，对应平均产量最大。
+\end{explanation}
+
+\begin{question}
+如果仅劳动是可变要素，资本等为不变要素，则下列哪一项不是第II阶段的特点？（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 劳动的边际产量递减
+\task 劳动的平均产量递减
+\task 劳动的总产量不断提高
+\task 资本的平均产量递减
+\end{tasks}
+\begin{explanation}
+选择D。资本的平均产量递减不是第II阶段的特点。
+\end{explanation}
+
+\begin{question}
+若劳动与资本的投入组合处于等产量曲线的垂直部分（垂直于代表劳动的横轴），则（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 劳动与资本的边际产量均为负
+\task 劳动与资本的边际产量都是0
+\task 劳动的边际产量为0
+\task 资本的边际产量为0
+\end{tasks}
+\begin{explanation}
+选择D。若劳动与资本的投入组合处于等产量曲线的垂直部分，则资本的边际产量为0。
+\end{explanation}
+
+\begin{question}
+当短期生产函数的生产处于第I阶段时，关于平均产量和边际产量的说法中，正确的是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量递增，边际产量递减
+\task 平均产量递减，边际产量递增
+\task 平均产量递增，边际产量先递增然后递减到与平均产量相等
+\task 平均产量始终大于边际产量
+\end{tasks}
+\begin{explanation}
+选择C。当生产处于第I阶段时，平均产量递增，边际产量先递增然后递减到与平均产量相等。
+\end{explanation}
+
+\begin{question}
+当生产函数为 $Q=f(L,K)$ 时，$\lambda>1$，规模报酬递增可以被描述为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task $\lambda Q>f(\lambda L, \lambda K)$
+\task $\lambda Q<f(\lambda L, \lambda K)$
+\task $\lambda Q=f(\lambda L, \lambda K)$
+\task $Q=f(\lambda L, \lambda K)$
+\end{tasks}
+\begin{explanation}
+选择B。规模报酬递增可以被描述为 $\lambda Q<f(\lambda L, \lambda K)$。
+\end{explanation}
+
+\begin{question}
+已知生产函数 $Q=21L+9L^2-L^3$，则边际产量函数为 $MP=$（　　）。
+\end{question}
+\begin{tasks}(1)
+\task $21+9L-L^2$
+\task $21+18L-3L^2$
+\task $21L+9L^2-L^3$
+\task $18-6L$
+\end{tasks}
+\begin{explanation}
+选择B。$MP=Q'=21+18L-3L^2$。
+\end{explanation}
+
+\begin{question}
+假定企业的生产函数为 $Q=2K^{1/2}L^{1/2}$，该企业的规模报酬状态为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 规模报酬递增
+\task 规模报酬递减
+\task 规模报酬不变
+\task 无法确定
+\end{tasks}
+\begin{explanation}
+选择C。$Q=2K^{1/2}L^{1/2}$ 呈规模报酬不变。
+\end{explanation}
+
+\begin{question}
+产值最大的企业组织形式是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 个人业主制企业
+\task 合伙制企业
+\task 公司制企业
+\task 无限责任公司
+\end{tasks}
+\begin{explanation}
+选择C。产值最大的企业组织形式是公司制企业。
+\end{explanation}
+
+\begin{question}
+企业的最终目标是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 产量最大
+\task 市场份额最大
+\task 总收益最大
+\task 利润最大
+\end{tasks}
+\begin{explanation}
+选择D。企业的最终目标是利润最大。
+\end{explanation}
+
+\begin{question}
+科斯指出企业的本质是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 经济组织
+\task 生产成本最小的组织
+\task 在一定程度上，企业是对市场的替代
+\task 委托-代理机构
+\end{tasks}
+\begin{explanation}
+选择C。科斯指出企业的本质是在一定程度上，企业是对市场的替代。
+\end{explanation}
+
+\begin{question}
+当边际产量小于平均产量时，平均产量（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 不变
+\task 递减
+\task 递增
+\task 先增后减
+\end{tasks}
+\begin{explanation}
+选择B。当边际产量小于平均产量时，平均产量递减。
+\end{explanation}
+
+\begin{question}
+图\ref{fig04:short_run_production}是短期生产函数所反映的产量关系，当劳动投入量为 $L_2$ 时，不能出现的经济关系为（　　）。
+\end{question}
+\begin{tasks}(1)
+\task MP最大
+\task AP最大
+\task MP=AP
+\task 生产要素的合理投入区间的起点
+\end{tasks}
+\begin{explanation}
+选择A。当劳动投入量为 $L_2$ 时，MP最大不能出现。
+\end{explanation}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,6) node[above] {$Q$};
+\draw[thick,domain=0:9] plot (\x,{0.1*\x*(12-\x)});
+\draw[thick,domain=0:6] plot (\x,{0.4*(6-\x)});
+\draw[thick,domain=0.5:9] plot (\x,{0.1*(12-\x)});
+\draw[dashed] (3,0) -- (3,2.7);
+\node[below] at (3,0) {$L_2$};
+\node[right] at (9,3) {$TP_L$};
+\node[right] at (6,0) {$MP_L$};
+\node[right] at (9,0.3) {$AP_L$};
+\end{tikzpicture}
+\caption{短期生产函数产量关系图}
+\label{fig04:short_run_production}
+\end{figure}
+
+\begin{question}
+等产量曲线凸向原点，原因是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 劳动的边际产量递减
+\task 资本的边际产量递减
+\task 边际技术替代率递减
+\task 边际替代率递减
+\end{tasks}
+\begin{explanation}
+选择C。等产量曲线凸向原点，原因是边际技术替代率递减。
+\end{explanation}
+
+\begin{question}
+对于短期生产函数，原点与 $TP_L$ 上点的连线的斜率为对应可变要素投入的（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量
+\task 平均产量的最大点
+\task 边际产量
+\task 边际产量的最大点
+\end{tasks}
+\begin{explanation}
+选择A。原点与 $TP_L$ 上点的连线的斜率为对应可变要素投入的平均产量。
+\end{explanation}
+
+\begin{question}
+对于短期生产函数，$TP_L$ 曲线的斜率为对应可变要素投入的（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量
+\task 平均产量的最大点
+\task 边际产量
+\task 边际产量的最大点
+\end{tasks}
+\begin{explanation}
+选择C。$TP_L$ 曲线的斜率为对应可变要素投入的边际产量。
+\end{explanation}
+
+\begin{question}
+$MP_L/MP_K>P_L/P_K$，厂商应该（　　），提高资源配置效率，降低成本。
+\end{question}
+\begin{tasks}(1)
+\task 增加劳动投入
+\task 提高规模经济水平
+\task 增加资本投入
+\task 提高劳动的边际产量
+\end{tasks}
+\begin{explanation}
+选择A。当 $MP_L/MP_K>P_L/P_K$ 时，厂商应该增加劳动投入。
+\end{explanation}
+
+\subsection{多项选择题}
+
+\begin{question}
+关于生产函数 $Q=f(L,K)$ 的生产的第II阶段，应该（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 开始于 $AP_L$ 曲线开始递减处（即 $AP_L$ 曲线的最高点），终止于 $MP_L$ 曲线为零处
+\task 开始于 $AP_L$ 曲线和 $MP_L$ 曲线的交点处，终止于 $MP_L$ 曲线和水平轴的交点处
+\task 开始于 $AP_L$ 曲线开始递增处（即 $AP_L$ 曲线的最高点），终止于 $MP_L$ 曲线开始递减处
+\task 开始于 $AP_L$ 曲线开始递减处（即 $AP_L$ 曲线的最高点），终止于 $MP_L$ 曲线开始递增处
+\end{tasks}
+\begin{explanation}
+选择AB。生产的第II阶段开始于 $AP_L$ 曲线开始递减处（即 $AP_L$ 曲线的最高点），终止于 $MP_L$ 曲线为零处；或表述为开始于 $AP_L$ 曲线和 $MP_L$ 曲线的交点处，终止于 $MP_L$ 曲线和水平轴的交点处。
+\end{explanation}
+
+\begin{question}
+可能产生企业规模报酬递减的原因有（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 企业规模过大，人际关系复杂
+\task 企业规模过大，信息流通不畅
+\task 政企不分，企业办社会，企业负担多
+\task 使生产控制和经营管理成本提高、效率下降
+\end{tasks}
+\begin{explanation}
+选择ABD。可能产生企业规模报酬递减的原因包括企业规模过大导致人际关系复杂、信息流通不畅，以及使生产控制和经营管理成本提高、效率下降。
+\end{explanation}
+
+\begin{question}
+当生产函数 $Q=f(L,K)$ 的 $AP_L$ 为正且递减时，$MP_L$ 可以（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 递减且为正
+\task 递减且为负
+\task 递增且为正
+\task 为零
+\end{tasks}
+\begin{explanation}
+选择ABD。当 $AP_L$ 为正且递减时，$MP_L$ 可以递减且为正、递减且为负、或为零。
+\end{explanation}
+
+\begin{question}
+交易成本是围绕着交易所产生的成本，包括（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 搜寻成本
+\task 签订契约的成本
+\task 监督和执行契约所花费的成本
+\task 违约引起的索赔成本
+\end{tasks}
+\begin{explanation}
+选择ABCD。交易成本包括搜寻成本、签订契约的成本、监督和执行契约所花费的成本、违约引起的索赔成本。
+\end{explanation}
+
+\begin{question}
+生产要素的种类包括（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 劳动
+\task 土地
+\task 企业家才能
+\task 资本
+\end{tasks}
+\begin{explanation}
+选择ABCD。生产要素的种类包括劳动、土地、企业家才能、资本。
+\end{explanation}
+
+\begin{question}
+一般对于短期生产函数，总产量与边际产量的关系是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task $MP_L=TP_L'(L,K)$，$TP_L(L,K)=\int MP_L dL$
+\task $MP_L$ 等于 $TP_L$ 对应点切线的斜率
+\task $MP_L$ 的最大值为 $TP_L$ 的一个拐点
+\task $MP_L=0$ 时，$TP_L$ 最大
+\task $MP_L>0$ 时，$TP_L$ 递增；$MP_L<0$ 时，$TP_L$ 递减
+\end{tasks}
+\begin{explanation}
+选择ABCDE。总产量与边际产量的关系包括：$MP_L=TP_L'$，$MP_L$ 等于 $TP_L$ 对应点切线的斜率，$MP_L$ 的最大值为 $TP_L$ 的一个拐点，$MP_L=0$ 时 $TP_L$ 最大，$MP_L>0$ 时 $TP_L$ 递增、$MP_L<0$ 时 $TP_L$ 递减。
+\end{explanation}
+
+\begin{question}
+一般对于短期生产函数，总产量与平均产量的关系是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 平均产量递减导致总产量也递减
+\task $AP_L=TP_L/L$
+\task 原点与 $TP_L$ 上一点的连线的斜率值等于该点的 $AP_L$
+\task 从原点出发与 $TP_L$ 相切的射线，切点对应的 $AP_L$ 最大
+\end{tasks}
+\begin{explanation}
+选择BCD。总产量与平均产量的关系包括：$AP_L=TP_L/L$，原点与 $TP_L$ 上一点的连线的斜率值等于该点的 $AP_L$，从原点出发与 $TP_L$ 相切的射线切点对应的 $AP_L$ 最大。
+\end{explanation}
+
+\begin{question}
+一般对于短期生产函数，平均产量与边际产量的关系是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 若 $MP_L>AP_L$，则 $AP_L$ 递增
+\task 若 $MP_L<AP_L$，则 $AP_L$ 递减
+\task 若 $MP_L=AP_L$，则 $AP_L$ 最大，$MP_L$ 与 $AP_L$ 交于 $AP_L$ 的最高点
+\task 若 $MP_L=AP_L$，则 $AP_L$ 最大，$MP_L$ 与 $AP_L$ 交于 $AP_L$ 的最低点
+\end{tasks}
+\begin{explanation}
+选择ABC。平均产量与边际产量的关系包括：若 $MP_L>AP_L$ 则 $AP_L$ 递增，若 $MP_L<AP_L$ 则 $AP_L$ 递减，若 $MP_L=AP_L$ 则 $AP_L$ 最大且交于 $AP_L$ 的最高点。
+\end{explanation}
+
+\begin{question}
+一般而言，等产量曲线的特点有（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 离原点越远的等产量曲线代表的产量水平越高
+\task 任意两条等产量曲线都不会相交
+\task 等产量曲线向右下方倾斜，斜率为负
+\task 等产量曲线凹向原点
+\end{tasks}
+\begin{explanation}
+选择ABC。等产量曲线的特点包括：离原点越远代表的产量水平越高、任意两条不相交、向右下方倾斜斜率为负。注意：等产量曲线凸向原点而非凹向原点。
+\end{explanation}
+
+\begin{question}
+边际报酬递减规律和规模报酬递减规律的共同点是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 短期和长期共同存在的规律
+\task 按不变比例投入各种生产要素
+\task 技术水平不变
+\task 一般都经过递增、不变和递减三个阶段
+\end{tasks}
+\begin{explanation}
+选择CD。边际报酬递减规律和规模报酬递减规律的共同点是技术水平不变，一般都经过递增、不变和递减三个阶段。
+\end{explanation}
+
+\begin{question}
+对规模报酬阐述正确的是（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 规模报酬是指在其他条件不变的情况下，各种要素按相同比例变动，所引起的产量变动情况
+\task 规模报酬分析属于长期生产理论问题
+\task 一般都经过规模报酬递增、规模报酬不变和规模报酬递减三个阶段
+\task 规模报酬理论指示企业保持适度规模
+\end{tasks}
+\begin{explanation}
+选择ABCD。对规模报酬的阐述：规模报酬是指各种要素按相同比例变动所引起的产量变动情况，属于长期生产理论问题，一般经过递增、不变和递减三个阶段，指示企业保持适度规模。
+\end{explanation}
+
+\begin{question}
+边际报酬递减规律和规模报酬递减规律的区别有（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 边际报酬递减规律的前提是要素投入比例发生变化；规模报酬递减规律的前提是保持要素比例不变
+\task 边际报酬递减规律属于短期生产现象；规模报酬递减规律属于长期生产现象
+\task 指导意义不同：规模报酬递减规律指示企业按比例配置生产要素；边际报酬递减规律指示企业保持适度规模
+\task 规模报酬递减规律和边际报酬递减规律无关
+\end{tasks}
+\begin{explanation}
+选择ABD。边际报酬递减规律和规模报酬递减规律的区别：前提条件不同、分别属于短期和长期现象、指导意义不同。
+\end{explanation}
+
+\begin{question}
+可能产生规模报酬递增的原因包括（　　）。
+\end{question}
+\begin{tasks}(1)
+\task 可以对原材料和副产品进行综合利用
+\task 大企业利用先进的技术和机器设备
+\task 企业内部的生产分工能够更合理和专业化，从而可以提高工作效率
+\task 在技术培训和生产经营管理上存在优势
+\end{tasks}
+\begin{explanation}
+选择ABCD。可能产生规模报酬递增的原因包括：可以对原材料和副产品进行综合利用、大企业利用先进的技术和机器设备、企业内部的生产分工能够更合理和专业化、在技术培训和生产经营管理上存在优势。
+\end{explanation}
+
+\subsection{判断题}
+
+\begin{question}
+生产函数指的是在一定时期，在技术水平不变的条件下，要素投入量和最大产出量之间的一种函数关系，通常分为固定比例的生产函数和可变比例的生产函数。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+随着生产技术水平的变化，生产函数也会发生变化。（　　）
+\end{question}
+\begin{answer}
+对。随着生产技术水平的变化，生产要素投入比例会发生变化，生产函数也会发生变化。
+\end{answer}
+
+\begin{question}
+可变要素的边际产量总是递减的。（　　）
+\end{question}
+\begin{answer}
+错。可变要素的边际产量一般先增后减。
+\end{answer}
+
+\begin{question}
+边际产量可由总产量曲线上的任一点的切线的斜率来表示。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际产量总是小于平均产量。（　　）
+\end{question}
+\begin{answer}
+错。边际产量可以小于、等于、大于平均产量。
+\end{answer}
+
+\begin{question}
+边际技术替代率为两种投入要素的边际产量之比。（　　）
+\end{question}
+\begin{answer}
+对。边际技术替代率 $MRTS_{LK}=-\frac{\Delta K}{\Delta L}=\frac{MP_L}{MP_K}$，可以表示为两种投入要素的边际产量之比，其值为正。
+\end{answer}
+
+\begin{question}
+产出增加时，总成本亦上升，即为规模报酬递减。（　　）
+\end{question}
+\begin{answer}
+错。产出增加时，总成本亦上升，但不一定是规模报酬递减。规模报酬递减要求生产要素同比例增加，产量增加的比例小于各种生产要素增加的比例。
+\end{answer}
+
+\begin{question}
+如果连续地增加某种生产要素的投入量，总产量将不断递增，边际产量开始时递增然后递减。（　　）
+\end{question}
+\begin{answer}
+错。如果连续地增加某种生产要素的投入量，总产量首先将不断递增，边际产量开始时递增然后递减。在边际产量变为负值时，总产量递减。
+\end{answer}
+
+\begin{question}
+只要总产量减少，边际产量一定是负数。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+只要边际产量减少，总产量一定也在减少。（　　）
+\end{question}
+\begin{answer}
+错。如果边际产量减少，但仍然大于零，则总产量在增加。
+\end{answer}
+
+\begin{question}
+随着某生产要素投入量的增加，边际产量和平均产量增加到一定程度将同时趋于下降。（　　）
+\end{question}
+\begin{answer}
+错。一般随着某生产要素投入量的增加，边际产量先于平均产量下降。
+\end{answer}
+
+\begin{question}
+边际产量曲线一定在平均产量曲线的最高点与它相交。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际产量曲线与平均产量曲线的交点，一定在边际产量曲线向右下方倾斜的部分。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+规模报酬递减是边际报酬递减造成的。（　　）
+\end{question}
+\begin{answer}
+错。规模报酬递减和边际报酬递减的前提条件不同，不能互为因果。
+\end{answer}
+
+\begin{question}
+边际报酬递减是规模报酬递减造成的。（　　）
+\end{question}
+\begin{answer}
+错。规模报酬递减和边际报酬递减的前提条件不同，不能互为因果。
+\end{answer}
+
+\begin{question}
+等产量曲线上任意一点所表示的生产要素组合都可以生产出同一数量的产品。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+生产要素的价格一旦确定，等成本线的斜率就随之确定。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际报酬递减规律是生产领域的普遍规律，生产中不存在边际报酬递增现象。（　　）
+\end{question}
+\begin{answer}
+错。边际报酬递减规律是生产领域的一般规律，但生产中也存在边际报酬递增现象。
+\end{answer}
+
+\begin{question}
+假如以生产要素X代替Y的边际技术替代率等于3，这意味着这时增加1单位X所增加的产量，等于减少3单位Y所减少的产量。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+生产要素的边际技术替代率递减是边际报酬递减规律造成的。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+固定投入比例的生产函数是指在每一个产量水平上任何一对要素投入量之间的比例都是固定的生产函数，也称里昂惕夫生产函数。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+线性生产函数为固定替代比例的生产函数。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+生产的短期指生产者来不及调整全部生产要素的数量，至少有两种生产要素的数量是固定不变的时间周期。（　　）
+\end{question}
+\begin{answer}
+错。生产的短期指生产者来不及调整全部生产要素的数量，至少有一种生产要素的数量是固定不变的时间周期。
+\end{answer}
+
+\begin{question}
+生产的长期指生产者可以调整全部生产要素的数量的时间周期。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+平均产量是总产量与所使用的可变要素投入量之比。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际产量是增加一单位可变要素投入量所增加的产量。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际报酬递减规律：指在技术水平不变的条件下，在连续等量地把一种可变生产要素增加到其他一种或几种数量不变的生产要素上去的过程中，当这种可变生产要素的投入量小于某一特定值时，增加该要素投入所带来的边际产量是递减的；当这种可变要素的投入量连续增加并超过这个特定值时，增加该要素投入所带来的边际产量是递增的。（　　）
+\end{question}
+\begin{answer}
+错。边际报酬递减规律：指在技术水平不变的条件下，在连续等量地把一种可变生产要素增加到其他一种或几种数量不变的生产要素上去的过程中，当这种可变生产要素的投入量小于某一特定值时，增加该要素投入所带来的边际产量是递增的；当这种可变要素的投入量连续增加并超过这个特定值时，增加该要素投入所带来的边际产量是递减的。
+\end{answer}
+
+\begin{question}
+等产量曲线：是在技术水平不变的条件下生产不同产量的两种相同生产要素投入量的轨迹。（　　）
+\end{question}
+\begin{answer}
+错。等产量曲线是在技术水平不变的条件下生产同一产量的两种生产要素投入量的所有不同组合的轨迹。
+\end{answer}
+
+\begin{question}
+边际替代率递减规律：在维持产量不变的前提下，当一种生产要素的投入量不断增加时，每一单位的这种生产要素所能替代的另一种生产要素的数量是递减的。（　　）
+\end{question}
+\begin{answer}
+错。边际技术替代率递减规律：在维持产量不变的前提下，当一种生产要素的投入量不断增加时，每一单位的这种生产要素所能替代的另一种生产要素的数量是递减的。
+\end{answer}
+
+\begin{question}
+规模报酬是指在其他条件不变的情况下，企业内部各种生产要素按相同比例变化时所带来的产量变化。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+边际产量达到最大时，平均产量也达到最大。（　　）
+\end{question}
+\begin{answer}
+错。边际产量和平均产量不是同时达到最大。
+\end{answer}
+
+\begin{question}
+产量增加的比例大于各种生产要素增加的比例，称为规模报酬递增。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+在有效区域内等产量曲线斜率为负的原因是两种要素的边际产量都为正。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\begin{question}
+范围经济是指有的企业同时生产基本技术和设备相同或相关的多种产品时所拥有的生产和成本的优势。（　　）
+\end{question}
+\begin{answer}
+对。
+\end{answer}
+
+\subsection{简答题}
+
+\begin{question}
+试述消费者理论中的边际替代率和生产者理论中的边际技术替代率的异同。
+\end{question}
+\begin{answer}
+商品的边际替代率是在维持效用水平不变的前提下，消费者增加一单位某种商品的消费数量时，所愿意放弃的另一种商品的消费数量；边际技术替代率是在维持产量水平不变的条件下，增加一单位某种生产要素时，所减少的另一种要素的投入量。
+
+两者的相同点主要表现在：（1）两者都具有递减的规律；（2）两者的前提条件基本一样，分别需要效用水平不变和产量水平不变；（3）两者都是曲线的斜率的绝对值。
+
+两者的不同点表现在：（1）商品的边际替代率是基于效用论，所研究的对象是两种商品的消费数量与消费者的效用问题。商品的边际替代率所依据的是无差异曲线，其目的是分析消费者均衡问题。（2）边际技术替代率是基于生产者理论，所研究的对象是两种要素的投入量与生产的产品数量问题，边际技术替代率所依据的是等产量曲线，其目的是分析生产者的最优生产要素组合问题。
+\end{answer}
+
+\begin{question}
+生产的三个阶段是如何划分的？为什么厂商只会在第II阶段生产？
+\end{question}
+\begin{answer}
+根据短期生产的总产量曲线、平均产量曲线和边际产量曲线之间的关系，可将短期生产划分为三个阶段，如图\ref{fig04:three_stages_2}所示。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,6) node[above] {$Q$};
+\draw[thick,domain=0:9] plot (\x,{0.1*\x*(12-\x)});
+\draw[dashed] (3,0) -- (3,2.7);
+\draw[dashed] (6,0) -- (6,3.6);
+\node[below] at (3,0) {$L_2$};
+\node[below] at (6,0) {$L_3$};
+\node at (1.5,1) {第I阶段};
+\node at (4.5,3) {第II阶段};
+\node at (7.5,1) {第III阶段};
+\end{tikzpicture}
+\caption{短期生产的三阶段}
+\label{fig04:three_stages_2}
+\end{figure}
+
+在第I阶段，产量曲线的特征为：劳动的平均产量始终是上升的，且达到最大值；劳动的边际产量上升达最大值，且劳动的边际产量始终大于劳动的平均产量；劳动的总产量始终是增加的。这说明：在这一阶段，不变要素资本的投入量相对过多，生产者增加可变要素劳动的投入量是有利的。或者说，生产者只要增加可变要素劳动的投入量，就可以增加总产量。因此，任何理性的生产者都不会在这一阶段停止生产，而是连续增加可变要素劳动的投入量，以增加总产量，并将生产扩大到第II阶段。
+
+在第III阶段，产量曲线的特征为：劳动的平均产量继续下降，劳动的边际产量降为负值，劳动的总产量也呈现下降趋势。这说明：在这一阶段，可变要素劳动的投入量相对过多，生产者减少可变要素劳动的投入量是有利的。因此，这时即使劳动要素是免费供给的，理性的生产者也会通过减少劳动投入量来增加总产量，以摆脱劳动的边际产量为负值和总产量下降的局面，并退回到第II阶段。
+
+由此可见，任何理性的生产者既不会将生产停留在第I阶段，也不会将生产扩张到第III阶段，所以，生产只能在第II阶段进行。在生产的第II阶段，生产者可以得到由于第I阶段增加可变要素投入所带来的全部好处，又可以避免将可变要素投入增加到第III阶段而带来的不利影响。因此，第II阶段是生产者进行短期生产的决策区间。在第II阶段的起点处，劳动的平均产量曲线和劳动的边际产量曲线相交，即劳动的平均产量达最高点。在第II阶段的终点处，劳动的边际产量曲线与横轴相交，即劳动的边际产量等于零。
+\end{answer}
+
+\begin{question}
+等产量曲线与无差异曲线在性质上有何异同？
+\end{question}
+\begin{answer}
+等产量曲线与无差异曲线的相同点为：（1）在有效的区域内，斜率为负。（2）凸向原点。（3）任何两条线绝不相交。（4）离原点越远的等产量曲线代表的投入越多，产出越大，离原点越远的无差异曲线代表的效用水平越高。
+
+不同点为：（1）含义不同。（2）无差异曲线反映的是消费者的相同效用，而等产量曲线则是反映生产者的相同产量。（3）等产量曲线不能像无差异曲线那样，两端无限延长时会与坐标轴无限接近，而是到一定限度则向两坐标轴上方翘起，这表明任何两种生产要素都不能完全替代，只能在一定的范围内相互替代。
+\end{answer}
+
+\begin{question}
+用图形解释"脊线"的概念。
+\end{question}
+\begin{answer}
+脊线表明生产要素替代的有效范围。等产量曲线的斜率可以为负也可以为正。当等产量曲线的斜率为负值时，表明两种要素可以相互替代，如图\ref{fig04:ridge_line}中A点与A'点之间的线段。当等产量曲线的斜率为正值时，表明两种要素不能相互替代，必须同时增加才能保持产量不变，如图\ref{fig04:ridge_line}中A点右上方和A'点右上方的部分。图中经过A点的等产量曲线斜率为无穷大，A'点的斜率为零。所有类似A点和A'点的集合，就称为脊线。如图中A、B、C点的连线，A'、B'、C'点的连线形成了两条脊线。厂商只有在这两条脊线所形成的区域内从事生产，才是有效的，因此，这一区域（两条脊线所围成的区域）也被称为"生产区域"。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (10,0) node[right] {$L$};
+\draw[->] (0,0) -- (0,8) node[above] {$K$};
+\draw[thick] (2,1) .. controls (3,2) and (4,3) .. (5,4);
+\draw[thick] (4,2) .. controls (5,3) and (6,4) .. (7,5);
+\draw[thick] (6,3) .. controls (7,4) and (8,5) .. (9,6);
+\draw[thick,red] (2,1) -- (4,2) -- (6,3) -- (8,4);
+\draw[thick,red] (5,4) -- (7,5) -- (9,6);
+\filldraw (2,1) circle (2pt) node[below left] {A};
+\filldraw (5,4) circle (2pt) node[above right] {A'};
+\filldraw (4,2) circle (2pt) node[below left] {B};
+\filldraw (7,5) circle (2pt) node[above right] {B'};
+\filldraw (6,3) circle (2pt) node[below left] {C};
+\filldraw (9,6) circle (2pt) node[above right] {C'};
+\node[red] at (3,3) {生产区域};
+\end{tikzpicture}
+\caption{脊线示意图}
+\label{fig04:ridge_line}
+\end{figure}
+\end{answer}
+
+\begin{question}
+试述规模经济产生的原因。
+\end{question}
+\begin{answer}
+规模经济是由厂商变动自己的企业生产规模所引起的，其原因主要有：
+
+第一，可以使用更加先进的机器设备。机器设备这类生产要素有其不可分割性。只有在大规模生产中，大型的先进设备才能充分发挥作用，使产量更大幅度地增加。
+
+第二，可以实行专业化生产。在大规模的生产中，专业可以分得更细，分工也会更细，这样就会提高工人的技术水平，提高生产效率。
+
+第三，可以提高管理效率。生产规模扩大，可以在不增加管理人员的情况下增加生产，从而提高管理效率。
+
+第四，可以对副产品进行综合利用。
+\end{answer}
+
+\begin{question}
+简述等产量曲线的特征。
+\end{question}
+\begin{answer}
+等产量曲线具有以下特征：（1）在有效的区域内，等产量曲线的斜率为负。（2）等产量曲线凸向原点。（3）任意两条等产量曲线绝不相交。（4）离原点越远的等产量曲线代表的产量水平越高。
+\end{answer}
+
+\begin{question}
+如果某企业裁减了一批职工，我们能否认为，该企业的总产量一定会下降？
+\end{question}
+\begin{answer}
+这要视情况而定。如果现在企业的生产处于生产的第I或第II阶段，即边际产量为正值的阶段，减少一批职工会使总产量下降。但是，如果现在企业处于生产的第III阶段，即边际产量为负值的阶段，减少一批职工反而会使总产量上升；我们将这些提供负的边际产量的职工称为剩余劳动力，将他们所处的状态称作隐蔽性失业。在发展中国家的农业部门中，存在着大量的剩余劳动力，需要向第二或第三产业转移。在传统工业部门中，也存在很多这种剩余劳动力。
+\end{answer}
+
+\begin{question}
+在世界经济中，发达国家多采用资本密集型方式进行生产，发展中国家多采用劳动密集型方式进行生产，试运用经济学原理对这种现象进行解释。
+\end{question}
+\begin{answer}
+我们可运用两种可变要素的生产者均衡公式 $P_L/P_K=MP_L/MP_K$ 进行解释，由公式可知，如果资本相对于劳动的价格降低了，等式左边的分式值就会变大。要维持等式成立，必须使等式右边的分式值随之变大。这时，相对于劳动而言，资本的边际产量也必须降低。根据边际报酬递减规律，这一点只有在生产过程中增加对资本的投入，以资本替代劳动才能做到。一般来说，发达国家资本丰裕，资本的价值便宜；劳动稀缺，劳动的价格昂贵。发展中国家却恰恰相反。因此，为了达到生产者均衡，发达国家多用廉价的资本代替劳动，进行资本密集型生产；发展中国家多用廉价的劳动代替资本，进行劳动密集型生产。经济学上将这种规律称为"替代原则"。国际贸易学科中著名的"资源禀赋理论"，就是"替代原则"的应用。
+\end{answer}
+
+\begin{question}
+边际技术替代率递减规律与边际报酬递减规律之间的联系如何？
+\end{question}
+\begin{answer}
+边际技术替代率递减规律是指，在保持产量不变的条件下，随着一种生产要素对另一种要素的边际技术替代率随着该要素的增加而递减。边际技术替代率公式如下：
+$$MRTS_{LK}=\frac{MP_L}{MP_K}$$
+
+通过边际技术替代率公式可以看到边际技术替代率递减的原因，在生产要素的合理投入区间内，所有生产要素的边际产量都服从递减规律。一方面，由于等产量曲线向右下方倾斜，劳动增加而资本减少，所以，随着劳动投入量的增加，劳动的边际产量递减；另一方面，资本的投入量会相应地减少，资本的边际产量递增。因此，在上式中，随着劳动投入量的增加，分子递减，而分母递增，所以由此决定的边际技术替代率一定递减。这就是说，随着一种要素投入量的增加，每增加一单位该要素所增加的产量越来越少，从而它对另一种要素的替代能力越来越弱；同时，被替代的生产要素投入量越来越少，其边际产量越来越大，从而它也就越不容易被替代。因此，边际报酬递减规律决定了边际技术替代率递减规律。
+\end{answer}
+
+\subsection{计算题}
+
+\begin{question}
+已知生产函数 $Q=-L^3+24L^2+240L$，在生产的三个阶段上，$L$ 的投入量分别应为多少？
+\end{question}
+\begin{solution}
+在第I阶段右边端点，$AP_L$ 应达到最大值，即 $AP_L'=0$。
+$$AP_L=\frac{Q}{L}=-L^2+24L+240$$
+$$AP_L'=-2L+24=0 \Rightarrow L=12$$
+
+检验当 $L<12$ 时，$AP_L$ 是上升的。
+
+在第II阶段右边端点，$MP_L$ 应该等于零，$TP_L$ 最大。
+$$MP_L=\frac{dQ}{dL}=-3L^2+48L+240$$
+
+令 $MP_L=0$，即 $-3L^2+48L+240=0$，解得 $L=20$，$L=-4$（舍去）。
+
+当 $L>8$ 时，$\frac{dMP_L}{dL}=-6L+48<0$，所以，对于所有的 $L>20$，$MP_L$ 均小于零。
+
+因此，在第I阶段 $0<L<12$，在第II阶段 $12\leq L\leq 20$，在第III阶段 $L>20$。
+\end{solution}
+
+\begin{question}
+已知生产函数 $Q=KL-0.5L^2-0.32K^2$，假定 $K=10$。
+
+（1）求劳动的平均产量函数和边际产量函数。
+
+（2）分别计算当总产量、平均产量和边际产量达到极大值时，劳动的投入量。
+
+（3）证明当 $AP_L$ 达到最大值时，$AP_L=MP_L$。
+\end{question}
+\begin{solution}
+根据已知条件可得 $Q=10L-0.5L^2-32$。
+
+（1）$AP_L=Q/L=-0.5L+10-32/L$；$MP_L=dQ/dL=10-L$。
+
+（2）当 $MP_L=0$，即 $10-L=0$ 时，$TP_L$ 有最大值，解得 $L=10$。
+
+令 $AP_L'=0$，即 $-0.5+32/L^2=0$，解得 $L=8$，此时 $AP_L$ 达到最大。
+
+$MP_L'=-1$，说明 $MP_L$ 处于递减阶段，所以，$L=0$ 时，$MP_L$ 最大。
+
+（3）当 $AP_L$ 达到最大值时，$L=8$。
+$$AP_L=-0.5\times 8+10-32/8=2$$
+
+此时的 $MP_L=10-L=10-8=2$。
+
+所以，当 $AP_L$ 达到最大值时，$AP_L=MP_L$。
+\end{solution}
+
+\begin{question}
+分别写出柯布-道格拉斯生产函数 $Q=AL^\alpha K^{1-\alpha}$ 关于劳动的平均产量函数和关于劳动的边际产量函数。
+\end{question}
+\begin{solution}
+$$AP_L=\frac{Q}{L}=\frac{AL^\alpha K^{1-\alpha}}{L}=AL^{\alpha-1}K^{1-\alpha}$$
+
+$$MP_L=\frac{\partial Q}{\partial L}=A\cdot K^{1-\alpha}\cdot\alpha\cdot L^{\alpha-1}=\alpha AL^{\alpha-1}K^{1-\alpha}$$
+\end{solution}

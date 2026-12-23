@@ -1,0 +1,17 @@
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.dvi
+*.gz
+main.pdf
+Thumbs.db
+.DS_Store
