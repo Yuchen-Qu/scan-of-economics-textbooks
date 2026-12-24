@@ -1,7 +1,7 @@
 ---
 title: "Chapter 16 Alternative Perspectives on Stabilization Policy"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 528-551
 printed_pages: none
 transcribed: 2026-12-24
@@ -251,6 +251,112 @@ Researchers have also found that there is no relationship between central-bank i
 ## 16-3 Conclusion
 
 In this chapter we examined whether policy should take an active or a passive role in responding to economic fluctuations and whether policy should be conducted by rule or by discretion. There are many arguments on both sides of these questions. Perhaps the only clear conclusion is that there is no simple and compelling case for any particular view of macroeconomic policy. In the end, you must weigh the arguments, both economic and political, and decide for yourself what role the government should play in trying to stabilize the economy.
+
+
+## QUICK QUIZ
+
+1. The ____ lag is the time between when a shock hits the economy and when a policy responds to it. It is particularly long for ____ policy.
+   a. inside, monetary
+   b. inside, fiscal
+   c. outside, monetary
+   d. outside, fiscal
+
+2. The ____ lag is the time between when a policy action is taken and when it influences the economy. It is particularly long for ____ policy.
+   a. inside, monetary
+   b. inside, fiscal
+   c. outside, monetary
+   d. outside, fiscal
+
+3. According to the Lucas critique, traditional methods of macroeconomic policy evaluation are flawed because they fail to take into account
+   a. the lags inherent in the policymaking process.
+   b. how changes in policy influence expectations.
+   c. how policymakers manipulate the economy for electoral gain.
+   d. the temptation of policymakers to be inconsistent over time.
+
+4. The time inconsistency of discretionary policy arises because policymakers
+   a. want to renege on announced plans after people have acted on their expectations.
+   b. believe they are better at forecasting economic conditions than they really are.
+   c. fail to fully anticipate all shocks to the economy.
+   d. think that people form expectations adaptively rather than rationally.
+
+5. Since the 1980s, many central banks around the world have adopted a policy of targeting
+   a. nominal GDP.
+   b. real GDP.
+   c. the money supply.
+   d. the inflation rate.
+
+6. International evidence indicates that countries with more independent central banks
+   a. experience lower average inflation.
+   b. have more volatile unemployment.
+   c. raise more revenue in seigniorage.
+   d. pay central bankers higher salaries.
+
+## SUMMARY
+
+1. Advocates of active policy view the economy as subject to frequent shocks that will lead to unnecessary fluctuations in output and employment unless monetary or fiscal policy responds. Many believe that economic policy has been successful in stabilizing the economy.
+
+2. Advocates of passive policy argue that because monetary and fiscal policies work with long and variable lags, attempts to stabilize the economy are likely to end up being destabilizing. They also believe that our present understanding of the economy is too limited to be useful in formulating successful stabilization policy and that inept policy is a frequent source of economic fluctuations.
+
+3. Advocates of discretionary policy argue that discretion gives more flexibility to policymakers in responding to various unforeseen situations.
+
+4. Advocates of policy rules argue that the political process cannot be trusted. They believe that politicians frequently make mistakes in conducting economic policy and sometimes use economic policy for their own political ends. In addition, advocates of policy rules argue that a commitment to a policy rule is necessary to solve the problem of time inconsistency.
+
+## KEY CONCEPTS
+
+| Inside lag | Lucas critique | Monetarists |
+|---|---|---|
+| Outside lag | Political business cycle | Inflation targeting |
+| Automatic stabilizers | Time inconsistency | |
+
+## QUESTIONS FOR REVIEW
+
+1. What are the inside lag and the outside lag? Which has the longer inside lag—monetary or fiscal policy? Which has the longer outside lag? Why?
+
+2. Why would more accurate economic forecasting make it easier for policymakers to stabilize the economy? Describe two ways economists try to forecast developments in the economy.
+
+3. Describe the Lucas critique.
+
+4. How does a person's interpretation of macroeconomic history affect his view of macroeconomic policy?
+
+5. What is meant by the "time inconsistency" of economic policy? Why might policymakers be tempted to renege on an announcement they made earlier? In this situation, what is the advantage of a policy rule?
+
+6. List three policy rules that the Fed might follow. Which one would you support? Why?
+
+## PROBLEMS AND APPLICATIONS
+
+1. Suppose the tradeoff between unemployment and inflation is determined by the Phillips curve:
+
+   $$u=u^n-\alpha(\pi-E\pi),$$
+
+   where $u$ denotes the unemployment rate, $u^n$ the natural rate, $\pi$ the rate of inflation, and $E\pi$ the expected rate of inflation. In addition, suppose the Left Party always follows a policy of high money growth and the Right Party always follows a policy of low money growth. What "political business cycle" pattern of inflation and unemployment would you predict under the following conditions?
+   a. Every four years, one of the parties takes control based on a random flip of a coin. (*Hint:* What will expected inflation be prior to the election?)
+   b. The two parties take turns.
+   c. Do your answers above support the conclusion that monetary policy should be set by an independent central bank?
+
+2. When cities pass laws limiting the rent landlords can charge on apartments, the laws usually apply to existing buildings and exempt any buildings not yet built. Advocates of rent control argue that this exemption ensures that rent control does not discourage the construction of new housing. Evaluate this argument in light of the time-inconsistency problem.
+
+3. A central bank has decided to adopt inflation targeting and is now debating whether to target 5 percent inflation or zero inflation. The economy is described by the following Phillips curve:
+
+   $$u=5-0.5(\pi-E\pi),$$
+
+   where $u$ and $\pi$ are the unemployment rate and inflation rate measured in percentage points. The social cost of unemployment and inflation is described by the following loss function:
+
+   $$L=u+0.05\pi^2.$$
+
+   The central bank would like to minimize this loss.
+   a. If the central bank commits to targeting 5 percent inflation, what is expected inflation? If the central bank follows through, what is the unemployment rate? What is the loss from inflation and unemployment?
+   b. If the central bank commits to targeting zero inflation, what is expected inflation? If the central bank follows through, what is the unemployment rate? What is the loss from inflation and unemployment?
+   c. Based on your answers to parts (a) and (b), which inflation target would you recommend? Why?
+   d. Suppose the central bank chooses to target zero inflation, and expected inflation is zero. Suddenly, however, the central bank surprises people with 5 percent inflation. What is unemployment in this period of unexpected inflation? What is the loss from inflation and unemployment?
+   e. What problem does your answer to part (d) illustrate?
+
+4. After every policy meeting, the Fed issues a statement (sometimes called the press release), which you can find on the Fed's website ([http://www.federalreserve.gov/monetarypolicy/fomccalendars.htm](http://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)). Read the most recent statement. What does it say? What is the Fed doing? Why? What do you think about the Fed's recent policy decisions?
+
+> To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. b　2. c　3. b　4. a　5. d　6. a
 
 ## APPENDIX: Time Inconsistency and the Tradeoff Between Inflation and Unemployment
 

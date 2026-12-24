@@ -1,7 +1,7 @@
 ---
 title: "Chapter 5 Inflation: Its Causes, Effects, and Social Costs"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 149-180
 printed_pages: none
 transcribed: 2026-12-23
@@ -444,3 +444,148 @@ At first, it may seem surprising that we could explain real variables without in
 Economists call this theoretical separation of real and nominal variables the **classical dichotomy**. It is the hallmark of classical macroeconomic theory. The classical dichotomy is an important insight because it simplifies economic theory. It allows us to examine real variables, as we have done, while ignoring nominal variables. The classical dichotomy arises because, in classical economic theory, changes in the money supply do not influence real variables. This irrelevance of money in the determination of real variables is called **monetary neutrality**. For many purposes-in particular for studying long-run issues-monetary neutrality is approximately correct.
 
 Yet monetary neutrality does not fully describe the world in which we live. Beginning in Chapter 10, we discuss departures from the classical model and monetary neutrality. These departures are crucial for understanding many macroeconomic phenomena, such as short-run economic fluctuations.
+
+
+## QUICK QUIZ
+
+1. An economy produces 50 widgets, which sell for \$4 each, and has a money supply of \$100. The velocity of money is
+
+   a. 1/8.
+   b. 1/2.
+   c. 2.
+   d. 8.
+
+2. An economy with constant velocity has real GDP growth of 3 percent, money growth of 7 percent, and a real interest rate of 2 percent. The nominal interest rate is
+
+   a. 2.
+   b. 6.
+   c. 8.
+   d. 12.
+
+3. According to the Fisher effect, an increase in ________ inflation causes an equal increase in the ________ interest rate.
+
+   a. expected, nominal
+   b. expected, real
+   c. unexpected, nominal
+   d. unexpected, real
+
+4. Because most loans are specified in nominal terms, high ________ inflation hurts ________.
+
+   a. expected, debtors
+   b. expected, creditors
+   c. unexpected, debtors
+   d. unexpected, creditors
+
+5. Hyperinflations tend to occur when
+
+   a. monopoly firms raise prices above competitive levels.
+   b. the menu costs of price changes become too small.
+   c. central banks finance large government budget deficits.
+   d. monetary policymakers act independently of fiscal policy.
+
+6. If the demand for real money balances depends on the nominal interest rate, then higher inflation can
+
+   a. increase the quantity of real money balances.
+   b. reduce the nominal interest rate.
+   c. be caused by an acceleration in the rate of real GDP growth.
+   d. arise from the expectation of future money growth.
+
+## SUMMARY
+
+1. The quantity theory of money assumes that the velocity of money is stable and concludes that nominal GDP is proportional to the stock of money. Because the factors of production and the production function determine real GDP, the quantity theory implies that the price level is proportional to the quantity of money. Therefore, the rate of growth in the quantity of money determines the inflation rate.
+
+2. Seigniorage is the revenue that the government raises by printing money. It is a tax on money holding. Although seigniorage is quantitatively small in most economies, it is often a major source of government revenue in economies experiencing hyperinflation.
+
+3. The real interest rate is the nominal interest rate (the interest rate as usually reported) corrected for the effects of inflation. The *ex post* real interest rate is based on actual inflation, whereas the *ex ante* real interest rate is based on expected inflation. The Fisher effect says that the nominal interest rate moves one-for-one with expected inflation.
+
+4. The nominal interest rate is the opportunity cost of holding money. Thus, one might expect the demand for money to depend on the nominal interest rate. If it does, then the price level depends on both the current quantity of money and the quantities of money expected in the future.
+
+5. The costs of expected inflation include shoeleather costs, menu costs, the cost of relative price variability, tax distortions, and the inconvenience of making inflation corrections. In addition, unexpected inflation causes arbitrary redistributions of wealth between debtors and creditors. One possible benefit of inflation is that it improves the functioning of labor markets by allowing real wages to reach equilibrium levels without cuts in nominal wages.
+
+6. During hyperinflations, most of the costs of inflation become severe. Hyperinflations typically begin when governments finance large budget deficits by printing money. They end when fiscal reforms eliminate the need for seigniorage.
+
+7. According to classical economic theory, money is neutral: the money supply does not affect real variables. Therefore, classical theory allows us to study how real variables are determined without any reference to the money supply. The equilibrium in the money market then determines the price level and, as a result, all other nominal variables. This theoretical separation of real and nominal variables is called the classical dichotomy.
+
+## KEY CONCEPTS
+
+| Inflation | Money demand function | Shoeleather costs |
+| --- | --- | --- |
+| Hyperinflation | Quantity theory of money | Menu costs |
+| Quantity equation | Seigniorage | Real and nominal variables |
+| Transactions velocity of money | Nominal and real interest rates | Classical dichotomy |
+| Income velocity of money | Fisher equation and Fisher effect | Monetary neutrality |
+| Real money balances | *Ex ante* and *ex post* real interest rates | |
+
+## QUESTIONS FOR REVIEW
+
+1. Write the quantity equation and explain it.
+
+2. What does the assumption of constant velocity imply?
+
+3. Who pays the inflation tax?
+
+4. If inflation rises from 6 to 8 percent, what happens to real and nominal interest rates according to the Fisher effect?
+
+5. List all the costs of inflation you can think of, and rank them according to how important you think they are.
+
+6. Explain the roles of monetary and fiscal policy in causing and ending hyperinflations.
+
+7. Define the terms *real variable* and *nominal variable*, and give an example of each.
+
+## PROBLEMS AND APPLICATIONS
+
+1. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the country of Wiknam, the velocity of money is constant. Real GDP grows by 3 percent per year, the money stock grows by 8 percent per year, and the nominal interest rate is 9 percent. What is
+
+   a. the growth rate of nominal GDP?
+   b. the inflation rate?
+   c. the real interest rate?
+
+2. Suppose a country has a money demand function $(M/P)^d = kY$, where $k$ is a constant parameter. The money supply grows by 12 percent per year, and real income grows by 4 percent per year.
+
+   a. What is the average inflation rate?
+   b. How would inflation be different if real income growth were higher? Explain.
+   c. How do you interpret the parameter $k$? What is its relationship to the velocity of money?
+   d. Suppose, instead of a constant money demand function, the velocity of money in this economy was growing steadily because of financial innovation. How would that affect the inflation rate? Explain.
+
+3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) An economy has the following money demand function: $(M/P)^d = 0.2Y/i^{1/2}$.
+
+   a. Derive an expression for the velocity of money. What does velocity depend on? Explain why this dependency may occur.
+   b. Calculate velocity if the nominal interest rate $i$ is 4 percent.
+   c. If output $Y$ is 1,000 units and the money supply $M$ is \$1,200, what is the price level $P$?
+   d. Suppose the announcement of a new head of the central bank, with a reputation of being soft on inflation, increases expected inflation by 5 percentage points. According to the Fisher effect, what is the new nominal interest rate?
+   e. Calculate the new velocity of money.
+   f. If, in the aftermath of the announcement, both the economy’s output and the current money supply are unchanged, what happens to the price level? Explain why this occurs.
+   g. If the new central banker wants to keep the price level the same after the announcement, at what level should she set the money supply?
+
+4. Suppose that the money demand function takes the form
+
+$$(M/P)^d = L(i, Y) = Y/(5i)$$
+
+   a. If output grows at rate $g$ and the nominal interest rate is constant, at what rate will the demand for real balances grow?
+   b. What is the velocity of money in this economy?
+   c. If inflation and nominal interest rates are constant, at what rate, if any, will velocity grow?
+   d. How will a permanent (once-and-for-all) increase in the level of interest rates affect the level of velocity? How will it affect the subsequent growth rate of velocity?
+   e. If the central bank wants to achieve a long-run target inflation rate of $\pi$, at what rate should the money supply grow?
+
+5. A newspaper article once reported that the U.S. economy was experiencing a low rate of inflation. It said that “low inflation has a downside: 45 million recipients of Social Security and other benefits will see their checks go up by just 2.8 percent next year.”
+
+   a. Why would policymakers link increases in Social Security and other benefits to inflation?
+   b. Is the small increase in benefits a “downside” of low inflation, as the article suggests? Why or why not?
+
+6. During World War II, both Germany and England had plans for a paper weapon: they each printed the other’s currency, with the intention of dropping large quantities by airplane. Why might this have been an effective weapon?
+
+7. In each of the following scenarios, explain and categorize the cost of inflation.
+
+   a. Because inflation has risen, the clothing company decides to issue a new catalog monthly rather than quarterly.
+   b. Grandpa buys an annuity for \$100,000 from an insurance company, which promises to pay him \$10,000 a year for the rest of his life. After buying it, he is surprised that high inflation triples the price level over the next few years.
+   c. Maria lives in an economy with hyperinflation. Each day after being paid, she runs to the store as quickly as possible so she can spend her money before it loses value.
+   d. Gita lives in an economy with an inflation rate of 10 percent. Over the past year, she earned a return of \$50,000 on her million-dollar portfolio of stocks and bonds. Because her tax rate is 20 percent, she paid \$10,000 to the government.
+   e. Your father tells you that when he was your age, he worked for only \$4 an hour. He suggests that you are lucky to have a job that pays \$9 an hour.
+
+8. Some economic historians have noted that during the period of the gold standard, gold discoveries were most likely to occur after a long deflation. (The discoveries of 1896 are an example.) Why might this be true?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. c　2. b　3. a　4. d　5. c　6. d

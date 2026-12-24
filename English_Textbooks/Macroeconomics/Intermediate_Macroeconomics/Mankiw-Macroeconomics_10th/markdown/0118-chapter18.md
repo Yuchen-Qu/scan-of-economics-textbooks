@@ -1,7 +1,7 @@
 ---
 title: "Chapter 18 The Financial System: Opportunities and Dangers"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 579-603
 printed_pages: none
 transcribed: 2026-12-24
@@ -309,3 +309,110 @@ Throughout history, financial crises have been a major source of economic fluctu
 The Fed has not always succeeded in achieving this goal. Many economists believe that the Great Depression of the 1930s was so severe because the Fed failed to follow Bagehot's advice. If it had been a more active lender of last resort, the crisis of confidence in the banks and the resulting collapse in the money supply and aggregate demand might have been averted. Mindful of this history, the Fed was more active in trying to mitigate the impact of the financial crisis of 2008–2009.
 
 After a crisis, it is easy to lament the problems caused by the financial system, but we should remember the benefits that the system brings. The financial system gives savers the ability to earn the best possible return at the lowest possible risk. It gives entrepreneurs the ability to fund new business ventures. By bringing together those who want to save and those who want to invest, the financial system promotes economic growth and overall prosperity.
+
+## QUICK QUIZ
+
+1. Forest is starting a lawn care business but needs to buy lawnmowers. He gets some money from Jenny, whom Forest will pay back over time with interest of 6 percent, and some money from Dan, whom Forest promises 10 percent of his future profits. In this case,
+   a. Jenny is a stockholder, and Forest is a bondholder.
+   b. Jenny is a stockholder, and Dan is a bondholder.
+   c. Dan is a stockholder, and Forest is a bondholder.
+   d. Dan is a stockholder, and Jenny is a bondholder.
+
+2. Putting your retirement saving in a mutual fund is better than putting it all in Netflix stock because doing so eliminates
+   a. adverse selection.
+   b. moral hazard.
+   c. systematic risk.
+   d. idiosyncratic risk.
+
+3. After selling shares in his new theater production to investors, Max Bialystock goes on vacation rather than working hard to ensure that the play is a success. This is an example of
+   a. adverse selection.
+   b. moral hazard.
+   c. diversification.
+   d. leverage.
+
+4. According to the efficient markets hypothesis,
+   a. actively managed mutual funds should provide higher returns than index funds.
+   b. excessive diversification can reduce a portfolio's return and increase its risk.
+   c. changes in stock prices are impossible to predict from public information.
+   d. stock prices are influenced by the irrational psychology of investors.
+
+5. Because banks rely on leverage, a change in the value of a bank's assets leads to a proportionately larger change in the bank's
+   a. capital.
+   b. deposits.
+   c. liabilities.
+   d. reserves.
+
+6. A central bank typically acts as a lender of last resort when a bank
+   a. reports that its capital has fallen below zero.
+   b. has less in liquid assets than depositors want to withdraw.
+   c. stops lending because the environment is considered too risky.
+   d. decides to increase its holding of excess reserves.
+
+## SUMMARY
+
+1. A central purpose of the financial system is to direct the resources of savers into the hands of borrowers who have investment projects to finance. Sometimes this task is done directly through the stock and bond markets. Sometimes it is done indirectly through financial intermediaries such as banks.
+
+2. Another purpose of the financial system is to allocate risk among market participants. The financial system allows individuals to reduce the risk they face through diversification.
+
+3. Financial arrangements are rife with asymmetric information. Because entrepreneurs know more about the inherent quality of their ventures than do those providing the financing, there is a problem of adverse selection. Because entrepreneurs know more about the decisions they make and actions they take, there is a problem of moral hazard. Financial institutions such as banks mitigate, but do not completely solve, the problems that arise from asymmetric information.
+
+4. Because the accumulation and allocation of capital are a source of economic growth, a well-functioning financial system is a key element of long-run economic prosperity.
+
+5. Crises in the financial system begin when a decline in asset prices, often after a speculative bubble, causes insolvency in some highly leveraged financial institutions. These insolvencies then lead to falling confidence in the overall system, which in turn causes depositors to withdraw funds and induces banks to reduce lending. The ensuing credit crunch reduces aggregate demand and leads to a recession, which, in a vicious circle, exacerbates the problem of rising insolvencies and falling confidence.
+
+6. Policymakers can respond to a financial crisis in three ways. First, they can use conventional monetary and fiscal policy to expand aggregate demand. Second, the central bank can provide liquidity by acting as a lender of last resort. Third, policymakers can use public funds to prop up the financial system.
+
+7. Preventing financial crises is not easy, but policymakers have tried to reduce the likelihood of future crises by focusing more on regulating shadow banks, by restricting the size of financial firms, by trying to limit excessive risk taking, by reforming the regulatory agencies that oversee the financial system, and by taking a more macroeconomic perspective when regulating financial institutions.
+
+## KEY CONCEPTS
+
+| Financial system | Diversification | Fire sale |
+|---|---|---|
+| Financial markets | Mutual funds | Liquidity crisis |
+| Bonds | Asymmetric information | Lender of last resort |
+| Stocks | Adverse selection | Shadow banks |
+| Debt finance | Moral hazard | Microprudential |
+| Equity finance | Financial crisis | Macroprudential |
+| Financial intermediaries | Speculative bubble | |
+| Risk averse | Leverage | |
+
+## QUESTIONS FOR REVIEW
+
+1. Explain the difference between debt finance and equity finance.
+
+2. What is the main advantage of holding a stock mutual fund rather than an individual stock?
+
+3. What are adverse selection and moral hazard? How do banks mitigate these problems?
+
+4. How does the leverage ratio influence a financial institution's stability in response to bad economic news?
+
+5. Explain how a financial crisis reduces the aggregate demand for goods and services.
+
+6. What does it mean for a central bank to act as lender of last resort?
+
+7. What are the pros and cons of using public funds to prop up a financial system in crisis?
+
+## PROBLEMS AND APPLICATIONS
+
+1. In each of the following cases, identify whether the problem is adverse selection or moral hazard and explain your answer. How might the problem be dealt with?
+   a. Rick has gotten a large advance to write a textbook. With the money in hand, he prefers spending his time sailing rather than sitting in his office working on the book.
+   b. Justin is trying to get a large advance to write a textbook. He knows, but publishers don't, that he did poorly on the writing portion of the SAT.
+   c. Mai is buying a life insurance policy. She knows that members of her family tend to die young.
+   d. Erich, who has a large life insurance policy, spends his vacation pursuing his favorite hobbies: skydiving, bungee jumping, and bullfighting.
+
+2. Nation A has a well-developed financial system, where resources flow to the capital investments with the highest marginal product. Nation B has a less-developed financial system that excludes some would-be investors.
+   a. Which nation would you expect to have a higher level of total factor productivity? Explain. (*Hint:* See the appendix to Chapter 9 for the definition of total factor productivity.)
+   b. Suppose the two nations have the same saving rate, depreciation rate, and rate of technological progress. According to the Solow growth model, how does output per worker, capital per worker, and the capital-output ratio compare in the two countries?
+   c. Assume the production function is Cobb–Douglas. Compare the real wage and the real rental price of capital in the two countries.
+   d. Who benefits from having a better-developed financial system?
+
+3. Some commentators argue that when a financial firm is rescued by the government in the midst of a financial crisis, the firm's equity holders should be wiped out, but the firm's creditors should be protected. Does this solve the moral hazard problem? Why or why not?
+
+4. In recent years, as described in this chapter, both the United States and Greece have experienced increases in government debt and significant economic downturns. In what ways were the two situations similar? In what ways were they different? Why did the two nations have different policy options at their disposal?
+
+> To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. d　2. d　3. b　4. c　5. a　6. b
+

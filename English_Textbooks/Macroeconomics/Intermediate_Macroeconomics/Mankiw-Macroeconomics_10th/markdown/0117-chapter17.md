@@ -1,7 +1,7 @@
 ---
 title: "Chapter 17 Government Debt and Budget Deficits"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 552-578
 printed_pages: none
 transcribed: 2026-12-24
@@ -367,3 +367,100 @@ Second, high levels of government debt financed by foreign borrowing may reduce 
 ## 17-6 Conclusion
 
 Fiscal policy and government debt are central in the political and economic debate worldwide. This chapter discussed some of the issues that lie behind the policy decisions. As we have seen, economists don't always agree about the effects of government indebtedness or about what fiscal policy is best. And, of course, economists are not in charge of designing and enacting fiscal policies. That role goes to our elected leaders, who follow economists' advice only when they choose to.
+
+## QUICK QUIZ
+
+1. Throughout U.S. history, the most common cause of large increases in government debt has been
+   a. recessions, causing declines in tax revenue.
+   b. supply-side policies, promoting growth with tax cuts.
+   c. wars, causing large increases in government spending.
+   d. entitlement programs, aimed at helping the elderly.
+
+2. In times of inflation, the government's budget deficit is ____ because government expenditure includes the ____ interest payments on government debt.
+   a. overstated, nominal
+   b. overstated, real
+   c. understated, nominal
+   d. understated, real
+
+3. According to the traditional view of government debt, a debt-financed tax cut
+   a. increases output in both the short and long runs.
+   b. decreases output in both the short and long runs.
+   c. increases output in the short run but decreases it in the long run.
+   d. decreases output in the short run but increases it in the long run.
+
+4. According to the Ricardian view of government debt, a debt-financed tax cut
+   a. increases private saving but reduces national saving.
+   b. increases private saving but has no effect on national saving.
+   c. has no effect on private saving but reduces national saving.
+   d. affects neither private nor national saving.
+
+5. Ricardian equivalence may fail to hold if
+   a. the government adopts capital budgeting.
+   b. people are forward-looking rather than myopic.
+   c. parents want to leave their children bequests.
+   d. consumers face binding borrowing constraints.
+
+6. If fiscal policymakers are motivated by tax smoothing, then budget surpluses are appropriate when income is unusually ____ or government expenditure is unusually ____.
+   a. high, high
+   b. high, low
+   c. low, high
+   d. low, low
+
+## SUMMARY
+
+1. The current debt of the U.S. federal government is not extraordinary compared with the debt of other countries, but it is higher compared with the debt that the United States has had throughout most of its own history. The debt-to-GDP ratio rose precipitously during the Great Recession following the financial crisis of 2008–2009 because automatic stabilizers and discretionary fiscal actions increased the government's budget deficit.
+
+2. Standard measures of the budget deficit are imperfect measures of fiscal policy because they do not correct for the effects of inflation, do not offset changes in government liabilities with changes in government assets, omit some liabilities altogether, and do not correct for the effects of the business cycle.
+
+3. According to the traditional view of government debt, a debt-financed tax cut stimulates consumer spending and lowers national saving. This increase in consumer spending leads to greater aggregate demand and higher income in the short run, but it leads to a lower capital stock and lower income in the long run.
+
+4. According to the Ricardian view of government debt, a debt-financed tax cut does not stimulate consumer spending because it does not raise consumers' overall resources—it merely reschedules taxes from the present to the future. The debate between the traditional and Ricardian views of government debt is ultimately a debate over how consumers behave. Are consumers rationally forward-looking or shortsighted? Do they face binding borrowing constraints? Are they economically linked to future generations through altruistic bequests? Economists' views of government debt hinge on their answers to these questions.
+
+5. Most economists oppose a strict rule requiring a balanced budget. A budget deficit can sometimes be justified on the basis of short-run stabilization, tax smoothing, or intergenerational redistribution of the tax burden.
+
+6. Government debt can potentially have other effects. Large government debt or budget deficits may encourage excessive monetary expansion and, therefore, lead to greater inflation. The possibility of running budget deficits may encourage politicians to unduly burden future generations when setting government spending and taxes. A high level of government debt may increase the risk of capital flight and diminish a nation's influence around the world. Economists differ in which of these effects they consider most important.
+
+## KEY CONCEPTS
+
+| Capital budgeting | Ricardian equivalence |
+|---|---|
+| Cyclically adjusted budget deficit | Tax smoothing |
+
+## QUESTIONS FOR REVIEW
+
+1. What was unusual about U.S. fiscal policy from 1980 to 1995?
+
+2. Why do many economists project increasing budget deficits and government debt over the next several decades?
+
+3. Describe four problems affecting measurement of the government budget deficit.
+
+4. According to the traditional view of government debt, how does a debt-financed tax cut affect public saving, private saving, and national saving?
+
+5. According to the Ricardian view of government debt, how does a debt-financed tax cut affect public saving, private saving, and national saving?
+
+6. Do you find the traditional or the Ricardian view of government debt more credible? Why?
+
+7. Give three reasons that a budget deficit might be a good policy choice.
+
+8. Why might the level of government debt affect the government's incentives regarding money creation?
+
+## PROBLEMS AND APPLICATIONS
+
+1. On April 1, 1996, Taco Bell, the fast-food chain, ran a full-page ad in the *New York Times* with this news: "In an effort to help the national debt, Taco Bell is pleased to announce that we have agreed to purchase the Liberty Bell, one of our country's most historic treasures. It will now be called the Taco Liberty Bell and will still be accessible to the American public for viewing. While some may find this controversial, we hope our move will prompt other corporations to take similar action to do their part to reduce the country's debt." Would such actions by U.S. corporations actually reduce the national debt as it is now measured? How would your answer change if the U.S. government adopted capital budgeting? Do you think these actions represent a true reduction in the government's indebtedness? Do you think Taco Bell was serious about this plan? (*Hint:* Note the date.) Be sure to explain your answers.
+
+2. Draft a letter to the senator described in Section 17-3, explaining the logic of the Ricardian view of government debt and evaluating its practical relevance.
+
+3. The Social Security system levies a tax on workers and pays benefits to the elderly. Suppose Congress increases both the tax and the benefits. For simplicity, assume that Congress announces that the increases will last only one year.
+   a. How do you suppose this change would affect the economy? (*Hint:* Think about the marginal propensities to consume of the young and the old.)
+   b. Does your answer depend on whether generations are altruistically linked? Explain.
+
+4. Some economists have proposed the rule that the cyclically adjusted budget always be balanced. Compare this proposal to a strict balanced-budget rule. Which is preferable? What problems do you see with the rule requiring a balanced cyclically adjusted budget?
+
+5. Find some recent projections for the future path of the U.S. government debt as a percentage of GDP. What assumptions are made about government spending, taxes, and economic growth? Do you think these assumptions are reasonable? If the United States experiences a productivity slowdown, how will reality differ from this projection? (*Hint:* A good place to look is [www.cbo.gov](https://www.cbo.gov).)
+
+> To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. c　2. a　3. c　4. b　5. d　6. b
+

@@ -1,7 +1,7 @@
 ---
 title: "Chapter 9 Economic Growth II: Technology, Empirics, and Policy"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 290-326
 printed_pages: none
 transcribed: 2026-12-23
@@ -383,6 +383,138 @@ Schumpeter's vision of how capitalist economies work has merit as a matter of ec
 Long-run economic growth is the most important determinant of the economic well-being of a nation's citizens. Everything else that macroeconomists study—unemployment, inflation, trade deficits, and so on—pales in comparison.
 
 Fortunately, economists know quite a lot about the forces that govern economic growth. The Solow growth model and the more recent endogenous growth models show how saving, population growth, and technological progress interact in determining the level and growth of a nation's standard of living. These theories offer no magic recipe to ensure that an economy achieves rapid growth, but they give much insight, and they provide the intellectual framework for much of the debate over public policy aimed at promoting long-run economic growth.
+
+
+## QUICK QUIZ
+
+1. Suppose an economy is described by the Solow model. The rate of population growth is 1 percent, the rate of technological progress is 3 percent, the depreciation rate is 5 percent, and the saving rate is 10 percent. In steady state, output per person grows at rate of
+   a. 1 percent.
+   b. 2 percent.
+   c. 3 percent.
+   d. 4 percent.
+
+2. In the steady state of the Solow model with technological progress, which of the following variables is not constant?
+   a. capital per effective worker
+   b. the capital–output ratio
+   c. the real rental price of capital
+   d. the real wage
+
+3. If the capital stock is 2 times annual GDP, depreciation is 8 percent of GDP, and capital income is 20 percent of GDP, then the net marginal product of capital is
+   a. 2.
+   b. 4.
+   c. 5.
+   d. 6.
+
+4. The U.S. economy has ______ capital than at the Golden Rule steady state, suggesting that it may be desirable to ______ the rate of saving.
+   a. more, increase
+   b. more, decrease
+   c. less, increase
+   d. less, decrease
+
+5. The purpose of ______ growth theory is to explain technological progress. Some of these models do so by questioning the Solow model's assumption of ______ returns to capital.
+   a. endogenous, diminishing
+   b. endogenous, constant
+   c. exogenous, diminishing
+   d. exogenous, constant
+
+6. Models of Schumpeterian creative destruction aim to explain
+   a. why economies grow quickly after suffering the ravages of war.
+   b. how entrepreneurs with new products displace incumbent producers.
+   c. how old capital is best retired and replaced with new capital.
+   d. why seeming technological progress can reduce average incomes.
+
+## SUMMARY
+
+1. In the steady state of the Solow growth model, the growth rate of income per person is determined solely by the exogenous rate of technological progress.
+
+2. Many empirical studies have examined the extent to which the Solow model can help explain long-run economic growth. The model can explain much of what we see in the data, such as balanced growth and conditional convergence. Recent studies have also found that international variation in standards of living is attributable to a combination of capital accumulation and the efficiency with which capital is used.
+
+3. In the Solow model with population growth and technological progress, the Golden Rule (consumption-maximizing) steady state is characterized by equality between the net marginal product of capital ($MPK-\delta$) and the steady-state growth rate of total income ($n+g$). In the U.S. economy, the net marginal product of capital is well above the growth rate, indicating that the U.S. economy has a lower saving rate and less capital than it would have in the Golden Rule steady state.
+
+4. Policymakers in the United States and other countries often claim that their nations should devote a larger percentage of their output to saving and investment. Increased public saving and tax incentives for private saving both encourage capital accumulation. Policymakers can also promote economic growth by setting up the appropriate legal and financial institutions to allocate resources efficiently, by supporting a culture conducive to growth, and by ensuring proper incentives to encourage research and technological progress.
+
+5. Modern theories of endogenous growth attempt to explain the rate of technological progress, which the Solow model takes as exogenous. These models try to explain the decisions that determine the creation of knowledge through research and development.
+
+## KEY CONCEPTS
+
+| Efficiency of labor | Endogenous growth theory | Creative destruction |
+|---|---|---|
+| Labor-augmenting technological progress |  |  |
+
+## QUESTIONS FOR REVIEW
+
+1. In the Solow model, what determines the steady-state rate of growth of income per worker?
+
+2. In the steady state of the Solow model, at what rate does output per person grow? At what rate does capital per person grow? How does this compare with the U.S. experience?
+
+3. What data would you need to determine whether an economy has more or less capital than in the Golden Rule steady state?
+
+4. How can policymakers influence a nation's saving rate?
+
+5. Give an example of an institutional difference between countries that might explain the differences in income per person.
+
+6. How does endogenous growth theory explain persistent growth without the assumption of exogenous technological progress? How does this differ from the Solow model?
+
+## PROBLEMS AND APPLICATIONS
+
+1. Suppose an economy described by the Solow model has the following production function:
+
+$$Y=K^{1/2}(LE)^{1/2}.$$
+
+   a. For this economy, what is $f(k)$?
+   b. Use your answer to part (a) to solve for the steady-state value of $y$ as a function of $s$, $n$, $g$, and $\delta$.
+   c. Two neighboring economies have the above production function, but they have different parameter values. Atlantis has a saving rate of 28 percent and a population growth rate of 1 percent per year. Xanadu has a saving rate of 10 percent and a population growth rate of 4 percent per year. In both countries, $g=0.02$ and $\delta=0.04$. Find the steady-state value of $y$ for each country.
+
+2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy has a Cobb–Douglas production function:
+
+$$Y=K^{\alpha}(LE)^{1-\alpha}.$$
+
+   (For a review of the Cobb–Douglas production function, see Chapter 3.) The economy has a capital share of $1/3$, a saving rate of 24 percent, a depreciation rate of 3 percent, a rate of population growth of 2 percent, and a rate of labor-augmenting technological change of 1 percent. It is in steady state.
+   a. At what rates do total output, output per worker, and output per effective worker grow?
+   b. Solve for capital per effective worker, output per effective worker, and the marginal product of capital.
+   c. Does the economy have more or less capital than at the Golden Rule steady state? How do you know? To achieve the Golden Rule steady state, does the saving rate need to increase or decrease?
+   d. Suppose the change in the saving rate you described in part (c) occurs. During the transition to the Golden Rule steady state, will the growth rate of output per worker be higher or lower than the rate you derived in part (a)? After the economy reaches its new steady state, will the growth rate of output per worker be higher or lower than the rate you derived in part (a)? Explain your answers.
+
+3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • In the United States, the capital share of GDP is about 30 percent, the average growth in output is about 3 percent per year, the depreciation rate is about 4 percent per year, and the capital–output ratio is about 2.5. Suppose that the production function is Cobb–Douglas and that the United States has been in a steady state. (For a discussion of the Cobb–Douglas production function, see Chapter 3.)
+   a. What must the saving rate be in the initial steady state? [*Hint:* Use the steady-state relationship, $sy=(\delta+n+g)k$.]
+   b. What is the marginal product of capital in the initial steady state?
+   c. Suppose that public policy alters the saving rate so that the economy reaches the Golden Rule level of capital. What will the marginal product of capital be at the Golden Rule steady state? Compare the marginal product at the Golden Rule steady state to the marginal product in the initial steady state. Explain.
+   d. What will the capital–output ratio be at the Golden Rule steady state? (*Hint:* For the Cobb–Douglas production function, the capital–output ratio is related to the marginal product of capital.)
+   e. What must the saving rate be to reach the Golden Rule steady state?
+
+4. Prove each of the following statements about the steady state of the Solow model with population growth and technological progress.
+   a. The capital–output ratio is constant.
+   b. Capital and labor each earn a constant share of an economy's income. [*Hint:* Recall the definition $MPK=f(k+1)-f(k)$.]
+   c. Total capital income and total labor income both grow at the rate of population growth plus the rate of technological progress, $n+g$.
+   d. The real rental price of capital is constant, and the real wage grows at the rate of technological progress $g$. (*Hint:* The real rental price of capital equals total capital income divided by the capital stock, and the real wage equals total labor income divided by the labor force.)
+
+5. Two countries, Richland and Poorland, are described by the Solow growth model. They have the same Cobb–Douglas production function, $F(K,L)=AK^{\alpha}L^{1-\alpha}$, but with different quantities of capital and labor. Richland saves 32 percent of its income, while Poorland saves 10 percent. Richland has population growth of 1 percent per year, while Poorland has population growth of 3 percent. (The numbers in this problem are chosen to be approximately realistic descriptions of rich and poor nations.) Both nations have technological progress at a rate of 2 percent per year and depreciation at a rate of 5 percent per year.
+   a. What is the per-worker production function $f(k)$?
+   b. Solve for the ratio of Richland's steady-state income per worker to Poorland's. (*Hint:* The parameter $\alpha$ will play a role in your answer.)
+   c. If the Cobb–Douglas parameter $\alpha$ takes the conventional value of about $1/3$, how much higher should income per worker be in Richland compared to Poorland?
+   d. Income per worker in Richland is actually 16 times income per worker in Poorland. Can you explain this fact by changing the value of the parameter $\alpha$? What must it be? Can you think of any way of justifying such a value for this parameter? How else might you explain the large difference in income between Richland and Poorland?
+
+6. The amount of education the typical person receives varies substantially among countries. Suppose you were to compare a country with a highly educated labor force and a country with a less educated labor force. Assume that education affects only the level of the efficiency of labor. Also assume that the countries are otherwise the same: they have the same saving rate, the same depreciation rate, the same population growth rate, and the same rate of technological progress. Both countries are described by the Solow model and are in their steady states. What would you predict for the following variables?
+   a. The rate of growth of total income
+   b. The level of income per worker
+   c. The real rental price of capital
+   d. The real wage
+
+7. This question asks you to analyze in more detail the two-sector endogenous growth model presented in the text.
+   a. Rewrite the production function for manufactured goods in terms of output per effective worker and capital per effective worker.
+   b. In this economy, what is break-even investment (the amount of investment needed to keep capital per effective worker constant)?
+   c. Write down the equation of motion for $k$, which shows $\Delta k$ as saving minus break-even investment. Use this equation to draw a graph showing the determination of steady-state $k$. (*Hint:* This graph will look much like those we used to analyze the Solow model.)
+   d. In this economy, what is the steady-state growth rate of output per worker $Y/L$? How do the saving rate $s$ and the fraction of the labor force in universities $u$ affect this steady-state growth rate?
+   e. Using your graph, show the impact of an increase in $u$. (*Hint:* This change affects both curves.) Describe both the immediate and the steady-state effects.
+   f. Based on your analysis, is an increase in $u$ an unambiguously good thing for the economy? Explain.
+
+8. Choose two countries that interest you—one rich and one poor. What is the income per person in each country? Find some data on country characteristics that might help explain the difference in income: investment rates, population growth rates, educational attainment, and so on. (*Hint:* The website of the World Bank, [http://www.worldbank.org](http://www.worldbank.org), is one place to find such data.) How might you figure out which of these factors is most responsible for the observed income difference? In your judgment, how useful is the Solow model as an analytic tool for understanding the difference between the two countries you chose?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. c　2. d　3. d　4. c　5. a　6. b
 
 ## APPENDIX: Accounting for the Sources of Economic Growth
 

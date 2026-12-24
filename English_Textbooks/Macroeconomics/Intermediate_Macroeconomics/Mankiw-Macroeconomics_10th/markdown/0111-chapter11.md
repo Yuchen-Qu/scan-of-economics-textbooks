@@ -1,7 +1,7 @@
 ---
 title: "Chapter 11 Aggregate Demand I: Building the IS–LM Model"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 358-385
 printed_pages: none
 transcribed: 2026-12-24
@@ -330,3 +330,147 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
 ![Figure 11-14](../images/chapter11/fig11-14-theory-short-run-fluctuations.png)
 
 **Figure 11-14 The Theory of Short-Run Fluctuations** This schematic diagram shows how the different pieces of the theory of short-run fluctuations fit together. The Keynesian cross explains the *IS* curve, and the theory of liquidity preference explains the *LM* curve. The *IS* and *LM* curves together yield the *IS–LM* model, which explains the aggregate demand curve. The aggregate demand curve is part of the model of aggregate supply and aggregate demand. Economists use this model to explain short-run fluctuations in economic activity.
+
+
+## QUICK QUIZ
+
+1. According to the Keynesian cross model, if the marginal propensity to consume is 2/3, an increase in government purchases of \$120 billion increases equilibrium income by
+   a. \$160 billion.
+   b. \$180 billion.
+   c. \$240 billion.
+   d. \$360 billion.
+
+2. According to the Keynesian cross model, if the marginal propensity to consume is 2/3, a cut in taxes of \$120 billion increases equilibrium income by
+   a. \$160 billion.
+   b. \$180 billion.
+   c. \$240 billion.
+   d. \$360 billion.
+
+3. The IS curve slopes downward because a ______ interest rate reduces ______ and thereby income.
+   a. higher, planned investment
+   b. higher, money demand
+   c. lower, planned investment
+   d. lower, money demand
+
+4. According to the theory of liquidity preference, the central bank can increase the ______ of money and ______ the interest rate.
+   a. supply, raise
+   b. supply, lower
+   c. demand, raise
+   d. demand, lower
+
+5. The LM curve slopes upward because ______ income increases the ______ of money and thereby the interest rate.
+   a. higher, supply
+   b. higher, demand
+   c. lower, supply
+   d. lower, demand
+
+6. At the intersection of the IS and LM curves,
+   a. the economy has reached full employment.
+   b. the economy has the right balance of inflation and unemployment.
+   c. the goods market and money market are both in equilibrium.
+   d. the goods market disequilibrium offsets the money market disequilibrium.
+
+## SUMMARY
+
+1. The Keynesian cross is a basic model of income determination. It takes fiscal policy and planned investment as exogenous and then shows that there is one level of national income at which actual expenditure equals planned expenditure. It shows that changes in fiscal policy have a multiplied impact on income.
+
+2. Once we allow planned investment to depend on the interest rate, the Keynesian cross yields a relationship between the interest rate and national income. A higher interest rate lowers planned investment, and this in turn lowers national income. The downward-sloping IS curve summarizes this negative relationship between the interest rate and income.
+
+3. The theory of liquidity preference is a basic model of the determination of the interest rate. It takes the money supply and the price level as exogenous and assumes that the interest rate adjusts to equilibrate the supply and demand for real money balances. The theory implies that increases in the money supply lower the interest rate.
+
+4. Once we allow the demand for real money balances to depend on national income, the theory of liquidity preference yields a relationship between income and the interest rate. A higher income raises the demand for real money balances, and this in turn raises the interest rate. The upward-sloping LM curve summarizes this positive relationship between income and the interest rate.
+
+5. The IS–LM model combines the elements of the Keynesian cross and the elements of the theory of liquidity preference. The IS curve shows the points that satisfy equilibrium in the goods market, and the LM curve shows the points that satisfy equilibrium in the money market. The intersection of the IS and LM curves shows the interest rate and income that satisfy equilibrium in both markets for a given price level.
+
+## KEY CONCEPTS
+
+| IS–LM model | Keynesian cross | Tax multiplier |
+|---|---|---|
+| IS curve | Government-purchases multiplier | Theory of liquidity preference |
+| LM curve | | |
+
+## QUESTIONS FOR REVIEW
+
+1. Use the Keynesian cross to explain why fiscal policy has a multiplied effect on national income.
+
+2. Use the theory of liquidity preference to explain why an increase in the money supply lowers the interest rate. What does this explanation assume about the price level?
+
+3. Why does the IS curve slope downward?
+
+4. Why does the LM curve slope upward?
+
+## PROBLEMS AND APPLICATIONS
+
+1. Use the Keynesian cross model to predict the impact of the following on equilibrium GDP. In each case, state the direction of the change and give a formula for the size of the impact.
+   a. An increase in government purchases
+   b. An increase in taxes
+   c. Equal-sized increases in both government purchases and taxes
+
+2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • In the Keynesian cross model, assume that the consumption function is given by
+
+   $$C=120+0.8(Y-T).$$
+
+   Planned investment is 200; government purchases and taxes are both 400.
+   a. Graph planned expenditure as a function of income.
+   b. What is equilibrium income?
+   c. If government purchases increase to 420, what is the new equilibrium income? What is the multiplier for government purchases?
+   d. What level of government purchases is needed to achieve an income of 2,400? (Taxes remain at 400.)
+   e. What level of taxes is needed to achieve an income of 2,400? (Government purchases remain at 400.)
+
+3. Although our development of the Keynesian cross in this chapter assumes that taxes are a fixed amount, most countries levy some taxes that rise automatically with national income. (Examples in the United States include the income tax and the payroll tax.) Let's represent the tax system by writing tax revenue as
+
+   $$T=\bar{T}+tY,$$
+
+   where $\bar{T}$ and $t$ are parameters of the tax code. The parameter $\bar{T}$ is a lump-sum tax (or, if negative, a lump-sum transfer). The parameter $t$ is the marginal tax rate: if income rises by \$1, taxes rise by $t\times\$1$.
+   a. How does this tax system change the way consumption responds to changes in GDP?
+   b. In the Keynesian cross, how does this tax system alter the government-purchases multiplier?
+   c. In the IS–LM model, how does this tax system alter the slope of the IS curve?
+
+4. Consider the impact of an increase in thriftiness in the Keynesian cross model. Suppose the consumption function is
+
+   $$C=\bar{C}+c(Y-T),$$
+
+   where $\bar{C}$ is a parameter called *autonomous consumption* that represents exogenous influences on consumption and $c$ is the marginal propensity to consume.
+   a. What happens to equilibrium income when the society becomes more thrifty, as represented by a decline in $\bar{C}$?
+   b. What happens to equilibrium saving?
+   c. Why do you suppose this result is called the paradox of thrift?
+   d. Does this paradox arise in the classical model of Chapter 3? Why or why not?
+
+5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Suppose the money demand function is
+
+   $$(M/P)^{d}=800-50r,$$
+
+   where $r$ is the interest rate, as a percentage. The money supply $M$ is 2,000, and the price level $P$ is fixed at 5.
+   a. Graph the supply and demand for real money balances.
+   b. What is the equilibrium interest rate?
+   c. What happens to the equilibrium interest rate if the supply of money is reduced from 2,000 to 1,500?
+   d. If the central bank wants the interest rate to be 4 percent, what money supply should it set?
+
+6. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • The following equations describe an economy.
+
+   $$Y=C+I+G.$$
+
+   $$C=50+0.75(Y-T).$$
+
+   $$I=150-10r.$$
+
+   $$(M/P)^{d}=Y-50r.$$
+
+   $$G=250.$$
+
+   $$T=200.$$
+
+   $$M=3{,}000.$$
+
+   $$P=4.$$
+
+   a. Identify each of the variables and briefly explain the meaning of each one.
+   b. From the above list, use the relevant set of equations to derive the IS curve. Graph the IS curve on an appropriately labeled graph.
+   c. From the above list, use the relevant set of equations to derive the LM curve. Graph the LM curve on the same graph you used in part (b).
+   d. What are the equilibrium level of income and the equilibrium interest rate?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. d　2. c　3. a　4. b　5. b　6. c

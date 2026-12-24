@@ -1,7 +1,7 @@
 ---
 title: "Chapter 14 Aggregate Supply and the Short-Run Tradeoff Between Inflation and Unemployment"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 460-488
 printed_pages: none
 transcribed: 2026-12-24
@@ -374,6 +374,150 @@ Hysteresis remains controversial. Some economists believe this theory helps expl
 We began this chapter by discussing two models of aggregate supply, each of which focuses on a particular reason output rises above its natural level in the short run when the price level rises above the level that people had expected. Both models explain why the short-run aggregate supply curve slopes upward, and both yield a short-run tradeoff between inflation and unemployment. A convenient way to express that tradeoff is with the Phillips curve equation, according to which inflation depends on expected inflation, cyclical unemployment, and supply shocks.
 
 Not all economists endorse every idea discussed here. There is disagreement, for instance, about the practical relevance of rational expectations and hysteresis. If you find it hard to fit all the pieces together, you are not alone. The study of aggregate supply remains one of the most unsettled—and therefore one of the most exciting—research areas in macroeconomics.
+
+
+## QUICK QUIZ
+
+1. The sticky-price model of aggregate supply explains why
+   a. output declines when prices falls below expected prices.
+   b. expected inflation responds slowly to changing policies.
+   c. recessions leave permanent scars on the unemployed.
+   d. the natural rate of unemployment depends on inflation.
+
+2. An increase in the expected price level shifts
+   a. the long-run aggregate supply curve to the left.
+   b. the long-run aggregate supply curve to the right.
+   c. the short-run aggregate supply curve to the left.
+   d. the short-run aggregate supply curve to the right.
+
+3. As a result of a contraction in aggregate demand, the ____ declines, but over time it returns to its former level as the expected price level ____.
+   a. price level, rises
+   b. price level, falls
+   c. level of output, rises
+   d. level of output, falls
+
+4. A rightward shift in aggregate ____ moves the economy along the short-run Phillips curve to a point with ____ inflation.
+   a. supply, higher
+   b. supply, lower
+   c. demand, higher
+   d. demand, lower
+
+5. A rightward shift in aggregate ____ shifts the short-run Phillips curve so the economy experiences ____ inflation for any level of unemployment.
+   a. supply, higher
+   b. supply, lower
+   c. demand, higher
+   d. demand, lower
+
+6. A central bank can reduce inflation at the smallest cost if people's expectations of inflation
+   a. quickly respond to new policy regimes.
+   b. slowly adjust to changes in policy.
+   c. rationally treat policy announcements as not being credible.
+   d. adaptively depend on past realizations of inflation.
+
+## SUMMARY
+
+1. The two theories of aggregate supply—the sticky-price and imperfect-information models—attribute deviations of output and employment from their natural levels to various market imperfections. According to both theories, output rises above its natural level when the price level exceeds the expected price level, and output falls below its natural level when the price level is less than the expected price level.
+
+2. Economists often express aggregate supply in a relationship called the Phillips curve. The Phillips curve says that inflation depends on expected inflation, the deviation of unemployment from its natural rate, and supply shocks. According to the Phillips curve, policymakers who control aggregate demand face a short-run tradeoff between inflation and unemployment.
+
+3. If expected inflation depends on recently observed inflation, then inflation has inertia. Reducing inflation requires either a beneficial supply shock or a period of high unemployment and reduced output. If people have rational expectations, however, then a credible announcement of a change in policy might be able to influence expectations directly and, therefore, reduce inflation without causing a recession.
+
+4. Most economists accept the natural-rate hypothesis, according to which fluctuations in aggregate demand have only short-run effects on output and unemployment. Yet some economists have suggested ways in which recessions can leave permanent scars on the economy by raising the natural rate of unemployment.
+
+## KEY CONCEPTS
+
+| Sticky-price model | Demand-pull inflation | Natural-rate hypothesis |
+|---|---|---|
+| Imperfect-information model | Cost-push inflation | Hysteresis |
+| Phillips curve | Sacrifice ratio | |
+| Adaptive expectations | Rational expectations | |
+
+## QUESTIONS FOR REVIEW
+
+1. Explain the two theories of aggregate supply. On what market imperfection does each theory rely? What do the theories have in common?
+
+2. How is the Phillips curve related to aggregate supply?
+
+3. Why might inflation be inertial?
+
+4. Explain the differences between demand-pull inflation and cost-push inflation.
+
+5. Under what circumstances might it be possible to reduce inflation without causing a recession?
+
+6. Explain two ways in which a recession might raise the natural rate of unemployment.
+
+## PROBLEMS AND APPLICATIONS
+
+1. In the sticky-price model, describe the aggregate supply curve in the following special cases. How do these cases compare to the short-run aggregate supply curve in Chapter 10?
+   a. All firms have sticky prices ($s=1$).
+   b. The desired price does not depend on aggregate output ($a=0$).
+
+2. Suppose an economy has the Phillips curve
+
+   $$\pi=\pi_{-1}-0.5(u-5).$$
+
+   a. What is the natural rate of unemployment?
+   b. Graph the short-run and long-run relationships between inflation and unemployment.
+   c. How much cyclical unemployment is necessary to reduce inflation by 4 percentage points? Using Okun's law, compute the sacrifice ratio.
+   d. Inflation is running at 6 percent. The central bank wants to reduce it to 2 percent. Give two scenarios that will achieve that goal.
+
+3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy has the following equation for the Phillips curve:
+
+   $$\pi=E\pi-0.5(u-6).$$
+
+   People form expectations of inflation by taking a weighted average of the previous two years of inflation:
+
+   $$E\pi=0.7\,\pi_{-1}+0.3\,\pi_{-2}.$$
+
+   Okun's law for this economy is
+
+   $$(Y-Y_{-1})/Y_{-1}=3.0-2.0(u-u_{-1}).$$
+
+   The economy begins at its natural rate of unemployment with a stable inflation rate of 5 percent.
+   a. What is the natural rate of unemployment for this economy?
+   b. Graph the short-run tradeoff between inflation and unemployment that this economy faces. Label the point where the economy begins as point A. Be sure to give numerical values for point A.
+   c. A fall in aggregate demand leads to a recession, causing the unemployment rate to rise 4 percentage points above its natural rate. On your graph in part (b), label the point the economy experiences that year as point B. Once again, be sure to give numerical values.
+   d. Unemployment remains at this high level for two years [the initial year described in part (c) and one more], after which it returns to its natural rate. Create a table showing unemployment, inflation, expected inflation, and output growth for 10 years, beginning two years before the recession. (These calculations are best done on a computer spreadsheet.)
+   e. On the same graph used in part (b), graph the short-run tradeoff the economy faces at the end of this 10-year period. Label the point where the economy finds itself as point C, again using numerical values.
+   f. Compare the equilibrium before the recession with the new long-run (period 10) equilibrium. How much does inflation change? How many percentage points of output are lost during the transition? What is this economy's sacrifice ratio?
+
+4. According to the rational-expectations approach, if everyone believes that policymakers are committed to reducing inflation, the cost of reducing inflation—the sacrifice ratio—will be lower than if the public is skeptical about the policymakers' intentions. Why might this be true? How might credibility be achieved?
+
+5. Suppose the economy is initially at a long-run equilibrium. The Fed then increases the money supply.
+   a. Assuming any resulting inflation to be unexpected, describe any changes in GDP, unemployment, and inflation that are caused by the monetary expansion. Explain your conclusions using three diagrams: one for the IS–LM model, one for the $AD$–$AS$ model, and one for the Phillips curve.
+   b. Assuming instead that any resulting inflation is expected, describe any changes in GDP, unemployment, and inflation that are caused by the monetary expansion. Again, explain your conclusions using three diagrams: one for the IS–LM model, one for the $AD$–$AS$ model, and one for the Phillips curve.
+
+6. Assume that people have rational expectations and that the economy is described by the sticky-price model. Explain why each of the following propositions is true.
+   a. Only unanticipated changes in the money supply affect real GDP. Changes in the money supply that were anticipated when prices were set do not have any real effects.
+   b. If the Fed sets the money supply at the same time as people are setting prices, so that everyone has the same information about the state of the economy, then monetary policy cannot be used systematically to stabilize output. Hence, a policy of keeping the money supply constant will have the same real effects as a policy of adjusting the money supply in response to the state of the economy. (This is called the policy irrelevance proposition.)
+   c. If the Fed sets the money supply well after people have set prices, so that the Fed has collected more information about the state of the economy, then monetary policy can be used systematically to stabilize output.
+
+7. Suppose an economy has the Phillips curve
+
+   $$\pi=\pi_{-1}-0.5(u-u^n),$$
+
+   and that the natural rate of unemployment is given by an average of the past two years' unemployment:
+
+   $$u^n=0.5(u_{-1}+u_{-2}).$$
+
+   a. Why might the natural rate of unemployment depend on recent unemployment (as is assumed in the preceding equation)?
+   b. Suppose the Fed follows a policy to permanently reduce the inflation rate by 1 percentage point. What effect will that policy have on the unemployment rate over time?
+   c. What is the sacrifice ratio in this economy? Explain.
+   d. What do these equations imply about the short-run and long-run tradeoffs between inflation and unemployment?
+
+8. Some economists believe that taxes have an important effect on the labor supply. They argue that higher taxes cause people to want to work less and that lower taxes cause them to want to work more. Consider how this effect alters the macroeconomic analysis of tax changes.
+   a. If this view is correct, how does a tax cut affect the natural level of output?
+   b. How does a tax cut affect the aggregate demand curve? The long-run aggregate supply curve? The short-run aggregate supply curve?
+   c. What is the short-run impact of a tax cut on output and the price level? How does your answer differ from the case without the labor-supply effect?
+   d. What is the long-run impact of a tax cut on output and the price level? How does your answer differ from the case without the labor-supply effect?
+
+9. Go to the website of the Bureau of Labor Statistics ([http://www.bls.gov](http://www.bls.gov)). For each of the past five years, find the inflation rate as measured by the consumer price index for all items (sometimes called *headline inflation*) and as measured by the CPI excluding food and energy (sometimes called *core inflation*). Compare these two measures of inflation. Why might they be different? What might the difference reveal about shifts in the aggregate supply curve and shifts in the short-run Phillips curve?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. a　2. c　3. d　4. c　5. b　6. a
 
 ## APPENDIX: The Mother of All Models
 

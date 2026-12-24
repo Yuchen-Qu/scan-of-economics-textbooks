@@ -1,7 +1,7 @@
 ---
 title: "Chapter 4 The Monetary System: What It Is and How It Works"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 125-148
 printed_pages: none
 transcribed: 2026-12-23
@@ -379,3 +379,150 @@ Since the 1930s, many policies have been enacted that make such a large and sudd
 ## 4-4 Conclusion
 
 You should now understand what money is and how central banks affect its supply. Yet this accomplishment, valuable as it is, is only the first step toward understanding monetary policy. The next and more interesting step is to see how changes in the money supply influence the economy. We begin our study of that question in the next chapter. As we examine the effects of monetary policy, we move toward an appreciation of what central bankers can do to improve the functioning of the economy and, just as important, an appreciation of what they cannot do. But be forewarned: you will have to wait until the end of the book to see all the pieces of the puzzle fall into place.
+
+
+## QUICK QUIZ
+
+1. Which of the following is *not* part of the money supply?
+
+   a. the metal coins in your pocket
+   b. the paper currency in your wallet
+   c. the balances in your retirement account
+   d. the funds in your checking account
+
+2. In a system of fractional-reserve banking, lending by banks increases the
+
+   a. monetary base.
+   b. money supply.
+   c. amount of excess reserves.
+   d. economy’s net worth.
+
+3. If a central bank wants to increase the money supply, it can ________ bonds in open-market operations or ________ reserve requirements.
+
+   a. buy, increase
+   b. buy, decrease
+   c. sell, increase
+   d. sell, decrease
+
+4. If the Federal Reserve reduces the interest rate it pays on reserves, it will tend to ________ the money multiplier and ________ the money supply.
+
+   a. increase, increase
+   b. increase, decrease
+   c. decrease, increase
+   d. decrease, decrease
+
+5. Because of leverage, a 5-percent decline in the value of a bank’s assets will cause the value of the bank’s ________ to fall by ________ than 5 percent.
+
+   a. capital, more
+   b. capital, less
+   c. deposits, more
+   d. deposits, less
+
+6. Suppose that a change in transaction technology reduces the amount of currency people want to hold relative to demand deposits. If the Fed does nothing, the money supply will tend to ________. But the Fed can hold the money supply constant by ________ bonds in open-market operations.
+
+   a. increase, buying
+   b. increase, selling
+   c. decrease, buying
+   d. decrease, selling
+
+## SUMMARY
+
+1. Money is the stock of assets used for transactions. It serves as a store of value, a unit of account, and a medium of exchange. Different sorts of assets are used as money: commodity money systems use an asset with intrinsic value, whereas fiat money systems use an asset whose sole function is to serve as money. In modern economies, a central bank such as the Federal Reserve is responsible for controlling the supply of money.
+
+2. The system of fractional-reserve banking creates money because each dollar of reserves generates many dollars of demand deposits.
+
+3. To start a bank, the owners must contribute some of their own financial resources, which become the bank’s capital. Because banks are highly leveraged, however, a small decline in the value of their assets can potentially have a major impact on the value of bank capital. Bank regulators require that banks hold sufficient capital to ensure that depositors can be repaid.
+
+4. The supply of money depends on the monetary base, the reserve–deposit ratio, and the currency–deposit ratio. An increase in the monetary base leads to a proportionate increase in the money supply. A decrease in the reserve–deposit ratio or in the currency–deposit ratio increases the money multiplier and thus the money supply.
+
+5. The Federal Reserve influences the money supply either by changing the monetary base or by changing the reserve ratio and thereby the money multiplier. It can change the monetary base through open-market operations or by making loans to banks. It can influence the reserve ratio by altering reserve requirements or by changing the interest rate it pays banks for reserves they hold.
+
+## KEY CONCEPTS
+
+| Money | Open-market operations | Monetary base |
+| --- | --- | --- |
+| Store of value | Currency | Reserve–deposit ratio |
+| Unit of account | Demand deposits | Currency–deposit ratio |
+| Medium of exchange | Reserves | Money multiplier |
+| Fiat money | 100-percent-reserve banking | High-powered money |
+| Commodity money | Balance sheet | Discount rate |
+| Gold standard | Fractional-reserve banking | Reserve requirements |
+| Money supply | Financial intermediation | Excess reserves |
+| Monetary policy | Bank capital | Interest on reserves |
+| Central bank | Leverage | |
+| Federal Reserve | Capital requirement | |
+
+## QUESTIONS FOR REVIEW
+
+1. Describe the functions of money.
+
+2. What is fiat money? What is commodity money?
+
+3. What are open-market operations, and how do they influence the money supply?
+
+4. Explain how banks create money.
+
+5. What are the various ways in which the Federal Reserve can influence the money supply?
+
+6. Why might a banking crisis lead to a fall in the money supply?
+
+## PROBLEMS AND APPLICATIONS
+
+1. What are the three functions of money? Which of the functions do the following items satisfy? Which do they not satisfy?
+
+   a. A credit card
+   b. A painting by Rembrandt
+   c. A subway token
+
+2. Explain how each of the following events affects the monetary base, the money multiplier, and the money supply.
+
+   a. The Federal Reserve buys bonds in an open-market operation.
+   b. The Fed increases the interest rate it pays banks for holding reserves.
+   c. The Fed reduces its lending to banks through its Term Auction Facility.
+   d. Rumors about a computer virus attack on ATM machines increase the amount of money people hold as currency rather than demand deposits.
+   e. The Fed flies a helicopter over 5th Avenue in New York City and drops newly printed \$100 bills.
+
+3. An economy has a monetary base of 1,000 \$1 bills. Calculate the money supply in scenarios (a)–(d) and then answer part (e).
+
+   a. All money is held as currency.
+   b. All money is held as demand deposits. Banks hold 100 percent of deposits as reserves.
+   c. All money is held as demand deposits. Banks hold 20 percent of deposits as reserves.
+   d. People hold equal amounts of currency and demand deposits. Banks hold 20 percent of deposits as reserves.
+   e. The central bank decides to increase the money supply by 10 percent. In each of the above four scenarios, how much should it increase the monetary base?
+
+4. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the nation of Wiknam, people hold \$1,000 of currency and \$4,000 of demand deposits in the only bank, Wikbank. The reserve–deposit ratio is 0.25.
+
+   a. What are the money supply, the monetary base, and the money multiplier?
+   b. Assume that Wikbank is a simple bank: it takes in deposits, makes loans, and has no capital. Show Wikbank’s balance sheet. What value of loans does the bank have outstanding?
+   c. Wiknam’s central bank wants to increase the money supply by 10 percent. Should it buy or sell government bonds in open-market operations? Assuming no change in the money multiplier, calculate, in dollars, how much central bank needs to transact.
+
+5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the economy of Panicia, the monetary base is \$1,000. People hold a third of their money in the form of currency (and thus two-thirds as bank deposits). Banks hold a third of their deposits in reserve.
+
+   a. What are the reserve–deposit ratio, the currency–deposit ratio, the money multiplier, and the money supply?
+   b. One day, fear about the banking system strikes the population, and people now want to hold half their money in the form of currency. If the central bank does nothing, what is the new money supply?
+   c. If, in the face of this panic, the central bank wants to conduct an open-market operation to keep the money supply at its original level, does it buy or sell government bonds? Calculate, in dollars, how much central bank needs to transact.
+
+6. As a Case Study in the chapter discusses, the money supply fell from 1929 to 1933 because both the currency–deposit ratio and the reserve–deposit ratio increased. Use the model of the money supply and the data in Table 4-2 to answer the following hypothetical questions about this episode.
+
+   a. What would have happened to the money supply if the currency–deposit ratio had risen but the reserve–deposit ratio had remained the same?
+   b. What would have happened to the money supply if the reserve–deposit ratio had risen but the currency–deposit ratio had remained the same?
+   c. Which of the two changes was more responsible for the fall in the money supply?
+
+7. To increase tax revenue, the U.S. government in 1932 imposed a 2-cent tax on checks written on bank account deposits. (In today’s dollars, this tax would amount to about 35 cents per check.)
+
+   a. How do you think the check tax affected the currency–deposit ratio? Explain.
+   b. Use the model of the money supply under fractional-reserve banking to discuss how this tax affected the money supply.
+   c. Many economists believe that a falling money supply was in part responsible for the severity of the Great Depression of the 1930s. From this perspective, was the check tax a good policy to implement in the middle of the Great Depression?
+
+8. Give an example of a bank balance sheet with a leverage ratio of 20. If the value of the bank’s assets rises by 2 percent, what happens to the value of the owners’ equity in this bank? How large a decline in the value of bank assets would it take to reduce this bank’s capital to zero?
+
+9. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Jimmy Paul Miller starts his own bank, called JPM. As owner, Jimmy puts in \$2,000 of his own money. JPM then borrows \$4,000 in a long-term loan from Jimmy’s uncle, accepts \$14,000 in demand deposits from his neighbors, buys \$7,000 of U.S. Treasury bonds, lends \$10,000 to local businesses to finance new investments, and keeps the remainder of the bank’s assets as reserves at the Fed.
+
+   a. Show JPM’s balance sheet. What is JPM’s leverage ratio?
+   b. An economic downturn causes 5 percent of the local businesses to declare bankruptcy and default on their loans. Show JPM’s new balance sheet. By what percentage does the value of JPM’s assets fall? By what percentage does JPM’s capital fall?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. c　2. b　3. b　4. a　5. a　6. b

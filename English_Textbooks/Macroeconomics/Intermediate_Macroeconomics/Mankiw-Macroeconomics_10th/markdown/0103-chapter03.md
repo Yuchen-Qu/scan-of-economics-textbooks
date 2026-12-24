@@ -1,7 +1,7 @@
 ---
 title: "Chapter 3 National Income: Where It Comes From and Where It Goes"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 90-124
 printed_pages: none
 transcribed: 2026-12-23
@@ -540,3 +540,178 @@ At this point it is useful to review some of the simplifying assumptions we have
 - We have ignored the role of short-run sticky prices. In Chapters 10 through 14, we develop a model of short-run fluctuations that includes sticky prices.
 
 Before going on to these chapters, return to the beginning of this one and make sure you can answer the questions about national income that we started with.
+
+
+## QUICK QUIZ
+
+1. A manager of a perfectly competitive firm observes that the marginal product of labor is 5 units per hour, the marginal product of capital is 40 units per machine, the wage is \$20 per hour, the rental price of capital is \$120 per machine, and the price of output is \$5 per unit. To maximize profit, the manager should hire ________ labor and rent ________ capital.
+
+   a. more, more
+   b. more, less
+   c. less, more
+   d. less, less
+
+2. An economy has the Cobb–Douglas production function $Y = 10 K^{1/3}L^{2/3}$. If the economy’s stock of capital doubles, the share of total income paid to the owners of capital will
+
+   a. increase by 10 percent.
+   b. increase by one-third.
+   c. increase by two-thirds.
+   d. stay the same.
+
+3. If immigration increases the labor force in an economy with a Cobb–Douglas production function, the wage ________ and the rental price of capital ________.
+
+   a. increases, increases
+   b. increases, decreases
+   c. decreases, increases
+   d. decreases, decreases
+
+4. An increase in the ________ interest rate ________ investment.
+
+   a. nominal, increases
+   b. nominal, decreases
+   c. real, increases
+   d. real, decreases
+
+5. If national income is \$1,200, consumption is \$600, taxes are \$200, and government purchases are \$300, then national saving is
+
+   a. \$300.
+   b. \$400.
+   c. \$500.
+   d. \$600.
+
+6. A decrease in government purchases of goods and services, holding taxes constant, will ________ the equilibrium real interest rate and ________ investment.
+
+   a. increase, increase
+   b. increase, decrease
+   c. decrease, increase
+   d. decrease, decrease
+
+## SUMMARY
+
+1. The factors of production and the production technology determine the economy’s output of goods and services. An increase in one of the factors of production or a technological advance raises output.
+
+2. Competitive, profit-maximizing firms hire labor until the marginal product of labor equals the real wage. Similarly, these firms rent capital until the marginal product of capital equals the real rental price. Therefore, each factor of production is paid its marginal product. If the production function has constant returns to scale, then according to Euler’s theorem, all output is used to compensate the inputs.
+
+3. The economy’s output is used for consumption, investment, and government purchases. Consumption depends positively on disposable income. Investment depends negatively on the real interest rate. Government purchases and taxes are the exogenous variables of fiscal policy.
+
+4. The real interest rate adjusts to equilibrate the supply and demand for the economy’s output—or, equivalently, the supply of loanable funds (saving) and the demand for loanable funds (investment). A decrease in national saving, perhaps because of an increase in government purchases or a decrease in taxes, decreases the supply of loanable funds, reduces the equilibrium amount of investment, and raises the interest rate. An increase in investment demand, perhaps because of a technological innovation or a tax incentive for investment, increases the demand for loanable funds and also raises the interest rate. An increase in investment demand increases the quantity of investment only if a higher interest rate stimulates additional saving.
+
+## KEY CONCEPTS
+
+| Factors of production | Marginal product of capital (MPK) | Interest rate |
+| --- | --- | --- |
+| Production function | Real rental price of capital | Nominal interest rate |
+| Constant returns to scale | Economic profit versus accounting profit | Real interest rate |
+| Factor prices | Cobb–Douglas production function | National saving (saving) |
+| Competitive firm | Disposable income | Private saving |
+| Profit | Consumption function | Public saving |
+| Marginal product of labor (MPL) | Marginal propensity to consume (MPC) | Loanable funds |
+| Diminishing marginal product | | Crowding out |
+| Real wage | | |
+
+## QUESTIONS FOR REVIEW
+
+1. What determines the amount of output an economy produces?
+
+2. Explain how a competitive, profit-maximizing firm decides how much of each factor of production to demand.
+
+3. What is the role of constant returns to scale in the distribution of income?
+
+4. Write a Cobb–Douglas production function for which capital earns one-fourth of total income.
+
+5. What determines consumption and investment?
+
+6. Explain the difference between government purchases and transfer payments. Give two examples of each.
+
+7. What makes the demand for the economy’s output of goods and services equal the supply?
+
+8. Explain what happens to consumption, investment, and the interest rate when the government increases taxes.
+
+## PROBLEMS AND APPLICATIONS
+
+1. Use the neoclassical theory of distribution to predict the impact on the real wage and the real rental price of capital of each of the following events:
+
+   a. A wave of immigration increases the labor force.
+   b. An earthquake destroys some of the capital stock.
+   c. A technological advance improves the production function.
+   d. High inflation doubles the prices of all factors and outputs in the economy.
+
+2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Suppose the production function in medieval Europe is $Y = K^{0.5}L^{0.5}$, where $K$ is the amount of land and $L$ is the amount of labor. The economy begins with 100 units of land and 100 units of labor. Use a calculator and equations in the chapter to find a numerical answer to each of the following questions.
+
+   a. How much output does the economy produce?
+   b. What are the wage and the rental price of land?
+   c. What share of output does labor receive?
+   d. If a plague kills half the population, what is the new level of output?
+   e. What are the new wage and rental price of land?
+   f. What share of output does labor receive now?
+
+3. If a 10 percent increase in both capital and labor causes output to increase by less than 10 percent, the production function is said to exhibit decreasing returns to scale. If it causes output to increase by more than 10 percent, the production function is said to exhibit increasing returns to scale. Why might a production function exhibit decreasing or increasing returns to scale?
+
+4. Suppose that an economy’s production function is Cobb–Douglas with parameter $\alpha = 0.3$.
+
+   a. What fractions of income do capital and labor receive?
+   b. Suppose that immigration increases the labor force by 10 percent. What happens to total output (in percent)? The rental price of capital? The real wage?
+   c. Suppose that a gift of capital from abroad raises the capital stock by 10 percent. What happens to total output (in percent)? The rental price of capital? The real wage?
+   d. Suppose that a technological advance raises the value of the parameter $A$ by 10 percent. What happens to total output (in percent)? The rental price of capital? The real wage?
+
+5. Figure 3-5 shows that in U.S. data, labor’s share of total income is approximately a constant over time. Table 3-1 shows that the trend in the real wage closely tracks the trend in labor productivity. How are these facts related? Could the first fact be true without the second also being true? Use the mathematical expression for labor’s share to justify your answer.
+
+6. According to the neoclassical theory of distribution, a worker’s real wage reflects her productivity. Let’s use this insight to examine the incomes of two groups of workers: farmers and barbers. Let $W_f$ and $W_b$ be the nominal wages of farmers and barbers, $P_f$ and $P_b$ be the prices of food and haircuts, and $A_f$ and $A_b$ be the marginal productivity of farmers and barbers.
+
+   a. For each of the six variables defined above, state as precisely as you can the units in which they are measured. (Hint: Each answer takes the form “X per unit of Y.”)
+   b. Over the past century, the productivity of farmers $A_f$ has risen substantially because of technological progress. According to the neoclassical theory, what should have happened to farmers’ real wage, $W_f/P_f$? In what units is this real wage measured?
+   c. Over the same period, the productivity of barbers $A_b$ has remained constant. What should have happened to barbers’ real wage, $W_b/P_b$? In what units is this real wage measured?
+   d. Suppose that, in the long run, workers can move freely between being farmers and being barbers. What does this mobility imply for the nominal wages of farmers and barbers, $W_f$ and $W_b$?
+   e. What do your previous answers imply for the price of haircuts relative to the price of food, $P_b/P_f$?
+   f. Suppose that barbers and farmers consume the same basket of goods and services. Who benefits more from technological progress in farming—farmers or barbers? Explain how your answer is consistent with the results on real wages in parts (b) and (c).
+
+7. (This problem requires the use of calculus.) Consider a Cobb–Douglas production function with three inputs. $K$ is capital (the number of machines), $L$ is labor (the number of workers), and $H$ is human capital (the number of college degrees among the workers). The production function is
+
+$$Y = K^{1/3}L^{1/3}H^{1/3}.$$
+
+   a. Derive an expression for the marginal product of labor. How does an increase in the amount of human capital affect the marginal product of labor?
+   b. Derive an expression for the marginal product of human capital. How does an increase in the amount of human capital affect the marginal product of human capital?
+   c. What is the income share paid to labor? What is the income share paid to human capital? In the national income accounts of this economy, what share of total income do you think workers would appear to receive? (Hint: Consider where the return to human capital shows up.)
+   d. An unskilled worker earns the marginal product of labor, whereas a skilled worker earns the marginal product of labor plus the marginal product of human capital. Using your answers to parts (a) and (b), find the ratio of the skilled wage to the unskilled wage. How does an increase in the amount of human capital affect this ratio? Explain.
+   e. Some people advocate government funding of college scholarships as a way of creating a more egalitarian society. Others argue that scholarships help only those who are able to go to college. Do your answers to the preceding questions shed light on this debate?
+
+8. The government raises taxes by \$100 billion. If the marginal propensity to consume is 0.6, what happens to the following? Do they rise or fall? By what amounts?
+
+   a. Public saving
+   b. Private saving
+   c. National saving
+   d. Investment
+
+9. Suppose that an increase in consumer confidence raises consumers’ expectations about their future income and thus increases the amount they want to consume today. This might be interpreted as an upward shift in the consumption function. How does this shift affect investment and the interest rate?
+
+10. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Consider an economy described as follows:
+
+$$\begin{aligned}Y &= C+I+G.\\ Y &= 8{,}000.\\ G &= 2{,}500.\\ T &= 2{,}000.\\ C &= 1{,}000+\tfrac{2}{3}(Y-T).\\ I &= 1{,}200-100r.\end{aligned}$$
+
+    a. In this economy, compute private saving, public saving, and national saving.
+    b. Find the equilibrium interest rate.
+    c. Now suppose that $G$ is reduced by 500. Compute private saving, public saving, and national saving.
+    d. Find the new equilibrium interest rate.
+
+11. Suppose that the government increases taxes and government purchases by equal amounts. What happens to the interest rate and investment in response to this balanced-budget change? Explain how your answer depends on the marginal propensity to consume.
+
+12. When the government subsidizes investment, such as with an investment tax credit, the subsidy often applies to only some types of investment. This question asks you to consider the effect of such a change. Suppose there are two types of investment in the economy: business investment and residential investment. The interest rate adjusts to equilibrate national saving and total investment, which is the sum of business investment and residential investment. Now suppose that the government institutes an investment tax credit only for business investment.
+
+    a. How does this policy affect the demand curve for business investment? The demand curve for residential investment?
+    b. Draw the economy’s supply and demand curves for loanable funds. How does this policy affect the supply and demand for loanable funds? What happens to the equilibrium interest rate?
+    c. Compare the old and the new equilibria. How does this policy affect the total quantity of investment? The quantity of business investment? The quantity of residential investment?
+
+13. Suppose that consumption depends on the interest rate. How, if at all, does this alter the conclusions reached in the chapter about the impact of an increase in government purchases on investment, consumption, national saving, and the interest rate?
+
+14. Macroeconomic data do not show a strong correlation between investment and interest rates. Let’s examine why this might be so. Use our model in which the interest rate adjusts to equilibrate the supply of loanable funds (which is upward sloping) and the demand for loanable funds (which is downward sloping).
+
+    a. Suppose the demand for loanable funds is stable but the supply fluctuates from year to year. What might cause these fluctuations in supply? In this case, what correlation between investment and interest rates would you find?
+    b. Suppose the supply of loanable funds is stable but the demand fluctuates from year to year. What might cause these fluctuations in demand? In this case, what correlation between investment and interest rates would you find now?
+    c. Suppose that both supply and demand in this market fluctuate over time. If you were to construct a scatterplot of investment and the interest rate, what would you find?
+    d. Which of the above three cases seems most empirically realistic to you? Why?
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. a　2. d　3. c　4. d　5. a　6. c

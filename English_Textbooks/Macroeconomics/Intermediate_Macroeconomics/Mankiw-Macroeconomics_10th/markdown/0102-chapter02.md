@@ -1,7 +1,7 @@
 ---
 title: "Chapter 2 The Data of Macroeconomics"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 60-89
 printed_pages: none
 transcribed: 2026-12-23
@@ -461,3 +461,168 @@ More important than the specifics of these surveys or this particular episode wh
 The three statistics discussed in this chapter — gross domestic product, the consumer price index, and the unemployment rate — quantify the performance of the economy. Public and private decisionmakers use these statistics to monitor changes in the economy and to formulate appropriate policies. Economists use these statistics to develop and test theories about how the economy works.
 
 In the chapters that follow, we examine some of these theories. That is, we build models that explain how these variables are determined and how economic policy affects them. Having learned how to measure economic performance, we are now ready to learn how to explain it.
+
+## QUICK QUIZ
+
+1. ________ GDP measures the value of the economy’s output at current prices and is a ________ variable.
+
+   a. Nominal, stock
+   b. Nominal, flow
+   c. Real, stock
+   d. Real, flow
+
+2. The largest component of GDP is
+
+   a. consumption.
+   b. investment.
+   c. government purchases.
+   d. net exports.
+
+3. The Ford Motor Company makes a car in 2020 and sells it to the Jones family in 2021. This event increases
+
+   a. both consumption and GDP in 2020.
+   b. both consumption and GDP in 2021.
+   c. consumption in 2020 and GDP in 2021.
+   d. consumption in 2021 and GDP in 2020.
+
+4. If nominal GDP and real GDP both rise by 10 percent, then the GDP deflator
+
+   a. also rises by 10 percent.
+   b. rises by about 20 percent.
+   c. falls by 10 percent.
+   d. is unchanged.
+
+5. Which of the following events would affect the CPI but not the GDP deflator?
+
+   a. Boeing, the American airplane manufacturer, raises the price it charges the U.S. Air Force for fighter jets.
+   b. Volvo, the Swedish auto maker, raises the prices of the cars it sells in the United States.
+   c. Kellogg, the American cereal maker, cuts the price of a box of corn flakes.
+   d. Barbers around the country raise the prices they charge for haircuts.
+
+6. If a person quits his job to become at a stay-at-home parent, the labor-force participation rate ________ and the unemployment rate ________.
+
+   a. rises, rises
+   b. rises, stays the same
+   c. falls, rises
+   d. falls, stays the same
+
+## SUMMARY
+
+1. Gross domestic product (GDP) measures the income of everyone in the economy and, equivalently, the total expenditure on the economy’s output of goods and services.
+
+2. Nominal GDP values goods and services at current prices. Real GDP values goods and services at constant prices. Real GDP rises only when the amount of goods and services has increased, whereas nominal GDP can rise either because output has increased or because prices have increased. The GDP deflator is the ratio of nominal to real GDP and measures the overall level of prices.
+
+3. GDP is the sum of four categories of expenditure: consumption, investment, government purchases, and net exports. This relationship is called the national income accounts identity.
+
+4. The consumer price index (CPI) measures the price of a fixed basket of goods and services purchased by a typical consumer relative to the same basket in a base year. Like the GDP deflator and the personal consumption expenditures (PCE) deflator, the CPI measures the overall level of prices, but unlike the deflators, it does not allow the basket of goods and services to change over time as consumers respond to changes in relative prices.
+
+5. The labor-force participation rate shows the fraction of adults who are working or want to work. The unemployment rate shows what fraction of those who would like to work do not have a job.
+
+## KEY CONCEPTS
+
+| Gross domestic product (GDP) | GDP deflator | Consumer price index (CPI) |
+| --- | --- | --- |
+| National income accounting | National income accounts identity | PCE deflator |
+| Stocks and flows | Consumption | Labor force |
+| Value added | Investment | Unemployment rate |
+| Imputed value | Government purchases | Labor-force participation rate |
+| Nominal versus real GDP | Net exports | |
+
+## QUESTIONS FOR REVIEW
+
+1. What two things does GDP measure? How can GDP measure two things at once?
+
+2. What are the four components of GDP? Give an example of each.
+
+3. What does the consumer price index measure? List three ways in which it differs from the GDP deflator.
+
+4. How are the CPI and the PCE deflators similar, and how are they different?
+
+5. List the three categories used by the Bureau of Labor Statistics to classify everyone in the economy. How does the BLS compute the unemployment rate?
+
+6. Describe the two ways the BLS measures total employment.
+
+## PROBLEMS AND APPLICATIONS
+
+1. Go to the website of the Bureau of Economic Analysis and find the growth rate of real GDP for the most recent quarter. Go to the website of the Bureau of Labor Statistics and find the inflation rate over the past year and the unemployment rate for the most recent month. How do you interpret these data?
+
+2. A farmer grows a bushel of wheat and sells it to a miller for \$1. The miller turns the wheat into flour and then sells the flour to a baker for \$3. The baker uses the flour to make bread and sells the bread to an engineer for \$6. The engineer eats the bread. What is the value added by each person? What is the bread’s contribution to GDP?
+
+3. Suppose a woman marries her butler. After they are married, her husband continues to wait on her as before, and she continues to support him as before (but as a husband rather than as an employee). How does the marriage affect GDP? How do you think it should affect GDP?
+
+4. Place each of the following transactions in one of the four components of expenditure: consumption, investment, government purchases, and net exports.
+
+   a. Apple sells a computer to a public school in Paris, Kentucky.
+   b. Apple sells a computer to an accounting firm in Paris, Illinois.
+   c. Apple sells a computer to a bakery in Paris, France.
+   d. Apple sells a computer to Paris Hilton.
+   e. Apple builds a computer to be sold next year.
+
+5. Find data on GDP and its components and compute the percentage of GDP for the following components for 1950, 1990, and the most recent year available.
+
+   a. Personal consumption expenditures
+   b. Gross private domestic investment
+   c. Government purchases
+   d. Net exports
+   e. National defense purchases
+   f. Imports
+
+   Do you see any stable relationships in the data? Do you see any trends? (Hint: You can find the data at [https://www.bea.gov](https://www.bea.gov), which is the website of the Bureau of Economic Analysis.)
+
+6. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Tina is the sole owner of Tina’s Lawn Mowing, Incorporated (TLM). In one year, TLM collects \$1,000,000 from customers to mow their lawns. TLM’s equipment depreciates in value by \$125,000. TLM pays \$600,000 to its workers, who pay \$140,000 in taxes on this income. TLM pays \$50,000 in corporate income taxes and pays Tina a dividend of \$150,000. Tina pays taxes of \$60,000 on this dividend income. TLM retains \$75,000 of earnings in the business to finance future expansion. How much does this economic activity contribute to each of the following?
+
+   a. GDP
+   b. NNP
+   c. National income
+   d. Compensation of employees
+   e. Proprietors’ income
+   f. Corporate profits
+   g. Personal income
+   h. Disposable personal income
+
+7. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Consider an economy that produces and consumes hot dogs and hamburgers. In the following table are data for two different years.
+
+   | Good | 2010 Quantity | 2010 Price | 2018 Quantity | 2018 Price |
+   | --- | --- | --- | --- | --- |
+   | Hot dogs | 200 | \$2 | 250 | \$4 |
+   | Hamburgers | 200 | \$3 | 500 | \$4 |
+
+   a. Using 2010 as the base year, compute the following statistics for each year: nominal GDP, real GDP, the implicit price deflator for GDP, and the CPI.
+
+   b. By what percentage did prices rise between 2010 and 2018? Give the answer for each good and also for the two measures of the overall price level. Compare the answers given by the Laspeyres and Paasche price indexes. Explain the difference.
+
+8. Abby consumes only apples. In year 1, red apples cost \$1 each, green apples cost \$2 each, and Abby buys 10 red apples. In year 2, red apples cost \$2, green apples cost \$1, and Abby buys 10 green apples.
+
+   a. Compute the CPI for apples for each year. Assume that year 1 is the base year in which the consumer basket is fixed. How does your index change from year 1 to year 2?
+   b. Compute Abby’s nominal spending on apples in each year. How does it change from year 1 to year 2?
+   c. Using year 1 as the base year, compute Abby’s real spending on apples in each year. How does it change from year 1 to year 2?
+   d. Defining the implicit price deflator as nominal spending divided by real spending, compute the deflator for each year. How does the deflator change from year 1 to year 2?
+   e. Suppose that Abby is equally happy eating red or green apples. How much has the true cost of living increased for Abby? Compare this answer to your answers to parts (a) and (d). What does this example tell you about Laspeyres and Paasche price indexes?
+
+9. ![](../images/chapter0/fig0-1-work-it-out-badge.png) An economy has 100 people divided among the following groups: 25 have full-time jobs, 20 have one part-time job, 5 have two part-time jobs, 10 would like to work and are looking for jobs, 10 would like to work but are so discouraged they have given up looking, 10 are running their own businesses, 10 are retired, and 10 are small children.
+
+   a. Calculate the labor force and the labor-force participation rate.
+   b. Calculate the number of unemployed and the unemployment rate.
+   c. Calculate total employment in two ways: as measured by the household survey and as measured by the establishment survey.
+
+10. In a speech that Senator Robert Kennedy gave when he was running for president in 1968, he said the following about GDP:
+
+    > [It] does not allow for the health of our children, the quality of their education, or the joy of their play. It does not include the beauty of our poetry or the strength of our marriages, the intelligence of our public debate or the integrity of our public officials. It measures neither our wit nor our courage, neither our wisdom nor our learning, neither our compassion nor our devotion to our country. It measures everything, in short, except that which makes life worthwhile, and it can tell us everything about America except why we are proud that we are Americans.
+
+    Was Robert Kennedy right? If so, why do we care about GDP?
+
+11. Consider whether each of the following events is likely to increase or decrease real GDP. In each case, do you think the well-being of the average person in society most likely changes in the same direction as real GDP? Why or why not?
+
+    a. A hurricane in Florida forces Disney World to shut down for a month.
+    b. The discovery of a new, easy-to-grow strain of wheat increases farm harvests.
+    c. Increased hostility between unions and management sparks a rash of strikes.
+    d. Firms throughout the economy experience falling demand, causing them to lay off workers.
+    e. Congress passes new environmental laws that prohibit firms from using production methods that emit large quantities of pollution.
+    f. More high school students drop out of school to take jobs mowing lawns.
+    g. Fathers around the country reduce their workweeks to spend more time with their children.
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. b　2. a　3. d　4. d　5. b　6. c

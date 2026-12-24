@@ -1,7 +1,7 @@
 ---
 title: "Chapter 7 Unemployment and the Labor Market"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 230-256
 printed_pages: none
 transcribed: 2026-12-23
@@ -403,3 +403,128 @@ Unemployment represents wasted resources. Unemployed workers have the potential 
 Unfortunately, neither frictional unemployment nor structural unemployment can be easily reduced. The government cannot make job search instantaneous, and it cannot easily bring wages closer to equilibrium levels. Zero unemployment is not a plausible goal for free-market economies.
 
 Yet public policy is not powerless in the fight to reduce unemployment. Job-training programs, the unemployment-insurance system, the minimum wage, and the laws governing collective bargaining are often topics of political debate. The policies we choose are likely to have important effects on the economy's natural rate of unemployment.
+
+
+## QUICK QUIZ
+
+1. The main goal of the unemployment insurance system is to reduce
+   a. the rate of job finding.
+   b. the rate of job separation.
+   c. frictional unemployment.
+   d. workers' uncertainty about their incomes.
+
+2. Although not a goal of the unemployment insurance system, one effect is that the system reduces
+   a. the rate of job finding.
+   b. the rate of job separation.
+   c. frictional unemployment.
+   d. workers' uncertainty about their incomes.
+
+3. According to the theory of efficiency wages, paying an above-equilibrium wage may increase all of the following except
+   a. the natural rate of unemployment.
+   b. worker turnover.
+   c. worker effort.
+   d. the quality of a firm's workforce.
+
+4. The main cause of the decline in labor force participation since 2007 is an increase in the number of
+   a. discouraged workers.
+   b. disabled workers.
+   c. retired workers.
+   d. people in school.
+
+5. If an economy has a large number of discouraged workers,
+   a. the unemployment rate will be high, and the employment-population ratio will be low.
+   b. the unemployment rate will be high, but the employment-population ratio will not be much affected.
+   c. the employment-population ratio will be low, but the unemployment rate will not be much affected.
+   d. neither the unemployment rate nor the employment-population ratio will be much affected.
+
+6. One explanation for the differing number of hours worked in the United States and western Europe is
+   a. higher taxes in Europe.
+   b. stronger unions in the United States.
+   c. greater taste for leisure in the United States.
+   d. more numerous languages in Europe.
+
+## SUMMARY
+
+1. The natural rate of unemployment is the steady-state rate of unemployment. It depends on the rate of job separation and the rate of job finding.
+
+2. Because it takes time for workers to search for the jobs that best suit their individual skills and tastes, some frictional unemployment is inevitable. Various government policies, such as unemployment insurance, alter the amount of frictional unemployment.
+
+3. Structural unemployment results when the real wage remains above the level that equilibrates labor supply and labor demand. Minimum-wage legislation is one cause of wage rigidity. Unions and the threat of unionization are another. Finally, efficiency-wage theories suggest that firms may find it profitable to keep wages high despite an excess supply of labor.
+
+4. Whether we conclude that most unemployment is short-term or long-term depends on how we look at the data. Most spells of unemployment are short. Yet most weeks of unemployment are attributable to the small number of long-term unemployed.
+
+5. The unemployment rates among demographic groups differ substantially. In particular, the unemployment rates for younger workers are much higher than for older workers. This results from a difference in the rate of job separation rather than from a difference in the rate of job finding.
+
+6. Individuals who have recently entered the labor force, including both new entrants and reentrants, make up about one-third of the unemployed. Transitions into and out of the labor force make unemployment statistics more difficult to interpret.
+
+7. American and European labor markets exhibit some significant differences. In recent years, Europe has experienced significantly more unemployment than the United States. In addition, because of higher unemployment, shorter workweeks, more holidays, and earlier retirement, Europeans work fewer hours than Americans.
+
+## KEY CONCEPTS
+
+| Natural rate of unemployment | Unemployment insurance | Insiders versus outsiders |
+|---|---|---|
+| Frictional unemployment | Wage rigidity | Efficiency wages |
+| Sectoral shift | Structural unemployment | Discouraged workers |
+
+## QUESTIONS FOR REVIEW
+
+1. What determines the natural rate of unemployment?
+
+2. Describe the difference between frictional unemployment and structural unemployment.
+
+3. Give three explanations of why the real wage may remain above the level that equilibrates labor supply and labor demand.
+
+4. Is most unemployment long-term or short-term? Explain your answer.
+
+5. Do Europeans work more or fewer hours than Americans? List three hypotheses that have been suggested to explain the difference.
+
+## PROBLEMS AND APPLICATIONS
+
+1. Answer the following questions about your own experience in the labor force.
+   a. When you or one of your friends is looking for a part-time job, how many weeks does it typically take? After you find a job, how many weeks does it typically last?
+   b. From your estimates, calculate (in a rate per week) your rate of job finding, $f$, and your rate of job separation, $s$. (*Hint:* If $f$ is the rate of job finding, then the average spell of unemployment is $1/f$.)
+   c. What is the natural rate of unemployment for the population you represent?
+
+2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • The residents of a certain dormitory have collected the following data: people who live in the dorm can be classified as either involved in a relationship or uninvolved. Among involved people, 10 percent experience a breakup of their relationship every month. Among uninvolved people, 5 percent enter into a relationship every month. What is the steady-state fraction of residents who are uninvolved?
+
+3. In this chapter we saw that the steady-state rate of unemployment is $U/L=s/(s+f)$. Suppose that the unemployment rate does not begin at this level. Show that unemployment will evolve over time and reach this steady state. (*Hint:* Express the change in the number of unemployed as a function of $s$, $f$, and $U$. Then show that if unemployment is above the natural rate, unemployment falls, and if unemployment is below the natural rate, unemployment rises.)
+
+4. Suppose that Congress passes legislation making it more difficult for firms to fire workers. (An example is a law requiring severance pay for fired workers.) If this legislation reduces the rate of job separation without affecting the rate of job finding, how would the natural rate of unemployment change? Do you think it is plausible that the legislation would not affect the rate of job finding? Why or why not?
+
+5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider an economy with the following Cobb-Douglas production function:
+
+$$Y=5K^{1/3}L^{2/3}.$$
+
+   a. Derive the equation describing labor demand in this economy as a function of the real wage and the capital stock. (*Hint:* Review Chapter 3.)
+   b. The economy has 27,000 units of capital and a labor force of 1,000 workers. Assuming that factor prices adjust to equilibrate supply and demand, calculate the real wage, the total output, and the total amount earned by workers.
+   c. Now suppose that Congress, concerned about the welfare of the working class, passes a law setting a minimum wage that is 10 percent above the equilibrium wage you derived in part (b). Assuming that Congress cannot dictate how many workers are hired at the mandated wage, what are the effects of this law? Specifically, calculate what happens to the real wage, the employment, the output, and the total amount earned by workers.
+   d. Does Congress succeed in its goal of helping the working class? Explain.
+   e. Do you think that this analysis provides a good way of thinking about a minimum-wage law? Why or why not?
+
+6. Suppose that a country experiences a reduction in productivity—that is, an adverse shock to the production function.
+   a. What happens to the labor demand curve?
+   b. How would this change in productivity affect the labor market—that is, employment, unemployment, and real wages—if the labor market is always in equilibrium?
+   c. How would this change in productivity affect the labor market if unions prevent real wages from falling?
+
+7. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider an economy with two sectors: manufacturing and services. Demand for labor in manufacturing and services are described by these equations:
+
+$$L_m=200-6W_m$$
+
+$$L_s=100-4W_s$$
+
+   where $L$ is labor (in number of workers), $W$ is the wage (in dollars), and the subscripts denote the sectors. The economy has 100 workers who are willing and able to work in either sector.
+   a. If workers are free to move between sectors, what relationship will there be between $W_m$ and $W_s$?
+   b. Suppose that the condition in part (a) holds, and wages adjust to equilibrate labor supply and labor demand. Calculate the wage and employment in each sector.
+   c. Suppose a union establishes itself in manufacturing and pushes the manufacturing wage to \$25. Calculate employment in manufacturing.
+   d. In the aftermath of the unionization of manufacturing, all workers who cannot get the highly paid union jobs move to the service sector. Calculate the wage and employment in services.
+   e. Now suppose that workers have a *reservation wage* of \$15—that is, rather than take a job at a wage below \$15, they would rather wait for a \$25 union job to open up. Calculate the wage and employment in each sector. What is the economy's unemployment rate?
+
+8. When workers' wages rise, their decision about how much time to spend working is affected in two conflicting ways—as you may have learned in courses in microeconomics. The income effect is the impulse to work less because greater incomes mean workers can afford to consume more leisure. The substitution effect is the impulse to work more because the reward for working an additional hour has risen (equivalently, the opportunity cost of leisure has gone up). Apply these concepts to Blanchard's hypothesis about American and European tastes for leisure. On which side of the Atlantic do income effects appear larger than substitution effects? On which side do the two effects approximately cancel? Do you think it is a reasonable hypothesis that tastes for leisure vary by geography? Why or why not?
+
+9. In any city at any time, some of the stock of usable office space is vacant. This vacant office space is unemployed capital. How would you explain this phenomenon? In particular, which approach to explaining unemployed labor applies best to unemployed capital? Do you think unemployed capital is a social problem? Explain your answer.
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. d　2. a　3. b　4. c　5. c　6. a

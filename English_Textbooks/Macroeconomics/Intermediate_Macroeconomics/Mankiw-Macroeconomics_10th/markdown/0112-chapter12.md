@@ -1,7 +1,7 @@
 ---
 title: "Chapter 12 Aggregate Demand II: Applying the IS–LM Model"
 book: "Macroeconomics, 10th Edition"
-source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
+source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th_Edition.pdf"
 pdf_pages: 386-415
 printed_pages: none
 transcribed: 2026-12-24
@@ -347,3 +347,195 @@ There are, however, limits to how negative interest rates can become. If they ar
 The purpose of this chapter and the previous one has been to deepen our understanding of aggregate demand. We now have the tools to analyze the effects of monetary and fiscal policy in both the long run and the short run. In the long run, prices are flexible, and we use the classical analysis of Parts Two and Three of this book. In the short run, prices are sticky, and we use the *IS–LM* model to examine how changes in policy influence the economy.
 
 The model in this and the previous chapter provides the basic framework for analyzing the economy in the short run, but it is not the whole story. In Chapter 13 we examine how international interactions affect the theory of aggregate demand. In Chapter 14 we examine the theory behind short-run aggregate supply. Subsequent chapters further refine the theory and examine various issues that arise as the theory is applied to formulate macroeconomic policy. The *IS–LM* model presented in this and the previous chapter provides the starting point for this further analysis.
+
+
+## QUICK QUIZ
+
+1. In the IS–LM model, which of the following causes income to decline and the interest rate to rise?
+   a. an increase in taxes
+   b. a decrease in taxes
+   c. an increase in the money supply
+   d. a decrease in the money supply
+
+2. In the IS–LM model, which of the following causes both the interest rate and income to decline?
+   a. an increase in taxes
+   b. a decrease in taxes
+   c. an increase in the money supply
+   d. a decrease in the money supply
+
+3. If the Fed holds the interest rate constant in response to an increase in government purchases, the money supply will ______, and the impact on income will be ______ than if the money supply were held constant.
+   a. increase, larger
+   b. increase, smaller
+   c. decrease, larger
+   d. decrease, smaller
+
+4. Suppose the sudden death of a popular president reduces consumer confidence, inducing people to save more. To stabilize aggregate demand, the Fed should
+   a. increase the money supply to raise interest rates.
+   b. increase the money supply to lower interest rates.
+   c. decrease the money supply to raise interest rates.
+   d. decrease the money supply to lower interest rates.
+
+5. If output is above its natural level, over time the price level will ______, shifting the ______ curve and moving the economy toward its long-run equilibrium.
+   a. rise, IS
+   b. rise, LM
+   c. fall, IS
+   d. fall, LM
+
+6. The severity of the Great Depression may be partly explained by an increase in expected
+   a. inflation, which raised nominal interest rates above real interest rates.
+   b. inflation, which raised real interest rates above nominal interest rates.
+   c. deflation, which raised nominal interest rates above real interest rates.
+   d. deflation, which raised real interest rates above nominal interest rates.
+
+## SUMMARY
+
+1. The IS–LM model is a general theory of the aggregate demand for goods and services. The exogenous variables in the model are fiscal policy, monetary policy, and the price level. The model explains two endogenous variables: the interest rate and national income.
+
+2. The IS curve represents the negative relationship between the interest rate and income that arises from equilibrium in the market for goods and services. The LM curve represents the positive relationship between the interest rate and income that arises from equilibrium in the market for real money balances. Equilibrium in the IS–LM model—the intersection of the IS and LM curves—represents simultaneous equilibrium in the market for goods and services and in the market for real money balances.
+
+3. The aggregate demand curve summarizes the results from the IS–LM model by showing equilibrium income at any given price level. The aggregate demand curve slopes downward because a lower price level increases real money balances, lowers the interest rate, stimulates investment spending, and thereby raises equilibrium income.
+
+4. Expansionary fiscal policy—an increase in government purchases or a decrease in taxes—shifts the IS curve to the right. This shift in the IS curve increases the interest rate and income. The increase in income represents a rightward shift of the aggregate demand curve. Similarly, contractionary fiscal policy shifts the IS curve to the left, lowers the interest rate and income, and shifts the aggregate demand curve to the left.
+
+5. Expansionary monetary policy shifts the LM curve downward. This shift in the LM curve lowers the interest rate and raises income. The increase in income represents a rightward shift of the aggregate demand curve. Similarly, contractionary monetary policy shifts the LM curve upward, raises the interest rate, lowers income, and shifts the aggregate demand curve to the left.
+
+## KEY CONCEPTS
+
+| Monetary transmission mechanism | Pigou effect | Liquidity trap |
+|---|---|---|
+| | Debt-deflation theory | |
+
+## QUESTIONS FOR REVIEW
+
+1. Explain why the aggregate demand curve slopes downward.
+
+2. What is the impact of an increase in taxes on the interest rate, income, consumption, and investment?
+
+3. What is the impact of a decrease in the money supply on the interest rate, income, consumption, and investment?
+
+4. Describe the possible effects of falling prices on equilibrium income.
+
+## PROBLEMS AND APPLICATIONS
+
+1. According to the IS–LM model, what happens in the short run to the interest rate, income, consumption, and investment under the following circumstances? Be sure your answer includes an appropriate graph.
+   a. The central bank increases the money supply.
+   b. The government increases government purchases.
+   c. The government increases taxes.
+   d. The government increases government purchases and taxes by equal amounts.
+
+2. Use the IS–LM model to predict the short-run effects of each of the following shocks on income, the interest rate, consumption, and investment. In each case, explain what the Fed should do to keep income at its initial level. Be sure to use a graph in each of your answers.
+   a. After the invention of a new high-speed computer chip, many firms decide to upgrade their computer systems.
+   b. A wave of credit card fraud increases the frequency with which people make transactions in cash.
+   c. A best seller titled *Retire Rich* convinces the public to increase the percentage of their income devoted to saving.
+   d. The appointment of a new "dovish" Fed chair increases expected inflation.
+
+3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider the economy of Hicksonia.
+   a. The consumption function is given by
+
+      $$C=300+0.6(Y-T).$$
+
+      The investment function is
+
+      $$I=700-80r.$$
+
+      Government purchases and taxes are both 500. For this economy, graph the IS curve for $r$ ranging from 0 to 8.
+   b. The money demand function in Hicksonia is
+
+      $$(M/P)^{d}=Y-200r.$$
+
+      The money supply $M$ is 3,000, and the price level $P$ is 3. Graph the LM curve for $r$ ranging from 0 to 8.
+   c. Find the equilibrium interest rate $r$ and equilibrium income $Y$.
+   d. Suppose that government purchases are increased from 500 to 700. How does the IS curve shift? What are the new equilibrium interest rate and income?
+   e. Suppose instead that the money supply is increased from 3,000 to 4,500. How does the LM curve shift? What are the new equilibrium interest rate and income?
+   f. With the initial values for monetary and fiscal policy, suppose the price level rises from 3 to 5. What happens? What are the new equilibrium interest rate and income?
+   g. For the initial value of monetary and fiscal policy, derive and graph an equation for the aggregate demand curve. What happens to this aggregate demand curve if fiscal or monetary policy changes, as in parts (d) and (e)?
+
+4. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy is initially described by the following equations:
+
+   $$C=500+0.75(Y-T)$$
+
+   $$I=1{,}000-50r$$
+
+   $$M/P=Y-200r$$
+
+   $$G=1{,}000$$
+
+   $$T=1{,}000$$
+
+   $$M=6{,}000$$
+
+   $$P=2$$
+
+   a. Derive and graph the IS curve and the LM curve. Calculate the equilibrium interest rate and income. Label that point A on your graph.
+   b. Suppose a newly elected president cuts taxes by 20 percent. Assuming that the money supply is held constant, what are the new equilibrium interest rate and income? What is the tax multiplier?
+   c. Now assume that the central bank adjusts the money supply to hold the interest rate constant. What is the new equilibrium income? What must the new money supply be? What is the tax multiplier?
+   d. Now assume that the central bank adjusts the money supply to hold income constant. What is the new equilibrium interest rate? What must the money supply be? What is the tax multiplier?
+   e. Show the equilibrium you calculated in parts (b), (c), and (d) on the graph you drew in part (a). Label them points B, C, and D.
+
+5. Determine whether each of the following statements is true or false and explain why. For each true statement, discuss whether there is anything unusual about the impact of monetary and fiscal policy in that special case.
+   a. If investment does not depend on the interest rate, the LM curve is horizontal.
+   b. If investment does not depend on the interest rate, the IS curve is vertical.
+   c. If money demand does not depend on the interest rate, the IS curve is horizontal.
+   d. If money demand does not depend on the interest rate, the LM curve is vertical.
+   e. If money demand does not depend on income, the LM curve is horizontal.
+   f. If money demand is extremely sensitive to the interest rate, the LM curve is horizontal.
+
+6. Monetary policy and fiscal policy often change at the same time.
+   a. Suppose the government wants to raise investment but keep output constant. In the IS–LM model, what mix of monetary and fiscal policy will achieve this goal?
+   b. In the early 1980s, the U.S. government cut taxes and ran a budget deficit while the Fed pursued a tight monetary policy. What effect should this policy mix have?
+
+7. Use the IS–LM diagram to describe both the short-run effects and the long-run effects of the following changes on national income, the interest rate, the price level, consumption, investment, and real money balances.
+   a. An increase in the money supply
+   b. An increase in government purchases
+   c. An increase in taxes
+
+8. The Fed is considering two alternative monetary policies:
+   - Holding the money supply constant and letting the interest rate adjust
+   - Adjusting the money supply to hold the interest rate constant
+
+   In the IS–LM model, which policy will better stabilize output under the following conditions? Explain your answer.
+   a. All shocks to the economy arise from exogenous changes in the demand for goods and services.
+   b. All shocks to the economy arise from exogenous changes in the demand for money.
+
+9. Suppose the demand for real money balances depends on disposable income. That is, the money demand function is
+
+   $$M/P=L(r,\,Y-T).$$
+
+   Using the IS–LM model, discuss whether this change in the money demand function alters the following.
+   a. The analysis of changes in government purchases
+   b. The analysis of changes in taxes
+
+10. This problem asks you to analyze the IS–LM model algebraically. Suppose consumption is a linear function of disposable income:
+
+    $$C(Y-T)=a+b(Y-T),$$
+
+    where $a>0$ and $0<b<1$. The parameter $b$ is the marginal propensity to consume, and the parameter $a$ is a constant sometimes called autonomous consumption. Suppose also that investment is a linear function of the interest rate:
+
+    $$I(r)=c-dr,$$
+
+    where $c>0$ and $d>0$. The parameter $d$ measures the sensitivity of investment to the interest rate, and the parameter $c$ is a constant sometimes called autonomous investment.
+    a. Solve for $Y$ as a function of $r$, the exogenous variables $G$ and $T$, and the model's parameters $a$, $b$, $c$, and $d$.
+    b. How does the slope of the IS curve depend on the parameter $d$, the interest sensitivity of investment? Refer to your answer to part (a) and explain the intuition.
+    c. Which will cause a bigger horizontal shift in the IS curve, a \$100 tax cut or a \$100 increase in government spending? Refer to your answer to part (a) and explain the intuition.
+
+    Now suppose demand for real money balances is a linear function of income and the interest rate:
+
+    $$L(r,\,Y)=eY-fr,$$
+
+    where $e>0$ and $f>0$. The parameter $e$ measures the sensitivity of money demand to income, while the parameter $f$ measures the sensitivity of money demand to the interest rate.
+    d. Solve for $r$ as a function of $Y$, $M$, and $P$ and the parameters $e$ and $f$.
+    e. Using your answer to part (d), determine whether the LM curve is steeper for large or small values of $f$ and explain the intuition.
+    f. How does the size of the shift in the LM curve resulting from a \$100 increase in $M$ depend on
+       i. the value of the parameter $e$, the income sensitivity of money demand?
+       ii. the value of the parameter $f$, the interest sensitivity of money demand?
+    g. Use your answers to parts (a) and (d) to derive an expression for the aggregate demand curve. Your expression should show $Y$ as a function of $P$, exogenous policy variables $M$, $G$, and $T$, and the model's parameters. This expression should not contain $r$.
+    h. Use your answer to part (g) to prove that the aggregate demand curve has a negative slope.
+    i. Use your answer to part (g) to prove that increases in $G$ and $M$ and decreases in $T$ shift the aggregate demand curve to the right.
+
+    How does this result change if the parameter $f$, the interest sensitivity of money demand, equals zero? Explain the intuition for your result.
+
+> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+
+## ANSWERS TO QUICK QUIZ
+
+1. d　2. a　3. a　4. b　5. b　6. d
