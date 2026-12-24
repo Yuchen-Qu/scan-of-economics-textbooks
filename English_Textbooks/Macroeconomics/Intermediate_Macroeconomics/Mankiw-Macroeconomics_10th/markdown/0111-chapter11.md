@@ -2,9 +2,9 @@
 title: "Chapter 11 Aggregate Demand I: Building the IS–LM Model"
 book: "Macroeconomics, 10th Edition"
 source_pdf: "D:/Document/textbooks/宏观经济学/中级宏观经济学/英文/(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf"
-pdf_pages: 358-377
+pdf_pages: 358-385
 printed_pages: none
-transcribed: 2026-12-23
+transcribed: 2026-12-24
 ---
 
 # Chapter 11 Aggregate Demand I: Building the IS–LM Model
@@ -201,7 +201,7 @@ It is unclear, however, how to use these estimates from regional economies to dr
 
 Although these two problems suggest that national multipliers are smaller than regional multipliers, a third problem works in the opposite direction. In a small regional economy, such as a state, many of the goods and services people buy are imported from neighboring states, whereas imports are a smaller share of a large national economy. When imports play a larger role, the marginal propensity to consume on domestic goods (those made within the state) is smaller. As the Keynesian cross describes, a smaller marginal propensity to consume on domestic goods leads to smaller second- and third-round effects and, thereby, a smaller multiplier. For this reason, national multipliers could be larger than regional multipliers.
 
-The bottom line from studies of regional economies is that the demand from government purchases can exert a strong influence on economic activity. But the size of that effect as measured by the multiplier at the national level remains open to debate.
+The bottom line from studies of regional economies is that the demand from government purchases can exert a strong influence on economic activity. But the size of that effect as measured by the multiplier at the national level remains open to debate.[6]
 
 ### The Interest Rate, Investment, and the IS Curve
 
@@ -234,3 +234,99 @@ Figure 11-8 uses the Keynesian cross to show how an increase in government purch
 We can use the Keynesian cross to see how other changes in fiscal policy shift the *IS* curve. Because a decrease in taxes also expands expenditure and income, it shifts the *IS* curve outward as well. A decrease in government purchases or an increase in taxes reduces income; therefore, such a change in fiscal policy shifts the *IS* curve inward.
 
 In summary, the *IS* curve shows the combinations of the interest rate and income that are consistent with equilibrium in the market for goods and services. The *IS* curve is drawn for a given fiscal policy. Changes in fiscal policy that raise the demand for goods and services shift the *IS* curve to the right. Changes in fiscal policy that reduce the demand for goods and services shift the *IS* curve to the left.
+
+## 11-2 The Money Market and the LM Curve
+
+The *LM* curve plots the relationship between the interest rate and the level of income that arises in the market for money balances. To understand this relationship, we begin by looking at a theory of the interest rate called the theory of liquidity preference.
+
+### The Theory of Liquidity Preference
+
+In his classic work *The General Theory*, Keynes offered his view of how the interest rate is determined in the short run. His explanation is called the theory of liquidity preference because it posits that the interest rate adjusts to balance the supply and demand for the economy's most liquid asset—money. Just as the Keynesian cross is a building block for the *IS* curve, the theory of liquidity preference is a building block for the *LM* curve.
+
+To develop this theory, we begin with the supply of real money balances. If $M$ stands for the supply of money and $P$ stands for the price level, then $M/P$ is the supply of real money balances. The theory of liquidity preference assumes there is a fixed supply of real money balances. That is,
+
+$$(M/P)^{s}=\bar{M}/\bar{P}.$$
+
+The money supply $M$ is an exogenous policy variable chosen by a central bank, such as the Federal Reserve. The price level $P$ is also an exogenous variable in this model. (We take the price level as given because the *IS–LM* model explains the short run when the price level is fixed.) These assumptions imply that the supply of real money balances is fixed and, in particular, does not depend on the interest rate. Thus, when we plot the supply of real money balances against the interest rate in Figure 11-9, we obtain a vertical supply curve.
+
+![Figure 11-9](../images/chapter11/fig11-9-theory-of-liquidity-preference.png)
+
+**Figure 11-9 The Theory of Liquidity Preference** The supply and demand for real money balances determine the interest rate. The supply curve for real money balances is vertical because the quantity of real money balances supplied does not depend on the interest rate. The demand curve slopes downward because a higher interest rate raises the cost of holding money and thus lowers the quantity demanded. At the equilibrium interest rate, the quantity of real money balances demanded equals the quantity supplied.
+
+Next, consider the demand for real money balances. The theory of liquidity preference posits that the interest rate is one determinant of how much money people choose to hold. The underlying reason is that the interest rate is the opportunity cost of holding money: it is what you forgo by holding some of your assets as money, which does not bear interest, instead of as interest-bearing bank deposits or bonds. When the interest rate rises, people want to hold less of their wealth in the form of money. We can write the demand for real money balances as
+
+$$(M/P)^{d}=L(r).$$
+
+where the function $L(\ )$ shows that the quantity of money demanded depends on the interest rate. The demand curve in Figure 11-9 slopes downward because higher interest rates reduce the quantity of real money balances demanded.[7]
+
+According to the theory of liquidity preference, the supply and demand for real money balances determine what interest rate prevails in the economy. That is, the interest rate adjusts to equilibrate the money market. As the figure shows, at the equilibrium interest rate, the quantity of real money balances demanded equals the quantity supplied.
+
+How does the interest rate get to this equilibrium of money supply and money demand? The adjustment occurs because whenever the money market is not in equilibrium, people try to adjust their portfolios of assets and, in the process, alter the interest rate. For instance, if the interest rate is above the equilibrium level, the quantity of real money balances supplied exceeds the quantity demanded. Individuals holding the excess supply of money try to convert some of their non-interest-bearing money into interest-bearing bank deposits or bonds. Banks and bond issuers, which prefer to pay lower interest rates, respond to this excess supply of money by lowering the interest rates they offer. Conversely, if the interest rate is below the equilibrium level, so that the quantity of money demanded exceeds the quantity supplied, individuals try to obtain money by selling bonds or making bank withdrawals. To attract now-scarcer funds, banks and bond issuers respond by increasing the interest rates they offer. Eventually, the interest rate reaches the equilibrium level, at which people are content with their portfolios of monetary and nonmonetary assets.
+
+Now that we know how the interest rate is determined, we can use the theory of liquidity preference to show how the interest rate responds to changes in the supply of money. Suppose, for instance, the Fed decreases the money supply. A fall in $M$ reduces $M/P$ because $P$ is fixed. The supply of real money balances shifts to the left, as in Figure 11-10. The equilibrium interest rate rises from $r_{1}$ to $r_{2}$, and the higher interest rate makes people satisfied to hold the smaller quantity of real money balances. The opposite occurs if the Fed increases the money supply. Thus, according to the theory of liquidity preference, a decrease in the money supply raises the interest rate, and an increase in the money supply lowers the interest rate.
+
+![Figure 11-10](../images/chapter11/fig11-10-reduction-in-money-supply.png)
+
+**Figure 11-10 A Reduction in the Money Supply in the Theory of Liquidity Preference** If the price level is fixed, a reduction in the money supply from $M_{1}$ to $M_{2}$ reduces the supply of real money balances. The equilibrium interest rate therefore rises from $r_{1}$ to $r_{2}$.
+
+### Case Study: Does a Monetary Tightening Raise or Lower Interest Rates?
+
+How does a tightening of monetary policy influence nominal interest rates? According to the theories we have been developing, the answer depends on the time horizon. Our analysis of the Fisher effect in Chapter 5 suggests that, in the long run when prices are flexible, a reduction in money growth would lower inflation, resulting in lower nominal interest rates. Yet the theory of liquidity preference predicts that, in the short run when prices are sticky, anti-inflationary monetary policy would lead to falling real money balances and higher interest rates.
+
+Both conclusions are consistent with experience. A good example occurred during the early 1980s, when the U.S. economy saw a large and quick reduction in inflation.
+
+Here's the background: by the late 1970s, inflation in the U.S. economy had reached the double-digit range and was a major national problem. In 1979 consumer prices were rising at a rate of 11.3 percent per year. In October of that year, only two months after becoming Fed chair, Paul Volcker decided that it was time to change course. He announced that monetary policy would aim to reduce inflation. This announcement began a period of tight money that, by 1983, brought the inflation rate down to 3.2 percent.
+
+Let's look at what happened to nominal interest rates. In the period immediately after the October 1979 announcement of tighter monetary policy, we see a fall in real money balances and a rise in the interest rate—just as the theory of liquidity preference predicts. Nominal interest rates on three-month Treasury bills rose from 10.3 percent just before the October 1979 announcement to 11.4 percent in 1980 and 14.0 percent in 1981. Yet these high interest rates were only temporary. As Volcker's change in monetary policy lowered inflation and expectations of inflation, nominal interest rates gradually fell, reaching 6.0 percent in 1986.
+
+This episode illustrates a general lesson: to understand the link between monetary policy and nominal interest rates, we need to keep in mind both the theory of liquidity preference and the Fisher effect. A monetary tightening leads to higher nominal interest rates in the short run and lower nominal interest rates in the long run.
+
+### Income, Money Demand, and the LM Curve
+
+Having developed the theory of liquidity preference as an explanation for how the interest rate is determined, we can now use the theory to derive the *LM* curve. We begin by considering the following question: How does a change in the economy's income $Y$ affect the market for real money balances? The answer (which should be familiar from Chapter 5) is that income affects the demand for money. When income is high, expenditure is high, and people engage in more transactions that require the use of money. Thus, greater income implies greater money demand. We can express these ideas by writing the money demand function as
+
+$$(M/P)^{d}=L(r, Y).$$
+
+The quantity of real money balances demanded is negatively related to the interest rate and positively related to income.
+
+Using the theory of liquidity preference, we can figure out what happens to the equilibrium interest rate when income changes. For example, consider what happens in Figure 11-11 when income increases from $Y_{1}$ to $Y_{2}$. As panel (a) illustrates, this increase in income shifts the money demand curve to the right. With the supply of real money balances unchanged, the interest rate must rise from $r_{1}$ to $r_{2}$ to equilibrate the money market. Therefore, according to the theory of liquidity preference, higher income leads to a higher interest rate.
+
+![Figure 11-11](../images/chapter11/fig11-11-deriving-lm-curve.png)
+
+**Figure 11-11 Deriving the LM Curve** Panel (a) shows the market for real money balances: an increase in income from $Y_{1}$ to $Y_{2}$ raises the demand for money and thus raises the interest rate from $r_{1}$ to $r_{2}$. Panel (b) shows the *LM* curve summarizing this relationship between the interest rate and income: the higher the level of income, the higher the interest rate.
+
+The *LM* curve shown in panel (b) of Figure 11-11 summarizes this relationship between income and the interest rate. Each point on the *LM* curve represents equilibrium in the money market, and the curve shows how the equilibrium interest rate depends on income. The higher the level of income, the higher the demand for real money balances, and the higher the equilibrium interest rate. For this reason, the *LM* curve slopes upward.
+
+### How Monetary Policy Shifts the LM Curve
+
+The *LM* curve tells us the interest rate that equilibrates the money market at any level of income. Yet, as we saw earlier, the equilibrium interest rate also depends on the supply of real money balances $M/P$. This means that the *LM* curve is drawn for a given supply of real money balances. If real money balances change—for example, if the Fed alters the money supply—the *LM* curve shifts.
+
+We can use the theory of liquidity preference to understand how monetary policy shifts the *LM* curve. Suppose the Fed decreases the money supply from $M_{1}$ to $M_{2}$, causing the supply of real money balances to fall from $M_{1}/P$ to $M_{2}/P$. Figure 11-12 shows what happens. Holding constant income and thus the demand curve for real money balances, we see that a reduction in the supply of real money balances raises the interest rate that equilibrates the money market. Hence, a decrease in the money supply shifts the *LM* curve upward.
+
+![Figure 11-12](../images/chapter11/fig11-12-reduction-money-supply-shifts-lm.png)
+
+**Figure 11-12 A Reduction in the Money Supply Shifts the LM Curve Upward** Panel (a) shows that for any given income $\bar{Y}$, a reduction in the money supply raises the interest rate that equilibrates the money market. Therefore, the *LM* curve in panel (b) shifts upward.
+
+In summary, the *LM* curve shows the combinations of the interest rate and income that are consistent with equilibrium in the market for real money balances. The *LM* curve is drawn for a given supply of real money balances. Decreases in the supply of real money balances shift the *LM* curve upward. Increases in the supply of real money balances shift the *LM* curve downward.
+
+## 11-3 Conclusion: The Short-Run Equilibrium
+
+We now have all the pieces of the *IS–LM* model. The two equations of this model are
+
+$$\begin{aligned}Y=C(Y-T)+I(r)&\quad \text{IS}\\ M/P=L(r, Y)&\quad \text{LM}.\end{aligned}$$
+
+The model takes fiscal policy $G$ and $T$, monetary policy $M$, and the price level $P$ as exogenous. Given these exogenous variables, the *IS* curve provides the combinations of $r$ and $Y$ that satisfy the equation representing the goods market, and the *LM* curve provides the combinations of $r$ and $Y$ that satisfy the equation representing the money market. These two curves are shown together in Figure 11-13.
+
+![Figure 11-13](../images/chapter11/fig11-13-is-lm-equilibrium.png)
+
+**Figure 11-13 Equilibrium in the IS–LM Model** The intersection of the *IS* and *LM* curves represents simultaneous equilibrium in the market for goods and services and in the market for real money balances for given values of government spending, taxes, the money supply, and the price level.
+
+The equilibrium of the economy is the point at which the *IS* curve and the *LM* curve cross. This point gives the interest rate $r$ and income $Y$ that satisfy conditions for equilibrium in both the goods market and the money market. In other words, at this intersection, actual expenditure equals planned expenditure, and the demand for real money balances equals the supply.
+
+As we conclude this chapter, let's recall that our goal in developing the *IS–LM* model is to analyze short-run fluctuations in economic activity. Figure 11-14 shows how the different pieces of our theory fit together.
+
+In this chapter we developed the Keynesian cross and the theory of liquidity preference as building blocks for the *IS–LM* model. As we discuss in the next chapter, the *IS–LM* model helps explain the position and slope of the aggregate demand curve. The aggregate demand curve, in turn, is a piece of the model of aggregate supply and aggregate demand, which economists use to explain the short-run effects of policy changes and other events on national income.
+
+![Figure 11-14](../images/chapter11/fig11-14-theory-short-run-fluctuations.png)
+
+**Figure 11-14 The Theory of Short-Run Fluctuations** This schematic diagram shows how the different pieces of the theory of short-run fluctuations fit together. The Keynesian cross explains the *IS* curve, and the theory of liquidity preference explains the *LM* curve. The *IS* and *LM* curves together yield the *IS–LM* model, which explains the aggregate demand curve. The aggregate demand curve is part of the model of aggregate supply and aggregate demand. Economists use this model to explain short-run fluctuations in economic activity.

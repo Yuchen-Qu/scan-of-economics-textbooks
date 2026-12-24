@@ -5,7 +5,7 @@
 - 底本：`(N._Gregory_Mankiw)_Macroeconomics_10th Edition.pdf`，719 页
 - 版式：709×879 pt 单栏；**原生电子版，有完整文字层，无页脚页码**
 - 结构：5 篇 19 章，正文 PDF 44–636；无篇扉页
-- 批数：41 批（前置 1 + 正文 38 + 后置 2），正文平均 15.6 页/批
+- 批数：42 批（前置 1 + 正文 39 + 后置 2），正文平均 15 页/批
 
 ## 成品规范（给读结果的人）
 
@@ -31,18 +31,18 @@
 | 第 8 章 Economic Growth I | 257–289 | 3 | 3 | 已完成（2026-12-23） |
 | 第 9 章 Economic Growth II | 290–326 | 3 | 3 | 已完成（2026-12-23） |
 | 第 10 章 Introduction to Economic Fluctuations | 327–357 | 2 | 2 | 已完成（2026-12-23） |
-| 第 11 章 Aggregate Demand I: Building the IS–LM Model | 358–385 | 2 | 1 | 进行中（11-1 已录，2026-12-23） |
-| 第 12 章 Aggregate Demand II | 386–415 | 2 | 0 | 未扫 |
-| 第 13 章 The Open Economy Revisited | 416–459 | 2 | 0 | 未扫 |
-| 第 14 章 Aggregate Supply and the Short-Run Tradeoff | 460–488 | 2 | 0 | 未扫 |
-| 第 15 章 A Dynamic Model of Economic Fluctuations | 489–527 | 2 | 0 | 未扫 |
-| 第 16 章 Alternative Perspectives on Stabilization Policy | 528–551 | 1 | 0 | 未扫 |
-| 第 17 章 Government Debt and Budget Deficits | 552–578 | 1 | 0 | 未扫 |
-| 第 18 章 The Financial System | 579–603 | 1 | 0 | 未扫 |
-| 第 19 章 The Microfoundations of Consumption and Investment | 604–636 | 2 | 0 | 未扫 |
-| 后置（Epilogue / Glossary） | 637–667 | 2 | 0 | 未扫 |
+| 第 11 章 Aggregate Demand I: Building the IS–LM Model | 358–385 | 2 | 2 | 已完成（2026-12-24） |
+| 第 12 章 Aggregate Demand II | 386–415 | 2 | 2 | 已完成（2026-12-24） |
+| 第 13 章 The Open Economy Revisited | 416–459 | 2 | 2 | 已完成（2026-12-24） |
+| 第 14 章 Aggregate Supply and the Short-Run Tradeoff | 460–488 | 2 | 2 | 已完成（2026-12-24） |
+| 第 15 章 A Dynamic Model of Economic Fluctuations | 489–527 | 2 | 2 | 已录（2026-12-24） |
+| 第 16 章 Alternative Perspectives on Stabilization Policy | 528–551 | 1 | 1 | 已录（2026-12-24，第 16 章收官） |
+| 第 17 章 Government Debt and Budget Deficits | 552–578 | 1 | 1 | 已录（2026-12-24，第 17 章收官） |
+| 第 18 章 The Financial System | 579–603 | 2 | 2 | 已录（2026-12-24，第 18 章收官） |
+| 第 19 章 The Microfoundations of Consumption and Investment | 604–636 | 2 | 2 | 已录（2026-12-24，第 19 章收官） |
+| 后置（Epilogue / Glossary） | 637–667 | 2 | 2 | 已录（2026-12-24） |
 
-**合计：41 批（前置 1 + 正文 38 + 后置 2），已录 25 批，剩 16 批。**
+**合计：42 批（前置 1 + 正文 39 + 后置 2），已录 42 批，全书收官。**
 
 ## 小节进度表
 
@@ -50,9 +50,11 @@
 
 ## 下一批
 
-从 **11-2**（PDF 378–385，第 11 章 Aggregate Demand I: Building the IS–LM Model，§11-2 The Money Market and the LM Curve + §11-3 Conclusion: The Short-Run Equilibrium）开始；沿用**手动逐批**。
+全书 42 批已全部录完（2026-12-24 收官），无待扫批次。
 
-全书进度 25/41 批，下一批 11-2。
+全书进度 42/42 批，已收官。
+
+> 2026-12-24 用户弹窗拍板（第 18 章）：原 18-1（579–603，25 页）超 20 页阈值，拆为 **18-1（579–586，章首导语 + §18-1，含原书空白页 p586）** 与 **18-2（587–603，§18-2 + Conclusion）**，全书批数 41→42（正文 38→39 批）。
 
 > 2026-12-23 用户弹窗拍板（第 9 章）：原 9-1（290–310，21 页）超 20 页阈值，拆为 **9-1（290–296，章首导语 + §9-1）**、**9-2（297–310，§9-2 + §9-3）**、**9-3（311–326，§9-4 + §9-5 + 章附录 + More Problems）**，全书批数 40→41（正文 37→38 批）；章末 APPENDIX（318–325）同批拍板「并入本章最后一批」。
 
