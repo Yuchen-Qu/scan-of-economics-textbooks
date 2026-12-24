@@ -181,6 +181,7 @@
 - 脚注：译本按页独立圈码 ①②③，连续 md 内归一本章连续编号 `[1]`、`[2]`…，注块 `> **[注 n]**　正文` 紧跟含标记段落。
 - 篇扉页只录题图文字（「第一部分／经济主体」），不写正文段。
 - 交付物只有 `markdown/` 与 `images/`；不建 `latex/`、不出 `.tex`。
+- 博弈收益矩阵类表（2×2／3×3 支付矩阵）：按**截图 PNG** 整框裁回原位，体例同其他插图；代码化写法（HTML 表／GFM 管道表／LaTeX array／ASCII 块）经复核后均不采用（详见 §10 2026-12-24 条）。
 
 ## 6. 风险清单
 
@@ -204,6 +205,12 @@
 | 2026-12-23 | p137/245、p138/246/392/394 | — | dhash 相同 | 扉页同版式 | 放行 | 闭环 |
 
 ## 10. 变更记录
+
+### 2026-12-24　矩阵类表写法：HTML 表试验后回退，仍用截图 PNG
+
+- 试验：以图 7—4 为样例做四候选原型（GFM 管道表／HTML 表／LaTeX array／ASCII 块）。GFM 规范无 colspan/rowspan，纯管道表做不出跨列／跨行角标；HTML 表可保留合并格（GitHub 清洗保留 `table/tr/th/td` 与 `colspan/rowspan/align/valign/width`，剥除 `style/class`；Trae CN MarkdownIt 为 `html:true`，块级 HTML 透传到预览 DOM）。
+- 复核发现的硬伤：HTML 块内层内容不被 Markdown 引擎再解析（实测透传），格内行内 `$…$`、加粗等在 VSCode/Trae、Gitee、GitHub 上不转换；本地 Trae 预览 CSS 仅画横线，竖线／外框不画；跨端字形与边框一致性不可控。LaTeX array 策略字母在数学体变斜体、需 `\text{}` 扶正；ASCII 块在中文宽度下等宽对齐错位。
+- 最终口径（用户拍板）：**不用 HTML，复杂矩阵直接截图**。图 7—1…7—4 四张维持原 PNG 引用，未回填 HTML 表；四张旧 PNG 保留在 `images\chapter07\`。原型件在 `_scan-tmp\杰里瑞尼\table-probe\`（临时件，不进交付目录）。
 
 ### 2026-12-23　7-2（7.2.1 占优策略）
 
