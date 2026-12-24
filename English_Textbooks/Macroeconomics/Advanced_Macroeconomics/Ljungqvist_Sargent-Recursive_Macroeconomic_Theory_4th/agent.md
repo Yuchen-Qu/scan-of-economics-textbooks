@@ -62,11 +62,11 @@
 | Part IV 扉页 | 796–797 | 757–758 | 不转录（待确认） |
 | Chapter 17–18 | 798–877 | 759–838 | **转录**（3 批；17-1 ✅、18-1 ✅、18-2 ✅；Ch.17、Ch.18 全收官） |
 | Part V 扉页 | 876–877 | 837–838 | 不转录（待确认） |
-| Chapter 19–26 | 878–1161 | 839–1122 | **转录**（19 批；19-1…24-4 已完成 13 批，Ch25–26 未开工 6 批） |
-| Part VI 扉页 | 1160–1161 | 1121–1122 | 不转录（待确认） |
-| Chapter 27–31 | 1162–1411 | 1123–1372 | **转录**（22 批） |
+| Chapter 19–26 | 878–1161 | 839–1122 | **转录**（19 批；19-1…26-4 已完成 19 批，Ch.19–Ch.26 全部收官） |
+| Part VI 扉页 | 1160 | 1121 | 不转录（实测：p1160/1121 扉页 Classical Monetary and Labor Economics；p1161/1122 扉页背面空白；p1159/1120 为 Ch.26 章末空白页，均照印不录） |
+| Chapter 27–31 | 1162–1411 | 1123–1372 | **转录**（22 批；27-1…31-4 已完成 22 批，Ch.27–Ch.31 全部收官） |
 | Part VII 扉页 | 1410–1411 | 1371–1372 | 不转录（待确认） |
-| Appendix A / B | 1412–1429 | 1373–1390 | **转录**（A-1、B-1） |
+| Appendix A / B | 1412–1429 | 1373–1390 | **转录**（A-1 ✅、B-1 ✅，App. A、B 全部收官） |
 | References | 1430–1463 | 1391–1424 | **转录**（R-1、R-2） |
 | Subject / Author / Matlab Index | 1464–1477 | — | 不转录（原书索引） |
 
@@ -78,7 +78,7 @@
 
 **批号**：`章号-序号`（`1-1`、`16-4`）；前置 `0-1`、`0-2`；附录 `A-1`、`B-1`；参考文献 `R-1`、`R-2`。
 
-**总量**：83 批（前置 2 + 正文 79 + 参考文献 2）；已完成 49 批（前 43 批旧约 28 页口径、23-1 起 14 页一档），未开工 34 批按约 14 页一档（12–16 页）。
+**总量**：83 批（前置 2 + 正文 79 + 参考文献 2）；已完成 80 批（前 43 批旧约 28 页口径、23-1 起 14 页一档），未开工 3 批按约 14 页一档（12–16 页）。
 
 **逐批表**：见 `appendix-batches.md`（含 PDF/印刷页区间、页数、包含小节）。此处只列章级汇总：
 
@@ -108,15 +108,15 @@
 | 22 | Equilibrium without Commitment | 2 | 22-1 ✅、22-2 ✅（章收官） |
 | 23 | Optimal Unemployment Insurance | 2 | 23-1 ✅、23-2 ✅（章收官） |
 | 24 | Credible Government Policies: I | 4 | 24-1 ✅、24-2 ✅、24-3 ✅、24-4 ✅（章收官） |
-| 25 | Credible Government Policies: II | 2 | 25-1、25-2 |
-| 26 | Two Topics in International Trade | 4 | 26-1…26-4 |
-| 27 | Fiscal-Monetary Theories of Inflation | 5 | 27-1…27-5 |
-| 28 | Credit and Currency | 4 | 28-1…28-4 |
-| 29 | Equilibrium Search, Matching, and Lotteries | 5 | 29-1…29-5 |
-| 30 | Matching Models Mechanics | 4 | 30-1…30-4 |
-| 31 | Foundations of Aggregate Labor Supply | 4 | 31-1…31-4 |
-| A | Functional Analysis | 1 | A-1 |
-| B | Linear Projections and Hidden Markov Models | 1 | B-1 |
+| 25 | Credible Government Policies: II | 2 | 25-1 ✅、25-2 ✅（章收官） |
+| 26 | Two Topics in International Trade | 4 | 26-1 ✅、26-2 ✅、26-3 ✅、26-4 ✅ |
+| 27 | Fiscal-Monetary Theories of Inflation | 5 | 27-1 ✅、27-2 ✅、27-3 ✅、27-4 ✅、27-5 ✅ |
+| 28 | Credit and Currency | 4 | 28-1 ✅、28-2 ✅、28-3 ✅、28-4 ✅（章收官） |
+| 29 | Equilibrium Search, Matching, and Lotteries | 5 | 29-1 ✅、29-2 ✅、29-3 ✅、29-4 ✅、29-5 ✅（章收官） |
+| 30 | Matching Models Mechanics | 4 | 30-1 ✅、30-2 ✅、30-3 ✅、30-4 ✅（章收官） |
+| 31 | Foundations of Aggregate Labor Supply | 4 | 31-1 ✅、31-2 ✅、31-3 ✅、31-4 ✅（章收官） |
+| A | Functional Analysis | 1 | A-1 ✅（收官） |
+| B | Linear Projections and Hidden Markov Models | 1 | B-1 ✅（收官） |
 
 **分阶段推进顺序**（按篇，不跨篇跳跃）：
 1. 前置 + Part I（0-1…1-1，3 批，42 页）
@@ -153,8 +153,8 @@
 
 ## 8. 当前批指针
 
-- 当前批：**已完成 24-4**（PDF 1088–1097 / 印刷 1049–1058，Ch.24 收官 §24.14–24.16＋Exercises 24.1–24.3；图 2 幅（24.14.1、24.14.2）；表 3 张（Exercise 24.1 两表、24.2 一表）；注 17–18；正文无章号式 tag，习题局部式 (1)–(4)；自 p1088 中部 §24.14 标题起，页顶 §24.13.1 续段已归 24-3）；**Ch.24 收官（4/4）**；**下一批 25-1**（Ch.25 Credible Government Policies: II，PDF 1098–1106 / 印刷 1059–1067，§25.1–25.3）
-- 已完成：49/83（还剩 34 批；未开工批次按约 14 页一档细化）
+- 当前批：**已完成 R-1**（PDF 1430–1446 / 印刷 1391–1407，References A–K 段共 338 条书目；无公式、无脚注、无编号插图、无表；17 个有文页；条目作者拼写、年份、卷期页码、斜体期刊名以渲染像素为准；p1447/1408 起 Keynes…Kocherlakota 归 R-2）；**References 进度 1/2**；**下一批 R-2**（References，PDF 1447–1463 / 印刷 1408–1424，K–Z 段）
+- 已完成：80/83（还剩 3 批；未开工批次按约 14 页一档细化）
 - 执行方式：**待每章开工前确认**（手动逐批 / 子智能体并行 / 单线程接力），默认手动逐批；第 1、2 章均为手动逐批。
 
 ## 9. 风险清单
@@ -170,12 +170,294 @@
 
 ## 10. 变更记录
 
+### 2026-12-25 · 第 80 批 R-1（PDF 1430–1446 / 印刷 1391–1407，References A–K 段）· References 进度 1/2
+
+- 产出 `markdown/9003-references-r1.md`（55,941 字节 / 349 行；338 条书目；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1430–1446；无公式、无脚注、无编号插图、无表）。
+- 体例：编号列表，条目照英文原排版「作者. 年份. “标题.” *期刊名*, Vol. 卷, pp. 页码.」；书类条目「书名. 出版地: 出版社.」；期刊/书名用 markdown 斜体；弯引号 “ ”；跨页断词按原书词根还原。
+- 页界：17 个有文页 p1430/1391 起、p1446/1407 止；p1447/1408 从 Keynes 起头（K 段延续，Keynes…Kocherlakota），归 R-2。实测条目止于 Kehoe, Timothy J., and David K. Levine. 1993.（末条），字母分段按页界为准（原计划标 A–L，实测为 A–K）。
+- 插图：本批纯书目页，无编号插图，不裁图、不跑边缘验收。
+- 自查：图引用解析失败 0；`$$` 成对；无脚注双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中项均为页缝断词残片（References 书目页放宽看待）。
+- 疑误：新增 6 条照印疑误记入 `errata.md`（Marcet/Sargent/Seppälä 作者首词错位、Backus 条多逗号且页码不全、Chen & Scott 页码 95–09、Christiano & Evans 期刊名 Economy、Fudenberg 1990 缺页码、Fudenberg & Levine 出版地双点）。
+- 同步更新：`appendix-batches.md` R-1 行回填完成并修正分段口径、R-2 起页；README 全书 80/83 剩 3、References 1/2、审核段加第 80 批、第四节指针改 R-2；本文件 §8 指针与计数。未做任何 git 操作。
+
+### 2026-12-24 · 第 79 批 B-1（PDF 1424–1428 / 印刷 1385–1389，Appendix B Linear Projections and Hidden Markov Models）· Appendix B 收官（1/1）
+
+- 产出 `markdown/9002-appendix-b.md`（7,304 字节 / 165 行；章号式 (B.1.1)(B.1.2) 共 2 个 tag；脚注 1–2；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1424–1428；无插图、无表）。
+- 结构：B.1 Linear projections（一阶/二阶矩与协方差矩阵；Definition B.1.1 线性投影；Theorem B.1.1 投影式 (B.1.1) 及 Proof；Theorem B.1.2 正交残差及 Proof；Theorem B.1.3 Orthogonality principle 及 Proof；Theorem B.1.4 Orthogonal regressors (B.1.2) 及 Proof）；B.2 Hidden Markov models（N 态 Markov 链、转移矩阵 P、状态空间表示 $x_{t+1}=P'x_t+v_{t+1}$；测量方程、矩阵 Q、观测方程 $y_t=Q'x_t+u_t$；线性 state-space 系统）；B.3 Nonlinear filtering（后验概率 $\rho_i(t)$、条件概率递推式、$\rho_i(t+1)$ 归一化式与递归 $\tilde\rho$、$\rho$ 两式）。
+- 页界：5 个有文页 p1424/1385 起、p1428/1389 止；p1429/1390 章末空白页墨量 0 照印不录；p1430/1391 为 References 首页（A–L 段）归 R-1。
+- 插图：本批纯数学文字附录，无编号插图，不裁图、不跑边缘验收。
+- 脚注：Note 1（误差过程 $v_{t+1},u_t$ 的条件二阶矩推导：$E[v_{t+1}v'_{t+1}\mid x_t]$、$E[u_tu'_t\mid x_t]$）；Note 2（条件概率 $p(\xi_t,\eta_t\mid\eta^{t-1})$ 的链式分解两步推导）。
+- errata：新增 2 条（B.1 协方差第二式撇号位置 $E'_{yy}$ 疑应为 $E yy'$；B.1.3 Proof 引用 `Theorem 21.3` 编号疑误排）。
+- 自查：图引用解析失败 0；`$$` 70 标记成对；注 1–2 双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中 ≤3，均为页缝断词残片（jections/nition/erence/ltering/QijPsi/expecta 等），无漏段。
+
+### 2026-12-24 · 第 78 批 A-1（PDF 1412–1423 / 印刷 1373–1384，Appendix A Functional Analysis）· Appendix A 收官（1/1）
+
+- 产出 `markdown/9001-appendix-a.md`（20,454 字节 / 341 行；章号式 (A.2.1)–(A.2.3) 共 3 个 tag，证明内局部标记 (*)(†)；脚注 1–4；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1412–1423；无插图、无表）。
+- 结构：A.1 Metric spaces and operators（Definition A.1.1 度量空间四性质；Example A.1–A.6 各 $l_p$/$l_\infty$/$C[0,T]$ 空间；Definition A.1.2–A.1.3 Cauchy 序列与收敛；Lemma A.1.1 收敛序列是 Cauchy；Definition A.1.4 完备；A.1.5–A.1.6 算子与连续性；A.1.7 压缩映射；Theorem A.1.1 压缩映射定理；A.1.8 函数偏序；Theorem A.1.2 Blackwell 充分条件）；A.2 Discounted dynamic programming（Bellman 方程 (A.2.1)、Blackwell 单调与贴现验证；A.2.1 Policy improvement algorithm 政策迭代/Howard 改进算法 Theorem A.2.1 及 Proof；A.2.2 A search problem 搜索问题 (A.2.2)(A.2.3) 算子压缩映射）。
+- 页界：12 个有文页 p1412/1373 起、p1423/1384 止，无扉页无空白页；p1424/1385 为 Appendix B 首页归 B-1。
+- 插图：本批纯数学文字附录，无编号插图，不裁图、不跑边缘验收。
+- 脚注：Note 1（泛函分析一般参考书 Luenberger 1969、Naylor and Sell 1982）；Note 2（Blackwell 1965 Theorem 5，Stokey and Lucas with Prescott 1989 广泛引用）；Note 3（前两段论断是论证中最难证明的部分）；Note 4（不可改进政策定义，政策迭代算法两步骤与最优性刻画）。
+- errata：新增 1 条（A.1 两段 $t^n$ 例子把定义域 [0,1] 误印作 `C[0,T]`，应为 `C[0,1]`，照印保留）。
+- 自查：图引用解析失败 0；`$$` 106 标记成对；注 1–4 双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中 ≤2，均为 OCR 词干断裂（nition/ciently/gramming 等），无漏段。
+
+### 2026-12-24 · 第 77 批 31-4（PDF 1396–1409 / 印刷 1357–1370，Ch.31 §31.9–31.12）· 第 31 章收官（4/4）
+
+- 产出 `markdown/3104-chapter31.md`（29,415 字节 / 214 行；章号式 (31.9.1)–(31.9.9)、(31.11.1)–(31.11.4) 共 13 个 tag；脚注 10–18；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1396–1409；图 1 幅；无表）。
+- 结构：§31.9 L and S equivalence meets C and K's agents（31.9.1 Guess the value function：价值函数猜测与贝尔曼方程；31.9.2 Verify optimality of time averaging：W(a,1)/W(a,0) 分段验证、资产上下界 $a^\star$/$a_\star$；31.9.3 Equivalence of time averaging and lotteries：时间平均与彩票等价）；§31.10 Two pillars for high elasticity at extensive margin（外延边际高弹性两大支柱，无公式）；§31.11 No pillars at intensive margin（31.11.1 Special example of high elasticity at intensive margin：RW/LS 两种偏好参数化、Figure 31.11.1 负效用曲线；31.11.2 Fragility of the special example：特例脆弱性、权重 $\mu_1/\mu_2$ 组合）；§31.12 Concluding remarks（回扣 §29.6 彩票模型，Note 18 跨页续文）。
+- 页界：p1396 页顶 §31.9 标题与式 (31.9.1) 起；p1409/1370 §31.12 结尾两段止；p1410/1371 为 Part VII Technical Appendices 扉页、p1411/1372 章末空白页（墨量 0）照印不录；p1412/1373 起 Appendix A Functional Analysis 归 A-1。appendix 原 31-4 计划区间 1396–1411 / 1357–1372 按实测有文页收窄为 1396–1409 / 1357–1370（只改页区间，批号不变）。
+- 插图：Figure 31.11.1 Disutility of work（p1406，横轴 Hours worked 0–0.5、$n_p/n_f$ 竖虚线，纵轴 Disutility of work；实线 $v^{RW}(\cdot)$ IES 0.77，虚线 $v^{LS}(\cdot)$ IES 0.1–0.7 左到右），落盘 `images/chapter31/fig31-11-1-disutility-of-work.png`；初版墨迹 bbox 顶 1.5 刻度贴边、底带进图注、右 0.5 刻度贴边，行经/列投影＋上下窄条放大定位标签行后固定框 (770,640,1700,1400) 直裁，四边标签完整无图注混入；`EDGE-CHECK: OK` 7 张（含既有 6 张）切字 0、灰带告警 0。
+- 脚注：Note 10（利率 $1+r$ 与主观贴现率 $1/\beta$ 相等，时变消费路径可跨期改善，偏好可分故就业状态无关）；Note 11（时间平均均衡隐含 $B>1$ 参数限制，$\underline a<0$，仅负债个体才愿终身工作）；Note 12（由 (31.9.5) 解上界 $a^\star$ 保证 $a'\le\bar a$）；Note 13（由 (31.9.7) 解下界 $a_\star$ 保证 $a'\ge\underline a$）；Note 14（代入 $\underline a$/$\bar a$ 推导 $a_\star<a^\star$ 参数限制）；Note 15（$n_f$ 具体值对 RW 设定关键、对 (31.11.2) 无关；RW 取 $n_f=0.385$，5,200 可支配时间中全职 2,000 小时）；Note 16（设 $\gamma$、$\mu_1$ 后保证 $\mu_1 v^{RW}(n_f)<1$，为 $\mu_2 v^{P}(n_f-n_p)>0$ 留空间）；Note 17（$v^{LS}$ 两分量参数化依据：恒定休闲 IES $\gamma$ 下工作 IES 随工时趋零发散，恒定工作 IES $\phi$ 下低 $\phi$ 意味负效用更陡凸）；Note 18（放弃代表性家庭＋就业彩票不等于无条件投降不完全市场 OLG 传统，早期 OLG 常外生设定……跨 p1409–p1410 续文并入注块）。
+- errata：本批无新增疑误条目；Note 13 原文 "the first two terms…is greater" 等语法照印，不另记。
+- 自查：图引用解析失败 0；`$$` 56 标记成对即 28 块全单行；注 10–18 双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；通读复核修两处：跨页断句 "a different / value of $\phi$" 误拆两段已合并；Note 18 跨页续文原在注块外裸段已并入注块，Note 16、17 块位置调整到各自注号所在段之后。词覆盖各页未命中项均为页缝断词残片与图内标签（≤7/页），无漏段。
+
+### 2026-12-24 · 第 76 批 31-3（PDF 1382–1395 / 印刷 1343–1356，Ch.31 §31.7、31.8）· 第 31 章 3/4
+
+- 产出 `markdown/3103-chapter31.md`（25,302 字节；章号式 (31.7.1)–(31.7.6)、(31.8.1)–(31.8.13) 共 22 个 tag；脚注 8–9；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1382–1395；图 5 幅；无表）。
+- 结构：§31.7 Earnings shocks（无预告永久收入冲击、平坦收入曲线无贴现对数效用；旧最优计划下资产轨迹 $A(t)$、还债时点 $\bar t$；冲击后 FOC 三分支 (31.7.5)，内部解退休年龄修正 (31.7.6)，符号取决于冲击方向与冲击时资产正负；31.7.1 Interpretation of wealth and substitution effects 财富/替代效应解释）；§31.8 Time averaging in a Bewley model（31.8.1 Incomplete markets：Bellman 方程、预算约束、Euler 方程、要素价格、不变分布与市场出清；31.8.2 Complete markets：代表性家庭分配问题、保留生产率 $z^*$、FOC 31.8.8a/b/c、稳态资本劳动比与工资率、(31.8.12)；31.8.3 Simulations of Prescott taxation：Figure 31.8.1–31.8.5 五幅模拟，不完全 vs 完全市场的保留生产率、生产率分布、资产分布、工资率、就业人口比，$\lambda=0.1$ 弱化持久度冲击对照）。
+- 页界：p1382 页顶 §31.6.2 收尾段已归 31-2；p1382 页中 §31.7 起；p1395 §31.8.3 收尾段止；§31.9 L and S equivalence meets C and K's agents 标题起于 p1396 页顶归 31-4（同页上下分属两批，内容不重）。
+- 插图：Figure 31.8.1 Reservation productivity、31.8.2 Productivity distribution、31.8.3 Asset distribution、31.8.4 Wage rate、31.8.5 Employment-population ratio，落盘 `images/chapter31/fig31-8-{1…5}-*.png`；31.8.1 初版截到上方正文与横轴标签，行投影重定位窗口后完整；31.8.5 底边初版截掉横轴 Labor tax rate，窄条放大定位标签行后重裁；`EDGE-CHECK: OK` 6 张（含 31-1 既有 1 张）切字 0、灰带告警 0。
+- 脚注：Note 8（不可分劳动下 $B$ 取代 Chang-Kim 三参数复合项，归一化 $n=1$ 不具识别意义）；Note 9（Marcet et al. 2007 可分劳动、二元冲击，除预防性储蓄外事后财富效应可压低不完全市场工时与资本存量，见 §17.8）。
+- errata：新增 2 条（31.7.1 p1346/1385 `life-time` 与同段 `lifetime` 拼写不一致；31.8.2 p1349/1388 `post fraction` 疑应为 `ex post fraction`）。
+- 自查：图引用解析失败 0；`$$` 64 成对；注 8–9 双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中项均为页缝断词残片与图内标签，p1382 未命中 8 词全属 31-2 已录页顶收尾段（预期）。
+
+### 2026-12-24 · 第 75 批 31-2（PDF 1367–1382 / 印刷 1328–1343，Ch.31 §31.4–31.6）· 第 31 章 2/4
+
+- 产出 `markdown/3102-chapter31.md`（30,627 字节；章号式 (31.4.1)–(31.6.16) 共 45 个 tag；脚注 6–7；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1367–1382；无插图、无表）。
+- 结构：§31.4 Earnings-experience profiles（31.4.1 Time averaging：经验-收入曲线 $w_t=Wh_t^\phi$、时间平均终身预算与最优生涯长度 $T=(\phi+1)/B$；31.4.2 Employment lotteries：规划者分 $\psi$ 终身工作、$\psi=1/B$，$\phi=0$ 时两经济等价；31.4.3 Prescott tax and transfer scheme：$T^*=(1-\tau)(\phi+1)/B$、$\psi^*=(1-\tau)/B$，净税率弹性同为 1；31.4.4 No discounting now matters：$\rho=r>0$ 时偏好晚年工作，借贷约束、不完全保险、技能衰退预期会削弱推迟意愿）；§31.5 Intensive margin（31.5.1 Employment lotteries：连续工时 $n_t$、有效劳动 $(n_t-\underline n)$、规划者问题与 FOC 31.5.5a/b；31.5.2 Time averaging：集约/广延边际成本均等化 31.5.6；31.5.3 Prescott taxation：税收一次性返还、集约边际不受税影响、$T^*=(1-\tau)/v(\bar n)$）；§31.6 Ben-Porath human capital（31.6.1 Time averaging：$h=m^\gamma$、人力资本无折旧、$T=1/[(1-\gamma)B]$、弹性 $\gamma/(1-\gamma)$；31.6.2 Employment lotteries：$\psi=1/B$、人均人力资本高于时间平均经济；31.6.3 Prescott taxation：一次性转移后生涯长度不再对税不变、(31.6.13)(31.6.14)、彩票经济 $\psi^*<1/B$（31.6.15））。
+- 页界：p1367 页中 §31.4 起；p1382 页顶 §31.6.2 收尾段（(31.6.16)）随本批吸收，§31.7 Earnings shocks 标题起于 p1382 页中归 31-3（同页上下分属两批，内容不重）。appendix 原 31-2 计划区间 1367–1381 / 1328–1342 按实测加 p1382 页顶尾巴改为 1367–1382 / 1328–1343（只改页区间，批号不变）。
+- 脚注：Note 6（Ben-Porath 人力资本技术分析延后至 §31.6）；Note 7（不可分劳动下 Manuelli et al. 2012 用法定退休年龄隐性税收楔子把社保建模为角点解；Guvenen et al. 2011 假设外生退休年龄，生涯长度对一次性转移不敏感）。
+- errata：新增 1 条（31.5.3 Prescott taxation，p1375/1336，第二段 `adjustment along the extensive margin are made` 主谓不一致，原书印 `are`，照印未改）。
+- 自查：图引用解析失败 0；`$$` 成对；注 6–7 双向匹配；CR=0、纯 LF；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中项均为页缝断词残片，p1367 未命中 9 词全属 31-1 已录页顶收尾段，p1382 未命中 20 词全属下一批 §31.7（预期）。
+
+### 2026-12-24 · 第 74 批 31-1（PDF 1354–1367 / 印刷 1315–1328，Ch.31 §31.1–31.3）· 第 31 章 1/4
+
+- 产出 `markdown/3101-chapter31.md`（28,482 字节；章号式 (31.2.1)–(31.2.15)、(31.3.1)–(31.3.14) 共 30 个 tag；脚注 1–5；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1354–1366；`EDGE-CHECK` OK 1 张切字 0）。
+- 结构：§31.1 Introduction（就业彩票与完整保险市场 vs 不完全市场自保险、时间平均；Prescott 高弹性立场、Browning-Hansen-Heckman 微观个体就业史质疑）；§31.2 Equivalent allocations（31.2.1 Choosing career length：终身效用积分、预算约束、Hamiltonian、FOC 与 costate、内部解恒定消费 $\bar c$ 与职业生涯长度 $T$；31.2.2 Employment lotteries：规划者问题、彩票概率 $\psi_t$ 与时间平均配置及期望效用等价）；§31.3 Taxation and social security（31.3.1 Taxation：税收一次性返还、$T^{*}(\tau)=(1-\tau)/B$；31.3.2 Social security：政府预算平衡、替代率 $\rho$、两情形 $\tilde T\leq R$ / $\tilde T\geq R$、$T^{+}(\tau)/T^{-}(\tau)$、PROPOSITION 退休年龄三分支）。
+- 页界：p1354–1366 全页 13 个有文页；p1367 页顶 §31.3.2 Social security 收尾续段随本批吸收，§31.4 Earnings-experience profiles 标题起于 p1367 页中归 31-2（同页上下分属两批，内容不重）。appendix 原 31-1 计划区间 1354–1366 / 1315–1327 按实测加 p1367 页顶续段改为 1354–1367 / 1315–1328（只改页区间，批号不变）。
+- 插图：Figure 31.3.1（p1366，法定退休年龄 $R=0.6$ 下均衡职业生涯长度对税率 $\tau$ 的曲线，实线＋$T^{+}(\tau)/T^{-}(\tau)$ 两条虚线），落盘 `images/chapter31/fig31-3-1-social-security.png`（1098×705）；自动 bbox 贴边不稳，PIL 行投影定位图注上缘后固定框直裁，1:1 目视纵轴名 Career length、横轴名 Tax rate、刻度、图例、线型完整。
+- 脚注：Note 1（Jones、Mulligan 对等价结论的先期预见，Prescott 作为讨论人背书并在 Nobel lecture 终版补「生命周期与劳动不可分」一节）；Note 2（Ljungqvist and Sargent 2011 主题）；Note 3（期初终身抽签与每期跑彩票两方案期望终身工作负效用相同、无差异）；Note 4（规模报酬不变 Cobb-Douglas 下国际资本市场利率定资本劳动比、再定工资率）；Note 5（$\tau=0$ 代入二次式两根 $(1,1/B)$，较小根即均衡职业生涯长度，与 (31.2.11) 一致）。
+- 疑误：本批通读未见明显衍字/错排。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 73 批 30-4（PDF 1342–1352 / 印刷 1303–1313，Ch.30 §30.5、§30.6）· 第 30 章收官 4/4
+
+- 产出 `markdown/3004-chapter30.md`（23,831 字节；章号式 (30.5.1)–(30.5.20) 共 20 个 tag；脚注 18–21；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1342–1352；`EDGE-CHECK` OK 1 张切字 0）。
+- 结构：§30.5 Directed search: age-specific matching functions（30.5.1 价值函数与紧度：J/V/E/U、零利润、剩余、Nash 分割；30.5.2 求职率随年龄递减：相邻年龄剩余差、长期寿命近似、有限寿命紧度更低；30.5.3 Block recursive equilibrium computation：稳态失业演化、块递归均衡条件；30.5.4 Welfare analysis：单代规划问题、FOC、Hosios 条件 $\phi=\alpha$）；§30.6 Concluding remarks（fundamental surplus、Lucas-Prescott/Pissarides 对比、directed search 消除拥挤外部性）。
+- 页界：p1342 页顶 §30.5 起；实测 p1353/1314 全白（墨量 0）照印不录；p1354 已渲染确认为 Ch.31 Foundations of Aggregate Labor Supply 首页（印刷 1315）。appendix 原 30-4 计划区间 1342–1353 / 1303–1314 按实测有文页 1342–1352 / 1303–1313 改为 1342–1352 / 1303–1313（只改页区间，批号不变）。
+- 插图：Figure 30.5.1（p1347，3D 曲面，纵轴 Job finding index、横轴 Mean job duration / Years before retirement），落盘 `images/chapter30/fig30-5-1-job-finding-index.png`；行投影定位（轴名下缘 ≈1285、图注上缘 ≈1290），固定框 PIL 直裁去图注，1:1 目视轴名末笔未切。
+- 脚注：Note 18（$T=\infty$、常数紧度 $\theta_i=\theta$ 时 (30.5.14) 退化为 (29.3.14)，常数工资 $w_i=w$ 得 (29.3.6)、(29.3.11)）；Note 19（参数化 $\alpha=\phi=0.5$、$z/y=0.6$、年折现 4%、工龄 45 年、周期 1 天，$c$ 与 $A$ 标定失业率 5%）；Note 20（风险中性偏好均衡可解释为一般均衡：工人持有企业、企业为中介）；Note 21（Hosios 条件被破坏时仍有有益政府干预空间）。
+- 疑误：本批通读未见明显衍字/错排；p1351/1312 `would caused by` 照印（语法疑脱 be，未改）。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 72 批 30-3（PDF 1330–1341 / 印刷 1291–1302，Ch.30 §30.4）· 第 30 章 3/4
+
+- 产出 `markdown/3003-chapter30.md`（24,118 字节；章号式 (30.4.1)–(30.4.33) 共 35 个 tag，含 a/b 子式；脚注 15–17；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1330–1341）。
+- 结构：§30.4 Overlapping generations in one matching function（30.4.1 A steady state：分年龄失业演化、企业/空位/就业/失业价值、零利润、Nash 分割、剩余化简；30.4.2 Reservation productivity is increasing in age：分部积分、$R_i<R_{i+1}$；30.4.3 Wage rate is decreasing in age：$\kappa_{i+1}$ 定义、工资推导；30.4.4 Welfare analysis：规划问题、FOC、最优保留生产率；30.4.5 The optimal policy：年龄补贴 $\delta_i$、Hosios 条件 $\phi=\alpha$、$\beta=1$、最优补贴 $\delta_i=c\theta[1-\hat\kappa_{i+1}]$）。
+- 页界：p1330 页顶为 §30.3.4 收尾段（Christiano 段＋Note 14），归 30-2；p1330 页中 §30.4 标题起归本批；p1341 整页为 §30.4 收尾段；p1342 页顶 §30.5 Directed search 归 30-4（已渲染 p1342–1343 边界核定）。appendix 原 30-3 计划区间 1330–1341 / 1291–1300 按实测末页印 1302 改为 1330–1341 / 1291–1302（只改页区间，批号不变）。
+- 插图：本批无编号插图（全为 LaTeX 推导式）；`images/chapter30/` 无新增。
+- 脚注：Note 15（$\phi=1$ 无岗位创造均衡；$\phi=0$ 均衡工资 $w_i=z$，注内积分下限印 0，照印）；Note 16（$\int_{R_i}^1 \epsilon dG(\epsilon)$ 分部积分）；Note 17（补贴/税赤字盈余经一次性转移收支抵消）。
+- 体例：续批独立 md 带 front matter、正文直接 `### 30.4.`，不带 `## Chapter 30` 章标题行；子节 `#### 30.4.x.` 纯文本不斜体；行间 `$$` 单行成块；脚注标记裸 `[n]`，注块 `> **[Note n]**　正文`（Note 16 行间式并入同一 blockquote）；英文书 ASCII 标点、弯引号 “ ”。
+- 疑误：errata 新增 2 条（均照印未改）：p1340/1301 `reservation productivites`（漏 y，原书拼写）；(30.4.13) 分部积分第二行 `[R_{i+1} - R_{i+1}]G(R_{i+1})`（数学上应为 $R_{i+1}G(R_{i+1})$，原书照印）。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 71 批 30-2（PDF 1322–1330 / 印刷 1283–1291，Ch.30 §30.3）· 第 30 章 2/4
+
+- 产出 `markdown/3002-chapter30.md`（16,224 字节 / 90 行；本批无章号式 tag，参数与图述均为无号式；脚注 9–14；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1322–1330；`EDGE-CHECK` OK 6 张切字 0）。
+- 结构：§30.3 Business cycle simulations（30.3.1 Hall's sticky wage：生产率五点均匀分布 $y_s\in[0.9935,1.00565]$、$\rho=0.9899$、$\hat w=0.9657$、$\phi=0.5$，固定工资下 std 1.80 pp vs 目标 1.54；30.3.2 Hagedorn and Manovskii's high value of leisure：$z=0.960$、$\phi=0.0135$、std 1.4 pp、工资弹性 0.44；$z\in[0.4,0.99]$、$\phi\in[0.001,0.5]$ 敏感性两曲面；30.3.3 Hall and Milgrom's alternating-offer bargaining：$z=0.71$、$(\gamma,\delta)=(0.27,0.0055)$、目标 std 0.68 pp；30.3.4 Matching and bargaining protocols in a DSGE model：替代比 0.37（AOB）vs 0.88（Nash），扰动模型替代比 0.37 且还价成本减半）。
+- 页界：p1322 §30.3 起；p1330 页顶为 §30.3.4 收尾段（Christiano et al. 2016 p.1547 段＋Note 14），随本批吸收；p1330 页中 §30.4 Overlapping generations in one matching function 标题起，归 30-3（同页上下分属两批，内容不重）。appendix 原 30-2 计划区间 1322–1329 / 1283–1289 按实测改为 1322–1330 / 1283–1291（只改页区间，批号不变）。
+- 插图：Figure 30.3.1（p1323 sticky-wage 失业率实线/岗位匹配率虚线对生产率）、30.3.2（p1324 固定工资 mean(u) 实线/std(u) 虚线）、30.3.3（p1326 上 Nash 议价失业率标准差 3D 曲面）、30.3.4（p1326 下 Nash 议价工资弹性 3D 曲面）、30.3.5（p1328 AOB 议价失业率标准差 3D 曲面）、30.3.6（p1329 中性技术冲击失业脉冲响应 2D 线图），落盘 `images/chapter30/fig30-3-{1…6}-*.png`。3D 曲面斜横轴标签末笔 pad 加到 20 覆盖；30.3.5 图注混入图区，成品二次 PIL 裁底部图注横带（备份 `snap/fig30-3-5-pre-trim.png`）；30.3.6 纵轴 0.15 刻度上沿压回 590。
+- 脚注：Note 9（失业率是状态变量、依赖历史；给定生产率下可用 (29.3.2) 在当期紧度 θ 处逼近，Hall 2005 p.59）；Note 10（日度岗位匹配率约为 Hall 2005 月度的 1/30，月转日换算）；Note 11（30.3.4 轴相对 30.3.3 旋转便于查看）；Note 12（(30.2.26) 稳态比较静态是 30.3.5 远端 δ 取 H-M 2008 日度破坏率 0.0014 处弹性的近似）；Note 13（见 §30.3.2）；Note 14（Christiano et al. 2016 假设工资报价要约耗时一日、企业工人交替报价）。
+- 体例：续批独立 md 带 front matter、正文直接 `### 30.3.`，不带 `## Chapter 30` 章标题行；子节 `#### 30.3.x.` 纯文本不斜体；行间 `$$` 单行成块；脚注标记裸 `[n]`，注块 `> **[Note n]**　正文`；图行 `![Figure 30.3.x](../images/chapter30/….png)`，空行后斜体图注；英文书 ASCII 标点、弯引号 “ ”；$\hat w$ 写作 `$\hat{w}$`。p1325 引文段整段（“Hagedorn and Manovskii (2008), although … amplifies productivity shocks …”）闭引号留在段末，模型名 2008) 后不闭。
+- 疑误：errata 新增 3 条（均照印未改）：p1325/1286 首句 `it implies a a small`（衍字 a a）；p1327/1288 `Hall and Milgrom' raised`（所有格撇号后缺 s）；p1329/1290 `the dashed line in Figure 30.3.6 show`（主谓不一致）。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 70 批 30-1（PDF 1308–1321 / 印刷 1269–1282，Ch.30 §30.1、§30.2）· 第 30 章 1/4
+
+- 产出 `markdown/3001-chapter30.md`（32,430 字节 / 230 行；`\tag` 26 个＝(30.2.1)–(30.2.26)；脚注 1–8；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1308–1321）。
+- 结构：§30.1 Introduction（search/matching 术语沿革、congestion externalities、fundamental surplus 主线、跨章呼应 Ch.29/Ch.31）；§30.2 Fundamental surplus（30.2.1 Sensitivity of unemployment to market tightness：弹性 $\eta_{u,\theta}$、$\alpha=q'(\theta)\theta/q(\theta)$；30.2.2 Nash bargaining model：(30.2.1)–(30.2.3)、Nash 议价与紧度式；30.2.3 Shimer's critique；30.2.4 Relationship to worker's outside value；30.2.5 Relationship to match surplus；30.2.6 Fixed matching cost；30.2.7 Sticky wages；30.2.8 Alternating-offer wage bargaining）。
+- 页界：p1308 为 Chapter 30 首页（章标题＋§30.1）；p1321 §30.2.8 收尾段止；p1322 页顶为 §30.3 Business cycle simulations（含 Figure 30.3.1），已实核归 30-2（同页上下分属两批，内容不重）。
+- 插图：本批无编号插图（Figure 30.3.1 在 p1322 起，归 30-2）；`images/chapter30/` 已建空目录。
+- 脚注：Note 1（search/matching 术语沿革，Jovanovic 1979a）；Note 2（Petrongolo & Pissarides 2001 black box）；Note 3（$y-x$ 为 fundamental surplus、$(y-x)/y$ 为 fraction）；Note 4（$\Psi_n^{\mathrm{m.surplus}}$ 类比资本值＋Bellman 两式＋$\psi$ 年金式）；Note 5（$\phi=0$ 扰动长段，就近跟 30.2.4 尾段）；Note 6（flow value vs capitalized value，就近跟 30.2.5 段 1）；Note 7（议价前承担固定成本的替代假设见 Ljungqvist & Sargent 2017）；Note 8（均衡必要条件 $z+\tilde{\beta}\gamma<y$）。本章注号从 1 重新起编，与 Ch.29 注号 1–13 不连续。
+- 体例：章首批 md 带 front matter、正文直接 `### 30.1.`，不带 `## Chapter 30` 章标题行；行间 `$$` 单行成块、tag 留块内末尾；脚注标记裸 `[n]`，注块 `> **[Note n]**　正文`，紧跟含标记段落；真斜体仅 *fundamental surplus* fraction 与 *invisible hand*（p1308 第二段），其余 invisible hand 带引号不标斜体；单引号 ‘’ 用于 ‘directed search’、‘block recursive’、‘fundamental surplus fraction’、‘invisible hand’、‘wage norm’，双引号 “” 仅用于 p1317 "invisible hand" 与 p1319 Hall & Milgrom (2008, p.1673) 引文。
+- 疑误：本批无疑误，errata.md 无新增。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 69 批 29-5（PDF 1294–1307 / 印刷 1255–1268，Ch.29 §29.9＋Exercises）· 第 29 章 5/5 收官
+
+- 产出 `markdown/2905-chapter29.md`（31,178 字节 / 232 行；`\tag` 2 个＝习题 29.1 式 (1)(2)；本批无新脚注；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1294–1307）。
+- 结构：§29.9 Concluding remarks 六段（岛屿模型无外部性、匹配模型外部性与 $\phi=\alpha$ 效率条件、异质岗位单一匹配函数下不可能有效率；Peters/Montgomery、Burdett-Shi-Wright、Lagos 微观基础；风险厌恶与预防性储蓄；引向 Ch.30、Ch.31）；`### Exercises` 下 Exercise 29.1 An island economy（Lucas & Prescott 1974，子问 a–e，式 (1) $\beta(2\pi-1)\theta_H>\theta_L$、式 (2) $[\theta_L+\beta(1-\pi)\theta_H]f'(2\hat x-x_2)=\beta\pi\theta_H f'(x_2)$）；29.2 Business cycles and search（Gomes/Greenwood/Rebelo 2001，Part I 工人问题、Part II 均衡失业率，子问 a–f）；29.3 Business cycles and search again；Exercises 29.4–29.6 European unemployment（29.4 Skill-biased technological change、29.5 Dispersion of match values、29.6 Idiosyncratic shocks to human capital，Comparison of models c/d）；29.7 Temporary jobs and layoff costs；29.8 Productivity shocks, job creation and destruction（Manuelli）；29.9 Workweek restrictions（Manuelli）；29.10 Costs of creating a vacancy and optimality（Manuelli）；29.11 Financial wealth, heterogeneity, and unemployment（Manuelli）＋Extra credit。
+- 页界：p1294 页中 §29.9 标题起（页顶 §29.8.2 收尾段已归 29-4）；p1307 Exercise 29.11 子问 d ＋ Extra credit 止；p1308 为 Chapter 30 首页（$\S$30.1 Introduction），已实核不入本批。
+- 插图：1 幅 Figure 29.1（p1299，失业率业务周期模拟时序；纵轴 Unemployment rate 0.05–0.11、横轴 Time 0–50）；PIL 固定窗口（x 755–1740、y 595–1405）裁去白边，落盘 `images/chapter29/fig29-1-1-unemployment-business-cycle.png`（985×810），1:1 目视确认纵轴标签、刻度、横轴 Time 与刻度、折线齐全，无切字、无图注混入。
+- 脚注：本批 §29.9 与习题区均无脚注标记，注号止于 13，未新增 Note。
+- 体例：习题 `### Exercises`、`#### *Exercise 29.N*　标题`、子问 `**a.**　` 全角空格；习题局部式 `\tag{1}` 独立编号、不挂章号；29.8–29.11 题面效用和与匹配函数原书未编号，照不补 tag；斜体仅标原书真斜体词（*state*、*two*、*same*、*Extra credit*）。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 68 批 29-4（PDF 1287–1294 / 印刷 1248–1255，Ch.29 §29.8）· 第 29 章 4/5
+
+- 产出 `markdown/2904-chapter29.md`（16,016 字节 / 101 行；`\tag` 8 个＝(29.8.1)–(29.8.8)；脚注 10–13；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1287–1294）。
+- 结构：§29.8 Kiyotaki-Wright search model of money（无货币基准：随机匹配、交易成本 $\epsilon$、对称 Nash 均衡、双向巧合 $x^2$，(29.8.1)；29.8.1 Monetary equilibria：两种交易者 Bellman (29.8.2)(29.8.3)、最优 $\pi$ 对 $\Pi$ 的三种反应、非货币/纯货币/混合三种对称均衡；29.8.2 Welfare：化简式 (29.8.4)(29.8.5)、$\psi$ 定义、福利比较、事前期望效用 (29.8.6)、一阶二阶导数 (29.8.7)(29.8.8)、最优货币量 $\bar M^\star=(1-2x)/(2-2x)$）。
+- 页界：p1287 页中 §29.8 标题起（页顶 §29.7 收尾段已归 29-3）；p1294 页顶为 §29.8.2 收尾段（$x<.5$ 条件、最优货币量），随本批吸收；§29.9 Concluding remarks 标题起于 p1294 页中，归 29-5（同页上下分属两批，内容不重）。
+- 插图：1 幅 Figure 29.8.1（p1291，最佳反应对应；纵轴 $\pi$、横轴 $\Pi$、45° 虚线、刻度 $x$ 与 1、黑色阶梯反应线）；PIL 固定窗口＋墨迹去白边（pad 16），落盘 `images/chapter29/fig29-8-1-best-response-correspondence.png`（931×811），1:1 目视确认 $\pi$/$\Pi$/$x$/1/$45^\circ$ 齐全、无切字、无图注混入。
+- 脚注：note 10（生产时间确定性、货币引入方式的简化）、note 11（Kiyotaki & Wright 1989 非对称均衡商品货币）、note 12（货币有价值时相对价格恒为 1；Shi 1995、Trejos & Wright 1995 内生化价格水平）、note 13（福利结论不同于 Kiyotaki & Wright 1993，接近其 1990 工作论文）。
+- 体例：续批文件带 front matter、不带章标题；一级小节 `### 29.8.`、二级 `#### 29.8.1.`；*ex ante* 斜体；脚注标记裸 `[n]`、注块 `> **[Note n]**` 就近穿插；注号续 29-3 自 10 起。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 67 批 29-3（PDF 1273–1287 / 印刷 1234–1248，Ch.29 §29.7）· 第 29 章 3/5
+
+- 产出 `markdown/2903-chapter29.md`（24,692 字节 / 269 行；`\tag` 33 个＝(29.7.1)–(29.7.33)；脚注 7–9；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1273–1287）。
+- 结构：§29.7 Employment effects of layoff taxes（29.7.1 A model of employment lotteries with layoff taxes：Bellman (29.7.1)、盈亏平衡工资 (29.7.2)、值函数展开 (29.7.3)、$\tilde V$ (29.7.4)、保留生产率 (29.7.5)、岗位质量 (29.7.6)(29.7.7)、稳态 (29.7.8)、总利润 (29.7.9)、静态问题 (29.7.10)、消费 (29.7.11)、最优工作概率 (29.7.12)、均匀分布下 (29.7.13)–(29.7.15)、$\tau=0$ 导数严格为负；29.7.2 An island model with layoff taxes：Bellman (29.7.16)、(29.7.17)(29.7.18)、值函数下界 (29.7.19)、一般岛屿模型 (29.7.20)(29.7.21)，引 Lucas & Prescott (1974)；29.7.3 A matching model with layoff taxes：匹配剩余 (29.7.22)、两种 Nash 产品 (29.7.23)(29.7.24)、份额规则 (29.7.25)(29.7.26)、失业价值 (29.7.27)(29.7.28)、零利润 (29.7.29)(29.7.30)、Mortensen-Pissarides 议价等价性 (29.7.31)–(29.7.33)）。
+- 页界：p1273 页中 §29.7 标题起（页顶 §29.6 收尾段已归 29-2）；p1287 页顶为 §29.7 收尾段（两议价方案补偿现值相同、均衡配置等价），随本批吸收；§29.8 Kiyotaki-Wright search model of money 标题起于 p1287 页中，归 29-4（同页上下分属两批，内容不重）。
+- 插图：5 幅 Figure 29.7.1–29.7.5（p1279–1281，保留生产率 / 总裁员税占 GNP / 工作概率 / 求职者福利损失 / 就业指数；曲线 L 就业彩票、S 岛屿、Ma 匹配份额恒定、Mb 匹配份额随裁员税上升）；PIL 固定窗口＋墨迹去白边（pad 16），落盘 `images/chapter29/` 下 fig29-7-1…fig29-7-5；1:1 目视确认纵轴/横轴标签、刻度、曲线字母齐全，无图注混入；7.4 横轴标签原书扫描偏淡，以图框＋刻度为准。
+- 脚注：note 7（本批分析基于 Ljungqvist 2002 裁员税研究）、note 8（个体测度归一化为 1，总量即人均）、note 9（略去政府一次性转移，因其不影响优化问题）；note 10 属 §29.8，归 29-4。
+- 体例：续批文件带 front matter、不带章标题；一级小节 `### 29.7.`、二级 `#### 29.7.1.`；非编号黑体小标题斜体段；脚注标记裸 `[n]`、注块 `> **[Note n]**` 就近穿插；注号续 29-2 自 7 起。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 66 批 29-2（PDF 1259–1273 / 印刷 1220–1234，Ch.29 §29.4–29.6）· 第 29 章 2/5
+
+- 产出 `markdown/2902-chapter29.md`（31,137 字节 / 261 行；`\tag` 30 个＝(29.4.1)–(29.4.23)、(29.5.1)、(29.5.2)、(29.6.1)–(29.6.3)；脚注 1–6；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1259–1273）。
+- 结构：§29.4 Matching model with heterogeneous jobs（29.4.1 A steady state：异质岗位 $y^i$、$C^i(v^i)$、$J^i/V^i/E^i/U$ 式 (29.4.1)–(29.4.4)，工资式 (29.4.5)–(29.4.9)；29.4.2 Welfare analysis：planner 问题 (29.4.10a/b/c)、FOC (29.4.11)(29.4.12)、相对供给 (29.4.13)(29.4.14)、总供给 (29.4.15)(29.4.16)，有效岗位结构需 $\phi=0$、有效总量需 $\phi=\alpha$，二者张力；29.4.3 The allocating role of wages I: separate markets：分市场议价 (29.4.17)–(29.4.21)；29.4.4 The allocating role of wages II: wage announcements：Moen 工资公告 (29.4.22)(29.4.23)）；§29.5 Employment lotteries（不可分割劳动、静态彩票模型、三 Case、最优 $\psi^*$，(29.5.1)(29.5.2)）；§29.6 Lotteries for households versus lotteries for firms（29.6.1 An aggregate production function：$g(\cdot)$ 凹技术、$f(n)$、$F(N)$，(29.6.1)(29.6.2)；29.6.2 Time-varying capacity utilization：偏好冲击 $A\in\{0,\bar A\}$、参数限制 (29.6.3)、家庭彩票与企业彩票的聚合理论差异）。
+- 页界：p1259 页中 §29.4 标题起（页顶 §29.3.3 收尾段已归 29-1）；p1273 页顶为 §29.6 收尾段（家庭与企业聚合理论比较，至 firm side），随本批吸收；§29.7 Employment effects of layoff taxes 标题起于 p1273 页中，归 29-3（同页上下分属两批，内容不重）。
+- 插图：1 幅 Figure 29.5.1（p1268，就业彩票最优概率 $\psi^*$、福利增量 $\triangle_\psi-\triangle$，曲线 $u(\gamma n)-u(0)$ 与 $v(n)$）；PIL 固定窗口＋ImageChops 去白边（pad 16），落盘 `images/chapter29/fig29-5-1-employment-lottery.png`（932×721），1:1 目视确认纵轴 Utils、横轴 $n$、端标、$A$、$\triangle$、$\triangle_\psi$、$\psi^*$、1 齐全、无图注混入、无切字。
+- 脚注：note 1（$\phi=0$ 有效相对供给的精确化）、note 2（$\phi=\alpha$ 有效总供给的精确化，含一条无号式）、note 3（Ljungqvist & Sargent 2005 对 Prescott 2005b 的评论）、note 4（Sherwin Rosen 家庭彩票模型，Ryoo and Rosen 2003）、note 5（企业就业无整数约束）、note 6（Prescott 例子与本书的三处差异）；note 6 按就近规则挂 §29.6.1→29.6.2 过渡段、注块紧跟该段；note 7 属 §29.7，归 29-3。
+- 体例：续批文件带 front matter、不带章标题；一级小节 `### 29.4.`、二级 `#### 29.4.1.`；Case 1/2/3 斜体；*ex ante* 斜体；脚注标记裸 `[n]`、注块 `> **[Note n]**` 就近穿插；本章注号自 1 起。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 65 批 29-1（PDF 1246–1259 / 印刷 1207–1220，Ch.29 §29.1–29.3）· 第 29 章 1/5
+
+- 产出 `markdown/2901-chapter29.md`（28,747 字节 / 243 行；`$$` 成对、`\tag` 26 个＝(29.2.1)–(29.2.5)、(29.3.1)–(29.3.21)；无脚注；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1246–1259）。
+- 结构：§29.1 Introduction（三类均衡劳动市场模型：Lucas-Prescott 岛屿搜索、Mortensen/Pissarides/Diamond 匹配、Rogerson/Hansen 就业彩票；Ch.6 单人搜索对照；Kiyotaki-Wright 1993 货币搜索）；§29.2 An island model（29.2.1 A single market (island)：Bellman 式 (29.2.2)、Case i/ii、值函数 (29.2.3)、劳动力演化 Case 1/2/3 式 (29.2.4)(29.2.5)；29.2.2 The aggregate economy：遍历集 X 分段定义、转移概率 Γ、算子 P、稳态分布 Ψ、平均劳动力 $\bar{x}(v_u)$ 与均衡交点 $\bar{x}=\hat{x}$）；§29.3 A matching model（29.3.1 A steady state：Cobb-Douglas 匹配函数 (29.3.1)、稳态失业 (29.3.2)、firm/worker 值式 (29.3.3)–(29.3.8)、Nash 议价 (29.3.9)(29.3.10)、工资式 (29.3.11)–(29.3.14)；29.3.2 Welfare analysis：planner 问题 (29.3.15)(29.3.16)、FOC (29.3.17)(29.3.18)、社会最优 (29.3.19)、Hosios 条件 $\phi=\alpha$、相切论证 (29.3.20)；29.3.3 Size of the match surplus：物质资本支付排除与第三方外部融资假定、金融中介合同 (29.3.21)、议价后 $\tilde{w}$ 与 $\tilde{y}-\tilde{w}$）。
+- 页界：p1246 章首 Chapter 29 大标题与 §29.1 起；p1259 页顶为 §29.3.3 收尾段（free entry 竞争掉利润、请读者刻画自由进入均衡），随本批吸收；§29.4 Matching model with heterogeneous jobs 标题起于 p1259 页中，归 29-2（同页上下分属两批，内容不重）；本批无空白页、无篇扉页、无新增脚注。
+- 插图：1 幅 Figure 29.2.1（p1252，$\bar{x}$ 对 $v_u$ 下行曲线＋竖直线 $\hat{x}$；纵轴标 $v_u$、横轴标 $\hat{x}$ 与 $\bar{x}$、曲线端标 $\bar{x}(v_u)$）；PIL 固定窗口直裁、ImageChops 去白边（pad 16），落盘 `images/chapter29/fig29-2-1-average-labor-force-vs-search-value.png`（932×685），1:1 目视确认纵轴/横轴箭头、$\hat{x}$ 与 $\bar{x}$ 轴标签、曲线端标全在、图注已裁在图外。
+- 体例：续批文件带 front matter、不带 `## Chapter 29` 章标题；一级小节 `### 29.x.`、二级 `#### 29.x.x.`；Case i/ii/1/2/3 斜体；`tightness` 斜体术语；遍历集 X 与转移概率 Γ 用 `\begin{cases}`/`\begin{array}` 单行成块；本批无新增疑误。
+- 未做任何 git add/commit/push；等用户「提交和推送」口令。
+
+### 2026-12-24 · 第 64 批 28-4（PDF 1239–1245 / 印刷 1200–1206，Ch.28 §28.11＋Exercises）· 第 28 章 4/4 收官
+
+- 产出 `markdown/2804-chapter28.md`（14,240 字节；`$$` 48 成对、`\tag` 0 个；无脚注；无插图；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1239–1245）。
+- 结构：§28.11 Concluding remarks 一段；Exercises 28.1 Arrow-Debreu、28.2 One-period consumption loans（a/b/c）、28.3 Stock market（a/b/c）、28.4 Inflation（a/b）、28.5 A Friedman-like scheme、28.6 Distribution of currency（a/b）、28.7 Capital overaccumulation（a/b/c）、28.8 Altered endowments、28.9 Inside money（a/b/c/d/e/f）、28.10 Initial conditions and inside money（a/b）、28.11 Real bills experiment（a/b/c），共 11 题。
+- 页界：p1239 页首 §28.11 标题起；p1245 底部 Exercise 28.11 末题收为 Ch.28 章末，Ch.29 起于 p1246；本批无空白页、无篇扉页、无编号插图、无新增脚注。
+- 体例：习题标题 `#### *Exercise 28.x*　标题`（Exercise 号斜体、全角空格、题目标题正体）；小问 `**a.**　` 加粗序号＋全角空格；习题局部式均无原书编号、不补 `\tag`；28.3 预算约束、28.9 预算约束、28.11 两条政府预算约束分式均放大 1:1 核过；本批无新增疑误。
+
+### 2026-12-24 · 第 63 批 28-3（PDF 1228–1238 / 印刷 1189–1199，Ch.28 §28.8–28.10）· 第 28 章 3/4
+
+- 产出 `markdown/2803-chapter28.md`（19,134 字节 / 168 行；`$$` 42 成对、`\tag` 6 个＝(28.9.1)–(28.9.3)、(28.10.1)–(28.10.3)；注 5–9；图 3 幅；`audit_md.py` PASS，CR=0 纯 LF，覆盖 1228–1238）。
+- 结构：§28.8 Legal restrictions；§28.9 A two-money model；§28.10 A model of commodity money（28.10.1 Equilibrium、28.10.2 Virtue of fiat money）。
+- 页界：p1228 顶部 Figure 28.7.3 已归 28-2，本批自 §28.8 标题起；p1238 收于 §28.10.2 末段，§28.11 起于 p1239 归 28-4；本批无空白页、无篇扉页。
+- 插图：3 幅——28.8.1（p1229，odd agent 时间 0 机会，禀赋点 (1,0)、预算线 $c_1=R(1-c_0)$、点 B/H/D/A/I、1-F/1-g/1 轴标）、28.8.2（p1230，最小面额与货币回报，H'/D/E/A、I/I'、1-F'/1-g/1 轴标）、28.10.1（p1236，commodity money 均衡，双期预算线、无差异曲线、Expansion path at MRS=1、45°、$c_0^e+c_1^e$ 等端点标）；PIL 固定窗口直裁、ImageChops 去白边（pad 16），1:1 目视确认坐标轴、点与标签齐全；28.8.1、28.8.2 首裁下沿切掉 $c_t$ 轴标签，放宽 y1（至 1580/1610）重裁合格。
+- 体例：DEFINITION 5、6 写成 `**DEFINITION n:**`；PROPOSITION (Exchange Rate Indeterminacy) 块＋`**PROOF:**` 起段、收尾 $\blacksquare$；*competitive equilibrium*、*higher* 斜体；脚注 5–9 就近引用块 `> **[Note n]**　`；注 8 跨 p1237/p1238 已合并；28.8.2 图注文字原书重复排印两遍，照印不删；(28.9.1)、(28.9.2)、(28.9.3)、(28.10.1)–(28.10.3)、两条 FOC 式、(28.10.3) cases 式均放大核过；本批无新增疑误。
+
+### 2026-12-24 · 第 62 批 28-2（PDF 1218–1228 / 印刷 1179–1189，Ch.28 §28.5–28.7）· 第 28 章 2/4
+
+- 产出 `markdown/2802-chapter28.md`（17,428 字节 / 194 行；`$$` 62 成对、`\tag` 12 个＝(28.6.1)–(28.6.4)、(28.7.1)–(28.7.8)；注 2、3、4；图 5 幅；`audit_md.py` PASS，覆盖 1218–1228）。
+- 结构：§28.5 Townsend's "turnpike" interpretation；§28.6 The Friedman rule（28.6.1 Welfare）；§28.7 Inflationary finance。
+- 页界：p1218 下半 §28.5 标题起；p1228 顶部 Figure 28.7.3 图＋图注属 §28.7 随本批录，§28.8 Legal restrictions 标题起归 28-3（同页上下分属两批，内容不重）；本批无空白页、无篇扉页。
+- 插图：5 幅——28.5.1（p1219，turnpike endowment pattern，E/W 箭头与黑点刻度）、28.6.1（p1224，utility possibility frontier，点 A/B/C，Friedman's Rule / Arrow Debreu / Zero Inflation Monetary Equilibrium 标签）、28.7.1（p1226，revenue from inflation tax，β=.95, δ=2, g=.2）、28.7.2（p1227，Laffer curve，β=.95, δ=.7, g=.2）、28.7.3（p1228，demand for real balances，β=.95, δ=2）；PIL 固定窗口直裁、ImageChops 去白边（pad 16），1:1 目视确认坐标轴、刻度、点与标签齐全；28.6.1 首裁下沿切掉 U^o 与 "Equilibrium" 第二行，放宽 y1 重裁合格。
+- 体例：DEFINITION 4 写成 `**DEFINITION 4:**`；*ex ante* 斜体；(28.6.2) $1/(1+\tau)-u'(c_0)/[\beta u'(1-c_0)]=0$、(28.7.4) $\beta R=u'(c_0)/u'(1-c_0-g)$、(28.7.7) $m_0=\tilde m(R)\equiv(\beta R^{1-\delta})^{1/\delta}/[1+(\beta R^{1-\delta})^{1/\delta}]$、(28.7.8) $\tilde m(R)(1-R)=g$ 均放大核过；本批无新增疑误。
+
+### 2026-12-24 · 第 61 批 28-1（PDF 1210–1218 / 印刷 1171–1179，Ch.28 §28.1–28.4）· 第 28 章 1/4
+
+- 产出 `markdown/2801-chapter28.md`（13,836 字节 / 204 行；`$$` 76 成对、`\tag` 11 个＝(28.2.1)、(28.3.1)–(28.3.5)、(28.4.1)–(28.4.5)；注 1；图 1 幅；`audit_md.py` PASS，覆盖 1210–1218）。
+- 结构：§28.1 Credit and currency with long-lived agents；§28.2 Preferences and endowments；§28.3 Complete markets（28.3.1 A Pareto problem；28.3.2 A complete markets equilibrium；28.3.3 Ricardian proposition；28.3.4 Loan market interpretation）；§28.4 A monetary economy。
+- 页界：p1210 章首 §28.1 起；p1218 上半 Figure 28.4.1 图＋图注归本批，§28.5 Townsend's "turnpike" interpretation 标题起归 28-2（同页上下分属两批，内容不重）；本批无空白页、无篇扉页。
+- 插图：1 幅 Figure 28.4.1（p1218，时间 $t$ 与 $t+1$ 消费权衡，X/Y 点、$U_1/U_2$ 无差异曲线、45° 线、斜率式）；PIL 固定窗口直裁、ImageChops 去白边（pad 16），落盘 `images/chapter28/fig28-4-1-tradeoff-time-t-and-t-plus-1.png`（931×780），1:1 目视确认纵轴标 $c_{t+1}^h$、横轴标 $c_t^h$、$1/c_0/1-c_0/0/45^\circ$、X/Y、$U_1/U_2$、斜率式全在。
+- 体例：DEFINITION 1–3 写成 `**DEFINITION n:**`，*competitive equilibrium* 斜体；Ricardian 命题块写成 `**PROPOSITION:**`；脚注 1 就近引用块 `> **[Note 1]**　`；(28.3.5) $c^o=1/(\beta+1)$、$c^e=\beta/(\beta+1)$，(28.4.4) $\beta-u'(c_0)/u'(1-c_0)=0$，(28.4.5) $p=M/[N(1-c_0)]$ 均放大核过；本批无新增疑误。
+
+### 2026-12-24 · 第 60 批 27-5（PDF 1202–1209 / 印刷 1163–1170，Ch.27 §27.7＋Exercises）· 第 27 章 5/5 收官
+
+- 产出 `markdown/2705-chapter27.md`（15,187 字节 / 166 行；`$$` 34 成对、`\tag` 4 个＝习题局部式 27.1 的 (1)、27.2 的 (1)(2)(3)；习题部分无脚注；无编号插图；`audit_md.py` PASS，覆盖 1202–1209）。
+- 结构：§27.7 Concluding remarks（两段：Woodford (1995) 初始日期 $t=0$ 重要性；其他章节货币问题综述 Ch.9/18/28/29）；`### Exercises` 收 Exercise 27.1–27.8（27.1 意大利巴西赤字、27.2 Brock (1974)、27.3 最优通胀税、27.4 赤字与冲击、27.5 货币需求利率弹性、27.6 美元化、27.7 货币局、27.8 增长与通胀）。
+- 页界：p1202 页中 §27.7 标题起（页顶 §27.6 收尾段已归 27-4）；p1209 §27.8 收尾为章末；本批无空白页、无篇扉页。
+- 插图：0 幅（习题无图）。
+- 体例：14 条无号式；习题题头 `#### *Exercise 27.x*　标题`，小问 `**a.**　` 全角空格；斜体只标原书真斜体 *ex post*、*nominal*、*competitive equilibrium*、*stationary equilibrium*；27.7 预算式 $B_{t+1}^*$、$B_t^*$ 下标与 $e/(Rp_t)$、27.8 效用 $[c^\varphi\ell^{1-\varphi}]^{(1-\sigma)}/(1-\sigma)$、购物时间 $s_t=\psi c_t/(m_{t+1}/p_t)$ 均放大核过；本批无新增疑误。
+
+### 2026-12-24 · 第 59 批 27-4（PDF 1192–1202 / 印刷 1153–1163，Ch.27 §27.6）· 第 27 章 4/5
+
+- 产出 `markdown/2704-chapter27.md`（24,359 字节 / 190 行；`$$` 60 成对、`\tag` 22 个＝(27.6.1)–(27.6.16)；注 17–23；无编号插图；`audit_md.py` PASS，覆盖 1192–1202）。
+- 结构：§27.6 Time consistency of monetary policy（27.6.1 Model with monopolistically competitive wage setting；27.6.2 Perfect foresight equilibrium；27.6.3 Ramsey plan；27.6.4 Credibility of the Friedman rule）。
+- 页界：p1192 页顶 §27.6 标题起；p1202 页顶 §27.6 收尾段随本批吸收，§27.7 Concluding remarks 标题起归 27-5（同页上下分属两批，内容不重）；本批无空白页、无篇扉页。
+- 插图：0 幅（正文不新裁图）。
+- 体例：7 条无号式（$\epsilon_{it}$ 定义式、$M_{t+1}/c_t$ 比式、$c_t$ 递推式、$\log(c_t)$ 式、$\tilde w_t/x_t$ 式、候选策略 $\hat\sigma$ 两式、$\bar x\to\infty$ 极限条件式）；脚注 17–23 就近穿插在所属段之后；斜体只标原书真斜体 *per se*；SPE 定义块按 2701 体例写 `**DEFINITION:**`；(27.6.3) 第一指数 $2\alpha/(1-\alpha)$、第二指数 $-2\alpha/(1+\alpha)$，(27.6.12) 指数 $1/(1-\gamma)$，极限式指数 $\gamma/(1-\gamma)$ 均放大核过；本批无新增疑误。
+
+### 2026-12-24 · 第 58 批 27-3（PDF 1182–1191 / 印刷 1143–1152，Ch.27 §27.4、27.5）· 第 27 章 3/5
+
+- 产出 `markdown/2703-chapter27.md`（22,085 字节 / 190 行；`$$` 66 成对、`\tag` 28 个＝(27.4.1a–e)、(27.4.2)、(27.5.1)–(27.5.17)；注 14–16；无编号插图；`audit_md.py` PASS，覆盖 1182–1191）。
+- 结构：§27.4 An example of exchange rate (in)determinacy（27.4.1 Trading before sunspot realization；27.4.2 Fiscal theory of the price level；27.4.3 A game theoretic view of the fiscal theory of the price level）；§27.5 Optimal inflation tax: the Friedman rule（27.5.1 Economic environment；27.5.2 Household's optimization problem；27.5.3 Ramsey plan）。
+- 页界：p1182 页中 §27.4 标题起（页顶 §27.3.11 收尾段已归 27-2）；p1191 §27.5 收官；§27.6 起归 27-4；本批无空白页、无篇扉页。
+- 插图：0 幅（正文不新裁图）。
+- 体例：5 条无号式（27.4.2 前 $x_1=x_2$ 式、$q_t^0$ 乘积式、implementability 式、代入 (27.5.14b) 式、$(R-1)\psi\hat c$ 式）；脚注 14–16 就近穿插在所属段之后；斜体只标原书真斜体 *ex ante*、*all*、*more*、*intrinsic* 及 case *i*)/ii)/iii)；交叉偏导下标照印 $u_{\ell c}$（14a）、$u_{c\ell}$（14b 与无号式）、$u_{\ell\ell}$（14b 与无号式）；本批无新增疑误。
+
+### 2026-12-24 · 第 57 批 27-2（PDF 1171–1182 / 印刷 1132–1143，Ch.27 §27.3 Ten monetary doctrines）· 第 27 章 2/5
+
+- 产出 `markdown/2702-chapter27.md`（26,063 字节 / 158 行；`$$` 30 成对、`\tag` 12 个＝(27.3.1)–(27.3.12)；注 7–13；无编号插图；`audit_md.py` PASS，覆盖 1171–1182）。
+- 结构：§27.3 Ten monetary doctrines（27.3.1 Quantity theory of money；27.3.2 Sustained deficits cause inflation；27.3.3 Fiscal prerequisites of zero inflation policy；27.3.4 Unpleasant monetarist arithmetic；27.3.5 An "open market" operation delivering neutrality；27.3.6 The "optimum quantity" of money；27.3.7 Legal restrictions to boost demand for currency；27.3.8 One big open market operation；27.3.9 A fiscal theory of the price level；27.3.10 Exchange rate indeterminacy；27.3.11 Determinacy of the exchange rate retrieved）。
+- 页界：p1171 起 §27.3；逐页精读发现 §27.3.11 跨到 p1182 页顶收尾段，按"批次边界落完整小节完结点、不拆小节"收本批；p1182 页中 §27.4 标题起归 27-3；本批无空白页、无篇扉页。
+- 插图：0 幅（正文仅引用 Figures 27.2.1、27.2.2，不新裁）。
+- 体例：3 条无号式（27.3.3 两条零通胀约束与稳态 B 式；27.3.11 末汇率 $e$ 式）；脚注 7–13 落点逐页放大核对；斜体只标原书真斜体 *inflation*（27.3.9 段1）、*price level*（27.3.9 段2）两处，"fiscal theory of" 为正体；本批无新增疑误。
+
+### 2026-12-24 · 第 56 批 27-1（PDF 1162–1171 / 印刷 1123–1132，Ch.27 前半 §27.1、27.2）· 第 27 章 1/5
+
+- 产出 `markdown/2701-chapter27.md`（14,956 字节 / 191 行；`$$` 58 成对、`\tag` 23 个＝(27.2.1)–(27.2.23)；注 1–6；图 2 幅；`audit_md.py` PASS，覆盖 1162–1171）。
+- 结构：§27.1 The issues（完全市场模型无不可兑换货币价值、购物时间交易技术、货币学说导引；衔接 Ch.16 承诺最优税与 Ch.24 可信政策）；§27.2 A shopping time monetary economy（27.2.1 Household 预算约束/套利条件/Lagrangian/四式 FOC/货币需求函数；27.2.2 Government 政府预算；27.2.3 Equilibrium 两条 DEFINITION；27.2.4 "Short run" versus "long run"；27.2.5 Stationary equilibrium 稳态与铸币税；27.2.6 Initial date (time 0)；27.2.7 Equilibrium determination 递归定价＋参数化例）。
+- 页界：p1162 章标题＋§27.1；p1163 §27.2；p1164 §27.2.1；p1166 §27.2.2、27.2.3；p1167 §27.2.4；p1168 §27.2.5；p1169 §27.2.6、27.2.7；p1170 参数化例与两图；p1171 页顶 §27.2.7 收尾段随本批吸收，§27.3 标题起归 27-2；本批无空白页、无篇扉页。
+- 插图：Figure 27.2.1（铸币税曲线 f(R_m)(1−R_m) 与毛利息赤字线交点）、Figure 27.2.2（初始货币实际值曲线），坐标图轴标签贴边，PIL 固定窗口直裁（绕开 bbox 收缩），`EDGE-CHECK: OK`（切字 0、灰带 0）。
+- 体例：两条 DEFINITION 顶格；脚注 1 含两条 transversality 条件式、脚注 5 含 seigniorage 式，并入引用块；参数化效用函数第二项按原书印小写 `l_t`（与本章他处花体 `ℓ_t` 记号不一致，已记 errata）。
+- 疑误：1 条记入 errata.md（p1170/1131 效用函数 `l_t` 与 `ℓ_t` 记号不一致，照印未改）。
+
+### 2026-12-24 · 第 55 批 26-4（PDF 1154–1161 / 印刷 1115–1122，Ch.26 收官 §26.4、26.5＋附录 A＋Exercises）· 第 26 章 4/4
+
+- 产出 `markdown/2604-chapter26.md`（8,334 字节 / 98 行；`$$` 24 成对、`\tag` 4 个＝(26.A.1)–(26.A.4)；注 11；无编号插图；`audit_md.py` PASS，覆盖 1154–1161）。
+- 结构：§26.4 Another model（Fuchs-Lippi 2006 货币联盟模型，三种约束绑定情形，与 Ch.21 Thomas-Worrall/Kocherlakota 风险分担模型对比）；§26.5 Concluding remarks；`### A. Computations for Atkeson's model`（Atkeson 1988 数值例子参数、算法步骤 1–2、借款人 FOC、$I=f(b,d;Q)$、Bellman 迭代一步含惩罚项 $\theta_i,\eta_i,\eta_0$）；`### Exercises`，*Exercise 26.1*（a/b/c）、*Exercise 26.2*。
+- 页界：p1154 起 §26.4；p1155 起 §26.5；p1156 起附录 A；p1158 起 Exercises；p1159/1120、p1161/1122 章末空白页照印不录；p1160/1121 Part VI 扉页（Classical Monetary and Labor Economics）不录；本批无新疑误。
+- 体例：字母附录小节标题 `### A. ...`；习题标题 `### Exercises`；题号 `#### *Exercise 26.x*`；子项 `**a.**　`；本批无图。
+
 ### 2026-12-24 · 计划重排：剩余未开工批次由约 28 页/批细化为约 14 页/批（12–16 页）
 
 - 已完成 43 批（0-1…22-2）保持旧约 28 页口径不回拆；23-1 起未开工的 38 批按约 14 页一档重切，边界落在完整一级/二级小节完结点。
 - 全书批次 66 → **83**（前置 2 + 正文 79 + 参考文献 2）；已完成 43/83，剩 38 批。章级批数：Ch23 2、Ch24 4、Ch25 2、Ch26 4、Ch27 5、Ch28 4、Ch29 5、Ch30 4、Ch31 4；附录 A/B 各 1、References 2 不变。
 - 重排区间经墨量复核：1049、1121、1159、1161、1353、1411、1429 为章末空白页（照印不录）；新切批在 23-1→23-2 之间于 p1036 一页重叠（23.2.9 属 23-1、23.3 标题起属 23-2，内容不重），其余批次首尾相接无断号。
 - 同步更新：`appendix-batches.md` 剩余 38 行区间与小节、README Part V 19 批 / Part VI 22 批 / 章表 / 总批数 / 下一批指针、本文件 §5 章表、§8 指针、§10 记录。未做任何 git 操作。
+
+### 2026-12-24 · 第 54 批 26-3（PDF 1143–1153 / 印刷 1104–1114，Ch.26 后段 §26.3.8–26.3.10）· 第 26 章 3/4
+
+- 产出 `markdown/2603-chapter26.md`（21,617 字节 / 256 行；`$$` 100 成对、`\tag` 32 个＝(26.3.25)–(26.3.40)（含 26.3.27a–c、26.3.28a–c、26.3.35a–e、26.3.36a–e、26.3.37a–c、26.3.40a–c）；注 9–10；图 1 幅 26.3.1；`audit_md.py` PASS、`EDGE-CHECK` OK，覆盖 1143–1153）。
+- 结构：`####` 26.3.8 Gradualism: time-varying trade policies、26.3.9 Baseline policies（Region I/II/III＋Interpretations）、26.3.10 Multiplicity of payoffs and continuation values（Region I/II/III revisited）；PROPOSITION 2；粗体小标题 Region I/II/III 及 revisited。
+- 图：Figure 26.3.1（约束 Pareto 前沿 $v_S=P(v_L)$，Bond-Park 模型），`images/chapter26/fig26-3-1-pareto-frontier.png`；1:1 目视无切边，边缘复核 OK。
+- 记号（照印刷像素）：$P(v_L),y,e_S,e_S',\theta,\mu_L,\mu_S,\beta,v_L^N,v_S^N,v_L^*,v_L^{**},W$；$u_L,u_S,u_W,t_L,t_L^N,\triangle_S,r_i,v_i,v_i'$。
+- 页界：p1143 页首 Proposition 2 随本批录；§26.4 起于 p1154，归 26-4；本批无空白页、无新疑误。
+
+### 2026-12-24 · 第 53 批 26-2（PDF 1133–1142 / 印刷 1094–1103，Ch.26 中段 §26.3.1–26.3.7）· 第 26 章 2/4
+
+- 产出 `markdown/2602-chapter26.md`（19,798 字节 / 214 行；`$$` 78 成对、`\tag` 31 个＝(26.3.1)–(26.3.24)（含 26.3.3a–d、26.3.10a–c、26.3.12a–b、26.3.13a–b）；注 6–8；无编号插图；`audit_md.py` PASS，覆盖 1133–1142）。
+- 结构：`###` 26.3 Gradualism in trade policy；`####` 26.3.1 Closed-economy model、26.3.2 A Ricardian model of two countries under free trade、26.3.3 Trade with a tariff、26.3.4 Welfare and Nash tariff、26.3.5 Trade concessions、26.3.6 A repeated tariff game、26.3.7 Time-invariant transfers；26.3.1 内粗体小标题 Two countries under autarky；DEFINITION 两条、REMARK 一条、PROPOSITION 1 一条。
+- 图：本批无编号插图，未建 `images/chapter26/`。
+- 记号（照印刷像素）：$r_L,r_S,t_L,e_S$；$c,\ell,\bar y,\gamma,\gamma_S,n_1,n_2,x_1,x_2,y$；$\tilde x(\gamma),\mathcal L(\gamma),\chi(\gamma)$；$N$；$u_S(t_L),u_L(t_L),u_W(t_L)$；$t_L^N,e_{S\min},e_{S\max},v_L^N,v_S^N,v_L^*,v_L^{**},\beta_c,\beta$；$\rho_t,\sigma_L,\sigma_S,v_i(\sigma),v_{it}$。
+- 页界：p1133 页首两句 §26.2.4 收尾已归 26-1，本批自 §26.3 标题起；§26.3.8 起于 p1143，归 26-3；本批无空白页、无新疑误。
+
+### 2026-12-24 · 第 52 批 26-1（PDF 1122–1132 / 印刷 1083–1093，Ch.26 前半 §26.1、26.2）· 第 26 章 1/4
+
+- 产出 `markdown/2601-chapter26.md`（21,615 字节 / 220 行；`$$` 82 成对、`\tag` 29 个＝(26.2.1)–(26.2.20)（含 10a/b、12a/b、13a/b、14a/b/c、15a–e）；注 1–5；无编号插图；`audit_md.py` PASS，覆盖 1122–1132）。
+- 结构：`###` 26.1 Two dynamic contracting problems、26.2 Moral hazard and difficult enforcement；`####` 26.2.1 Autarky、26.2.2 Investment with full insurance、26.2.3 Limited commitment and unobserved investment、26.2.4 Optimal capital outflows under distress；26.2.3 内粗体小标题 Binding participation constraint。
+- 图：本批无编号插图，未建 `images/chapter26/`。
+- 记号（照印刷像素）：$Q_0,I_t,Y_{t+1}=f(I_t,\varepsilon_{t+1}),g(Y_{t+1},I_t)$；$\delta,u(\cdot)$；$g_0,g_1,\lambda(I),g_I$；$U(Q),W(Q),V(Q)$；$I^*,d(Y'),b_t,M,\tilde V,U_d(Y_i),\mu_j$；$b_t=b(Q_t),d_t=d(Y_t,Q_{t-1})$。
+- 页界：p1122 章首页起；p1133 页首两句 §26.2.4 收尾（"model's contract manages to encode…"）随本批吸收，§26.3 Gradualism in trade policy 标题起归 26-2；本批无空白页、无新疑误。
+
+### 2026-12-24 · 第 51 批 25-2（PDF 1107–1121 / 印刷 1068–1082，Ch.25 收官 §25.4–25.8）· 第 25 章 2/2
+
+- 产出 `markdown/2502-chapter25.md`（24,720 字节 / 331 行；`$$` 84 标记成对即 42 块全单行、`\tag` 16 个＝(25.5.1)(25.5.2)、(25.6.1)–(25.6.9)、(25.7.1)–(25.7.5)；注 5–10；图 5 幅；`audit_md.py` PASS，覆盖 1107–1121，`EDGE-CHECK` OK）。
+- 结构：`###` 25.4 Chang's formulation、25.5 Inventory of key objects、25.6 Analysis、25.7 Sustainable plans、25.8 Concluding remarks；`####` 25.4.1 Competitive equilibrium、25.6.1 Notation、25.6.2 An operator。不重复章题（25-1 已带）。
+- 图：Fig 25.3.2 θ' 对 θ（含 θ_0、θ* 不动点，p1107）、Fig 25.3.3 策略函数四面板 θ'/m/h/x（p1107）、Fig 25.3.4 时间序列四面板 θ/m/h/x（p1108）、Fig 25.6.1 (w,θ) 集合 β=.3（p1116）、Fig 25.6.2 (w,θ) 集合 β=.8（p1117），裁入 `images/chapter25/`，5 张 `EDGE-CHECK` OK（切字 0、灰带 0）。
+- 记号（照印刷像素）：$\vec{h}^t,\vec{h}_t,\vec{\alpha},\vec{m},\vec{x},\vec{c},\vec{y}$；$CE_\pi,CE_\pi^0,\Gamma(\theta),\Theta,\tilde{D}(Z)$；$w,\underline{w},\overline{w},w'(h),\chi,\Psi$；$\hat{h}_h$ 类记号照印；$\bar{m},\bar{m}=30,\beta=.3/.8$。
+- 两处疑误登记 errata：p1115/1076 §25.6.2 末段 `As a useful by-products`（by-products 数不一致，疑应为 by-product）；p1117/1078 Fig 25.6.2 图注 `.8 The Ramsey plan` 缺句号；均照印未改。
+- 页界：p1107 页顶续 §25.3.4 三幅图（25.3.2/3/4）后自 §25.4 起录；p1121/1082 章末空白页墨量 0，照印不录；p1122 起 Ch.26 归 26-1。
+
+### 2026-12-24 · 第 50 批 25-1（PDF 1098–1106 / 印刷 1059–1067，Ch.25 前半 §25.1–25.3）· 第 25 章 1/2
+
+- 产出 `markdown/2501-chapter25.md`（18,349 字节 / 188 行；`$$` 66 标记成对即 33 块全单行、`\tag` 24 个＝章号式 (25.2.1)–(25.3.9a)；注 1–4；图 1 幅；`audit_md.py` PASS，覆盖 1098–1106，`EDGE-CHECK` OK）。
+- 结构：`## Chapter 25 Credible Government Policies: II`；`###` 25.1 History-dependent government policies、25.2 The setting、25.3 Recursive approach to Ramsey problem；`####` 25.2.1 Household problem、25.2.2 Government、25.2.3 Analysis of household's problem、25.2.4 θ_{t+1} as intermediating variable、25.3.1 Subproblem 1、25.3.2 Subproblem 2、25.3.3 Finding set Ω、25.3.4 An example。
+- 图：Fig 25.3.1 Value function $J(\theta)$ for continuation Ramsey planner（p1106），裁入 `images/chapter25/`（fig25-3-1-value-function.png，960×625）；首裁底部横轴 θ 标签贴边、图注误入，放宽窗口收到图注之上重裁，四边余量 ≥21px。
+- 记号（照印刷像素）：向量上箭头 $\vec{z},\vec{z}^t,\vec{z}_t,\vec{h},\vec{M},\vec{q},\vec{m},\vec{x},\vec{c},\vec{y}$；$\underline{\pi},\bar{\pi},m^f,\bar{m}$；$\theta_t,\theta',\theta_0,\theta_1,\theta_\infty,\Omega_0,\Omega_1$；$J(\theta),H$；折现因子 $\beta$。
+- 两处疑误登记 errata：p1105/1066 数值参数印 `β=9`（疑应为 `.9`，无小数点，1:1 确认）；p1103/1064 式 (25.3.4) 末两行 `(m,h,x)∈E` 与 `θ'∈Ω` 同标 25.3.4d（末行应为 25.3.4e），均照印未改。
+- 页界：p1098 章首页起，§25.3.4 续段与 Fig 25.3.1 在 p1106 收官；p1107 起 §25.4 Chang's formulation 归 25-2。
 
 ### 2026-12-24 · 第 49 批 24-4（PDF 1088–1097 / 印刷 1049–1058，Ch.24 收官 §24.14–24.16＋Exercises 24.1–24.3）· 第 24 章 4/4
 
