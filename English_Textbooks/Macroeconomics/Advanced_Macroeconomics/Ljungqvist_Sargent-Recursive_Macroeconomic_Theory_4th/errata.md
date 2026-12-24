@@ -133,3 +133,7 @@
 | 23.3.4 Compensation dynamics while employed | 1004 / 1043 | §23.3.4 中部无编号式（(23.3.15) 之后） | $\frac{1}{u'(c_e(t))}=C_v(v_{u,t+1},u)=\frac{1}{c_u(t+1)}$ | 右项印作 $\frac{1}{c_u(t+1)}$，疑漏 $u'$；对照同页下一行不等式 $\frac{1}{u'(c_e(t))}>C_v(v_u(t+1),u)=\frac{1}{u'(c_u(t+1))}$ 应为 $\frac{1}{u'(c_u(t+1))}$；文字层同为无 $u'$ | 照印未改 |
 | Ex. 23.6 Partially observed search effort | 1009 / 1048 | b 问前一段末句 | `…the last-period search intensity of an unemployed worker who was not successful in finding a job period.` | 句末 `period` 赘余（疑脱 `this` 或为衍字）；文字层同有 `period` | 照印未改 |
 | Figure 24.4.1 | 1024 / 1063 | 图横轴标签 | `Tax rate` | 续值映射图横轴按文意应为 promised value（续值 $v$）；标签沿用了税收例 Figure 24.3.1 的 `Tax rate`，疑为绘图模板复用未改；像素 1:1 确认原书印 `Tax rate` | 照印未改 |
+| 24.7.3 When reversion to Nash is not bad enough | 1033 / 1072 | 首段末句 | `although perhaps its is better than repeating the Nash outcome.` | `its` 应为 `it`（代词误用）；像素 1:1 确认原书印 `its` | 照印未改 |
+| 24.7.3 When reversion to Nash is not bad enough | 1033 / 1072 | 次段首句 | `anticipating version to repetition of the one-period Nash outcome?` | `version` 疑为 `reversion` 脱首字母 re（本节标题与他处均作 reversion）；像素 1:1 确认原书印 `version` | 照印未改 |
+| 24.7.3 When reversion to Nash is not bad enough | 1033 / 1072 | 次段首句 | `is there a better SPE than can be supported by anticipating version…` | `than` 按文意应为 `that`（定语从句引导词）；像素 1:1 确认原书印 `than` | 照印未改 |
+| Ex. 24.3 Finding worst and best SPEs | 1057 / 1096 | l 问 | `find another cut off value $\tilde{\delta}_c$ for $\delta$` | 同题 k 问作 `cutoff value`（连写），l 问分写 `cut off`，两处不一致；文字层 k 问 `cutoﬀ`、l 问 `cut oﬀ` | 照印未改 |

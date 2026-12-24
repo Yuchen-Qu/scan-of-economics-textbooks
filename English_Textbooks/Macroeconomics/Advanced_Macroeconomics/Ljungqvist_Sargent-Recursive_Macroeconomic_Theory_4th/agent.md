@@ -62,7 +62,7 @@
 | Part IV 扉页 | 796–797 | 757–758 | 不转录（待确认） |
 | Chapter 17–18 | 798–877 | 759–838 | **转录**（3 批；17-1 ✅、18-1 ✅、18-2 ✅；Ch.17、Ch.18 全收官） |
 | Part V 扉页 | 876–877 | 837–838 | 不转录（待确认） |
-| Chapter 19–26 | 878–1161 | 839–1122 | **转录**（19 批；19-1…24-1 已完成 10 批，Ch24–26 未开工 9 批） |
+| Chapter 19–26 | 878–1161 | 839–1122 | **转录**（19 批；19-1…24-4 已完成 13 批，Ch25–26 未开工 6 批） |
 | Part VI 扉页 | 1160–1161 | 1121–1122 | 不转录（待确认） |
 | Chapter 27–31 | 1162–1411 | 1123–1372 | **转录**（22 批） |
 | Part VII 扉页 | 1410–1411 | 1371–1372 | 不转录（待确认） |
@@ -78,7 +78,7 @@
 
 **批号**：`章号-序号`（`1-1`、`16-4`）；前置 `0-1`、`0-2`；附录 `A-1`、`B-1`；参考文献 `R-1`、`R-2`。
 
-**总量**：83 批（前置 2 + 正文 79 + 参考文献 2）；已完成 46 批（前 43 批旧约 28 页口径、23-1 起 14 页一档），未开工 35 批按约 14 页一档（12–16 页）。
+**总量**：83 批（前置 2 + 正文 79 + 参考文献 2）；已完成 49 批（前 43 批旧约 28 页口径、23-1 起 14 页一档），未开工 34 批按约 14 页一档（12–16 页）。
 
 **逐批表**：见 `appendix-batches.md`（含 PDF/印刷页区间、页数、包含小节）。此处只列章级汇总：
 
@@ -107,7 +107,7 @@
 | 21 | Incentives and Insurance | 3 | 21-1 ✅、21-2 ✅、21-3 ✅（章收官） |
 | 22 | Equilibrium without Commitment | 2 | 22-1 ✅、22-2 ✅（章收官） |
 | 23 | Optimal Unemployment Insurance | 2 | 23-1 ✅、23-2 ✅（章收官） |
-| 24 | Credible Government Policies: I | 4 | 24-1 ✅、24-2…24-4 |
+| 24 | Credible Government Policies: I | 4 | 24-1 ✅、24-2 ✅、24-3 ✅、24-4 ✅（章收官） |
 | 25 | Credible Government Policies: II | 2 | 25-1、25-2 |
 | 26 | Two Topics in International Trade | 4 | 26-1…26-4 |
 | 27 | Fiscal-Monetary Theories of Inflation | 5 | 27-1…27-5 |
@@ -153,8 +153,8 @@
 
 ## 8. 当前批指针
 
-- 当前批：**已完成 24-1**（PDF 1050–1064 / 印刷 1011–1025，Ch.24 §24.1–24.4，含 24.1.1、24.2.1–24.2.3、24.3.1–24.3.2、24.4.1–24.4.2，15 页；图 4 幅（24.3.1、24.3.2、24.3.3、24.4.1）、表 1 张（24.3.1）；注 1–8；章号式 (24.4.1a)–(24.4.1b)；Definition 1–5）；Ch.24 进度 1/4；**下一批 24-2**（Ch.24 Credible Government Policies: I，PDF 1065–1077 / 印刷 1026–1038，§24.5–24.9）
-- 已完成：46/83（还剩 35 批；未开工批次按约 14 页一档细化）
+- 当前批：**已完成 24-4**（PDF 1088–1097 / 印刷 1049–1058，Ch.24 收官 §24.14–24.16＋Exercises 24.1–24.3；图 2 幅（24.14.1、24.14.2）；表 3 张（Exercise 24.1 两表、24.2 一表）；注 17–18；正文无章号式 tag，习题局部式 (1)–(4)；自 p1088 中部 §24.14 标题起，页顶 §24.13.1 续段已归 24-3）；**Ch.24 收官（4/4）**；**下一批 25-1**（Ch.25 Credible Government Policies: II，PDF 1098–1106 / 印刷 1059–1067，§25.1–25.3）
+- 已完成：49/83（还剩 34 批；未开工批次按约 14 页一档细化）
 - 执行方式：**待每章开工前确认**（手动逐批 / 子智能体并行 / 单线程接力），默认手动逐批；第 1、2 章均为手动逐批。
 
 ## 9. 风险清单
@@ -176,6 +176,36 @@
 - 全书批次 66 → **83**（前置 2 + 正文 79 + 参考文献 2）；已完成 43/83，剩 38 批。章级批数：Ch23 2、Ch24 4、Ch25 2、Ch26 4、Ch27 5、Ch28 4、Ch29 5、Ch30 4、Ch31 4；附录 A/B 各 1、References 2 不变。
 - 重排区间经墨量复核：1049、1121、1159、1161、1353、1411、1429 为章末空白页（照印不录）；新切批在 23-1→23-2 之间于 p1036 一页重叠（23.2.9 属 23-1、23.3 标题起属 23-2，内容不重），其余批次首尾相接无断号。
 - 同步更新：`appendix-batches.md` 剩余 38 行区间与小节、README Part V 19 批 / Part VI 22 批 / 章表 / 总批数 / 下一批指针、本文件 §5 章表、§8 指针、§10 记录。未做任何 git 操作。
+
+### 2026-12-24 · 第 49 批 24-4（PDF 1088–1097 / 印刷 1049–1058，Ch.24 收官 §24.14–24.16＋Exercises 24.1–24.3）· 第 24 章 4/4
+
+- 产出 `markdown/2404-chapter24.md`（17,160 字节 / 203 行；`$$` 12 标记成对即 6 块全单行、`\tag` 0 个＝正文无章号式，习题局部式 (1)–(4) 前置；注 17–18；图 2 幅、表 3 张；`audit_md.py` PASS，覆盖 1088–1097，`EDGE-CHECK` OK）。
+- 结构：`###` 24.14 Examples: alternative ways to achieve the worst、24.15 Interpretations、24.16 Extensions；`####` 24.14.1 Attaining the worst, method 1、24.14.2 method 2、24.14.3 method 3、24.14.4 Numerical example；`## Exercises` Exercise 24.1、24.2、24.3（Finding worst and best SPEs）。
+- 图：Fig 24.14.1 continuation values（p1090）、Fig 24.14.2 tax rates（p1091），裁入 `images/chapter24/`；表：Exercise 24.1 两张支付矩阵（2×2、3×3）、Exercise 24.2 一张（2×2），均 GFM 管道表，星号标 $(\cdot,\cdot)\in C$。
+- 记号（照印刷像素）：method 2 双星 $v^{**}$、$x^{**}$、$y^{**}$、$v'$；method 3 $\tilde{y}$；数值例 $\bar{\tau}$、$v_{abreu}$；$\delta$ 折现因子；习题局部式号 (1)–(4)。
+- 页界：自 p1088 中部 §24.14 标题起录，页顶 §24.13.1 续段（式 24.13.5–8＋Exercise 24.3 提示）已归 24-3，页重、内容不重；p1097 末 Exercise 24.3 小问 m 收官，p1098 起 Ch.25 归 25-1。
+
+### 2026-12-24 · 第 48 批 24-3（PDF 1078–1088 / 印刷 1039–1049，Ch.24 §24.10–24.13）· 第 24 章 3/4
+
+- 产出 `markdown/2403-chapter24.md`（21,208 字节 / 251 行；`$$` 92 标记成对即 46 块全单行、`\tag` 21 个＝(24.10.1)–(24.10.4)、(24.11.1)–(24.11.5)、(24.12.1)–(24.12.4)、(24.13.1)–(24.13.8)；注 13–16；`audit_md.py` PASS，覆盖 1078–1087）。
+- 结构：`###` 24.10 Self-enforcing SPE、24.10.1 The quest for something worse than repetition of Nash outcome、24.11 Recursive strategies、24.12 Examples of SPE with recursive strategies、24.13 Best and worst SPE values；`####` 24.12.1 Infinite repetition of Nash outcome、24.12.2 Infinite repetition of a better-than-Nash outcome、24.12.3 Something worse: a stick-and-carrot strategy、24.13.1 When $v_1$ is outside the candidate set。
+- 标签：Definition 10–12；Proposition 2（worst value $\underline{v}=\min\{v:v\in V\}$ 的 SPE 自执行）。
+- 记号（照印刷像素）：$\underline{v}$、$\bar{v}$、worst action $\underline{y}$、best action $\bar{y}$；$\tilde{v}$、$(\tilde{x},\tilde{y})$；递归策略三元组 $\phi=(z^h,z^g,\mathcal{V})$；$\mathbb{R}$；折现因子 $\delta$；集合 $X,Y,C,V$。
+- 批界：§24.10 起于 p1078 页顶（24-2 止于 p1077）；p1088 页顶 §24.13.1 续段（式 24.13.5–8）归入本批，§24.14 标题起于 p1088 中部，归 24-4（页重、内容不重）。10 整页＋页顶续段，全有文、无空白页、无插图、无表、无习题。
+- 自查：图引用解析失败 0；`$$` 成对；注 13–16 双向匹配；CR=0、纯 LF、无 BOM；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中项均为页缝断词残片。
+- errata：本批无新增照印疑误。
+- 未做任何 git add/commit/push。
+
+### 2026-12-24 · 第 47 批 24-2（PDF 1065–1077 / 印刷 1026–1038，Ch.24 §24.5–24.9）· 第 24 章 2/4
+
+- 产出 `markdown/2402-chapter24.md`（28,406 字节 / 310 行；`$$` 86 标记成对即 43 块全单行、`\tag` 11 个＝(24.5.1)–(24.5.3)、(24.6.1)–(24.6.2)、(24.7.1)–(24.7.3)、(24.8.1)–(24.8.3)；注 9–12；`audit_md.py` PASS，覆盖 1065–1077）。
+- 结构：`###` 24.5 The infinitely repeated economy、24.6 Subgame perfect equilibrium (SPE)、24.7 Examples of SPE、24.8 Values of all SPEs、24.9 APS machinery；`####` 24.5.1 A strategy profile implies a history and a value、24.5.2 Recursive formulation、24.7.1 Infinite repetition of one-period Nash equilibrium、24.7.2 Supporting better outcomes with trigger strategies、24.7.3 When reversion to Nash is not bad enough、24.8.1 Basic idea of dynamic programming squared。
+- 标签：Definition 6–9；Proposition 1（SPE 的续值策略仍为 SPE）＋Proof；Lemma（SPE 充要条件）＋Proof；Property（monotonicity of $B$）＋Proof；Theorem 1（self-generating set 是 $V$ 子集）＋Proof；证明收尾 `■`。
+- 记号（照印刷像素）：私人行动 $\xi\in X$、政府行动 $y\in Y$、平均 $x\in X$，历史 $(x^{t-1},y^{t-1})$；策略 $\sigma=(\sigma^h,\sigma^g)$；续值 $w_1,w_2$；可行 4-tuple $(x,y,w_1,w_2)$；APS 算子 $B(W)$；自生成集 $W\subseteq B(W)$；SPE 价值集 $V$；折现因子 $\delta$；实数集 $\mathbb{R}$。
+- 批界：§24.5 起于 p1065 页顶（24-1 止于 p1064）；§24.10 起于 p1078，归 24-3；13 页全有文、无空白页、无插图、无表、无习题。
+- 自查：图引用解析失败 0；`$$` 成对；注 9–12 双向匹配；CR=0、纯 LF、无 BOM；无三行式、无 `\[`、无 `&#x20;`、无 `***`、无 paren_math；词覆盖各页未命中项均为页缝断词残片。
+- errata 新增 3 条（照印未改，§24.7.3 / p1072 / 印刷 1033）：`its is` 应为 `it is`；`version to repetition` 应为 `reversion`；`than can be supported` 应为 `that can be supported`；均 1:1 目视确认原书排印，已入 `errata.md`。
+- 未做任何 git add/commit/push。
 
 ### 2026-12-24 · 第 46 批 24-1（PDF 1050–1064 / 印刷 1011–1025，Ch.24 前半）· 第 24 章 1/4
 
