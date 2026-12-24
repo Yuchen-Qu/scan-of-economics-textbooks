@@ -72,7 +72,7 @@ transcribed: "2026-12-23"
 
 消费集 $X$ 上的二元关系 $\succ$ 被定义为：
 
-$\mathbf{x}^1\succ\mathbf{x}^2$，当且仅当，$\mathbf{x}^1\succsim\mathbf{x}^2$ 且 $\mathbf{x}^2\nsuccsim\mathbf{x}^1$。
+$\mathbf{x}^1\succ\mathbf{x}^2$，当且仅当，$\mathbf{x}^1\succsim\mathbf{x}^2$ 且 $\mathbf{x}^2\not\succsim\mathbf{x}^1$。
 
 关系 $\succ$ 是从 $\succsim$ 中推导出来的，被称作“严格偏好于”；或者，在 $\succsim$ 清楚的时候被简单地称作严格偏好关系。$\mathbf{x}^1\succ\mathbf{x}^2$ 读成“$\mathbf{x}^1$ 严格偏好于 $\mathbf{x}^2$”。
 
