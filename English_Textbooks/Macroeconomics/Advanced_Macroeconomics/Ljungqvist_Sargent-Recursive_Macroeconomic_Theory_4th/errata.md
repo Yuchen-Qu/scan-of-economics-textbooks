@@ -164,3 +164,20 @@
 | References（Christiano, Eichenbaum & Evans 2003 条） | 1398 / 1437 | 期刊名 | `Journal of Monetary Economy, forthcoming.` | 期刊名印作 `Journal of Monetary Economy`，按通行刊名疑应为 `Journal of Monetary Economics`；像素 1:1 确认原书印 `Economy` | 照印未改 |
 | References（Fudenberg, Holmström & Milgrom 1990 条） | 1402 / 1441 | 条目末页码 | `Journal of Economic Theory, Vol. 51(1).` | 条目止于卷号、缺起止页码；同页他条均带 `pp.`；像素 1:1 确认原书未排页码 | 照印未改 |
 | References（Fudenberg & Levine 1998 条） | 1402 / 1441 | 出版地 | `MIT Press, Cambridge, MA..` | 出版地末双句点（`MA..`），应为单句点；像素 1:1 确认原书印双点 | 照印未改 |
+| References（Kletzer & Wright 2000 条） | 1408 / 1447 | 条目末页码 | `American Economic Review, Vol. 90(3), pp. 621–39.` | 页码 `621–39` 终点不全，疑应为 `621–639`；像素 1:1 确认原书印 `621–39` | 照印未改 |
+| References（Kocherlakota 2004 条） | 1408 / 1447 | 期刊名与年款之间 | `Review of Economic Dynamics., forthcoming.` | 期刊名后误排双句点（`Dynamics.,`），应为单句点；像素 1:1 确认原书印双点 | 照印未改 |
+| References（Koopmans 1965 条） | 1409 / 1448 | 书名与出版地之间 | `The Econometric Approach to Development Planning.Chicago: Rand McNally.` | `Planning.` 与 `Chicago` 之间缺空格；像素 1:1 确认原书排版 | 照印未改 |
+| References（Krusell, Mukoyama, Rogerson & Şahin 2008 条） | 1409 / 1448 | 作者行 | `Krusell, Per, Toshihiko Mukoyama, Richard Rogerson, Ayşgül Şahin. 2008.` | 末位作者连词缺失（前三位用逗号并列，末位前未加 `and`）；像素 1:1 确认原书排版 | 照印未改 |
+| References（Davig, Leeper & Walker 2010 条） | 1409 / 1448 | 条目标题 | `““Unfunded liabilities” and uncertain fiscal financing.”` | 标题起始处叠用双弯引号（`““Unfunded`），疑引号多排；像素 1:1 确认原书排版 | 照印未改 |
+| References（Miller & Salmon 1985 条） | 1414 / 1453 | 条目末页码 | `Economic Journal, Vol. 95, pp. 124-37.` | 页码 `124-37` 终点不全，疑应为 `124–137`；像素 1:1 确认原书印 `124-37` | 照印未改 |
+| References（Mendoza & Tesar 1998 条） | 1413 / 1452 | 作者行与末页码 | `Mendoza, Enrique G, and Linda L. Tesar. 1998. … pp. 226-45.` | 作者名 `Enrique G` 后缺句点；页码 `226-45` 终点不全，疑应为 `226–245`；像素 1:1 确认原书排版 | 照印未改 |
+| References（Pearlman, Currie & Levine 1986 条） | 1415 / 1454 | 条目末页码 | `Economic Modeling, Vol. 3, pp. 90-1-5.` | 页码 `90-1-5` 分段异常，疑误；像素 1:1 确认原书印 `90-1-5` | 照印未改 |
+| References（Prescott 1977 条） | 1416 / 1455 | 出处行 | `1977, Journal-of-Monetary-Economics. Supplementary Series.Vol. 7, pp. 13–38.` | 期刊名被连字符分写为 `Journal-of-Monetary-Economics`；`Series.Vol.` 间缺空格；像素 1:1 确认原书排版 | 照印未改 |
+| References（Santos 1991 条） | 1419 / 1458 | 条目末页码 | `Econometrica, Vol. 59(5), pp. 1365-82.` | 页码 `1365-82` 终点不全，疑应为 `1365–1382`；像素 1:1 确认原书印 `1365-82` | 照印未改 |
+| References（Sargent 1987a 条） | 1419 / 1458 | 作者行与书名行 | `Sargent, Thomas J,. 1987a. Macroeconomic Theory,. 2nd ed. …` | 作者行印作 `J,.`、书名行印作 `Theory,.`，句点与逗号位置误植；像素 1:1 确认原书排版 | 照印未改 |
+| References（Taylor 1977 条） | 1422 / 1461 | 条目末页码 | `Econometrica, Vol. 45, pp. 1377–1185.` | 页码终点 `1185` 小于起点 `1377`，疑终点误排；像素 1:1 确认原书印 `1377–1185` | 照印未改 |
+| References（Townsend 1994 条） | 1422 / 1461 | 条目末出处 | `Econometrica, Vol. 62.539–592.` | 卷号与页码之间印作句点 `62.539`，且缺 `pp.`；像素 1:1 确认原书排版 | 照印未改 |
+| References（Wang 2003 条） | 1423 / 1462 | 条目标题 | `… The permanent-income hypothesis in general equilbrium` | `equilbrium` 漏字母 `i`，应为 `equilibrium`；标题后亦缺句点；像素 1:1 确认原书印 `equilbrium` | 照印未改 |
+| References（Werning 2007 条） | 1423 / 1462 | 条目末页码 | `Quarterly Journal of Economics, Vol. 122(3), pp. 925–67.` | 页码 `925–67` 终点不全，疑应为 `925–967`；像素 1:1 确认原书印 `925–67` | 照印未改 |
+| References（Tobin 1963 条） | 1422 / 1461 | 文集书名 | `Fiscal and Debt Management Policies.. Englewood Cliffs, N.J.: …` | 书名末双句点（`Policies..`），应为单句点；像素 1:1 确认原书印双点 | 照印未改 |
+| References（Zhao 2001 条） | 1424 / 1463 | 作者机构名 | `University of Illinois, Champagne-Urbana, Department of Economics.` | 城市名 `Champaign-Urbana` 拼作 `Champagne-Urbana`（漏 `i`）；像素 1:1 确认原书印 `Champagne` | 照印未改 |

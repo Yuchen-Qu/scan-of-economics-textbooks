@@ -5,8 +5,8 @@
 
 | 批号 | 单元 | PDF 页 | 印刷页 | 页数 | 包含小节 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0-1 | Preface to the Fourth Edition | 24–31 | xxiii–xxx | 8 | Preface 前半 |  |
-| 0-2 | Preface to the Fourth Edition | 32–39 | xxxi–xxxviii | 8 | Preface 后半 |  |
+| 0-1 | Preface to the Fourth Edition | 24–31 | xxiii–xxx | 8 | Preface 前半 | **不录**（2026-12-25 用户拍板前置全部跳过，批次取消） |
+| 0-2 | Preface to the Fourth Edition | 32–39 | xxxi–xxxviii | 8 | Preface 后半 | **不录**（2026-12-25 用户拍板前置全部跳过，批次取消） |
 | 1-1 | Ch.1 Overview | 42–64 | 3–25 | 23 | 1.1–1.4 | 已完成（2026-12-23）；原定 42–67 已修正：65 空白、66 为 Part II 扉页、67 空白 |
 | 2-1 | Ch.2 Time Series | 68–95 | 29–56 | 28 | 2.1–2.6 | 已完成（2026-12-23）；重页批，分两段读、合并落盘；本批无编号插图 |
 | 2-2 | Ch.2 Time Series | 96–122 | 57–83 | 27 | 2.7–2.13、附录 A 开头、2.A.1 | 已完成（2026-12-23）；原定 96–121 触到 §2.A.1 中截，实区间改为 96–122；本批 5 张编号插图（2.10.1、2.11.1–2.11.4） |
@@ -87,5 +87,5 @@
 | A-1 | Appendix A. Functional Analysis | 1412–1423 | 1373–1384 | 12 | A.1 Metric spaces and operators、A.2 Discounted dynamic programming（A.2.1 Policy improvement algorithm、A.2.2 A search problem） | 已完成（2026-12-24）：12 页全有文、无空白页；无编号插图、无表；脚注 1–4；章号式 (A.2.1)–(A.2.3) 共 3 个 tag，证明内局部标记 (*)(†)；Definition A.1.1–A.1.8、Example A.1–A.6、Lemma A.1.1、Theorem A.1.1/A.1.2/A.2.1 及 Proof；p1424/1385 为 Appendix B 首页归 B-1。**Appendix A 收官（1/1）** |
 | B-1 | Appendix B. Linear Projections and Hidden Markov Models | 1424–1428 | 1385–1389 | 5 | B.1 Linear projections、B.2 Hidden Markov models、B.3 Nonlinear filtering | 已完成（2026-12-24）：5 个有文页；p1429/1390 章末空白页墨量 0 照印不录；无编号插图、无表；脚注 1–2；章号式 (B.1.1)(B.1.2) 共 2 个 tag，另有多条无号式；Definition B.1.1、Theorem B.1.1–B.1.4 及 Proof；p1430/1391 为 References 首页归 R-1。**Appendix B 收官（1/1）** |
 | R-1 | References | 1430–1446 | 1391–1407 | 17 | A–K 段（实测止于 Kehoe & Levine 1993） | 已完成（2026-12-25）：17 个有文页；参考文献无小节边界、无公式/脚注/编号插图/表；共 338 条书目；p1447/1408 起 Keynes…Kocherlakota 归 R-2。条目作者拼写、年份、卷期页码、斜体期刊名以渲染页为准 |
-| R-2 | References | 1447–1463 | 1408–1424 | 17 | K–Z 段 | 未开工；参考文献无小节边界，按字母天然分段；起 p1447/1408（Keynes…Kocherlakota） |
+| R-2 | References | 1447–1463 | 1408–1424 | 17 | K–Z 段（实测止于 Zin 2002） | 已完成（2026-12-25）：17 个有文页；参考文献无小节边界、无公式/脚注/编号插图/表；共 329 条书目（编号 339–667，承接 R-1 的 338 条）；条目作者拼写、年份、卷期页码、斜体期刊名以渲染页为准 |
 
