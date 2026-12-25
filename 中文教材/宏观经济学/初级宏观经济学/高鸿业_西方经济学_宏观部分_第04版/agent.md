@@ -5,6 +5,8 @@
 > **本文件版式**：按 skill 第 0.1 步「一条一节 + 要点」编排（2026-11-29 改版）；全书骨架与页图见 `appendix-page-map.md`，逐批变更记录见 `appendix-changelog.md`。
 
 > **全书状态（2026-11-30 收尾）：已完成并入库。** 408 页全部转录，`markdown` 16 件、图片引用 118 处 0 缺失、`images` 118 张 0 孤儿；第 12–21 章 59 张插图按「墨迹 bbox + 10px」重裁（四边 10/10/9/9、边缘切字 0），第 14 章补 1 张未编号框架图；表 23—1 分隔行修复。提交 `31cc0ed`（139 文件／9 706 行），已推送 origin/master。无下一批。
+>
+> **2026-12-25 表格二次工程**：11 张复杂表改整框截图 PNG＋注释内 LaTeX 底稿，框线/对齐/单位逐根复核，20-1 罗马数字经 xeCJK 字符类回退中文字体显示；12-6q 单位、22-1 顶部标签补裁，13 章 fig13-3/fig13-12 重裁。`audit_md` 16 文件 FAIL 0、图引用 129＝文件 129（0 缺失 0 孤儿）。提交 `ab91d37`（19 文件），已推 origin/master，GitHub 镜像追平。
 
 > 项目根＝`D:\Document`（用户 project directory；仓库在其下 `notes\Economics-Scan`。skill 里的 `Split-Path (git rev-parse --show-toplevel) -Parent` 在本机推出的是 `D:\Document\notes`，**比项目根少一层，不可直接用**，2026-11-29 实测踩坑）。随机器变，长期文档只写 `<项目根>`。书简称 **高鸿业宏04**。
 
