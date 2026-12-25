@@ -281,10 +281,30 @@ $$\frac{M}{P}=L(r,y)\tag{18.10}$$
 
 **表 18-1　蒙代尔-弗莱明模型：政策效应的总结**
 
-| 政策 | 浮动汇率制下：*y* | 浮动汇率制下：*e* | 浮动汇率制下：*nx* | 固定汇率制下：*y* | 固定汇率制下：*e* | 固定汇率制下：*nx* |
-|---|---|---|---|---|---|---|
-| 财政扩张 | — | ↑ | ↓ | ↑ | — | — |
-| 货币扩张 | ↑ | ↓ | ↑ | — | — | — |
+![表 18-1　蒙代尔-弗莱明模型：政策效应的总结](../images/chapter18/tab18-1-mundell-fleming-policy-effects.png)
+
+<!-- LaTeX 表格底稿：
+\begin{table}[htbp]
+\centering
+\caption{蒙代尔-弗莱明模型：政策效应的总结}
+\label{tab:mundell-fleming-policy-effects}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\multirow{4}{*}{政策} & \multicolumn{6}{c|}{汇率制度} \\
+\cline{2-7}
+& \multicolumn{3}{c|}{浮动汇率} & \multicolumn{3}{c|}{固定汇率} \\
+\cline{2-7}
+& \multicolumn{6}{c|}{对以下各项的影响} \\
+\cline{2-7}
+& $y$ & $e$ & $nx$ & $y$ & $e$ & $nx$ \\
+\hline
+财政扩张 & — & ↑ & ↓ & ↑ & — & — \\
+\hline
+货币扩张 & ↑ & ↓ & ↑ & — & — & — \\
+\hline
+\end{tabular}
+\end{table}
+--->
 
 说明：本表展示了各种经济政策对收入 *y*、汇率 *e* 和贸易余额 *nx* 影响的方向。“↑”表示某变量增加；“↓”表示某变量减少；“—”表示无影响。要记住，汇率定义为每单位本国通货兑换的外国通货量（例如，对美国来说汇率为 1 美元兑换 100 日元）。
 
