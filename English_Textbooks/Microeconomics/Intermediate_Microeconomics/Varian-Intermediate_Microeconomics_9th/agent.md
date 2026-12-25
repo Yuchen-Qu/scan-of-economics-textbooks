@@ -1,0 +1,561 @@
+# agent.md — Varian《Intermediate Microeconomics: A Modern Approach》9th ed.（英文原版）
+
+## 先读什么
+
+1. 本文件 §2 红线 → §3 原件测绘 → §4 批次页区间表 → §6 每批流程 → §8 当前批指针。
+2. 逐批页区间与包含小节以章开工时现场核定的边界表为准；进度结论只看 `README.md` 两张表；疑误明细只在 `errata.md`。
+
+**规范基准**：scanned-book-to-markdown（2026-12-25 口径）；本文档按该口径编写，口径变更见 §9 变更记录。
+
+> **当前批：24-01 已录（2026-12-25），第 24 章 Industrial Supply 1/3 批。** 下一批为 24-02（PDF p466–474，书页 439–447）。
+
+## 1. 项目身份
+
+- 书名：*Intermediate Microeconomics: A Modern Approach*, Ninth Edition（Hal R. Varian, W. W. Norton & Company）
+- 底本：`D:\Document\textbooks\微观经济学\中级微观经济学\英文教材\(Hal_R._Varian)_Intermediate_Microeconomics_A_Modern_Approach_9th_Edition.pdf`，825 页
+- 交付：`markdown/0000-preface.md`、`markdown/NN01-chapterNN.md`（第 1–38 章）、`markdown/9000-math-appendix.md`；`images/chapterNN/`、`images/math-appendix/`
+- 本册为单卷本，不设子书级；仓库内另有其中文译本《范里安·微观经济学现代观点》第 9 版，属另一分册，互不共用文件。
+- 同目录另有底本 `(Hal_R._Varian)_Intermediate Microeconomics with Calculus_1st_Edition.pdf`，与本书无关，不录入本册。
+
+## 2. 红线（本书专用）
+
+1. **底本为原生排版电子版 PDF，带完整文字层（非纯扫描件）**：文字层可用于取词、定位标题、核对图注与逐页词覆盖；但公式、上下标、希腊字母、斜体强调、偏好符号（`≻`/`∼`/`≽`）、花体字母一律以渲染页目视为准，不许把 `get_text()` 结果直接当正文落盘。
+2. **批次边界落在完整一级小节（§N.M）的完结点**：不按页数整除，不在小节中间截断；一批合并 **3–5 个完整小节**（章内按篇幅/页数在 3–5 内分组，同章各批尽量均衡），短单元（Summary、Review Questions、章末 Appendix）并入本章最后一批，不单独成批；批不跨章。
+3. **原文照录**：英文不译、不删节、不改写、不改语序；原书连字符、破折号、弯引号、拼写照印；疑误只记 `errata.md`，正文不"改正"。
+4. **公式与式号照原书**：行间式 `$$` 单行式，原书式号写 `\tag{}` 内；不改号、不重排。
+5. **脚注就近落位**：正文裸 `[n]`，注块 `> **[Note n]**　…` 紧跟被注段；跨页脚注合并到所在节。
+6. **图表分开处置**：曲线图/示意图按 `figN-M-slug.png` 入库（页内嵌原图 1:1 直裁、零增强、不加白边）；规整矩形数据表格转真 Markdown 表，复杂矩阵/支付框整框截图。**裁图口径（2026-12-25 拍板）**：图版外框线与框内图注散文（图号行＋说明句）一律甩出图外，成品只留图体（轴线、箭头、刻度、曲线、图内标签、面板标号）；图注由 md 图下斜体行单独承担，图内不再重复；面板浅蓝底属原书版式保留。
+7. **临时件只进 `D:\Document\notes\_scan-tmp\Varian9\chNN\`**（pages/strips/crops/view/snap/misc 六个子目录）；仓库内只留 `markdown/`、`images/`、书级维护文档。
+8. **不擅自提交**：只有用户明确说「提交和推送」才执行 git add/commit/push；其他书的未提交改动不纳入本册。
+
+## 3. 原件测绘
+
+| 项 | 实测 |
+| --- | --- |
+| PDF 页数 | 825 |
+| 页面尺寸 | 正文页 612×792 pt（US Letter，单栏）；封面 p1 为 501.6×685.2 pt 整页 JPEG |
+| 文字层 | 有，全书可抽取（总字符约 1.59M，仅 p1/p3/p7/p27 四页零文字）；结构清晰，非 OCR 噪声，但仍按红线 1 以像素为准 |
+| 页码偏移（正文） | **书页 = PDF 页 − 27**（已抽 p29/51/121/301/501/701/785 复核：页眉数字与 PDF−27 吻合） |
+| 前置页码 | 罗马数字：Contents p8–19（VII–XVIII）、Preface p20–26（XX–XXV）；p3/p7/p27 空白 |
+| 后置页码 | 独立 A 系列：Mathematical Appendix p786–795（A1–A10）、Answers p796–815（A11–A30）、Index p816–825（A32–A40）；不适用 −27 偏移 |
+| 书签 | 44 条，全部 level 1：Cover / Table of Contents / Preface / Chapter 1–38 / Mathematical Appendix / Answers / Index |
+| 篇扉页 | 无（全书不分 PART，TOC 无篇条目） |
+| 章末单元 | 每章结构：各编号小节 → **Summary** → **Review Questions**；无 References、无 Exercises。**19 个章末 Appendix**（ calculus 补充）：第 4、5、6、8、9、11、12、14、15、20、21、22、23、25、27、32、33、34、37 章；附录随所在章最后一批，不单独成批 |
+| 小节总数 | 正文 **330 个编号小节**（Optima-Bold 标题字体逐章复核，与目录页一致）；Summary/Review Questions/附录不计小节号 |
+| 图 | 正文图均为矢量线条（内容页无内嵌位图）；Figure/Table 编号与数量待各章开工按页核定 |
+| 结构 | 前置 p1–27 ＋ 正文 38 章 p28–785（书页 1–758）＋ 数学附录 p786–795；Answers、Index 不转录 |
+
+### 未编号单元处理口径（2026-12-25 用户拍板）
+
+| 单元 | PDF 页 | 处理 |
+| --- | --- | --- |
+| 封面 p1、书名页 p2/p4、版权致谢 p5、题献 "To Carol" p6、空白 p3/p7 | 1–7 | 不转录 |
+| Contents（目录） | 8–19 | 不转录（原书目录） |
+| Preface（前言） | 20–26 | **转录**（`0000-preface.md`，无脚注） |
+| Mathematical Appendix（数学附录） | 786–795 | **转录**（`9000-math-appendix.md`，A1–A10） |
+| Answers（章末 Review Questions 选答） | 796–815 | 不转录 |
+| Index（索引） | 816–825 | 不转录 |
+
+## 4. 批次页区间表
+
+**规则**（2026-12-25 用户拍板：**每批 3–5 个完整小节**，对齐中文版粒度）：一批合并本章内 3–5 个完整编号小节，分组时同章各批篇幅尽量均衡；Summary、Review Questions、章末 Appendix 并入本章最后一批，不单独成批；批不跨章。章内逐节 y 级边界表与逐批小节分组在每章开工时现场清点生成，本表小节数已按目录页＋Optima-Bold 标题字体逐章复核（合计 330 节），章开工仍需目视复核止点。
+
+**总量**：正文 **83 批**（330 小节按 3–5 节/批分组，见下表「预估批数」列；章开工细表按实际篇幅在 3–5 内微调，批数可上下浮动）＋ 前言 **1 批**（00-01）＋ 数学附录 **2 批**（90-01、90-02，按 A.1–A.15 前后两半拆，开工核定）＝ **全书 86 批**。章末附录与小结/复习题已并入各章末批，不再另计批号。
+
+| 批号（章内首批） | 章名 | 书页（印刷） | PDF 页 | 小节数 | 预估批数 | 章末附录 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01-01 | The Market | 1–19 | 28–46 | 11 | 3 | — |
+| 02-01 | Budget Constraint | 20–32 | 47–59 | 7 | 2 | — |
+| 03-01 | Preferences | 33–53 | 60–80 | 8 | 2 | — |
+| 04-01 | Utility | 54–72 | 81–99 | 6 | 2 | ✓ |
+| 05-01 | Choice | 73–94 | 100–121 | 6 | 2 | ✓ |
+| 06-01 | Demand | 95–117 | 122–144 | 8 | 2 | ✓ |
+| 07-01 | Revealed Preference | 118–135 | 145–162 | 9 | 2 | — |
+| 08-01 | Slutsky Equation | 136–159 | 163–186 | 9 | 2 | ✓ |
+| 09-01 | Buying and Selling | 160–181 | 187–208 | 9 | 2 | ✓ |
+| 10-01 | Intertemporal Choice | 182–202 | 209–229 | 11 | 3 | ✓ |
+| 11-01 | Asset Markets | 203–216 | 230–243 | 8 | 2 | ✓ |
+| 12-01 | Uncertainty | 217–235 | 244–262 | 8 | 2 | ✓ |
+| 13-01 | Risky Assets | 236–250 | 263–277 | 5 | 1 | — |
+| 14-01 | Consumer's Surplus | 251–269 | 278–296 | 11 | 3 | ✓ |
+| 15-01 | Market Demand | 270–291 | 297–318 | 11 | 3 | ✓ |
+| 16-01 | Equilibrium | 292–314 | 319–341 | 9 | 1 | — |
+| 17-01 | Measurement | 315–329 | 342–356 | 8 | 2 | — |
+| 18-01 | Auctions | 330–349 | 357–376 | 10 | 2 | — |
+| 19-01 | Technology | 350–362 | 377–389 | 10 | 2 | — |
+| 20-01 | Profit Maximization | 363–381 | 390–408 | 12 | 3 | ✓ |
+| 21-01 | Cost Minimization | 382–395 | 409–422 | 6 | 2 | ✓ |
+| 22-01 | Cost Curves | 396–412 | 423–439 | 7 | 2 | ✓ |
+| 23-01 | Firm Supply | 413–430 | 440–457 | 9 | 2 | ✓ |
+| 24-01 | Industrial Supply | 431–456 | 458–483 | 11 | 3 | — |
+| 25-01 | Monopoly | 457–478 | 484–505 | 7 | 2 | ✓ |
+| 26-01 | Monopoly Behavior | 479–502 | 506–529 | 10 | 2 | — |
+| 27-01 | Factor Markets | 503–514 | 530–541 | 3 | 1 | ✓ |
+| 28-01 | Oligopoly | 515–539 | 542–566 | 12 | 3 | — |
+| 29-01 | Game Theory | 540–555 | 567–582 | 8 | 2 | — |
+| 30-01 | Game Applications | 556–584 | 583–611 | 7 | 2 | — |
+| 31-01 | Behavioral Economics | 585–600 | 612–627 | 5 | 1 | — |
+| 32-01 | Exchange | 601–627 | 628–654 | 13 | 3 | ✓ |
+| 33-01 | Production | 628–649 | 655–676 | 14 | 3 | ✓ |
+| 34-01 | Welfare | 650–662 | 677–689 | 6 | 2 | ✓ |
+| 35-01 | Externalities | 663–685 | 690–712 | 7 | 2 | — |
+| 36-01 | Information Technology | 686–712 | 713–739 | 10 | 2 | — |
+| 37-01 | Public Goods | 713–736 | 740–763 | 11 | 3 | ✓ |
+| 38-01 | Asymmetric Information | 737–758 | 764–785 | 8 | 2 | — |
+
+补充单元（不在上表连续编号内；编号为罗马/A 系列，不参与正文连续页码对账）：
+
+| 批号 | 单元 | 后置编号 | PDF 页 | 状态 |
+| --- | --- | --- | --- | --- |
+| 00-01 | Preface | 罗马 XX–XXV | 20–26 | 已录（2026-12-25） |
+| 90-01 | Mathematical Appendix（前半：Functions…Slopes and Intercepts） | A1–A5 | 786–790 | 未扫描 |
+| 90-02 | Mathematical Appendix（后半：Absolute Values…Constrained Optimization） | A6–A10 | 791–795 | 未扫描 |
+
+### 逐批记录
+
+#### 00-01　Preface（PDF p20–26，罗马 XX–XXV）
+
+- **状态**：已完成；成品 `markdown/0000-preface.md`，91 行，0 个 `$$` 块，1 图（`images/chapter00/fig00-1-chapter-map.png`，章节依赖关系图），0 表，0 脚注。
+- **内容**：5 个小标题（There Are Many Paths to Economic Enlightenment／Changes for the Ninth Edition／The Test Bank and Workbook／The Production of the Book／Acknowledgments）；末页右对齐署名 Berkeley, California / December 2013。
+- **自查**：`page_check.py` 7 页缺 0、白 0；`audit_md.py` PASS（未命中项均为行末断词碎片与裁图内的方框标签，非漏段）；`check_figure_edges.py` EDGE-CHECK OK（切字 0、灰带 0）。
+- **备注**：英文本前言无脚注；依赖关系图为矢量绘制，由 p22 渲染窗口裁出；网址按链接形态落盘。
+
+#### 01-01　The Market（导语 ＋ 1.1–1.4，PDF p28–p34 顶部，书页 1–6）
+
+- **状态**：已完成；成品 `markdown/0101-chapter01.md`（本批落首段，后续 01-02/01-03 追加），88 行，0 个 `$$` 块，3 图（`fig1-1-demand-step.png`、`fig1-2-demand-smooth.png`、`fig1-3-short-run-supply.png`，p32/p33/p34 矢量重裁，保留原书浅蓝图版底色），0 表，0 脚注。
+- **内容**：章首导语；1.1 Constructing a Model；1.2 Optimization and Equilibrium（The optimization principle／The equilibrium principle 两条加粗原则）；1.3 The Demand Curve；1.4 The Supply Curve。止于 1.5 Market Equilibrium 标题前。
+- **强调**：加粗术语 models、exogenous variable、endogenous variable、reservation price（首现）、demand curve（首现）、competitive market、supply curve；斜体 begin、example、almost、equilibrium、willing、third；行内数学 $p$、$p^*$、$p_h$、$p_l$。
+- **自查**：`page_check.py` p28–34 缺 0、白 0；`audit_md.py` PASS（未命中项均为行末断词碎片；p34 未命中词属 01-02 范围）；`check_figure_edges.py` EDGE-CHECK OK（切字 0、灰带 0）；三图 1:1 目视坐标轴、轴标签、图内标签齐全，无图注块与右侧 Figure 标签残留。
+- **备注**：本章三批划分——01-01 导语＋1.1–1.4（图 1.1–1.3）；01-02 1.5–1.8（p34→p41，图 1.4–1.7）；01-03 1.9–1.11＋Summary＋Review Questions（p42→p46，无图）。
+
+#### 01-02　The Market（1.5–1.8，PDF p34→p42 顶部，书页 7–14）
+
+- **状态**：已完成；成品 `markdown/0101-chapter01.md` 追加至 198 行，本批 4 图（`fig1-4-equilibrium.png`、`fig1-5-increasing-supply.png`、`fig1-6-condominiums.png`、`fig1-7-revenue-box.png`，p35/p36/p37/p40 矢量重裁，保留浅蓝图版底色），0 表，0 脚注，0 个 `$$` 块。
+- **内容**：1.5 Market Equilibrium；1.6 Comparative Statics；1.7 Other Ways to Allocate Apartments（三个 ### 子标题：The Discriminating Monopolist／The Ordinary Monopolist／Rent Control）；1.8 Which Way Is Best?（四条项目符号清单）。止于 1.9 Pareto Efficiency 标题前。
+- **强调**：加粗术语 equilibrium price、comparative statics、monopoly、discriminating monopolist、excess demand；斜体 equilibrium、demand for apartments、all、exactly the same people will get the apartments as in the case of the market solution、pay、not to rent all of the apartments、who end up getting the apartments、worse off、and、all；行内数学 $p$、$p^*$、$p < p^*$、$D(p)$、$pD(p)$、$\hat p$、$p_{\max}$。
+- **自查**：`page_check.py` p34–41 缺 0、白 0；`audit_md.py` PASS（未命中项均为行末断词碎片；p42 未命中词属 01-03 范围）；`check_figure_edges.py` EDGE-CHECK OK（7 张，切字 0、灰带 0）；四图 1:1 目视坐标轴、轴标签、图内标签齐全，无图注块与右侧 Figure 标签残留。
+- **备注**：1.8 续文落在 p42 顶部（两条讨论消费者/房东处境的段落），止于 1.9 标题前；p42 脚注 1（Pareto 署名注）挂在 1.9 首段，归 01-03 转录。
+
+#### 01-03　The Market（1.9–1.11 ＋ Summary ＋ Review Questions，PDF p42→p46，书页 15–19）
+
+- **状态**：已完成；成品 `markdown/0101-chapter01.md` 追加至 263 行，本批 0 图，0 表，1 脚注（Note 1，Pareto 署名注），0 个 `$$` 块。
+- **内容**：1.9 Pareto Efficiency；1.10 Comparing Ways to Allocate Apartments；1.11 Equilibrium in the Long Run；Summary（5 条）；Review Questions（8 题）。章末无 References/Exercises。
+- **强调**：加粗 Pareto improvement、Pareto inefficient、Pareto efficient（1.9）、Pareto improvement（1.10 普通垄断者段）、short run、long run（1.11）；斜体 efficiency、any positive price、$S$（两处）、$p^*$；行内数学 $S$、$p^*$、$D(p) = 100 - 2p$（Q7）。
+- **自查**：`page_check.py` p42–46 缺 0、白 0；`audit_md.py` PASS（脚注标记 [1] 与定义 [1] 双向匹配；7 张图引用全解析；未命中项均为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（7 张，切字 0、灰带 0）；抽 p42/p44/p46 页脚 = PDF−27（15/17/19）。
+- **备注**：本批无新插图；脚注 1 挂在 1.9 首段 “Pareto efficiency or economic efficiency.” 之后，注块紧跟被注段。
+
+#### 02-01　Budget Constraint（2.1–2.4，PDF p47→p53 顶部，书页 20–26）
+
+- **状态**：已完成；成品 `markdown/0201-chapter02.md`，111 行，3 图（`fig2-1-budget-set.png`、`fig2-2-income-shift.png`、`fig2-3-price-tilt.png`，p49/p51/p52 矢量重裁，保留浅蓝图版底色），1 脚注（Note 1，Δ 读音注），0 表，4 个编号式（2.1–2.4）＋ 7 个无编号式。
+- **内容**：章首导语；2.1 The Budget Constraint；2.2 Two Goods Are Often Enough；2.3 Properties of the Budget Set；2.4 How the Budget Line Changes。止于 2.5 The Numeraire 标题前；p53 顶部两段仍属 2.4 续文，已并入本批。
+- **强调**：加粗 budget constraint、consumption bundle、budget set、composite good、budget line、opportunity cost；斜体 affordable、parallel shift outward；行内数学 $(x_1,x_2)$、$X$、$(p_1,p_2)$、$m$、$p_1x_1$、$p_2x_2$、$p_2=1$、$m/p_2$、$m/p_1$、$\Delta x_1$、$\Delta x_2$、$\Delta x_2/\Delta x_1$、$p_1/p_2$、$t$。
+- **自查**：`page_check.py` p47–59 缺 0、白 0；`audit_md.py` PASS（脚注标记 [1] 与定义 [1] 双向匹配；3 张图引用全解析；公式块单行 `$$…$$`；未命中项均为行末断词碎片，p53 未命中词属 02-02 范围）；`check_figure_edges.py` EDGE-CHECK OK（3 张，切字 0、灰带 0）；抽 p47/p49/p53 页脚 = PDF−27（20/22/26）。
+- **备注**：本章 2 批划分已经弹窗拍板：02-01 收 2.1–2.4，02-02 收 2.5–2.7＋Summary＋Review Questions；执行方式手动逐批。
+#### 02-02　Budget Constraint（2.5–2.7 ＋ Summary ＋ Review Questions，PDF p53→p59，书页 26–32）
+
+- **状态**：已完成；成品 `markdown/0201-chapter02.md` 追加至 218 行，本批 3 图（`fig2-4-rationing.png`、`fig2-5-two-tier-tax.png`、`fig2-6-food-stamps.png`，p55/p56/p57 矢量重裁；图 2.6 为 A/B 双面板合并一幅），3 脚注（Note 2 τ 读音、Note 3 σ 读音、Note 4 Food Stamps 署名注），0 表，3 个无编号式（2.5 numeraire 三条）。
+- **内容**：2.5 The Numeraire；2.6 Taxes, Subsidies, and Rationing（quantity tax／value tax／ad valorem／subsidy／quantity subsidy／lump-sum；rationing 斜体；### EXAMPLE: The Food Stamp Program）；2.7 Budget Line Changes；Summary（4 条）；Review Questions（7 题）。章末无 References/Exercises。
+- **强调**：加粗 numeraire、quantity tax、value tax、ad valorem、subsidy、quantity subsidy、lump-sum；斜体 rationing、gives；行内数学 $\bar{x}_1$、$-p_1/p_2$、$-(p_1+t)/p_2$、$\tau$、$\sigma$、$s$、$u$、$t$。
+- **自查**：`page_check.py` p53–59 缺 0、白 0；`audit_md.py` PASS（脚注标记 [1, 2, 3, 4] 与定义双向匹配；6 张图引用全解析；公式块单行 `$$…$$`；未命中项均为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；抽 p53/p56/p59 页脚 = PDF−27（26/29/32）。
+- **备注**：图 2.6 A/B 双面板整图一幅；食品券例数字 $153/$25/$83、$1.84/$6.12、84%、−.16、$200 均照录；脚注 2/3 为希腊字母读音注，注块紧跟被注段。
+#### 03-01　Preferences（3.1–3.4，PDF p60→p72 顶部，书页 33–45）
+
+- **状态**：已完成；成品 `markdown/0301-chapter03.md`，163 行，8 图（`fig3-1-weakly-preferred-set.png`、`fig3-2-curves-cannot-cross.png`、`fig3-3-perfect-substitutes.png`、`fig3-4-perfect-complements.png`、`fig3-5-bads.png`、`fig3-6-neutrals.png`、`fig3-7-satiation.png`、`fig3-8-discrete-goods.png`），1 脚注（Note 1，anchovies 设问注），0 表，0 编号式。
+- **内容**：章首导语；3.1 Consumer Preferences（$\succ$／$\sim$／$\succeq$ 三种偏好关系）；3.2 Assumptions about Preferences（Complete／Reflexive／Transitive 三公理）；3.3 Indifference Curves；3.4 Examples of Preferences（Perfect Substitutes／Perfect Complements／Bads／Neutrals／Satiation／Discrete Goods 六个子标题）。止于 3.5 Well-Behaved Preferences 标题前；图 3.8 板在 p72 顶部，仍归本批。
+- **强调**：加粗 consumption bundles、strictly preferred、strictly prefers、indifferent、weakly prefers、Complete／Reflexive／Transitive、indifference curves、weakly preferred set、indifference curve、perfect substitutes、Perfect complements、bad、neutral good、satiation、bliss、discrete good；斜体 behavior、not、necessarily、change、constant、pairs、pair、choose、less，及 3.3 末句“indifference curves representing distinct levels of preference cannot cross.”；行内数学 $(x_1,x_2)$、$(y_1,y_2)$、$\succ$、$\sim$、$\succeq$、$\Delta x_1$、$\Delta x_2$、$(\bar{x}_1,\bar{x}_2)$。
+- **自查**：`page_check.py` p60–80 缺 0、白 0；`audit_md.py` PASS（8 张图引用全解析；脚注 [1] 双向匹配；未命中项为行末断词碎片与图内标签，p72 未命中词属 03-02 范围）；`check_figure_edges.py` EDGE-CHECK OK（8 张，切字 0、灰带 0）；抽 p61/p66/p72 页脚 = PDF−27（34/39/45）。
+- **备注**：本章 2 批划分——03-01 收 3.1–3.4，03-02 收 3.5–3.8＋Summary＋Review Questions；执行方式手动逐批。
+
+#### 03-02　Preferences（3.5–3.8 ＋ Summary ＋ Review Questions，PDF p71 底部→p80，书页 45–53）
+
+- **状态**：已完成；成品 `markdown/0301-chapter03.md` 追加至 270 行，本批 4 图（`fig3-9-monotonic-preferences.png`、`fig3-10-various-kinds-of-preferences.png`、`fig3-11-mrs.png`、`fig3-12-trading-exchange-rate.png`，p73/p74/p76/p77 矢量重裁，保留浅蓝图版底色；图 3.10 为 A/B/C 三面板整图一幅），0 表，沿用 03-01 的 Note 1，2 个无编号式。
+- **内容**：3.5 Well-Behaved Preferences（monotonicity／convexity／strict convexity）；3.6 The Marginal Rate of Substitution；3.7 Other Interpretations of the MRS；3.8 Behavior of the MRS；Summary（4 条）；Review Questions（11 题）。章末无 References/Exercises。
+- **强调**：加粗 well-behaved indifference curves、monotonicity、convex set、strict convexity、marginal rate of substitution (MRS)、marginal willingness to pay、diminishing marginal rate of substitution；斜体 goods、before、still is、negative、indifferent、any、monthly、strictly、rate、marginal、slope、crosses、willing、have；行内数学 $(x_1,x_2)$、$(y_1,y_2)$、$\succ$、$\sim$、$\succeq$、$\Delta x_1$、$\Delta x_2$、$\Delta x_2/\Delta x_1$、$t$、$E$、$-E$、$-1$、$x_1$。
+- **自查**：`audit_md.py` PASS（12 张图引用全解析；`$$` 成对单行式；脚注 [1] 双向匹配；未命中项为行末断词碎片与图内标签）；`check_figure_edges.py` EDGE-CHECK OK（12 张，切字 0、灰带 0）；抽 p73/p76/p80 页脚 = PDF−27（46/49/53）。
+- **备注**：原书两处疑误登记 `errata.md`——p75 “indifferences curves”、p79 缺连词 as；图 3.8 面板 B “preferrred” 拼写照印（03-01 已裁图，一并登记体例异常组）。第 3 章 12 图全部收官。
+
+#### 04-01　Utility（导语 ＋ 4.1–4.3，PDF p81→p92 顶部，书页 54–65）
+
+- **状态**：已完成；成品 `markdown/0401-chapter04.md` 前半，213 行，5 图（`fig4-1-monotonic-transformation.png`、`fig4-2-labeling-from-indifference-curves.png`、`fig4-3-indifference-curves-x1x2.png`、`fig4-4-quasilinear-preferences.png`、`fig4-5-cobb-douglas.png`，p83/p86/p87/p90/p91 矢量重裁，保留浅蓝图版底色；图 4.1、4.5 为 A/B 双面板整图一幅），1 表（Table 4.1 三种效用赋值，GFM 管道表），2 脚注（Note 1 正/负单调变换术语注、Note 2 Douglas/Cobb 署名注），21 个无编号式。
+- **内容**：章首导语（效用从幸福度量改述为偏好排序）；utility function 定义、ordinal utility、monotonic transformation 与三条 numbered statements、原则句斜体；4.1 Cardinal Utility；4.2 Constructing a Utility Function；4.3 Some Examples of Utility Functions（### EXAMPLE: Indifference Curves from Utility／Perfect Substitutes／Perfect Complements／Quasilinear Preferences／Cobb-Douglas Preferences 五个非编号子标题）；p92 顶部 Cobb-Douglas 两种单调变换举例（对数表示、指数归一 $a=c/(c+d)$）并入本批。止于 4.4 Marginal Utility 标题前。
+- **强调**：加粗 consumer preferences、utility function、ordinal utility、monotonic transformation、cardinal utility、level set、perfect substitutes 系、perfect complements 系、quasilinear utility、Cobb-Douglas；斜体 way to describe preferences、orders、ranks、any、preferences、square、two、twice、vertical translates、pairs、well-behaved；行内数学 $(x_1,x_2)$、$(y_1,y_2)$、$\succ$、$u(x_1,x_2)$、$f(u)$、$u_1>u_2$、$\Delta f/\Delta u$、$\min\{x_1,x_2\}$、$\sqrt{x_1}$、$\ln x_1$、$x_1^c x_2^d$。
+- **自查**：`page_check.py` p81–99 缺 0、白 0；`audit_md.py` PASS（5 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对单行式；未命中项为行末断词碎片与图内标签）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0）；抽 p82 页眉 UTILITY 55 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——04-01 收导语＋4.1–4.3（含 p92 顶部变换举例），04-02 收 4.4 Marginal Utility／4.5 Marginal Utility and MRS／4.6 Utility for Commuting ＋ Summary ＋ Review Questions ＋ Appendix（Cobb-Douglas Preferences 推导）；执行方式手动逐批。
+
+#### 04-02　Utility（4.4–4.6 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p92→p99，书页 65–72）
+
+- **状态**：已完成；成品 `markdown/0401-chapter04.md` 追加至 407 行，本批 0 新图，0 表，2 脚注（Note 3 微积分处理注、Note 4 Domenich-McFadden 书名与诺贝尔奖注），2 个编号式（4.1 MRS、4.2 通勤效用函数）＋ 23 个无编号式。
+- **内容**：4.4 Marginal Utility（$MU_1$、$MU_2$ 定义与 $\Delta U=MU_i\Delta x_i$）；4.5 Marginal Utility and MRS（$MU_1\Delta x_1+MU_2\Delta x_2=\Delta U=0$，式 4.1 $MRS=\Delta x_2/\Delta x_1=-MU_1/MU_2$，单调变换下比值不变）；4.6 Utility for Commuting（线性特征效用 $U=\sum\beta_i x_i$，式 4.2 $U(TW,TT,C)=-0.147TW-0.0411TT-2.24C$，93% 样本拟合，通勤时间估值 $0.0183/\$1.10$ 每小时、$\$2.85$ 工资对照、$\$0.37$ 赎 20 分钟）；Summary（3 条）；Review Questions（7 题）；Appendix（偏导边际效用、微分法与隐函数法两种 MRS 推导、链法则下 $\partial f/\partial u$ 约去；### EXAMPLE: Cobb-Douglas Preferences 对数表示与指数表示两种 MRS）。
+- **强调**：加粗 marginal utility、ratio；斜体 less、ranks、ratio、value、partial；行内数学 $MU_1$、$MU_2$、$\Delta U$、$\Delta x_i$、$MRS$、$\beta_i$、$TW/TT/C$、$\partial u/\partial x_i$、$dx_i$、$x_2(x_1)$、$v=f(u)$。
+- **自查**：`page_check.py` p81–99 缺 0、白 0（19 页）；`audit_md.py` PASS（5 张图引用全解析；脚注 [1, 2, 3, 4] 双向匹配；`$$` 成对单行式；2 个 `\tag`；未命中项为行末断词碎片与图内标签）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0）；抽 p92/p95/p99 页眉 65/68/72 = PDF−27 复核偏移。
+- **备注**：原书一处主谓不一致登记 `errata.md`（p92 “that make the exponents sum to 1”，照印）；第 4 章 5 图全部收官，无新插图。
+
+#### 05-01　Choice（导语 ＋ 5.1–5.3，PDF p100→p110 顶部，书页 73–83）
+
+- **状态**：已完成；成品 `markdown/0501-chapter05.md`，147 行，8 图（`fig5-1-optimal-choice.png`、`fig5-2-kinky-tastes.png`、`fig5-3-boundary-optimum.png`、`fig5-4-more-than-one-tangency.png`、`fig5-5-perfect-substitutes.png`、`fig5-6-perfect-complements.png`、`fig5-7-discrete-goods.png`、`fig5-8-concave-preferences.png`，p101/p102/p103/p104/p106/p107/p108/p109 矢量重裁，保留浅蓝图版底色；图 5.7 为 A/B 双面板整图一幅），0 表，2 脚注（Note 1 kinky tastes 设问注、Note 2 互补品玩笑注），18 个无编号式，0 编号式。
+- **内容**：章首导语（预算集＋偏好理论合成最优选择）；5.1 Optimal Choice（切点条件、kink 例外、边界/内部最优、凸偏好下切点充分性、MRS＝价格比）；5.2 Consumer Demand（demanded bundle、demand function 定义）；5.3 Some Examples（Perfect Substitutes／Perfect Complements／Neutrals and Bads／Discrete Goods／Concave Preferences／Cobb-Douglas Preferences 六个非编号子标题）。止于 5.4 Estimating Utility Functions 标题前。
+- **强调**：加粗 optimal choice、boundary optimum、interior optimum、demanded bundle、demand function；斜体 above、beneath、strictly；行内数学 $(x_1^*,x_2^*)$、$-p_1/p_2$、$\Delta x_2/\Delta x_1$、$x_1(p_1,p_2,m)$、$x_2(p_1,p_2,m)$、$u(x_1,x_2)=x_1^c x_2^d$、$\min\{x_1,x_2\}$ 等。
+- **自查**：`page_check.py` p100–121 缺 0、白 0（22 页）；`audit_md.py` PASS（8 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对单行式；未命中项为行末断词碎片，p110 未命中词属 05-02 范围）；`check_figure_edges.py` EDGE-CHECK OK（8 张，切字 0、灰带 0）；抽 p101/p105/p108 页眉 74/78/81 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——05-01 收导语＋5.1–5.3（图 5.1–5.8），05-02 收 5.4 Estimating Utility Functions／5.5 Implications of the MRS Condition／5.6 Choosing Taxes ＋ Summary ＋ Review Questions ＋ Appendix（含 Table 5.1、Fig 5.9、编号式 5.1/5.2、Note 3）；执行方式手动逐批。本批无新疑误登记。
+
+#### 05-02　Choice（5.4–5.6 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p110 底部→p121，书页 83–94）
+
+- **状态**：已完成；成品 `markdown/0501-chapter05.md` 追加至 469 行，本批 1 新图（`fig5-9-income-vs-quantity-tax.png`，p115 矢量重裁，保留浅蓝图版底色），1 表（Table 5.1 七种年份观测，GFM 管道表），1 脚注（Note 3 λ 读音注），8 个编号式（5.1–5.8）＋ 其余无编号式。
+- **内容**：5.4 Estimating Utility Functions（支出份额 $s_1=p_1x_1/m$、$s_2=p_2x_2/m$，Cobb-Douglas $x_1^{1/4}x_2^{3/4}$ 拟合，政策改变后需求束 $x_1=25$、$x_2=50$、效用 ≈42）；5.5 Implications of the MRS Condition（同一价格下内部解的消费者 MRS 相同；黄油牛奶机器正反两例）；5.6 Choosing Taxes（quantity tax／income tax 对照，式 5.1/5.2 预算约束与收入 $R^*=tx_1^*$，收入税过 $(x_1^*,x_2^*)$ 且预算线切穿无差异曲线，收入税优于从量税；三条局限）；Summary（4 条）；Review Questions（6 题）；Appendix（MRS 条件＋预算约束两式两未知；消去法与约束最优化；式 5.3–5.8；Lagrange multipliers／Lagrangian；### EXAMPLE: Cobb-Douglas Demand Functions 三种解法：MRS 条件＋预算约束、消去法、Lagrange 法）。
+- **强调**：加粗 quantity tax、income tax、Lagrange multipliers、Lagrange multiplier、Cobb-Douglas utility function；斜体 one、total、affordable、uniform（两处）、know、unconstrained、Lagrangian；行内数学 $R^*$、$p_1x_1+p_2x_2=m$、$\lambda$、$\partial u/\partial x_i$、$x_2(x_1)$、$\ln u$ 等。
+- **自查**：`page_check.py` p110–121 缺 0、白 0（12 页）；`audit_md.py` PASS（9 张图引用全解析；脚注 [1, 2, 3] 双向匹配；`$$` 成对单行式；8 个 `\tag`；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（9 张，切字 0、灰带 0）；抽 p111/p115/p121 页眉 84/88/94 = PDF−27 复核偏移。
+- **备注**：第 5 章 9 图全部收官；Table 5.1 表题在表上方加粗照原书位置；本批无新疑误登记。
+
+#### 06-01　Demand（导语 ＋ 6.1–6.4，PDF p122→p133 顶部，书页 95–106）
+
+- **状态**：已完成；成品 `markdown/0601-chapter06.md`，130 行，10 图（`fig6-1-normal-goods.png`、`fig6-2-inferior-good.png`、`fig6-3-income-offer-engel.png`、`fig6-4-perfect-substitutes.png`、`fig6-5-perfect-complements.png`、`fig6-6-cobb-douglas.png`、`fig6-7-homothetic-preferences.png`、`fig6-8-quasilinear-preferences.png`、`fig6-9-ordinary-good.png`、`fig6-10-giffen-good.png`，p124/p125×2/p126/p127/p128/p129/p130/p131/p132 矢量重裁，保留浅蓝图版底色；图 6.3–6.8 为 A/B 双面板整图一幅），0 表，0 脚注，0 编号式。
+- **内容**：章首导语（demand functions、comparative statics 两术语）；6.1 Normal and Inferior Goods（normal goods／inferior good，$\Delta x_1/\Delta m>0$）；6.2 Income Offer Curves and Engel Curves（income offer curve／income expansion path／Engel curve）；6.3 Some Examples（Perfect Substitutes／Perfect Complements／Cobb-Douglas Preferences／Homothetic Preferences／Quasilinear Preferences 五个 ### 子标题；luxury good／necessary good／homothetic preferences）；6.4 Ordinary Goods and Giffen Goods（Giffen good，gruel/milk 例）。止于 6.5 标题前；p133 顶部两段（inferior/Giffen 关联、consumer theory restrictions）归 6.4 收尾。
+- **强调**：加粗 demand functions、comparative statics、normal goods、inferior good、income offer curve、income expansion path、Engel curve、luxury good、necessary good、homothetic preferences、Giffen good；斜体 possibility、reduction、linear、ratio、like、money income、any；行内数学 $x_1(p_1,p_2,m)$、$\Delta x_1/\Delta m$、$x_1=m/p_1$、$p_1+p_2$、$p_1/a$、$(x_1^*,x_2^*)$、$t>0$ 等。
+- **自查**：`page_check.py` p122–144 缺 0、白 0（23 页）；`audit_md.py` PASS（10 张图引用全解析；`$$` 成对单行式；未命中项为行末断词碎片、图内标签与 06-02 范围词）；`check_figure_edges.py` EDGE-CHECK OK（10 张，切字 0、灰带 0）；抽 p122/p126/p133 页眉 95/99/106 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——06-01 收导语＋6.1–6.4（图 6.1–6.10），06-02 收 6.5–6.8＋Summary＋Review Questions＋Appendix（图 6.11–6.15、Note 1、编号式 6.1–6.4）；执行方式手动逐批。本批无新疑误登记。
+
+#### 06-02　Demand（6.5–6.8 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p133→p144，书页 106–117）
+
+- **状态**：已完成；成品 `markdown/0601-chapter06.md` 追加至 383 行，本批 5 图（`fig6-11-price-offer-demand.png`、`fig6-12-perfect-substitutes.png`、`fig6-13-perfect-complements.png`、`fig6-14-discrete-good.png`、`fig6-15-inverse-demand.png`，p133/p135×2/p136/p140 矢量重裁，保留浅蓝图版底色；图 6.11–6.14 为 A/B 双面板整图一幅），0 表，1 脚注（Note 1，reservation price 拍卖市场由来注），4 个编号式（6.1–6.4）＋ 其余无编号式。
+- **内容**：6.5 The Price Offer Curve and the Demand Curve（price offer curve／demand curve，$\Delta x_1/\Delta p_1<0$）；6.6 Some Examples（Perfect Substitutes／Perfect Complements／A Discrete Good 三个 ### 子标题；reservation price、式 6.1/6.2、quasilinear 式 6.3 $r_1=v(1)$、$r_2=v(2)-v(1)$、$r_3=v(3)-v(2)$、$r_6\ge p\ge r_7$ 推导）；6.7 Substitutes and Complements（$\Delta x_1/\Delta p_2>0$ 替代、$<0$ 互补；gross substitutes／gross complements）；6.8 The Inverse Demand Function（$|MRS|=p_1/p_2$，式 6.4 $p_1=p_2|MRS|$，边际支付意愿）；Summary（5 条）；Review Questions（8 题）；Appendix（quasilinear 最优化推导、$\ln x_1+x_2$ 例、$x_2$ 分段函数）。
+- **强调**：加粗 price offer curve、demand curve、reservation price、substitute、complement、gross substitutes、gross complements、inverse demand function；斜体 opposite、perfect substitutes、perfect complements、usually、substitutes；行内数学 $p_2^*$、$m/p_1$、$x_1=m/(p_1+p_2)$、$r_1,r_2,r_3,r_6,r_7$、$v(x_1)$、$x_1=am/p_1$、$p_1=am/x_1$、$v'(x_1^*)$、$\ln x_1$、$x_2=m/p_2-1$。
+- **自查**：`audit_md.py` PASS（15 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对单行式；4 个 `\tag`；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（15 张，切字 0、灰带 0）；抽 p133/p136/p144 页眉 106/109/117 = PDF−27 复核偏移。
+- **备注**：第 6 章 15 图全部收官；本批无新疑误登记。
+
+#### 07-01　Revealed Preference（导语 ＋ 7.1–7.4，PDF p145→p152 顶部，书页 118–125）
+
+- **状态**：已完成；成品 `markdown/0701-chapter07.md`，116 行，4 图（`fig7-1-revealed-preference.png`、`fig7-2-indirect-revealed-preference.png`、`fig7-3-trapping-indifference-curve.png`、`fig7-4-warp-violation.png`，p146/p149/p150/p152 矢量重裁，保留浅蓝图版底色），0 表，1 脚注（Note 1，WARPed 玩笑注），0 编号式。
+- **内容**：章首导语（偏好稳定的 maintained hypothesis）；7.1 The Idea of Revealed Preference（directly revealed preferred，预算约束／等式／不等式三式）；7.2 From Revealed Preference to Preference（Principle of Revealed Preference、transitivity、indirectly revealed preferred）；7.3 Recovering Preferences（convex／monotonic 假设下 trapping the indifference curve）；7.4 The Weak Axiom of Revealed Preference（WARP 公理表述、双向不可同时被显示偏好）。止于 7.5 Checking WARP 标题前。
+- **强调**：加粗 directly revealed preferred、indirectly revealed preferred、revealed preferred、Weak Axiom of Revealed Preference (WARP)；斜体 unique、optimal、actually、could have been、preference；行内数学 $(x_1,x_2)$、$(y_1,y_2)$、$(z_1,z_2)$、$(p_1,p_2)$、$(q_1,q_2)$、$m$、$\succ$。
+- **自查**：`page_check.py` p145–162 缺 0、白 0（18 页）；`audit_md.py` PASS（4 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对单行式；未命中项为行末断词碎片与 07-02 范围标题/词）；`check_figure_edges.py` EDGE-CHECK OK（4 张，切字 0、灰带 0）；抽 p146/p149/p152 页眉 119/122/125 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——07-01 收导语＋7.1–7.4（图 7.1–7.4），07-02 收 7.5–7.9＋Summary＋Review Questions（图 7.5–7.6、Table 7.1–7.3）；执行方式手动逐批。本批无新疑误登记。
+
+#### 07-02　Revealed Preference（7.5–7.9 ＋ Summary ＋ Review Questions，PDF p152 中部→p162，书页 125–135）
+
+- **状态**：已完成；成品 `markdown/0701-chapter07.md` 追加至 314 行，本批 2 图（`fig7-5-satisfying-warp.png`、`fig7-6-social-security.png`，p153/p161 矢量重裁，保留浅蓝图版底色），3 表（Table 7.1 Some consumption data、Table 7.2 Cost of each bundle at each set of prices、Table 7.3 How to check SARP，均为规整矩形网格，走 GFM 管道表），0 脚注，0 编号式。
+- **内容**：7.5 Checking WARP (Optional)（$t^{th}$ 观测记号、Table 7.1/7.2 逐对核验、双向星号即 WARP 违规）；7.6 The Strong Axiom of Revealed Preference（SARP 公理表述、传递性、SARP 为最优化行为的必要且充分条件）；7.7 How to Check SARP (Optional)（Table 7.3、直接显示偏好链、括号星号表间接显示偏好、SARP 双向星号检验、家庭/非营利机构类比）；7.8 Index Numbers（数量指数 $I_q$、Paasche $P_q$、Laspeyres $L_q$、指数大小对福利的揭示偏好判定）；7.9 Price Indices（价格指数 $I_p$、Paasche $P_p$、Laspeyres $L_p$、支出指数 $M$，价格指数与支出指数比较判福利）；EXAMPLE: Indexing Social Security Payments（Fig 7.6，基年束被新预算线切穿无差异曲线，退休者通常优于基年）；Summary（4 条）；Review Questions（5 题）。
+- **强调**：加粗 Laspeyres、Paasche、Paasche quantity index、Laspeyres quantity index、Paasche price index、Laspeyres price index、indexing；斜体 directly、indirectly、necessary、sufficient、could have；行内数学 $p_1^t,p_2^t,x_1^t,x_2^t,p_1^b,p_2^b,x_1^b,x_2^b$、$w_1,w_2$、$I_q,P_q,L_q,I_p,P_p,L_p,M$、$st$、$\succ$。
+- **自查**：`audit_md.py` PASS（6 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对单行式；3 张表结构校验通过；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；抽 p153/p156/p161/p162 页眉 126/129/134/135 = PDF−27 复核偏移。
+- **备注**：第 7 章 6 图 3 表全部收官；两个 Optional 小节（7.5、7.7）随批转录未跳过；本批无新疑误登记。
+
+#### 08-01　Slutsky Equation（导语 ＋ 8.1–8.5，PDF p163→p173，书页 136–146）
+
+- **状态**：已完成；成品 `markdown/0801-chapter08.md`，234 行，3 图（`fig8-1-pivot-and-shift.png`、`fig8-2-substitution-and-income-effect.png`、`fig8-3-inferior-goods.png`，p165/p167/p172 矢量重裁，保留浅蓝图版底色；Fig 8.3 为 A/B 双面板，保留 Panel A The Giffen case、Panel B Non-Giffen inferior good 标签），0 表，1 脚注（Note 1，Eugen Slutsky 生平注），3 编号式（式 8.1、8.2、8.3）。
+- **内容**：章首导语（Giffen good、工资上升减少劳动、卖苹果家庭例子）；8.1 The Substitution Effect（pivot-shift 两步分解、$m'=p_1'x_1+p_2x_2$、$m'-m=x_1[p_1'-p_1]$、式 8.1 $\Delta m=x_1\Delta p_1$、糖果棒 20 支/50 分例子、替代效应 $\Delta x_1^s$、compensated demand；EXAMPLE: Calculating the Substitution Effect，牛奶需求 $x_1=10+m/(10p_1)$，$120/周、$3/夸脱→14 夸脱，降价 $2 后 16，$m'=106$，替代效应 1.3）；8.2 The Income Effect（$\Delta x_1^n=x_1(p_1',m)-x_1(p_1',m')$，正常品/劣等品方向；EXAMPLE: Calculating the Income Effect，收入效应 0.7，牛奶为正常品）；8.3 Sign of the Substitution Effect（替代效应非负、与价格反向，证明由显示偏好给出）；8.4 The Total Change in Demand（$\Delta x_1$、Slutsky identity，脚注 1；正常品两效应同向、劣等品收入效应可压过替代效应成 Giffen good；两组符号行（−)(−)(−) 与 (?)(−)(+)）；8.5 Rates of Change（$\Delta x_1^m=-\Delta x_1^n$、式 8.2、式 8.3 变化率形式 Slutsky identity）。止于 8.6 The Law of Demand 标题前。
+- **强调**：加粗 Giffen good、substitution effect、income effect、compensated demand、Slutsky identity；斜体 relative、original、new、decreases、identically、very；行内数学 $(x_1,x_2)$、$(p_1,p_2)$、$(p_1',p_2,m')$、$\Delta p_1$、$\Delta m$、$m'$、$\Delta x_1^s$、$\Delta x_1^n$、$\Delta x_1^m$。
+- **自查**：`page_check.py` p163–186 缺 0、白 0（24 页）；`audit_md.py` PASS（3 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对、3 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（3 张，切字 0、灰带 0）；抽 p165/p167/p172 页眉 138/140/145 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——08-01 收导语＋8.1–8.5（图 8.1–8.3），08-02 收 8.6–8.9＋Summary＋Review Questions＋Appendix；执行方式手动逐批。本批无新疑误登记。
+
+#### 08-02　Slutsky Equation（8.6–8.9 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p174→p186，书页 147–159）
+
+- **状态**：已完成；成品 `markdown/0801-chapter08.md` 追加至 455 行，本批 6 图（`fig8-4-perfect-complements.png`、`fig8-5-perfect-substitutes.png`、`fig8-6-quasilinear.png`、`fig8-7-rebating-a-tax.png`、`fig8-8-voluntary-real-time-pricing.png`、`fig8-9-hicks-substitution-effect.png`，p175/p176/p177/p178/p180/p181 矢量重裁，保留浅蓝图版底色），0 表，1 脚注（Note 2，Sir John Hicks 署名注），2 编号式（式 8.4、8.5）＋ 其余无编号式。
+- **内容**：8.6 The Law of Demand（加粗定义：需求随收入上升的正常品，价格上升时需求必降）；8.7 Examples of Income and Substitution Effects（完全互补品替代效应为零、完全替代品收入效应为零、拟线性偏好收入效应为零；### EXAMPLE: Rebating a Tax，$R=tx'=(p'-p)x'$，式 8.4 $px+y=m$、式 8.5 $(p+t)x'+y'=m+tx'$，抵消 $tx'$ 后 $px'+y'=m$，退税额按最终消费量计征；### EXAMPLE: Voluntary Real Time Pricing，Georgia Power 1999 年高价日削减 750 兆瓦、大客户降用电 60%、1,600 余名自愿参与者）；8.8 Another Substitution Effect（Slutsky 替代效应 vs Hicks 替代效应，Note 2；显示偏好证明 Hicks 替代效应亦为负）；8.9 Compensated Demand Curves（标准/Slutsky/Hicks 三条需求曲线；compensated demand curve 即 Hicksian demand）；Summary（5 条）；Review Questions（5 题）；Appendix（导数版 Slutsky 等式、Slutsky/Hicks 需求函数记号 $x_1^s$、$x_1^h$、链法则；### EXAMPLE: Rebating a Small Tax，$dx=\frac{\partial x}{\partial p}t+\frac{\partial x}{\partial m}tx=\frac{\partial x^s}{\partial p}t$，收入效应抵消后仅剩纯替代效应）。
+- **强调**：加粗 Law of Demand、Slutsky substitution effect、Hicks substitution effect、compensated demand curve、Slutsky demand function、Hicksian demand function；斜体 some、one、pivot、roll、utility、proof、infinitesimal；行内数学 $x'$、$y'$、$R$、$p'=p+t$、$\bar{x}_1,\bar{x}_2$、$\bar{m}$、$\bar{u}$、$x_1^s$、$x_1^h$。
+- **自查**：`page_check.py` p163–186 缺 0、白 0（24 页）；`audit_md.py` PASS（9 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对 102 个、5 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（9 张，切字 0、灰带 0）；抽 p174/p180/p186 页眉 147/153/159 = PDF−27 复核偏移。
+- **备注**：第 8 章 9 图全部收官；一处主谓/单复数疑误登记 `errata.md`（p185 “second terms tells us”，照印）；Note 1（Slutsky 生平）沿用 08-01，本批新增 Note 2。
+
+#### 09-01　Buying and Selling（导语 ＋ 9.1–9.5，PDF p187→p196 顶部，书页 160–169）
+
+- **状态**：已完成；成品 `markdown/0901-chapter09.md`（本批落首段，09-02 追加），135 行，6 图（`fig9-1-budget-line.png`、`fig9-2-endowment-value.png`、`fig9-3-price-decrease-seller.png`、`fig9-4-price-decrease-buyer.png`、`fig9-5-offer-and-demand.png`、`fig9-6-gross-net-supply.png`，p189/p191/p192/p193/p195/p196 矢量重裁，保留浅蓝图版底色；Fig 9.2/9.5 为 A/B 双面板，Fig 9.6 为 A/B/C 三面板），0 表，1 脚注（Note 1，ω omega 读音注），0 编号式。
+- **内容**：章首导语（收入来自出售自有物品）；9.1 Net and Gross Demands（endowment、gross/net demands、net buyer/seller）；9.2 The Budget Constraint（预算约束四式、endowment 恒可支付、MRS＝价格比）；9.3 Changing the Endowment（endowment 价值升降、正常品/劣等品、显示偏好证明高价值 endowment 更优）；9.4 Price Changes（买方/卖方降价与涨价的福利论证、 remain buyer/seller 结论）；9.5 Offer Curves and Demand Curves（offer/demand 曲线、gross/net demand、net supply 分段函数）。止于 9.6 The Slutsky Equation Revisited 标题前；Fig 9.6 虽在 p196 顶部，归属 9.5 讨论，随本批。
+- **强调**：加粗 endowment、gross demands、net demands、net buyer/net demander、net seller/net supplier、difference；斜体 before、supply、consumed、declined、increases、decreases、up；行内数学 $(\omega_1,\omega_2)$、$(x_1,x_2)$、$p_1x_1+p_2x_2=p_1\omega_1+p_2\omega_2$、$-p_1/p_2$、$d_1(p_1,p_2)$、$s_1(p_1,p_2)$。
+- **自查**：`page_check.py` p187–209 缺 0、白 0；`audit_md.py` PASS（6 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对单行式；0 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；抽 p188/p191/p196 页眉 161/164/169 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——09-01 收导语＋9.1–9.5（图 9.1–9.6），09-02 收 9.6–9.9＋Summary＋Review Questions＋Appendix（图 9.7–9.10）；执行方式手动逐批。本批无新疑误登记。
+
+#### 09-02　Buying and Selling（9.6–9.9 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p196 下半→p208，书页 169–181）
+
+- **状态**：已完成；成品 `markdown/0901-chapter09.md` 追加至 371 行，本批 4 图（`fig9-7-slutsky-revisited.png`、`fig9-8-labor-supply.png`、`fig9-9-backward-bending.png`、`fig9-10-overtime.png`，p198/p202/p204/p205 矢量重裁，保留浅蓝图版底色；Fig 9.9 为 A/B 双面板，板下标签 A Indifference curves／B Labor supply curve 保留），0 表，沿用 09-01 的 Note 1，7 个编号式（式 9.1–9.7）＋ 其余无编号式。
+- **内容**：9.6 The Slutsky Equation Revisited（ordinary income effect／endowment income effect 两个加粗术语；式 9.1 总效应分解、式 9.2 禀赋收入效应两句、式 9.3 $\frac{\Delta x_1^m}{\Delta m}\omega_1$；正常品买方/卖方符号判定；Fig 9.7 A→B 替代、B→D 普通收入、D→C 禀赋收入）；9.7 Use of the Slutsky Equation（卖苹果/橘子消费者；net supplier 涨价增收可致 perverse result；### EXAMPLE: Calculating the Endowment Income Effect，奶农 40 夸脱/周、$3/夸脱、$x_1=10+m/(10p_1)$、$m=\$120$、$x_1=14$；价降至 $2$，$m'=\$80$、$x_1'=14$；固定收入 $m=\$120$ 时 $x_1=16$，禀赋收入效应 $-2$）；9.8 Labor Supply（### The Budget Constraint；nonlabor income $M$、消费 $C$、价格 $p$、工资 $w$、劳动 $L$，预算 $pC=M+wL$；$\bar L$、$\bar C=M/p$、休闲 $R=\bar L-L$、$\bar R=\bar L$；$pC+wR=p\bar C+w\bar R$；opportunity cost／full income／implicit income／measured income 加粗；最优条件 $MRS=w/p$；Fig 9.8）；9.9 Comparative Statics of Labor Supply（休闲假定正常品；式 9.4 $\Delta R/\Delta w=\text{substitution}+(\bar R-R)\Delta R/\Delta m$；backward-bending labor supply curve 加粗；Fig 9.9 $L_1\to L_2$ 再回 $L_1$；### EXAMPLE: Overtime and the Supply of Labor，超时工资 $w'>w$ 只对超额工时、显示偏好论证不选 $L^*$ 以下、直提全员工资有歧义、超时工资近似纯替代效应；Fig 9.10）；Summary（5 条）；Review Questions（6 题）；Appendix（两段 Slutsky 三段分解式、$\Delta x_1/\Delta p_1=\Delta x_1^s/\Delta p_1-\Delta x_1^m/\Delta m\,x_1+\Delta x_1^w/\Delta m\,\omega_1$；式 9.5 链法则、式 9.6 $\partial m/\partial p_1=\omega_1$、式 9.7 固定收入 Slutsky 式；末式 $dx_1/dp_1=\partial x_1^s/\partial p_1+\partial x/\partial m(\omega_1-x_1)$）。
+- **强调**：加粗 ordinary income effect、endowment income effect、nonlabor income、opportunity cost、full income、implicit income、measured income、backward-bending labor supply curve；斜体 overtime wage；行内数学 $x_1^s$、$x_1^m$、$\omega_1$、$w'$、$L^*$、$R^*$、$\bar L$、$\bar R$、$\bar C$、$M$、$w$、$p$。
+- **自查**：`page_check.py` p197–208 缺 0、白 0；`audit_md.py` PASS（10 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对 66 个、7 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（10 张，切字 0、灰带 0）；抽 p197/p204/p208 页眉 170/177/181 = PDF−27 复核偏移。
+- **备注**：第 9 章 10 图全部收官；Appendix 两段分解式在 md 内用 `\begin{aligned}` 单行排（`\\` 换行），保持每条 `$$…$$` 单行成对；本批无新疑误登记。
+
+#### 10-01　Intertemporal Choice（导语 ＋ 10.1–10.4，PDF p209→p216 上部，书页 182–189）
+
+- **状态**：已完成；成品 `markdown/1001-chapter10.md`，119 行，5 图（`fig10-1-budget-constraint.png`、`fig10-2-present-future-value.png`、`fig10-3-borrower-lender.png`、`fig10-4-lender-rate-rise.png`、`fig10-5-borrower-worse-off.png`，p210/p212/p213/p215/p216 矢量重裁，保留浅蓝图版底色；Fig 10.3 为 A/B 双面板，板下标签 A Borrower／B Lender 保留），0 表，1 脚注（Note 1，Hamlet/Polonius 署名注），3 个编号式（式 10.1–10.3）＋ 1 个无编号 Slutsky 式。
+- **内容**：章首导语（intertemporal choices 加粗）；10.1 The Budget Constraint（两期消费 $(c_1,c_2)$、收入 $(m_1,m_2)$；零利息不可借支预算约束；储蓄者/借款人两种预算式合一；式 10.1 $c_2=m_2+(1+r)(m_1-c_1)$；式 10.2 未来价值形、式 10.3 现值形；future value／present value 加粗；禀赋点 $(m_1,m_2)$、预算线斜率 $-(1+r)$）；10.2 Preferences for Consumption（完全互补偏好、well-behaved 偏好、凸性自然）；10.3 Comparative Statics（lender／borrower 加粗；利率上升出借者仍为出借者、利率下降借款人仍为借款人的显示偏好论证；Fig 10.3/10.4/10.5）；10.4 The Slutsky Equation and Intertemporal Choice（未来价值约束下 Slutsky 分解；借款人利率上升 unambiguously 减少当期消费；出借者效应含糊：负替代效应＋正收入效应）。止于 10.5 Inflation 标题前；Fig 10.5 图与 10.4 续文在 p216 顶部，归本批。
+- **强调**：加粗 intertemporal choices、future value、present value、lender、borrower；斜体 affordable、Polonius point、average；行内数学 $(c_1,c_2)$、$(m_1,m_2)$、$c_1$、$c_2$、$m_1$、$m_2$、$r$、$p_1=1+r$、$p_2=1/(1+r)$、$\bar c_1$、$\bar c_2$、$c_1^t/c_1^s/c_1^m$。
+- **自查**：`page_check.py` p209–229 缺 0、白 0（21 页）；`audit_md.py` PASS（5 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对 12 个、3 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0）；抽 p210/p213/p216 页眉 183/186/189 = PDF−27 复核偏移。
+- **备注**：本章 3 批划分——10-01 收导语＋10.1–10.4（图 10.1–10.5），10-02 收 10.5–10.8（图 10.6、Table 10.1），10-03 收 10.9–10.11＋Summary＋Review Questions；执行方式手动逐批。本批无新疑误登记。
+
+#### 10-02　Intertemporal Choice（10.5–10.8 ＋ 三个 EXAMPLE，PDF p216 下半→p225 顶部，书页 189–198）
+
+- **状态**：已完成；成品 `markdown/1001-chapter10.md` 追加至 302 行，本批 1 新图（`fig10-6-present-value.png`，p222 矢量重裁，保留浅蓝图版底色），1 表（Table 10.1 现值系数表，GFM 管道表，4 行利率 × 8 个年份列），1 脚注（Note 2，ρ rho 读音注），1 个编号式（式 10.4）＋ 其余无编号式。
+- **内容**：10.5 Inflation（两期价格 $p_1=1$、$p_2$；$p_2c_2=p_2m_2+(1+r)(m_1-c_1)$；通胀率 $\pi$；real interest rate 加粗；$1+\rho=(1+r)/(1+\pi)$；精确式 $\rho=(r-\pi)/(1+\pi)$，近似 $\rho\approx r-\pi$；nominal rate of interest 加粗；expected inflation 斜体）；10.6 Present Value: A Closer Look（future value／present value；$1/(1+r)$；present value of consumption equals present value of income；endowment 高现值 dominates 低现值）；10.7 Analyzing Present Value for Several Periods（三期预算约束；$p_t=1/(1+r)^{t-1}$；可变利率 $r_1,r_2$ 推广；Table 10.1 现值系数）；10.8 Use of Present Value（现值唯一正确换算口径；Fig 10.6；净现金流 $(M_1-P_1,M_2-P_2)$；NPV 式；式 10.4；### EXAMPLE: Valuing a Stream of Payments（A/B 投资，零利率 $PV_A=300$、$PV_B=310$；20% 利率 $PV_A=266.67$、$PV_B=258.33$）；### EXAMPLE: The True Cost of a Credit Card（$2000、1.5%/月、$30 财务费、$1800 还款、average monthly balance、15% 月利率）；### EXAMPLE: Extending Copyright（1790/1831/1909/1962/1978/1967/1998 Sonny Bono Act；7% 利率下 80→100 年版权延展现值增量约 0.33%；retroactively 斜体；Disney/Steamboat Willie）。止于 10.9 Bonds 标题前；Extending Copyright 收尾句在 p225 顶部，归本批。
+- **强调**：加粗 real interest rate、nominal、present value、dominates、net present value；斜体 real、expected、present value、if a consumer can freely borrow and lend…、present value is the only correct way…、retroactively、Steamboat Willie；行内数学 $p_2,\pi,\rho,r_1,r_2,\bar c_1,\bar c_2,p_t,NPV,M_1,M_2,P_1,P_2,PV_A,PV_B$。
+- **自查**：`page_check.py` p209–229 缺 0、白 0（21 页）；`audit_md.py` PASS（6 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对 52 个、4 个 tag；表结构校验通过；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；抽 p217/p221/p224 页眉 190/194/197 = PDF−27 复核偏移。
+- **备注**：一处拼写变体登记 `errata.md`（p224 “miniscule”，标准 minuscule，照印）；Table 10.1 为规整矩形网格走 GFM 管道表；本批无其他疑误登记。
+
+#### 10-03　Intertemporal Choice（10.9–10.11 ＋ Summary ＋ Review Questions，PDF p225→p229，书页 198–202）
+
+- **状态**：已完成；成品 `markdown/1001-chapter10.md` 追加至 414 行，本批 0 新图、0 新表，1 脚注（Note 3，Feldstein 文献署名注），全部为无编号式。
+- **内容**：10.9 Bonds（**Securities**、**bond**、**coupon**、**maturity date**、**face value** 加粗；支付流 $(x,x,x,\ldots,F)$；债券 PV 式；利率上升债券现值下降；**consols**／**perpetuities** 加粗；永续债无限和、提公因式式；$PV=x/r$；$Vr=x$、$V=x/r$；10% 利率 \$10/年 → \$100、20% → \$50；\$1 30 年后仅 6 美分）；### EXAMPLE: Installment Loans（\$1000、12 个月每月 \$100；支付流 $(1000,-100,-100,\ldots,-100)$；实际利率约 35%）；10.10 Taxes（边际税率 $t$、$\Delta m$；$(1-t)rX$；**after-tax interest rate** 加粗；房贷利息可抵扣、普通消费贷款不可；企业可抵扣多数利息支出；借款成本 $rX-trX=(1-t)rX$；同税级借贷税后利率相同；征税抑制储蓄、补贴借款）；### EXAMPLE: Scholarships and Savings（CEEB、adjusted available income；22–47%；1985 年 \$35,000 税前收入家庭预期供 \$7000；Feldstein NBER/哈佛；6% 利率 \$1 四年后 \$1.26、税后 \$1.19、教育税折算仅 87 美分，等价 150% 所得税；\$40,000 收入双子女家庭储蓄少约 50%）；10.11 Choice of the Interest Rate（nominal/real/before-tax/after-tax/short-term/long-term 利率；按支付流税赋、期限、风险特征选利率；**opportunity cost** 加粗；tax treatment、risk、liquidity）；Summary 4 条；Review Questions 5 题。
+- **强调**：加粗 Securities、bond、coupon、maturity date、face value、consols、perpetuities、after-tax interest rate、opportunity cost；斜体 extra；行内数学 $x,T,F,X,rX,trX,\Delta m,(1-t)rX,V,PV$。
+- **自查**：`audit_md.py` PASS（6 张图引用全解析；脚注 [1, 2, 3] 双向匹配；`$$` 成对 66 个、4 个 tag；表结构校验通过）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p225/p227/p229 页眉 198/200/202 = PDF−27 复核偏移。
+- **备注**：两处登记 `errata.md`——p227 “deductable” 拼写变体（标准 deductible，照印）；p228 10.11 “not taxed … after-tax” 一句语义存疑（疑为 “is taxed” 或 “before-tax” 之误，照印待核）；本章无章末 Appendix。
+
+#### 11-01　Asset Markets（导语 ＋ 11.1–11.3，PDF p230→p233 上部，书页 203–206）
+
+- **状态**：已完成；新建成品 `markdown/1101-chapter11.md`，58 行，0 图、0 表、0 脚注，全部为无编号式。
+- **内容**：章首导语（**Assets**、**financial assets** 加粗；金融资产、公司股票、未来服务流完全确定）；11.1 Rates of Return（无不确定性时均衡中所有资产同回报；资产 A 现价 $p_0$、预期价格 $p_1$、投资 B 利率 $r$；$p_0x=1$、$x=1/p_0$、$FV=p_1x=p_1/p_0$；均衡条件 $1+r=p_1/p_0$；套利不等式 $1+r>p_1/p_0$）；11.2 Arbitrage and Present Value（跨乘得 $p_0=p_1/(1+r)$；无套利下资产按现值出售）；11.3 Adjustments for Differences among Assets（**liquid** 流动性；房屋 vs 国库券；风险差异留待第 13 章；另两类调整：消费回报、税赋差异）。止于 11.4 标题前；11.3 尾段延至 p233 顶部，归本批。
+- **强调**：加粗 Assets、financial assets、riskless arbitrage、arbitrage、no arbitrage condition、liquid；斜体 *there should be no opportunities for arbitrage*；行内数学 $p_0,p_1,x,r,FV$。
+- **自查**：`page_check.py` p230–243 缺 0、白 0（14 页）；`audit_md.py` PASS（0 图；`$$` 成对 12 个、0 个 tag；无脚注）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p230/p232/p233 页眉 203/205/206 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——11-01 收导语＋11.1–11.3（p230→p233 上部），11-02 收 11.4–11.8＋Summary＋Review Questions＋Appendix（p233 中部→p243，含 Fig 11.1、Note 1）；执行方式手动逐批（用户弹窗确认）。本批无新疑误登记。
+
+#### 11-02　Asset Markets（11.4–11.8 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p233 中部→p243，书页 206–216）
+
+- **状态**：已完成；成品 `markdown/1101-chapter11.md` 追加至 254 行，本批 1 图（`fig11-1-forest-harvesting.png`，p239 矢量重裁，A/B 双面板，保留浅蓝图版底色、坐标轴、轴标签、时点 $T$、面板字母 A/B；图注散文块不进图），0 表，1 脚注（Note 1，Uchitelle《纽约时报》俄罗斯石油署名注），0 编号式，26 个无编号式（全章 `$$` 成对 38 个）。
+- **内容**：11.4 Assets with Consumption Returns（住房消费回报；*explicit*/*implicitly* 斜体；**implicit rental rate**、**appreciation** 加粗；$T$ 隐含租金、$A$ 年升值、$P$ 购价；$h=(T+A)/P$、$r=(T+A)/P$；$T+A<rP$ 租房存银行、$T+A>rP$ 购房更优；金融回报 $A/P$；house/paintings/jewelry 非纯金融投资）；11.5 Taxation of Asset Returns（**dividend**/**interest** return、**capital gains**、**municipal bonds** 加粗；$r_b$ 税前、$r_e$ 免税；$(1-t)r_b=r_e$；资本利得递延征税、通胀扭曲；owner-occupied housing 部分资本利得免税）；11.6 Market Bubbles（\$220,000 房价、10% 利率对应现值 \$200,000；一年后 \$240,000 涨 20%；**asset bubble** 加粗；2000–01 科技股、2005–06 美国房价泡沫；租售比、中位房价/中位收入历史高位；“This time it’s different” 警示）；11.7 Applications（### Depletable Resources 石油：$p_{t+1}=(1+r)p_t$；需求 $D$ 桶/年、总供给 $S$、$T=S/D$；替代技术 liquefied coal 成本 $C$；$p_0(1+r)^T=C$、$p_0=C/(1+r)^T$；### When to Cut a Forest：$F(t)$、$PV=F(T)/(1+r)^T$、Fig 11.1 A/B；### EXAMPLE: Gasoline Prices during the Gulf War：1990 伊拉克入侵科威特、联合国封锁；\$1/加仑 6 周后 \$1.50；套利推理；俄罗斯油 \$3/桶 vs 世界 \$19/桶；Note 1）；11.8 Financial Institutions（A/B 两人各 \$100 今日/明日禀赋，交换成各 \$50/\$50；利率为零；稳态流↔一次性总额；银行、股票市场；$p=1/(1+r)$；供需失衡利率调整）；Summary（3 条）；Review Questions（4 题）；Appendix（连续复利：年付 $(1+r)^T$、月付 $(1+r/12)^{12T}$、日付 $(1+r/365)^{365T}$、一般 $(1+r/n)^{nT}$；$e^{rT}=\lim_{n\to\infty}(1+r/n)^{nT}$，$e=2.7183\ldots$；林业 $V(T)=F(T)/e^{rT}=e^{-rT}F(T)$；$V'(T)=e^{-rT}F'(T)-re^{-rT}F(T)=0$；$F'(T)-rF(T)=0$；$r=F'(T)/F(T)$）。
+- **强调**：加粗 implicit rental rate、appreciation、dividend、interest、capital gains、municipal bonds、asset bubble；斜体 explicit、implicitly、investment、total（多处）、solely、lower、real、dollar、higher、PV、rate、continuously；行内数学 $T,A,P,r,h,r_b,r_e,t,p_{t+1},p_t,D,S,C,p_0,F(t),PV,T,n,e,V(T),F'(T)$。
+- **自查**：`page_check.py` p230–243 缺 0、白 0（14 页）；`audit_md.py` PASS（1 张图引用全解析；脚注 [1] 与定义 [1] 双向匹配；`$$` 成对 38 个、0 个 tag；未命中项均为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（1 张，切字 0、灰带 0）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p233/p239/p243 页眉 206/212/216 = PDF−27 复核偏移。
+- **备注**：两处疑误登记 `errata.md`——p236 “stablize”（标准 stabilize，照印）；p240 “occured”（标准 occurred，照印）；第 11 章 1 图全部收官。
+
+#### 12-01　Uncertainty（12.1–12.4，PDF p244→p253 上部，书页 217–226）
+
+- **状态**：已完成；新建成品 `markdown/1201-chapter12.md`，152 行，1 图（`fig12-1-insurance.png`，p247 矢量重裁，保留浅蓝图版底色、坐标轴、$C_g/C_b$ 轴标签、Endowment/Choice 面板标签、斜率式；图注散文块不进图），0 表，2 脚注（Note 1 γ gamma 读音注、Note 2 von Neumann/Morgenstern 生平注），0 编号式，10 个无编号式（全章 `$$` 成对 20 个）。
+- **内容**：章首导语（Uncertainty is a fact of life；保险/股票市场缓解风险，下一章研究这些市场，本章先研究个人不确定下选择）；12.1 Contingent Consumption（彩票 \$100/号码 13/中奖 \$200/票价 \$5/\$295/\$95；保险例 \$35,000 资产、可能损失 \$10,000、$p=.01$、\$25,000/\$35,000；\$10,000 保险保费 \$100 → \$34,900 两态；买 $K$ 美元保险、保费 $\gamma K$，两态概率式；**states of nature**、**contingent consumption plan**；无差异曲线凸性、切点条件；Fig 12.1 保险预算线、斜率 $-\gamma/(1-\gamma)$；### EXAMPLE: Catastrophe Bonds，**reinsurance market**、Lloyd's of London、**catastrophe bonds**、\$500 million 地震索赔、灾时损失本息、**state contingent security**、Kenneth J. Arrow 1952 论文、期权/衍生品）；12.2 Utility Functions and Probabilities（效用 $u(c_1,c_2,\pi_1,\pi_2)$，$\pi_2=1-\pi_1$；### EXAMPLE: Some Examples of Utility Functions，完美替代 $u=\pi_1c_1+\pi_2c_2$（**expected value**）、Cobb–Douglas $u=c_1^\pi c_2^{1-\pi}$、对数形式 $\ln u=\pi_1\ln c_1+\pi_2\ln c_2$）；12.3 Expected Utility（$u=\pi_1v(c_1)+\pi_2v(c_2)$；$v(c)=c$、$v(c)=\ln c$；**expected utility function**、**von Neumann-Morgenstern utility function**；**positive affine transformation** $v(u)=au+b,\ a>0$；“unique up to an affine transformation”）；12.4 Why Expected Utility Is Reasonable（三态财富 $c_0/c_1/c_2$；**independence assumption**；咖啡/茶/奶油例；三态 $U(c_1,c_2,c_3)=\pi_1u(c_1)+\pi_2u(c_2)+\pi_3u(c_3)$；$\mathrm{MRS}_{12}$ 两式，与第三态无关）。止于 12.5 Risk Aversion 标题前；p253 顶部 12.4 收尾段归本批。
+- **强调**：加粗 probability distribution、states of nature、contingent consumption plan、reinsurance market、catastrophe bonds、state contingent security、expected value、expected utility function、von Neumann-Morgenstern utility function、positive affine transformation、independence assumption；斜体 Contingent、plan、probability、assumption、this decision should be independent of how much consumption you will have in the other state of nature…、didn't、does、only one；行内数学 $c_1,c_2,\pi_1,\pi_2,K,\gamma,v(c),u(c),U(c_1,c_2,c_3),\mathrm{MRS}_{12}$。
+- **自查**：`page_check.py` p244–262 缺 0、白 0（19 页）；`audit_md.py` PASS（1 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对 20 个、0 个 tag；未命中项为行末断词碎片，p253 未命中词属 12-02 范围）；`check_figure_edges.py` EDGE-CHECK OK（1 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p244/p247/p253 页眉 217/220/226 = PDF−27 复核偏移。
+- **备注**：本章 2 批划分——12-01 收 12.1–12.4（图 12.1），12-02 收 12.5 Risk Aversion／12.6 Diversification／12.7 Risk Spreading／12.8 Role of the Stock Market ＋ Summary ＋ Review Questions 6 题 ＋ Appendix（图 12.2/12.3/12.4、编号式 12.3/12.4）；执行方式手动逐批（用户弹窗确认）。本批无新疑误登记。
+
+#### 12-02　Uncertainty（12.5–12.8 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p253 中部→p262，书页 226–235）
+
+- **状态**：已完成；成品 `markdown/1201-chapter12.md` 追加至 359 行，本批 3 图（`fig12-2-risk-aversion.png`、`fig12-3-risk-loving.png`、`fig12-4-investment-risky-asset.png`，p254/p255/p261 矢量重裁，保留浅蓝图版底色；图 12.4 为 A/B 双面板，保留面板字母 A/B、x*=0／x* 标注），0 表，沿用 12-01 的 Note 1/2，6 个编号式（12.1–12.6）＋ 其余无编号式（全章 `$$` 成对 62 个、4 图）。
+- **内容**：12.5 Risk Aversion（\$10 财富、50% 赢 \$5／50% 输 \$5，\$5/\$15，期望效用 $\frac12u(15)+\frac12u(5)$；Fig 12.2 凹效用风险厌恶；**risk averse**、**risk lover**、*concave*/*convex*、**risk neutral** 线性；Fig 12.3 凸效用风险偏好；### EXAMPLE: The Demand for Insurance，$\pi$ 损失概率，$c_1=\$35{,}000-\gamma K$、$c_2=\$35{,}000-\$10{,}000+K-\gamma K$，式 12.1 MRS；保险公司期望利润 $P=\gamma K-\pi K$，公平保险 $\gamma=\pi$，式 12.2 两态边际效用相等；风险厌恶 MU 递减 → $c_1=c_2$ → $K=\$10{,}000$ 全额保险）；12.6 Diversification（太阳镜/雨衣公司各 \$10 股，雨/晴 \$20/\$5 反转；单投期望 \$125；各半 \$125 确定；负相关；GM/Ford/Goodrich；非完全正相关仍有分散收益）；12.7 Risk Spreading（1000 人、.01 概率 \$10,000 损失，年均 10 起 \$100,000；独立风险；期望财富 $.99×35{,}000+.01×25{,}000=\$34{,}900$；互保每人分摊 \$10；**risk spreading**；12/8 起波动；现金准备基金；合作保险公司雏形）；12.8 Role of the Stock Market（与保险市场同为风险分散；第 11 章 lump sum；股份把单一企业风险分给众多股东；后续股东再配置风险；保险可把个体风险降为零（总量无风险），股市总量存在风险；风险转移给愿意承担并获补偿者；下一章展开）；Summary（4 条）；Review Questions（6 题，Q2 三种效用式是否具期望效用性质，Q3/Q4 \$325/\$320 对照，Q5 小赌偏好风险/大赌厌恶风险效用曲线，Q6 街区自保洪水 vs 火灾）；Appendix（财富 $w$、风险资产投资 $x$、$r_g/r_b$；$W_g=w+xr_g$、$W_b=w+xr_b$；$EU(x)$；式 12.3 $EU'(x)$、式 12.4 $EU''(x)$；风险厌恶 $u''(w)<0$；$EU'(0)=u'(w)[\pi r_g+(1-\pi)r_b]$ 期望回报；负期望价值 → $x^*=0$，正回报 → 投一点；Fig 12.4 A/B；式 12.5 一阶条件；### EXAMPLE: The Effect of Taxation on Investment in Risky Assets，税率 $t$、税后回报 $(1-t)r_g/(1-t)r_b$，式 12.6；无税解 $x^*$、有税解 $\hat x=x^*/(1-t)$；证明代入成立；税减好状态收益也减坏状态损失，加码投资复制税后回报，正收益征税、负收益补贴）。
+- **强调**：加粗 risk averse、risk lover、risk neutral、expected return、risk spreading；斜体 concave、convex、expected value、marginal utility of an extra dollar…、less of a loss、after-tax、perfectly；行内数学 $c_1,c_2,\pi,\gamma,K,r_g,r_b,W_g,W_b,EU(x),x^*,\hat x,t,u',u''$。
+- **自查**：`page_check.py` p244–262 缺 0、白 0（19 页）；`audit_md.py` PASS（4 张图引用全解析；脚注 [1, 2] 双向匹配；`$$` 成对 62 个、6 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（4 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p256/p259/p262 页眉 229/232/235 = PDF−27 复核偏移。
+- **备注**：第 12 章 4 图全部收官；12.6 段原文 “invest all your money in the sunglasses company” 与前句 sunglasses 重复（照印，不改写）；本批无新疑误登记。
+
+#### 13-01　Risky Assets（13.1–13.5 ＋ Summary ＋ Review Questions，PDF p263→p277，书页 236–250）
+
+- **状态**：已完成；新建成品 `markdown/1301-chapter13.md`，268 行，5 图（`fig13-1-mean-variance.png`、`fig13-2-risk-return.png`、`fig13-3-preferences-risk-return.png`、`fig13-4-market-line.png`、`fig13-5-mutual-funds.png`，p265/p266/p268/p272/p275 矢量重裁，保留浅蓝图版底色、坐标轴、轴标签与图内面板标签；图注散文块不进图），0 表，3 脚注（Note 1 μ/σ 读音注、Note 2 β 读音＋beta 定义注、Note 3 Jensen／Grinblatt-Titman 文献署名注），2 个编号式（13.1、13.2）＋ 其余无编号式（全章 `$$` 成对 46 个）。
+- **内容**：章首导语（承接第 12 章保险/股票市场，本章展开股票市场风险配置）；13.1 Mean-Variance Utility（均值/方差/标准差定义；$u(\mu_w,\sigma_w^2)$ 或 $u(\mu_w,\sigma_w)$；风险厌恶假定；无风险资产 $r_f$、风险资产 $r_m/\sigma_m$；组合回报 $r_x=xr_m+(1-x)r_f$、组合方差 $\sigma_x=x\sigma_m$；**price of risk**；式 13.1、式 13.2 MRS；新风险资产 $y$ 与预算集包含关系；Fig 13.1/13.2/13.3）；13.2 Measuring Risk（单资产标准差不适用多资产；负相关两资产各 \$10/−\$5 反转例；组合价值 \$5；**beta** $\beta_i$ 相对市场风险；Fig 13.1 后无新图）；13.3 Counterparty Risk（**counterparty risk**、**financial contagion**、**systemic risk**；A/B/C 三银行连环违约 2008 秋；**lender of last resort**／美联储；净头寸在数千机构间难以核定）；13.4 Equilibrium in a Market for Risky Assets（风险调整后回报相等；市场组合 $r_m/\sigma_m$；总风险 $\beta_i\sigma_m$；**risk adjustment** $=\beta_i(r_m-r_f)$；$r_i-\beta_i(r_m-r_f)=r_j-\beta_j(r_m-r_f)$；$\beta_f=0$；**Capital Asset Pricing Model (CAPM)**；$r_i=r_f+\beta_i(r_m-r_f)$）；13.5 How Returns Adjust（**market line**；偏离市场线资产被 bid up 价格直至回报回落；**value at risk**；### EXAMPLE: Value at Risk（VaR 1 日/2 周、1%/5% 损失概率；Philippe Jorion 引语；正相关、fat tails；2008 秋 VaR 估计失效）；### EXAMPLE: Ranking Mutual Funds（**index fund**；Dow-Jones／Standard and Poor’s 500；指数基金低管理费、β≈1；多数共同基金位于市场线下方；Fig 13.4/13.5）；Summary（6 条）；Review Questions（3 题）。章末无 Appendix、无 References/Exercises。
+- **强调**：加粗 mean-variance model、mean、variance、standard deviation、risk-free asset、risky asset、price of risk、beta、counterparty risk、financial contagion、systemic risk、risk adjustment、Capital Asset Pricing Model (CAPM)、market line、value at risk、index fund；斜体 amount、interact、negatively correlated、all；行内数学 $w,w_s,\pi_s,\mu_w,\sigma_w,r_f,r_m,\sigma_m,m_s,r_x,\sigma_x,x,p,\beta_i,\beta_f,r_i,r_j,\sigma_y,r_y,\tilde r_i,\tilde r_m,p_0,p_1$。
+- **自查**：`page_check.py` p263–277 缺 0、白 0（15 页）；`audit_md.py` PASS（5 张图引用全解析；脚注 [1, 2, 3] 双向匹配；`$$` 成对 46 个、2 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p264/p269/p277 页眉 237/242/250 = PDF−27 复核偏移。
+- **备注**：本章 1 批收官，无章末 Appendix；五图按蓝图版固定矩形裁切（坐标轴全长保留、图注块与右侧 Figure 标签不进图）；本批无新疑误登记。
+
+#### 14-01　Consumer's Surplus（开篇＋14.1–14.4，PDF p278→p282，书页 251–255）
+
+- **状态**：已完成；新建成品 `markdown/1401-chapter14.md`，98 行，1 图（`fig14-1-reservation-prices.png`，p281 A/B 双面板保留价格阶梯图，保留浅蓝图版底色、坐标轴、轴标签与面板标号；图注散文块不进图），0 表，0 脚注，1 个编号式（14.1）＋ 其余无编号式（本批 `$$` 成对 28 个）。
+- **内容**：章首导语（由偏好/效用推需求的反问题：从观察到的需求行为估计偏好或效用；第 5 章 Cobb-Douglas 支出份额估参数、第 7 章显示偏好恢复偏好）；14.1 Demand for a Discrete Good（拟线性 $v(x)+y$，y 品价格为 1；保留价格 $r_n=v(n)-v(n-1)$；$r_n\ge p\ge r_{n+1}$；6 单位例推 $r_6\ge p\ge r_7$；阶梯形需求曲线 Fig 14.1）；14.2 Constructing Utility from Demand（保留价格累加得 $v(n)=\sum r_i$，$v(0)=0$；**gross benefit**／**gross consumer's surplus**；总效用 $v(n)+m-pn$；**consumer's surplus**／**net consumer's surplus**；Fig 14.1A/B）；14.3 Other Interpretations of Consumer's Surplus（$CS=\sum r_i-np=v(n)-pn$；补偿放弃全部消费所需 $R=v(n)-pn$）；14.4 From Consumer's Surplus to Consumers' Surplus（个体剩余加总为 **consumers' surplus**，区分单数/复数；贸易利得度量）。
+- **强调**：加粗 gross benefit、gross consumer's surplus、consumer's surplus、net consumer's surplus、consumers' surplus；行内数学 $v(x),y,p,r_n,r_{n+1},x,m,n,R,CS$。
+- **自查**：`page_check.py` p278–296 缺 0、白 0（19 页，章开工一次渲完）；`audit_md.py` PASS（1 张图引用全解析；无脚注；`$$` 成对 28 个、1 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（本批 1 图，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p279/p281/p282 页眉 252/254/255 = PDF−27 复核偏移。
+- **备注**：本章三批分组——14-01 开篇＋14.1–14.4；14-02 14.5–14.8；14-03 14.9–14.11＋Summary＋RQ＋Appendix；本批无新疑误登记。
+
+#### 14-02　Consumer's Surplus（14.5–14.8 ＋ 3 个 EXAMPLE，PDF p282→p289，书页 255–262）
+
+- **状态**：已完成；成品追加进 `markdown/1401-chapter14.md`（累计 228 行），本批 4 图（`fig14-2-continuous-demand.png`、`fig14-3-change-cs.png`、`fig14-4-cv-ev.png`、`fig14-5-quasilinear-preferences.png`，p283/p284/p286/p288 矢量重裁，保留浅蓝图版底色、坐标轴、轴标签与面板标号；图注散文块不进图），0 表，1 脚注（Note 1 消费者剩余变动只是效用变动的一种表示），0 个新编号式（累计 tag 1 个＝14.1；全章 `$$` 成对 50 个）。
+- **内容**：14.5 Approximating a Continuous Demand（阶梯需求曲线近似连续需求；附录用微积分算需求曲线下精确面积；Fig 14.2）；14.6 Quasilinear Utility（保留价格一般依赖其他品消费量；拟线性下独立于其他支出、**no income effect**；面积法仅拟线性下 exactly 正确，收入效应小时为合理近似；Note 1）；14.7 Interpreting the Change in Consumer's Surplus（关注政策变动引致的剩余变动；价格 $p'$→$p''$；梯形分解为矩形 $R$＋三角 $T$；Fig 14.3；### EXAMPLE: The Change in Consumer's Surplus（$D(p)=20-2p$，p:2→3，梯形面积＝14＋1＝15））；14.8 Compensating and Equivalent Variation（拟线性下剩余度量整齐；非拟线性下仍可作福利近似；效用估计与货币度量两问题；Cobb-Douglas 支出份额估参数；价格 $(p_1^*,1)$→$\hat p_1$、组合 $(x_1^*,x_2^*)$→$(\hat x_1,\hat x_2)$；**compensating variation** 补回原无差异曲线；**equivalent variation** 相当于新无差异曲线；一般情形 CV≠EV；拟线性下 CV＝EV＝ΔCS；Fig 14.4/14.5；### EXAMPLE: Compensating and Equivalent Variations（$u=x_1^{1/2}x_2^{1/2}$，(1,1)、m=100，good 1 价→2；需求 $x_1=m/2p_1,\ x_2=m/2p_2$；(50,50)→(25,50)；CV≈\$41、EV≈\$30）；### EXAMPLE: Compensating and Equivalent Variation for Quasilinear Preferences（$v(x_1)+x_2$；$C$、$E$ 表达式；拟线性下 $C=E=\Delta CS$）。
+- **强调**：加粗 compensating variation、equivalent variation；引号 “no income effect”、“how far apart”、“utility changes”；行内数学 $p',p'',R,T,x'',x',D(p),p_1^*,x_1^*,x_2^*,\hat p_1,\hat x_1,\hat x_2,m,C,E,\Delta CS$。
+- **自查**：`audit_md.py` PASS（5 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对 50 个、1 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（7 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p283/p286/p289 页眉 256/259/262 = PDF−27 复核偏移。
+- **备注**：新登记 2 条照印疑误——14.2 多排 the；14.8 EXAMPLE 主谓不一致 choose（应 chooses）；14-03 待录 14.9–14.11＋Summary＋RQ＋Appendix。
+
+#### 14-03　Consumer's Surplus（14.9–14.11 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p289→p296，书页 262–269）
+
+- **状态**：已完成；成品追加进 `markdown/1401-chapter14.md`（累计 380 行），本批 2 图（`fig14-6-producer-surplus.png`、`fig14-7-price-ceiling.png`，p290/p292 矢量重裁，保留浅蓝图版底色、坐标轴、轴标签与面板标号；图注散文块不进图），1 表（Table 14.1 Comparison of CV, CS, and EV，规整 5×4 网格，GFM 管道表），沿用 14-02 的 Note 1，1 个新编号式（14.2）＋ 其余无编号式（全章 `$$` 成对 68 个、2 个 tag、7 图）。
+- **内容**：14.9 Producer's Surplus（供给曲线以上面积为生产者剩余；**producer's surplus**／**net producer's surplus**；反供给曲线 $p_s(x)$；离散品逐单位保留价格；剩余变动梯形分解 $R$＋$T$；Fig 14.6 A/B；生产者剩余深一层归拥有厂商的消费者）；14.10 Benefit-Cost Analysis（价格上限 $p_c$、数量 $q_c$；**effective price** $p_e$；Fig 14.7 CS/PS 与价格上限得失；### Rationing 子标题：配给券可交易时券价 $p_e-p_c$）；14.11 Calculating Gains and Losses（消费者剩余两缺陷：仅拟线性偏好有效、加总抹掉分配；可逐户算 CV/EV；Mervyn King 英国住房税改例：5,895 户、4,888 户受益、94% 最高收入户 vs 58% 最低收入户，*Journal of Public Economics*, 21 (1983), 183–214）；Summary（6 条）；Review Questions（4 题）；Appendix（拟线性最大化 $\max v(x)+y$、一阶条件 $v'(x)=p$、反需求 $p(x)=v'(x)$ 式 14.2、积分得效用＝需求曲线下面积；### EXAMPLE: A Few Demand Functions（线性 $x=a-bp$、幂函数 $x=Ap^\epsilon$、Cobb-Douglas $x=am/p$ 三种剩余变动积分式）；### EXAMPLE: CV, EV, and Consumer's Surplus（Cobb-Douglas $u=x_1^{1/10}x_2^{9/10}$，表 14.1 三口径对照，CS 恒介于 CV 与 EV 之间；Robert Willig, *American Economic Review*, 66 (1976), 589–597）。
+- **强调**：加粗 supply curve、producer's surplus、net producer's surplus、effective price；斜体 inverse、distribution；行内数学 $x^*,p^*,p_s(x),p',p'',R,T,p_0,q_0,p_c,q_c,p_e,q_e$。
+- **自查**：`audit_md.py` PASS（7 张图引用全解析；脚注 [1] 双向匹配；`$$` 成对 68 个、2 个 tag；表结构校验通过；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（7 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p290/p292/p296 页眉 263/265/269 = PDF−27 复核偏移。
+- **备注**：新登记 3 条照印疑误——14.10 “most situation”（应 situations）、“we we”（重复 we）、RQ1 “consumers are each”（重复 are）；第 14 章 7 图 1 表全部收官。
+
+#### 15-01　Market Demand（15.1–15.4，PDF p297→p301 中部，书页 270–274）
+
+- **状态**：已完成；新建成品 `markdown/1501-chapter15.md`，66 行，3 图（`fig15-1-market-demand.png`、`fig15-2-linear-demand-sum.png`、`fig15-3-discrete-market-demand.png`，p298/p300/p301 矢量重裁，保留浅蓝图版底色、坐标轴、轴标签与面板标号；Fig 15.2/15.3 为 A/B/C 三面板整图一幅；图注散文块不进图），0 表，0 脚注，0 编号式（本批 `$$` 成对 6 个）。
+- **内容**：章首导语（个体选择加总为市场需求，考察需求曲线性质与需求—收入关系）；15.1 From Individual to Market Demand（$x_i^1/x_i^2$ 个体需求，$X^1=\sum x_i^1$ 加总；**market demand**／**aggregate demand**；*distribution* 收入分配；representative consumer 假定与总收入 $M$；替代品/互补品价格变动外移/内移；正常品收入增加外移；Fig 15.1）；15.2 The Inverse Demand Function（**inverse demand function** $P(X)$；反需求度量 MRS／边际支付意愿，*every* 购买者；水平加总；### EXAMPLE: Adding Up “Linear” Demand Curves，$D_1=20-p$、$D_2=10-2p$ 取 max{…,0}，$p=5$ 折点；Fig 15.2）；15.3 Discrete Goods（0/1 单位保留价格加总；两消费者 A/B 阶梯市场需求；Fig 15.3）；15.4 The Extensive and the Intensive Margin（**intensive margin** 原有消费者调整量、**extensive margin** 进入/退出市场；两方向共同决定市场需求曲线斜率；p301 尾段两边际均朝“正确”方向，总需求曲线向下倾斜）。
+- **强调**：加粗 market demand、aggregate demand、inverse demand function、intensive margin、extensive margin；斜体 distribution、every、horizontally、really；行内数学 $x_i^1,x_i^2,X^1,p_1,p_2,m_i,M,P(X),D_1(p),D_2(p),p=5$。
+- **自查**：`page_check.py` p297–318 缺 0、白 0（22 页，章开工一次渲完）；`audit_md.py` PASS（3 张图引用全解析；无脚注；`$$` 成对 6 个、0 个 tag；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（3 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p298/p300/p301 页眉 271/273/274 = PDF−27 复核偏移。
+- **备注**：本章三批分组——15-01 收 15.1–15.4；15-02 收 15.5–15.8；15-03 收 15.9–15.11＋Summary＋RQ＋Appendix；本批无新疑误登记。
+
+#### 15-02　Market Demand（15.5–15.8，PDF p301 下部→p308 上部，书页 274–281）
+
+- **状态**：已完成；成品并入同一文件 `markdown/1501-chapter15.md`（累计 230 行），本批新增 3 图（`fig15-4-linear-elasticity.png` p303、`fig15-5-revenue-box.png` p305、`fig15-6-unit-elastic-demand.png` p308，固定矩形裁切；Fig 15.5 底边初裁 CUT+2，y1 由 1900 放宽到 1925 后切字 0），0 表，2 脚注（Note 1 ε 读音；Note 2 Strikes and Profits 引文出处），0 编号式（本批 `$$` 成对 24 个）。
+- **内容**：15.5 Elasticity（需求函数斜率 Δq/Δp 依赖计量单位；单位free 的 **elasticity**；**price elasticity of demand** $\epsilon$；$\epsilon=(\Delta q/q)/(\Delta p/p)=p/q\cdot\Delta q/\Delta p$；符号一般为负，口语常省略负号，比较按绝对值；### EXAMPLE: The Elasticity of a Linear Demand Curve，$q=a-bp$，$\epsilon=-bp/(a-bp)$，$p=0$ 为零、$q=0$ 为负无穷、$p=a/2b$ 处为 $-1$；Fig 15.4）；15.6 Elasticity and Demand（**elastic demand**／**inelastic demand**／**unit elastic demand**；弹性看替代品多寡；红/蓝铅笔完全替代品例）；15.7 Elasticity and Revenue（**Revenue** $R=pq$；$R^{\prime}=(p+\Delta p)(q+\Delta q)$；$\Delta R=q\Delta p+p\Delta q+\Delta p\Delta q$，忽略交叉项；$\Delta R/\Delta p=q+p\Delta q/\Delta p$；收入增减条件 $|\epsilon(p)|<1$；三式等价 $q[1+\epsilon(p)]=q[1-|\epsilon(p)|]$；### EXAMPLE: Strikes and Profits，1979 加州莴苣罢工、产量减半价涨近 400%、利润近乎翻倍；短期/长期供给响应；Fig 15.5）；15.8 Constant Elasticity Demands（线性需求弹性由零到无穷非常数；单位弹性 $pq=\bar R$、$q=\bar R/p$；一般常数弹性形式 $q=Ap^\epsilon$；对数式 $\ln q=\ln A+\epsilon\ln p$；Fig 15.6）。
+- **强调**：加粗 elasticity、price elasticity of demand、elastic demand、inelastic demand、unit elastic demand、Revenue、doubling；斜体 minus；行内数学 $\epsilon,p,q,\Delta p,\Delta q,R,R^{\prime},A,\bar R$。
+- **自查**：`audit_md.py` PASS（6 张图引用全解析；Note 1/2 标记与定义双向匹配；`$$` 成对 50 个、0 个 tag；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p302/p305/p307 页眉 275/278/280 = PDF−27 复核偏移。
+- **备注**：errata 新登记 2 条照印疑误——15.7 EXAMPLE “the net result of was almost a doubling producer profits!”（语序/介词残缺）、“would tend reduce the price”（不定式残缺，应为 tend to reduce）；正文照印未改。
+
+#### 15-03　Market Demand（15.9–15.11 ＋ Summary ＋ Review Questions ＋ Appendix，PDF p308 下部→p318，书页 281–291）
+
+- **状态**：已完成；成品并入同一文件 `markdown/1501-chapter15.md`（全章累计 489 行），本批新增 3 图（`fig15-7-marginal-revenue.png` p311、`fig15-8-laffer-curve.png` p315、`fig15-9-labor-market.png` p316；Fig 15.7 为 A/B 双面板整图），0 表，1 脚注（Note 3 Stuart 引文出处），2 编号式（15.1、15.2）。全章 9 图、3 脚注、2 编号式收官。
+- **内容**：15.9 Elasticity and Marginal Revenue（ΔR=pΔq+qΔp；**marginal revenue** MR=p+qΔp/Δq；1/ε 为倒数；MR=p(q)[1+1/ε(q)]=p(q)[1−1/|ε(q)|]；### EXAMPLE: Setting a Price，利润最大化不落在非弹性段）；15.10 Marginal Revenue Curves（线性反需求 p(q)=a−bq，MR=a−2bq，同纵截距两倍斜率；常数弹性 MR=p(q)[1−1/|ε|]；Fig 15.7）；15.11 Income Elasticity（收入弹性定义；**normal good**／**inferior good**／**luxury goods**；预算约束两收入水平相减，支出份额 $s_i=p_ix_i/m$，加权平均收入弹性为 1）；Summary 9 条；Review Questions 5 题；Appendix（导数式 ε=(p/q)dq/dp；常数弹性 q=Ap^ε 验证；线性需求弹性；R(p)=pq(p) 求导；### EXAMPLE: The Laffer Curve，劳动市场供需、税后工资 w=(1−t)w̄、税收 T=t w̄S(w)、Laffer 效应条件劳动供给弹性 >(1−t)/t、美欧/瑞典估计对照；Fig 15.8、15.9；### EXAMPLE: Another Expression for Elasticity，对数弹性 d ln Q/d ln P，链式法则验证）。
+- **强调**：加粗 marginal revenue、income elasticity of demand、normal good、inferior good、luxury goods、expenditure share、Laffer curve；斜体 inelastic/elastic/unitary、weighted average of the income elasticities、more；行内数学 $\epsilon,p,q,\Delta p,\Delta q,p(q),\epsilon(q),a,b,q,t,w,\bar w,S(w),T,s_i,Q,P$。
+- **自查**：`audit_md.py` PASS（9 张图引用全解析；Note 1/2/3 标记与定义双向匹配；`$$` 成对 126 个、2 个 tag（15.1、15.2）；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（9 张，切字 0、灰带 0）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p311/p315/p317 页眉 284/288/290 = PDF−27 复核偏移。
+- **备注**：本批无新疑误登记；第 15 章 3/3 全部收官，下一章为第 16 章 Equilibrium（p319–341，书页 292–314）。
+
+#### 16-01　Equilibrium（16.1–16.9 ＋ Summary ＋ Review Questions，PDF p319→p341，书页 292–314）
+
+- **状态**：已完成；成品 `markdown/1601-chapter16.md`，417 行，9 图（`fig16-1-special-cases-equilibrium.png` p322、`fig16-2-shifting-both-curves.png` p325、`fig16-3-imposition-of-tax.png` p328、`fig16-4-tax-line-segment.png` p329、`fig16-5-special-cases-taxation.png` p330、`fig16-6-passing-along-tax.png` p331、`fig16-7-deadweight-loss-tax.png` p332、`fig16-8-loan-market-equilibrium.png` p335、`fig16-9-pareto-efficiency.png` p338；Fig 16.1/16.3/16.5/16.6 为 A/B 双面板整图；图注散文块不进图），0 表，2 脚注（Note 1 “You can’t tax what isn’t there” 自嘲注；Note 2 Allawi 引文出处 New York Times），6 编号式（16.1–16.6）。
+- **内容**：章首导语（承接第 15 章市场需求；优化原理＋均衡原理；本章先做均衡分析示例，简述供给侧）；16.1 Supply（公寓垂直供给、净供给者/劳动供给；$S(p)$；暂不追究供给曲线背后的优化行为）；16.2 Market Equilibrium（**market supply curve** 加总；**competitive market**；小麦例；**equilibrium price**，$D(p^*)=S(p^*)$；$p'<p^*$ 需求>供给抬价、$p'>p^*$ 超额供给压价）；16.3 Two Special Cases（垂直供给→均衡量由供给定、均衡价由需求定；水平供给→均衡价由供给定、均衡量由需求定；Fig 16.1）；16.4 Inverse Demand and Supply Curves（反需求/反供给视价格为数量函数；$P_S(q^*)=P_D(q^*)$；### EXAMPLE: Equilibrium with Linear Curves，$D=a-bp$、$S=c+dp$，$p^*=(a-c)/(d+b)$、$q^*=(ad+bc)/(b+d)$，反需求 $P_D=(a-q)/b$、反供给 $P_S=(q-c)/d$）；16.5 Comparative Statics（需求右移价量齐升；供给右移量升价降；两曲线同右移量增价不定；### EXAMPLE: Shifting Both Curves，开发商把 $m$ 套公寓转产权房，供需同左移等量，价不变、销量减 $m$，$D(p)-m=S(p)-m$；Fig 16.2）；16.6 Taxes（**quantity taxes**／**value taxes**／**ad valorem**；$P_D=P_S+t$；从量税与从价税 $P_D=(1+\tau)P_S$；卖方/买方纳税等价，$D(P_D)=S(P_D-t)$；反函数条件 $P_D(q^*)-t=P_S(q^*)$；几何：需求下移 $t$ 或供给上移 $t$；Fig 16.3、16.4；### EXAMPLE: Taxation with Linear Demand and Supply，$a-bp_D=c+dp_S$、$p_D=p_S+t$，$p_S^*=(a-c-bt)/(d+b)$、$p_D^*=(a-c+dt)/(d+b)$）；16.7 Passing Along a Tax（**perfectly elastic**／**perfectly inelastic** 供给；水平供给税负全转嫁给消费者、垂直供给税负全由供给者承担；近水平近乎全转、近垂直几乎不转；Fig 16.5、16.6）；16.8 The Deadweight Loss of a Tax（消费者剩余损失 $A+B$、生产者剩余损失 $C+D$、政府收入 $A+C$；净额 $-(B+D)$，**deadweight loss**／**excess burden**；Fig 16.7；### EXAMPLE: The Market for Loans，$D(r^*)=S(r^*)$（16.1），同税 bracket 下 $D((1-t)r')=S((1-t)r')$（16.2），$r'=r^*/(1-t)$；反函数 $r_b(q^*)=r_l(q^*)$（16.3），异 bracket $t_b/t_l$，$r=r_b(q)/(1-t_b)$（16.4）、$r=r_l(q)/(1-t_l)$（16.5）、$r=r_b(\hat q)/(1-t_b)=r_l(\hat q)/(1-t_l)$（16.6），$t_l>t_b$ 为借款净税、$t_l<t_b$ 为净补贴；Fig 16.8）；### EXAMPLE: Food Subsidies（十九世纪英国灾年富人买粮半价济贫；$D(p^*)+K=S$，$D(\hat p/2)+K=S$，$\hat p=2p^*$，穷人支付价不变）；### EXAMPLE: Subsidies in Iraq（2005 伊拉克燃油/食品补贴近财政预算三分之一；汽油进口 30–35 美分/升、售 1.5 美分/升，黑市走私土耳其；也门取消补贴骚乱；Allawi 引语）；16.9 Pareto Efficiency（**Pareto efficient** 定义；竞争市场产出量帕累托有效，配置上 MRS 等于价格；Fig 16.9；### EXAMPLE: Waiting in Line（排队配给不耗尽交易得益，排队时间是一种 **deadweight loss**）；Summary 8 条；Review Questions 7 题。
+- **强调**：加粗 market supply curve、competitive market、equilibrium price、quantity taxes、value taxes、ad valorem、perfectly elastic、perfectly inelastic、deadweight loss、excess burden、Pareto efficient；斜体 two、other、not、between、minus the tax being paid、the amount of the tax、gains、after-tax、same；行内数学 $p,q,D(p),S(p),P_D,P_S,p^*,q^*,a,b,c,d,\tau,t,P_D,P_S,p_D,p_S,r,r^*,r_b,r_l,t_b,t_l,\hat q,\hat p,K,S$。
+- **自查**：`page_check.py` p319–341 缺 0、白 0（23 页，章开工一次渲完）；`audit_md.py` PASS（9 张图引用全解析；Note 1/2 标记与定义双向匹配；`$$` 成对 84 个、6 个 tag（16.1–16.6）；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（9 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p322/p329/p338 页眉 295/302/311 = PDF−27 复核偏移。
+- **备注**：errata 新登记 1 条照印疑误——16.6 “which one you use will depends on convenience”（主谓不一致，应为 depend）；正文照印未改。本章无数据表格；第 16 章 1/1 全部收官，下一章为第 17 章 Measurement（p342–356，书页 315–329）。
+
+#### 17-01　Measurement（17.1–17.4，PDF p342→p349 上部，书页 315–322）
+
+- **状态**：已完成（章内首半批）；成品 `markdown/1701-chapter17.md`，119 行，3 图（`fig17-1-coffee-consumption-barplot.png` p344、`fig17-2-coffee-consumption-gender.png` p345、`fig17-3-simpsons-paradox.png` p346，固定矩形裁切，图注散文块不进图），4 表（Table 17.1–17.4 均为规整矩形，走 GFM 管道表），1 脚注（Note 1 Bickel/Hammel/O'Connell 引文出处 *Science*），0 编号式、0 行间式（本批无 `$$`）。
+- **内容**：章首导语（此前用代数表达式刻画效用/生产/供需函数，实际应用须用统计技术估计，**econometrics**）；五个分析问题 **Summarize**／**Estimate**／**Test**／**Forecast**／**Predict**；17.1 Summarize data（1,000 人在线调查；Table 17.1 咖啡杯数分布；barplot／Figure 17.1；按性别拆分 Table 17.2／Figure 17.2；**summary statistics**、**mean**、**conditional means**；总均值 1.28，男 1.24、女 1.39）；### EXAMPLE: Simpson's paradox（收入—消费分组同向、总方向反转；Figure 17.3；Table 17.3 伯克利 1973 秋研究生申请录取 Men 8442/44%、Women 4321/35%；Table 17.4 分系录取率，多数系小幅偏向女性；Note 1）；17.2 Test（样本男 1.23、女 1.39；$1.39-1.23=0.16$；附加假设下此差异概率约 9.6%，约 10 个样本出现 1 次，不能断定总体成立）；17.3 Estimating demand using experimental data（咖啡 \$15/磅拟降到 \$14；实验降价几周；季节/天气等其他因素；**randomized treatment**；**treatment group**／**control group**；实验应尽量贴近拟议政策）；17.4 Effect of treatment（随机发优惠券；赎回者自选、更价格敏感；**effect of treatment on the treated**；关键看消费者是否选择被处理）。
+- **强调**：加粗 econometrics、summary statistics、mean、conditional means、Simpson's paradox、randomized treatment、treatment group、control group；斜体 same、choosing、choose；行内数学 $1.39-1.23=0.16$。
+- **自查**：`page_check.py` p342–356 缺 0、白 0（15 页，章开工一次渲完）；`audit_md.py` PASS（3 张图引用全解析；Note 1 标记与定义双向匹配；`$$` 0 个成对；无格式化损伤；4 张表底稿结构校验通过）；`check_figure_edges.py` EDGE-CHECK OK（3 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p343/p346/p348 页眉 316/319/321 = PDF−27 复核偏移。
+- **备注**：errata 新登记 3 条照印疑误（17.1 “woman appear”；17.4 “as whole” 缺冠词；男均值 1.24 与 1.23 前后不一致），正文照印未改；本批止于 17.4 尾段（p349 顶部 “will mimic the proposed policy as closely as possible.”），下一批 17-02 收 17.5–17.8 ＋ Summary ＋ Review Questions。
+
+#### 17-02　Measurement（17.5–17.8 ＋ Summary ＋ Review Questions，PDF p349 下部→p356，书页 322–329）
+
+- **状态**：已完成；成品 `markdown/1701-chapter17.md` 追加至 255 行，本批 2 图（`fig17-4-shift-in-supply.png` p352、`fig17-5-estimating-demand.png` p353，固定矩形裁切，图注散文块不进图），0 表，2 脚注（Note 2 Finkelstein 等 Oregon Health Insurance Experiment 出处；Note 3 Klick／Tababrok 恐怖警报警力与犯罪出处），0 编号式，4 个行间无编号式（全章 `$$` 成对 8 个、5 图、3 脚注）。
+- **内容**：17.5 Estimating demand using observational data（**regression**／**conditional expectations**／**OLS**；data generation process；咖啡 $x_1$ 与复合商品 $x_2$；效用最大化式、$x_1=D(p_1,p_2,m)$、齐次性 $x_1=D(p_1/p_2,1,m/p_2)$；CPI／PCEPI；聚合 $x=D(p,m)$；### Functional form（Linear／Log-linear／Semi-log 三种需求形式，$b$、$d$ 为价格与收入弹性）；### Statistical model（误差项 $e_t$，对数需求式）；OLS 条件：价格与总支出不与误差项相关；**confounding effect**；世界市场供给年际波动（天气/政治/运输成本），单国视角价格外生；### Estimation（R／Stata；价格弹性 −0.077、收入弹性 0.34；价涨 1% 消费降 0.77%，需求缺乏弹性、估计较不精确））；17.6 Identification（单国供给曲线近乎水平，供给年际移动沿需求曲线留下均衡点，Fig 17.4；世界需求不可视价格外生；供需同时未知方向移动则两曲线都无法估计，Fig 17.5；**identification problem**）；17.7 What can go wrong?（KoffeeTime 公司冷饮 Koffeetino；衰退降价、繁荣提价；历史数据高价高销量同向，观测“需求曲线”向上倾斜；收入为 **confounding variable**；**missing variable bias**；与价格相关的遗漏变量造成偏误；实验为 **gold standard**，观测数据有时也可估因果效应）；17.8 Policy evaluation（policy change；**natural experiment**；2008 俄勒冈州低收入成人 Medicare 抽签，treatment group 获申请资格；处理组医疗利用更高、自付医疗支出与医疗债务更低、自评身心健康更好；提供参保机会≠向全人群扩面，申请者仍自选）；### EXAMPLE: Crime and police（correlation vs causation；高犯罪率辖区配更多警察，因果反向；DC 恐怖警报期增派警力的 natural experiment；犯罪率显著下降，尤其汽车盗窃；Note 3）；Summary（6 条）；Review Questions（3 题，Titanic 存活率悖论、抛硬币 5 次全正面概率、$x=e^{c+bp}$ 函数形式名称）。
+- **强调**：加粗 regression、ordinary least squares、OLS、composite commodity、confounding effect、confounding variable、missing variable bias、omitted variables、identification problem、natural experiment、treatment group、control group、gold standard；斜体 “demand curve”、“bad times”、“natural experiment”；行内数学 $x_1,x_2,p_1,p_2,m,e_t,p_t,m_t,x_t,b,c,d,x=D(p,m),1/2,e^{c+bp}$。
+- **自查**：`page_check.py` p342–356 缺 0、白 0（15 页，章开工一次渲完）；`audit_md.py` PASS（5 张图引用全解析；Note 1/2/3 标记与定义双向匹配；`$$` 成对 8 个、0 个 tag；4 张表底稿结构校验通过；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p350/p353/p355 页眉 323/326/328 = PDF−27 复核偏移。
+- **备注**：errata 新登记 3 条照印疑误——17.5 “since it depend”（应 depends）；17.7 “price elasticity In econometric”（elasticity 后缺句号）；Note 3 作者 “Tababrok”（标准 Tabarrok，照印待核）；正文照印未改。第 17 章 5 图 4 表全部收官，下一章为第 18 章 Auctions（p357–376，书页 330–349）。
+
+#### 18-01　Auctions（章首＋18.1–18.4，PDF p357→p368 上部，书页 330–341 上部）
+
+- **状态**：已完成（章内首半批）；成品 `markdown/1801-chapter18.md`，239 行，0 图，0 表，4 脚注（Note 1 reservation price 见第 6 章脚注；Note 2 Milgrom／Klemperer 各拍卖形式均衡等价收入出处；Note 3 thalers 为 dollars 词源；Note 4 Moldovanu／Tietzel Goethe 二价拍卖出处），4 编号式（18.1–18.4）。
+- **内容**：章首导语（拍卖为古老市场；OPEC 后内政部近海钻探权拍卖；FCC 无线电频谱拍卖；澳新私有化；OnSale 1997 年四千一百万美元成交额）；18.1 Classification of Auctions（**private-value auctions**／**common-value auctions**；### Bidding Rules：**English auction**、**reserve price**、**bid increment**；**Dutch auction**；**sealed-bid auction**；**philatelist auction**／**Vickrey auction**，按第二高价支付）；18.2 Auction Design（**economic mechanism design**；**Pareto efficiency**／**Profit maximization** 两目标；信息已知时设计问题 trivial；English 拍卖达效率、价格=次高价值；两投标人 $10/$100 四等概情形，期望收入 $33=\frac{1}{4}(10+11+11+100)$；利润最大化保留价 $100$，期望收入 $75$；该保留价非帕累托有效、类垄断死损；1990 新西兰频谱 Vickrey 拍卖胜出 NZ$100,000、次高仅 NZ$6；Dutch／sealed-bid 依赖信念、不保证有效配置；Vickrey 说真话占优，两人期望支付 $\operatorname{Prob}(b_1\ge b_2)[v_1-b_2]$；### EXAMPLE: Goethe's auction（1797 年《*Hermann and Dorothea*》出版商通信；1,000 塔勒被 Böttiger 泄露，出版商报最低价、获利 2,600 塔勒；36 家出版商竞争拍卖）；18.3 Other Auction Forms（eBay 近 3,000 万注册用户、2000 年 $50 亿成交；**bidding agent**／**proxy bidder**；**escalation auction** 最高与次高都付所报价；**everyone pays auction**；### EXAMPLE: Late Bidding on eBay（37% 末分钟出价、12% 末 10 秒；Bajari／Hortaçsu 不愿抬价、隐藏身份；Roth／Ockenfels 避免出价战；Pez 例 $2 保留价、$10 估值；sniping；implicit collusion）；18.4 Position Auctions（**position auction**；Google／Microsoft／Yahoo 广告位；$x_s$ 点击数、$v_s$ 单次点击价值、$b_s$ 出价；**generalized second price auction**／**GSP**；slot $s$ 利润 $(v_s-b_{s+1})x_s$；### Two Bidders（两位置两投标人；期望支付式；(18.1)；占优出价 $bx_1=v(x_1-x_2)+rx_2$；### More Than Two Bidders（3 位置 3 投标人；(18.2)(18.3)(18.4)；收入下界 $R_L$；4 投标人时 $r$ 换 $v_4$）；### Quality Scores（**quality score**；排序 $b_1q_1>b_2q_s>b_3q_3$；$p_1=b_2q_2/q_1$；历史点击率；按 cost/impressions 排序；用户 vote with their clicks）。
+- **强调**：加粗 private-value auctions、common-value auctions、English auction、reserve price、bid increment、Dutch auction、sealed-bid auction、philatelist auction、Vickrey auction、economic mechanism design、Pareto efficiency、Profit maximization、bidding agent、proxy bidder、escalation auction、everyone pays auction、position auction、generalized second price auction、GSP、quality score；行内数学 $n,v_1,\ldots,v_n,p,b_1,b_2,v_1,v_2,v_s,x_s,b_s,r,q_s,p_1,p_2,p_3,R_L$。
+- **自查**：`page_check.py` p357–376 缺 0、白 0（20 页，章开工一次渲完）；`audit_md.py` PASS（0 张图引用；Note 1/2/3/4 标记与定义双向匹配；`$$` 成对 24 个、4 个 tag；无格式化损伤；未命中项为行末断词碎片）；本批 0 图，无边检；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p358/p364/p368 页眉 331/337/341 = PDF−27 复核偏移。
+- **备注**：errata 新登记 4 条照印疑误——章首 “oldest form of markets”（应为 forms）；18.3 “a way to avoiding bidding wars”（应为 to avoid）；18.4 “a equilibrium in prices”（应为 an）；Quality Scores 排序式第二项 $b_2q_s$ 下标按位次应为 $q_2$；正文照印未改。本批止于 18.4 Quality Scores 尾段，下一批 18-02 收 18.5–18.10 ＋ Summary ＋ Review Questions（含 Fig 18.1）。
+
+#### 18-02　Auctions（18.5–18.10 ＋ Summary ＋ Review Questions，PDF p368 下部→p376，书页 341 下部–349）
+
+- **状态**：已完成；成品 `markdown/1801-chapter18.md` 追加至 386 行，本批 1 图（`fig18-1-auction-revenue.png` p370，固定矩形裁切，图注散文块不进图、右缘 “Figure 18.1” 边注不进图），0 表，4 脚注（Note 5 McMillan 频谱权拍卖出处；Note 6 Feder 珠宝商欺诈和解 *New York Times*；Note 7 Gale／Shapley 稳定婚姻出处；Note 8 2007 诺贝尔机制设计奖 Hurwicz／Myerson／Maskin），编号式仍 4 个（18.1–18.4，本批无新 tag），全章 `$$` 成对 32 个。
+- **内容**：18.5 Should you advertise on your brand?（自有品牌自然搜索 vs 付费点击；$v$ 点击价值，$x_a$／$x_{oa}$／$x_{on}$／$c(x_a)$；投放利润式与临界条件式；$x_{on}-x_{oa}$ 蚕食 organic clicks；无私蚕食退化为“价值高于平均成本”）；18.6 Auction revenue and number of bidders（$n$ 投标人随机抽取、保留价 0；期望收入 $\min(v_1,v_2)$；**second order statistic**；Fig 18.1 均匀分布 $[0,1]$ 下收入随人数趋近 1）；18.7 Problems with Auctions（English／Vickrey 达帕累托有效；易合谋，第 25 章 Philadelphia 古董商 pooling；可操纵退出；1993 澳大利亚卫星电视牌照 Ucom 两次违约、A$212M→A$117M、延迟一年开播付费电视；Note 5）；### EXAMPLE: Taking Bids Off the Wall（卖方虚构出价；纽约珠宝商 eBay 无保留价、员工一年 232,000+ 出价抬价 20%，$400,000 和解金；Note 6）；18.8 The Winner's Curse（**common-value auctions**；估计值 $v+\epsilon_i$；报估值则 $\epsilon_{max}>0$ 时赢者高估；**Winner's Curse**；共同价值下应低于估值出价、投标人越多越保守；NextWave 1996 FCC 频谱 $4.2B$ 63 牌照、1998 Chapter 11 破产）；18.9 Stable Marriage Problem（**two-sided matching models**；男女/学生/兄弟会/实习生配对；**deferred acceptance algorithm** 五步提议—拒绝流程；男性最优稳定匹配，角色对调得女性最优；波士顿/纽约学校匹配、住院医、器官捐赠；Note 7）；18.10 Mechanism Design（**economic mechanisms**；效率 vs 期望收入；机制设计是 **game theory** 的逆问题；**voting mechanisms**／**public goods mechanisms**／**externality**；私有信息；中心—消息—结果；**incentive compatibility constraint**；自愿参与约束暂略；不可分物品两人配置 $(x_1,x_2)$、**direct revelation mechanism**；$v_1-p\ge0$、$0\ge v_2-p$，$v_1\ge p\ge v_2$，价格取次高 $v_2$ 即 Vickrey 拍卖；Note 8）；Summary（6 条）；Review Questions（5 题，古董被芯私人/共同价值、$8/$10 保留价、两本书三学生密封投标、Ucom 效率与利润、便士罐共同价值与赢者诅咒）。
+- **强调**：加粗 second order statistic、common-value auctions、Winner's Curse、two-sided matching models、deferred acceptance algorithm、economic mechanisms、game theory、voting mechanisms、public goods mechanisms、externality、incentive compatibility constraint、direct revelation mechanism、Vickrey auction；斜体 same、optimal、super；行内数学 $v,x_a,x_{oa},x_{on},c(x_a),n,v_1,\ldots,v_n,\min(v_1,v_2),\epsilon_i,\epsilon_{max},v,p,x_1,x_2$。
+- **自查**：`page_check.py` p357–376 缺 0、白 0（20 页，章开工一次渲完）；`audit_md.py` PASS（1 张图引用全解析；Note 1–8 标记与定义双向匹配；`$$` 成对 32 个、4 个 tag；无格式化损伤；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（1 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p369/p373/p376 页眉 342/346/349 = PDF−27 复核偏移。
+- **备注**：errata 新登记 2 条照印疑误——18.5 “Note that advertiser gets”（缺 the）；18.9 “always produce a stable matching”（应为 produces）；正文照印未改。第 18 章 1 图 0 表全部收官，下一章为第 19 章 Technology（p377–389，书页 350–362）。
+
+#### 19-01　Technology（章首＋19.1–19.4，PDF p377→p382，书页 350–355）
+
+- **状态**：已完成；成品 `markdown/1901-chapter19.md` 82 行，本批 4 图（`fig19-1-production-set.png` p379 生产集；`fig19-2-fixed-proportions.png` p380 固定比例；`fig19-3-perfect-substitutes.png` p381 完全替代；`fig19-4-convexity.png` p382 凸性），0 表，0 脚注，0 编号式（全行内数学）。
+- **内容**：章首（厂商行为约束来自顾客／竞争者／自然；生产理论借消费者理论工具，产出可观测而效用不可直接观测）；19.1 Inputs and Outputs（**factors of production** 土地／劳动／资本／原材料；**Capital goods** 本身被生产出来的投入；**financial capital**／**physical capital**；flow 单位；不细分输入输出种类）；19.2 Describing Technological Constraints（**production set**；**production function** 给定输入下的最大产出；两输入 $f(x_1,x_2)$；**isoquant** 等产量线，与无差异曲线相似但标注的是产量而非效用水平）；19.3 Examples of Technology（Fixed Proportions $f(x_1,x_2)=\min\{x_1,x_2\}$，对应消费者理论完全互补；Perfect Substitutes $f=x_1+x_2$；Cobb-Douglas $Ax_1^a x_2^b$，$A$ 粗测生产规模、$a,b$ 测产出对投入的响应）；19.4 Properties of Technology（**monotonic**／**free disposal**；**convex**；**production techniques**；$(100a_1,100a_2)$ 与 $(100b_1,100b_2)$ 之间的加权平均 $(25a_1+75b_1,25a_2+75b_2)$ 仍可行，等产量线呈凸形）。
+- **强调**：加粗 factors of production、Capital goods、financial capital、physical capital、technological constraints、production set、production function、isoquant、Cobb-Douglas production function、monotonic、free disposal、convex、production techniques；斜体 flow、kind、possible、maximum possible output、at least；行内数学 $x,y,f(x_1,x_2),x_1,x_2,\min\{x_1,x_2\},x_1+x_2,Ax_1^a x_2^b,A=1,a+b=1,y,z_1,z_2,a_1,a_2,b_1,b_2,100a_1,25a_1+75b_1$。
+- **自查**：`page_check.py` p377–389 缺 0、白 0（13 页，章开工一次渲完）；`audit_md.py` PASS（4 张图引用全解析；无脚注；`$$` 0 个成对；无格式化损伤；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（4 张，切字 0、灰带 0，浅蓝底为原书图版底色 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p378/380/382 页眉 351/353/355 = PDF−27 复核偏移。
+- **备注**：本批无新登记照印疑误。止于 19.4 尾段 “convexity is a very natural assumption.”；下一批 19-02 收 19.5–19.10 ＋两 EXAMPLE＋Summary＋Review Questions（含 Fig 19.5）。
+
+#### 19-02　Technology（19.5–19.10 ＋两 EXAMPLE＋Summary＋Review Questions，PDF p383→p389，书页 356–362）
+
+- **状态**：已完成；成品 `markdown/1901-chapter19.md` 追加至 221 行，本批 1 图（`fig19-5-short-run-production-function.png` p386，短期生产函数 $y=f(x_1,\bar{x}_2)$），0 表，0 脚注，6 个行间式（19.5 边际产量差商；19.6 TRS 两式；19.10 规模报酬三式），全章 `$$` 成对 14 个、0 编号 tag。
+- **内容**：19.5 The Marginal Product（$MP_1,MP_2$；边际产量是速率；可比边际效用，但产出是可观测的具体数值）；19.6 The Technical Rate of Substitution（**TRS**；$\Delta y=MP_1\Delta x_1+MP_2\Delta x_2=0$，$TRS=-\,MP_1/MP_2$，可比 MRS）；19.7 Diminishing Marginal Product（农耕例子 100→200→90/80/70…；**law of diminishing marginal product**；其他投入固定前提）；19.8 Diminishing Technical Rate of Substitution（**diminishing TRS**；等产量线凸形；与边际产量递减相关但不同）；19.9 The Long Run and the Short Run（**immediately／eventually** 可行；**short run** 至少一要素固定、**long run** 全部可变；$\bar{x}_2$ 固定，短期生产函数 $f(x_1,\bar{x}_2)$；初始递增边际报酬后递减）；19.10 Returns to Scale（**constant／increasing／decreasing returns to scale**；$2f=f(2x_1,2x_2)$、$tf=f(tx_1,tx_2)$、$f(tx_1,tx_2)\gtrless t f$；replication 复制论证；输油管截面 4 倍；规模报酬递减多因遗漏某要素、本质短期现象；不同产量阶段可不同）；### EXAMPLE: Datacenters（机架/主板/可扩展，计算服务近似规模报酬不变）；### EXAMPLE: Copy Exactly!（Intel 晶圆厂“照抄到底”指令，复制既有工序最易扩产）；Summary（7 条）；Review Questions（6 题，$x_1^2x_2^2$、$4x_1^{1/2}x_2^{1/3}$、Cobb-Douglas $a+b$ 判别、TRS=−4 配 3 单位 $x_1$、花盆反证、递减边际产量与递增规模报酬可否并存）。
+- **强调**：加粗 marginal product of factor 1、technical rate of substitution (TRS)、law of diminishing marginal product、diminishing technical rate of substitution、constant/increasing/decreasing returns to scale、Returns to scale；斜体 rate、can、other、holding the other factor fixed、ratio、amount、other factor、same isoquant、immediately、eventually、short run、long run、all、replicate、one、more；行内数学 $x_1,x_2,MP_1,MP_2,\Delta x_1,\Delta x_2,\Delta y,TRS,\bar{x}_2,t,f(tx_1,tx_2)$。
+- **自查**：`audit_md.py` PASS（5 张图引用全解析；无脚注；`$$` 成对 14 个、0 tag；无格式化损伤；未命中项为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p383/387/389 页眉 356/360/362 = PDF−27 复核偏移。
+- **备注**：errata 新登记 1 条照印疑误——Summary 7 “more that $t$”（应为 more than $t$）；正文照印未改。第 19 章 5 图 0 表全部收官，下一章为第 20 章 Profit Maximization（p390–408，书页 363–381）。
+
+#### 20-01　Profit Maximization（章首＋20.1–20.5，PDF p390→p395 上部，书页 363–368）
+
+- **状态**：已完成；成品 `markdown/2001-chapter20.md` 83 行，本批 0 图、0 表、0 脚注，1 个行间求和式（利润 $\pi=\sum p_i y_i-\sum w_i x_i$），0 编号 tag。
+- **内容**：章首（承接第 19 章技术选择；本章研究厂商产量与生产方法选择；投入产出价格给定的竞争性市场）；20.1 Profits（收入减成本；机会成本／经济成本 vs 历史成本／会计成本；**rental rate**；流量与要素价格；资本设备隐含租金率）；20.2 The Organization of Firms（**proprietorship**／**partnership**／**corporation**；所有权与经营权分离）；20.3 Profits and Stock Market Value（跨期利润流量现值；**present value of the firm**；**stock market**；最大化利润现值＝最大化股票市值；不确定性下股票市值目标仍良定义）；20.4 The Boundaries of the Firm（“make or buy”；自有食堂／保洁／复印／差旅；垄断 vs 竞争性市场的采购排序；外包专业化）；20.5 Fixed and Variable Factors（**fixed factor**／**variable factor**；短期有固定要素、长期全部可变；长期可停产故最低利润为零；**quasi-fixed factors** 仅正产出才需支付）。
+- **强调**：加粗 competitive market、Profits、opportunity costs、rental rate、proprietorship、partnership、corporation、present value of the firm、stock market、fixed factor、variable factor、quasi-fixed factors；斜体 all、would、flows、really；行内数学 $n,m,y_i,x_i,p_i,w_i,\pi,t,\bar{x}_2$。
+- **自查**：`page_check.py` p390–408 缺 0、白 0（19 页，章开工一次渲完）；`audit_md.py` PASS（0 图引用；无脚注；`$$` 成对 2 个、0 tag；无格式化损伤；未命中项为行末断词碎片）；编码 LF、UTF8 无 BOM、无控制字符。
+- **备注**：本批无新登记照印疑误。止于 20.5 尾段 “analyzing the economic behavior of the firm.”；下一批 20-02 收 20.6–20.9（含 Fig 20.1–20.3）。
+
+#### 20-02　Profit Maximization（20.6–20.9，PDF p395 下部→p400，书页 368–373）
+
+- **状态**：已完成；成品 `markdown/2001-chapter20.md` 追加至 175 行，本批 3 图（`fig20-1-isoprofit-tangency.png` p397 等利润线切点；`fig20-2-comparative-statics.png` p398 双面板 A/B 比较静态；`fig20-3-inverse-factor-demand.png` p400 反要素需求曲线），0 表，0 脚注，编号式 (20.1)。
+- **内容**：20.6 Short-Run Profit Maximization（$x_2$ 固定 $\bar{x}_2$；$\max_{x_1} pf(x_1,\bar{x}_2)-w_1x_1-w_2\bar{x}_2$；$pMP_1(x_1^*,\bar{x}_2)=w_1$；边际产品价值等于要素价格；**isoprofit lines** 平行直线、斜率 $w_1/p$、纵截距 $\pi/p+w_2\bar{x}_2/p$；切点条件 $MP_1=w_1/p$）；20.7 Comparative Statics（$w_1$ 上升等利润线变陡、要素 1 需求下降；产出价格下降供给减少、供给曲线向上倾斜；要素 2 为短期固定要素，其价格只影响利润）；20.8 Profit Maximization in the Long Run（$\max_{x_1,x_2}pf(x_1,x_2)-w_1x_1-w_2x_2$；两要素各自 $pMP_i=w_i$；**factor demand curves**）；20.9 Inverse Factor Demand Curves（**inverse factor demand curve**；$pMP_1(x_1,x_2^*)=w_1$；边际产量递减故曲线向下倾斜）。
+- **强调**：加粗 isoprofit lines、comparative statics、factor demand curves、inverse factor demand curve；斜体 value of the marginal product、increasing、decreasing、each；行内数学 $x_1,x_2,\bar{x}_2,p,w_1,w_2,MP_1,MP_2,\Delta x_1,\Delta y,\pi,x_1^*,x_2^*,y^*$。
+- **自查**：`audit_md.py` PASS（3 张图引用全解析；无脚注；`$$` 成对 20 个、tag 1 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符。
+- **备注**：本批无新登记照印疑误。止于 20.9 尾段 “holding factor 2 fixed at $x_2^*$.”；下一批 20-03 收 20.10–20.12＋EXAMPLE＋Summary＋RQ＋Appendix（含 Fig 20.4–20.5）。
+
+#### 20-03　Profit Maximization（20.10–20.12＋EXAMPLE＋Summary＋Review Questions＋Appendix，PDF p400 中部→p408，书页 373–381）
+
+- **状态**：已完成；成品 `markdown/2001-chapter20.md` 收官 369 行，本批 2 图（`fig20-4-technology-construction.png` p403 由等利润线构造技术；`fig20-5-tight-estimate.png` p404 观测更多选择收紧生产函数估计），0 表，0 脚注，编号式 (20.2)–(20.7)；全章 `$$` 成对 74 个、tag 7 个。
+- **内容**：20.10 Profit Maximization and Returns to Scale（$\pi^*=py^*-w_1x_1^*-w_2x_2^*$；规模报酬不变＋正利润→翻倍投入产出利润翻倍，矛盾；长期竞争企业规模报酬不变时利润为零；扩张受阻三因：协调效率下降／垄断市场势力／其他企业进入压价）；20.11 Revealed Profitability（**feasible** 计划；两期价格与选择；**Weak Axiom of Profit Maximization (WAPM)**；式 (20.2)(20.3) 两条利润不等式；移项 (20.4)、合并 (20.5)、整理 (20.6)、差分 (20.7) $\Delta p\Delta y-\Delta w_1\Delta x_1-\Delta w_2\Delta x_2\ge0$；供给曲线非负斜率、要素需求曲线负斜率；等利润线下方阴影区域即可行技术；WAPM 一致的选择可重构技术估计）；20.12 Cost Minimization（利润最大化必同时成本最小化；问题分两步：先最小化给定产量成本，再选最优产量，下一章展开）；### EXAMPLE: How Do Farmers React to Price Supports?（\$40–60 billion 农业补贴；利润最大化下降价必减供给；大型 agribusiness 更可能是利润最大化者）；Summary（6 条）；Review Questions（8 题）；Appendix（Cobb-Douglas $x_1^a x_2^b$ 一阶条件；$pay=w_1x_1$、$pby=w_2x_2$；$x_1^*=apy/w_1$、$x_2^*=bpy/w_2$；供给函数 $y=(pa/w_1)^{a/(1-a-b)}(pb/w_2)^{b/(1-a-b)}$；$a+b=1$ 时供给函数良定义失效）。
+- **强调**：加粗 Weak Axiom of Profit Maximization (WAPM)；斜体 feasible、really、requires、reconstruct；行内数学 $y^*,x_1^*,x_2^*,\pi^*,p^t,p^s,w_i^t,w_i^s,x_i^t,x_i^s,y^t,y^s,\Delta p,\Delta y,\Delta w_i,\Delta x_i,\pi_t,\pi_s,a,b,a+b$。
+- **自查**：`audit_md.py` PASS（5 张图引用全解析；无脚注；`$$` 成对 74 个、tag 7 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（5 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无 ASCII 双引号、无控制字符；抽 p401/405/407 页眉 374/378/380 = PDF−27 复核偏移。
+- **备注**：errata 新登记 1 条照印疑误——式 (20.4) 左起第三项印为 $w_2^s x_1^t$，按对称性应为 $x_2^t$，正文照印未改。第 20 章 5 图 0 表全部收官，下一章为第 21 章 Cost Minimization（p409–422，书页 382–395）。
+
+#### 21-01　Cost Minimization（章首＋21.1–21.3，PDF p409→p415，书页 382–388）
+
+- **状态**：已完成；成品 `markdown/2101-chapter21.md` 本批 1 图（`fig21-1-cost-minimization.png` p411 成本最小化切点），0 表，0 脚注，编号式 (21.1)–(21.5)。
+- **内容**：21.1 Cost Minimization（成本最小化问题 $\min_{x_1,x_2}w_1x_1+w_2x_2$ s.t. $f(x_1,x_2)=y$；成本函数 $c(w_1,w_2,y)$；等成本线 $w_1x_1+w_2x_2=C$、$x_2=C/w_2-(w_1/w_2)x_1$，斜率 $-w_1/w_2$；切点条件式 (21.1)；边界解／折点例外；式 (21.2) 产出不变、(21.3)(21.4) 双向不可降本、(21.5) 等号；条件要素需求 $x_1(w_1,w_2,y),x_2(w_1,w_2,y)$ 与利润最大化要素需求之别）；### EXAMPLE: Minimizing Costs for Specific Technologies（完全互补 $c=(w_1+w_2)y$；完全替代 $c=\min\{w_1,w_2\}y$；Cobb-Douglas $c=Kw_1^{a/(a+b)}w_2^{b/(a+b)}y^{1/(a+b)}$）；21.2 Revealed Cost Minimization（两期价格与选择；**Weak Axiom of Cost Minimization (WACM)** 两不等式；移项相加整理得 $(w_1^t-w_1^s)(x_1^t-x_1^s)+(w_2^t-w_2^s)(x_2^t-x_2^s)\le0$；差分 $\Delta w_1\Delta x_1+\Delta w_2\Delta x_2\le0$；条件要素需求向下倾斜；要素价格／产量上升成本必升）；21.3 Returns to Scale and the Cost Function（规模报酬与成本函数线性关系；平均成本 $AC(y)=c(w_1,w_2,y)/y$；报酬不变 $AC$ 恒定、递增报酬 $AC$ 递减、递减报酬 $AC$ 递增；此后成本函数简写为 $c(y)$）。
+- **强调**：加粗 cost function、isocost lines、conditional factor demand functions／derived factor demands、Weak Axiom of Cost Minimization (WACM)、unit cost function、average cost function；斜体 all、level、price、would、less、per unit；行内数学 $w_i,x_i,y,c,\bar x_i$ 以外见正文。
+- **自查**：`audit_md.py` PASS（1 张图引用全解析；无脚注；`$$` 成对；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（1 张，切字 0、灰带 0，浅蓝底 GRAYBG L/R）；编码 LF、UTF8 无 BOM、无控制字符。
+
+#### 21-02　Cost Minimization（21.4–21.6＋Summary＋Review Questions＋Appendix，PDF p416→p422，书页 389–395）
+
+- **状态**：已完成；成品 `markdown/2101-chapter21.md` 收官 353 行，本批 0 图 0 表，0 脚注，编号式 (21.6)(21.7)；全章 `$$` 成对 112 个、tag 7 个。
+- **内容**：21.4 Long-Run and Short-Run Costs（短期要素 2 固定于 $\bar x_2$；短期成本函数 $c_s(y,\bar x_2)$；短期要素需求 $x_1^s(w_1,w_2,\bar x_2,y)$；长期成本函数 $c(y)$；长期要素需求 $x_i(w_1,w_2,y)$；$c(y)=c_s(y,x_2(y))$；长期可变要素需求 $x_1(w_1,w_2,y)=x_1^s(w_1,w_2,x_2(y),y)$）；21.5 Fixed and Quasi-Fixed Costs（固定成本 vs 准固定成本；长期无固定成本但可准固定成本）；21.6 Sunk Costs（沉没成本定义；办公室租约例题：借款 \$20,000、预付租金 \$12,000、家具 \$6,000、油漆 \$2,000、利息 \$2,000、家具残值 \$5,000，沉没部分含租金 \$12,000、利息 \$2,000、油漆 \$2,000、家具 \$1,000；五辆轻卡 \$100,000 购／\$80,000 售沉没 \$20,000；定制冲床残值为零全部沉没；支出按流量口径核算）；Summary（4 条）；Review Questions（5 题）；Appendix（Lagrangian $L=w_1x_1+w_2x_2-\lambda(f-y)$；一阶条件；$w_1/w_2$ 比值条件；Cobb-Douglas 代入法 $x_2=(yx_1^{-a})^{1/b}$；Lagrangian 三条件；$w_1x_1=\lambda ay$、$w_2x_2=\lambda by$；式 (21.6) $x_1=\lambda ay/w_1$、(21.7) $x_2=\lambda by/w_2$；$\lambda$ 闭式；条件要素需求两式；成本函数闭式；$a+b$ 与报酬递增／不变／递减对应）。
+- **强调**：加粗 short-run cost function、long-run cost function、Fixed costs、Quasi-fixed costs、sunk cost；斜体 all、difference；行内数学 $\bar x_2,x_i^s,c_s,\lambda,a,b,a+b$ 等见正文。
+- **自查**：`audit_md.py` PASS（1 张图引用全解析；无脚注；`$$` 成对 112 个、tag 7 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` 沿用上批 1 图 OK；编码 LF、UTF8 无 BOM、无控制字符；抽 p416/419/422 页眉 389/392/395 = PDF−27 复核偏移。
+- **备注**：errata 新登记 1 条照印疑误——21.6 “orginal furniture expenditure” 应为 original，正文照印未改。第 21 章 1 图 0 表全部收官，下一章为第 22 章 Cost Curves（p423–439，书页 396–412）。
+
+#### 22-01　Cost Curves（22.1–22.4＋两个 EXAMPLE，PDF p423→p432 上部，书页 396–405）
+
+- **状态**：已完成；成品 `markdown/2201-chapter22.md` 本批 6 图（`fig22-1-average-cost.png` p424 A/B/C 三面板 AFC/AVC/AC；`fig22-2-cost-curves.png` p427 AC/AVC/MC；`fig22-3-marginal-variable.png` p428 MC 下方面积=可变成本；`fig22-4-specific-costs.png` p429 $c=y^2+1$ 曲线；`fig22-5-two-plants.png` p430 A/B/C 两厂 MC 水平加总；`fig22-6-click-cost.png` p432 点击成本曲线），0 表，0 脚注，无编号式。
+- **内容**：22.1 Average Costs（$c(y)=c_v(y)+F$；$AC=AVC+AFC$；AFC 趋零、AVC 最终上升、AC 呈 U 形）；22.2 Marginal Costs（MC 两种定义式；$MC(1)=AVC(1)$；AVC/AC 递减时 MC 在下、递增时 MC 在上，MC 过 AVC 与 AC 最低点；四点小结）；22.3 Marginal Costs and Variable Costs（MC 曲线下方面积=可变成本；离散 telescoping 恒等式；$c_v(y)=\sum MC$）；### EXAMPLE: Specific Cost Curves（$c(y)=y^2+1$：$c_v=y^2$、$c_f=1$、$AVC=y$、$AFC=1/y$、$AC=y+1/y$、$MC=2y$；$y_{\min}=1$、$AC=2$）；### EXAMPLE: Marginal Cost Curves for Two Plants（$\min_{y_1,y_2}c_1(y_1)+c_2(y_2)$ s.t. $y_1+y_2=y$；最优配置 $MC_1(y_1^*)=MC_2(y_2^*)=c$；MC 水平加总）；22.4 Cost Curves for Online Auctions（点击 $x$ 与成本 $c(x)$；$\max_x vx-c(x)$；价值=边际成本决定出价与点击量；竞价实验/引擎估计成本函数）。
+- **强调**：加粗 cost curve、average cost/variable cost/fixed cost function、marginal cost curve、lower envelope；斜体 change、rate of change、average、marginal、optimal；行内数学 $c,c_v,F,AVC,AFC,AC,MC,AVC(y),y_{\min},c_i,MC_i,y_i^*,v,x$ 等见正文。
+- **自查**：`audit_md.py` PASS（6 张图引用全解析；无脚注；`$$` 成对；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（6 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符。
+
+#### 22-02　Cost Curves（22.5–22.7＋Summary＋Review Questions＋Appendix，PDF p432 下部→p439，书页 405–412）
+
+- **状态**：已完成；成品 `markdown/2201-chapter22.md` 收官 279 行，本批 5 图（`fig22-7-sac-lac.png` p434 SAC 与 LAC 切点；`fig22-8-envelope.png` p435 连续厂型包络；`fig22-9-discrete.png` p436 离散厂型包络；`fig22-10-lrmc-discrete.png` p437 离散长期 MC 分段；`fig22-11-lrmc-continuous.png` p438 连续长期/短期 MC），0 表，0 脚注，无编号式；全章 `$$` 成对 42 个、tag 0 个。
+- **内容**：22.5 Long-Run Costs（长期无固定成本、可退出；$k$ 扮演 $\bar{x}_2$；$k(y)$ 为厂型条件要素需求；$c(y)=c_s(y,k(y))$；$c(y)\le c_s(y,k^*)$、$c(y^*)=c_s(y^*,k^*)$；$AC(y)\le AC_s(y,k^*)$；LAC 与 SAC 相切于 $y^*$；长期平均成本是短期平均成本下包络线）；22.6 Discrete Levels of Plant Size（四个离散厂型 $k_1$–$k_4$；任取 $y$ 选成本最低厂型；离散包络与连续包络定性一致）；22.7 Long-Run Marginal Costs（离散情形长期 MC 由各短期 MC 分段拼成；连续情形长期 MC=最优厂型对应的短期 MC）；Summary（4 条）；Review Questions（3 题）；Appendix（$\lim_{y\to0}c_v(y)/y=\lim c'(y)$，l'Hôpital 法则得 $c'(0)/1$；积分 $\int_0^y dc_v(x)/dx\,dx=c_v(y)$；链导法则 $dc/dy=\partial c_s/\partial y+\partial c_s/\partial k\cdot\partial k/\partial y$；最优厂型 $\partial c_s(y^*,k^*)/\partial k=0$，长期 MC=短期 MC）。
+- **强调**：加粗 lower envelope；斜体 optimal；行内数学 $c_s,k,k(y),k^*,y^*,AC_s,SAC,LAC,SMC,SAC,LMC,LAC,MC_1,MC_2,MC_3,SAC_i$ 等见正文。
+- **自查**：`audit_md.py` PASS（11 张图引用全解析；无脚注；`$$` 成对 42 个、tag 0 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（11 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符；抽 p433/437/439 页眉 406/410/412 = PDF−27 复核偏移。
+- **备注**：errata 新登记 2 条照印疑误——22.3 telescoping 恒等式第二项缺右圆括号 $)$；22.4 “How does the advertising discover” 应为 advertiser，正文照印未改。第 22 章 11 图 0 表全部收官，下一章为第 23 章 Firm Supply（p440–457，书页 413–430）。
+
+#### 23-01　Firm Supply（23.1–23.5＋EXAMPLE: Pricing Operating Systems，PDF p440→p447，书页 413–420）
+
+- **状态**：已完成；成品 `markdown/2301-chapter23.md` 本批 3 图（`fig23-1-demand-firm.png` p443 竞争企业面临的需求曲线；`fig23-2-mc-supply.png` p445 两处 $p=MC$ 交点、仅向上倾斜段可选；`fig23-3-avc-supply.png` p447 停业线以上 MC 段），0 表，0 脚注，无编号式。
+- **内容**：23.1 Market Environments（技术约束→经济约束→市场约束；企业面临的需求曲线；market environment）；23.2 Pure Competition（价格接受者；企业需求曲线在市场价处水平、高价零销量、低价面对整条市场需求；与市场需求曲线的区别）；23.3 The Supply Decision of a Competitive Firm（$\max_y py-c(y)$；$MR=MC$；$\Delta R=p\Delta y$、$\Delta R/\Delta y=p$；$p=MC(y)$；利润增减双向推导）；23.4 An Exception（向下倾斜 MC 段排除；$p=MC$ 为必要非充分条件）；23.5 Another Exception（停业条件 $AVC(y)=c_v(y)/y>p$；供给曲线=向上倾斜且位于 AVC 以上的 MC 段）；### EXAMPLE: Pricing Operating Systems（MS-DOS 按装机数授权、签约后装机边际成本为零、相对竞争系统 \$50–\$100 优势、渗透率超 90%）。
+- **强调**：加粗 technological/economic/market constraint、demand curve facing the firm、market environment、purely competitive、price taker、shutdown condition；斜体 any、necessary、sufficient、precisely；行内数学 $p,x,y,py,c(y),\Delta R,\Delta y,\Delta c,MC(y),c_v(y),F,AVC(y)$ 等见正文。
+- **自查**：`audit_md.py` PASS（3 张图引用全解析；无脚注；`$$` 成对；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（3 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符。
+
+#### 23-02　Firm Supply（23.6–23.9＋EXAMPLE: Specific Cost Function＋Summary＋Review Questions＋Appendix，PDF p448→p457，书页 421–430）
+
+- **状态**：已完成；成品 `markdown/2301-chapter23.md` 收官 297 行，本批 7 图（`fig23-4-profits.png` p449 利润矩形；`fig23-5-producer-surplus.png` p450 A/B/C 三面板生产者剩余三等价度量；`fig23-6-change-ps.png` p451 生产者剩余变动梯形；`fig23-7-specific-example.png` p452 $c=y^2+1$ 供给与剩余；`fig23-8-sr-lr.png` p453 短期/长期供给曲线；`fig23-9-lr-supply.png` p454 长期供给曲线；`fig23-10-constant-ac.png` p455 常数平均成本水平供给线），0 表，0 脚注，无编号式；全章 `$$` 成对 46 个、tag 0 个。
+- **内容**：23.6 The Inverse Supply Function（$p=MC(y)$ 反供给函数；行业内各企业边际成本相同、总成本可不同）；23.7 Profits and Producer's Surplus（$yAC(y)=c(y)$；利润=收入−总成本；生产者剩余=收入−可变成本=利润+固定成本；三等价度量：收入盒减可变成本盒、MC 以上面积、盒+MC 以上面积；剩余变动=利润变动）；### EXAMPLE: The Supply Curve for a Specific Cost Function（$c=y^2+1$：$p=2y$、$S(p)=p/2$；$\pi(p)=p^2/4-1$；剩余三角形面积 $p^2/4$，恰为利润+固定成本）；23.8 The Long-Run Supply Curve of a Firm（$p=MC_l(y)=MC(y,k(y))$ 对比 $p=MC(y,k)$；长期可优化 $k$，SR/LR 供给在 $y^*$ 重合；长期更富有弹性；长期退出条件 $py-c(y)\ge0$、$p\ge c(y)/y$；长期供给=LAC 以上向上倾斜的 LMC）；23.9 Long-Run Constant Average Costs（常数规模报酬；长期供给=水平线 $c_{\min}$；$p=c_{\min}$ 供任意量、$p>c_{\min}$ 供任意大量、$p<c_{\min}$ 供零；复制论证）；Summary（4 条）；Review Questions（11 题）；Appendix（$\max_y py-c(y)$ s.t. $y\ge0$；一阶条件 $p-c'(y^*)=0$、二阶条件 $-c''(y^*)\le0$；$y^*>0$ 时 Presuming $p<AVC$ 则停产；比较所有驻点与 $y=0$ 取利润最大者）。
+- **强调**：加粗 producer's surplus；斜体 same marginal cost、total、change、total；行内数学 $p^*,y^*,c_v,F,R,T,z,y',y^*,MC_l,k(y),k^*,y_{\min},c_{\min},c'(y^*),c''(y^*)$ 等见正文。
+- **自查**：`audit_md.py` PASS（10 张图引用全解析；无脚注；`$$` 成对 46 个、tag 0 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（10 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符；抽 p450/454/457 页眉 423/427/430 = PDF−27 复核偏移。
+- **备注**：errata 新登记 1 条照印疑误——23.7 “consistent with definition of producer's surplus” 缺定冠词 the，应为 with the definition，正文照印未改。第 23 章 10 图 0 表全部收官，下一章为第 24 章 Industrial Supply（p458–483，书页 431–456）。
+
+
+
+> 第 7 章含两个 "Optional" 小节（p152、p156，对应 Checking WARP 与 How to Check SARP）；随所在合并批转录，不单独跳过，章开工目视复核标题归属。附录两半的具体切页在附录开工时按小节边界核定。
+
+## 5. 原书实况 ↔ 落盘口径对照
+
+- 页眉（章名 + 书页号）、页脚：不转录。
+- 章首 `CHAPTER N` / 大号章号 / 章名页块：章标题进 md `#` 级，纯装饰不收录。
+- 正文段首缩进：普通段落，段间空一行。
+- 灰底/边框讨论框：Markdown 引用块 `>`，前后各空一行。
+- 编号公式：`\tag{N.M}`，`$$` 独占行。
+- 印刷图注（Figure N.M …）：图裁掉印刷图注块，md 内单独写斜体图注，紧跟图片行。
+- 一个图号 + (a)(b) 面板：整图一张，面板标号保留；只有两个独立图号才分裁。
+- 数据表格：规整矩形表走 GFM 管道表；合并格/阶梯角标/支付矩阵整框截图。
+
+## 6. 每批流程（施工顺序，不许跳步）
+
+1. **确认计划**：本文件 §4 批次表即全书计划；只做某章优化时回写本表与 README，不改批号。
+2. **章开工细表**：按 TOC ＋边界页目视核一遍各小节起止，列本章六列细表（批号／完整小节／PDF 与书页区间／页数／止点依据／备注）给用户过目，再问执行方式。
+3. **节界**：边界页条带逐块数，把"标题上方块数"改成目视实数；脚本值普遍偏大 1–4，含书眉行带。
+4. **渲染**：300 dpi 整页 PNG，范围 = 本章整页区间（含章末 Summary、Review Questions），一次渲完再 `page_check`。
+5. **精读转录**：像素为唯一依据，一段一块，图注/脚注就地，先写暂存 txt。
+6. **逐字复核**：换行断字处裁条带放大，先读上一行行尾、再读下一行行首；漏读/多读/照印三类分清。
+7. **裁图**：整页 300dpi 上量窗口，避开页眉；四边留白按既有口径；目视四边元素齐全。
+8. **合并落盘**：过边界闸门（声明实数）＋片段自查，txt → md 字节复制通道；合并只发一次。
+9. **自查**：`audit_md.py`、`check_figure_edges.py`、`page_check.py` 全绿；页脚抽 3 页核对 = PDF − 27；回填当前批指针、批次表、疑误登记，再改 README 两张表。
+10. **等口令**：用户说「扫描下一批 / 继续」再开下一批；说「提交和推送」才 commit/push。
+
+## 7. 风险清单（待踩坑回填）
+
+1. 边界页顶部漏段：节止点取下一节标题墨迹起点，覆盖自查 range 必须含标题页。
+2. 矢量图按渲染页裁切：坐标轴按轴线端点定边界，不按轴交点或刻度标签；图注栏与图内标签可能同 x 区间，逐图目视定图注起点。
+3. 文字层可读但不可信：个别句在文字层"读得通但是错的"，放大后以像素为准。
+4. Optional 小节、章末 Summary/Review Questions 的归属批次，章开工细表逐条点明。
+
+## 8. 缺页台账
+
+#### 全书 1–825（计划期对账，2026-12-25）
+
+- **现象**：PDF 共 825 页；不转录 p1–19（封面/书名/版权/题献/空白/目录）＋转录 p20–26（Preface）＋空白 p27＋转录 p28–795（正文 38 章 ＋ 数学附录）＋不转录 p796–825（Answers ＋ Index）。正文书页 1–758 首尾相接（Ch1 起 1，Ch38 止 758 = 785−27），无断号。
+- **判定**：0 项（计划期算术对账）。00-01 Preface p20–26 已渲染，`page_check.py` 缺 0、白 0。
+- **状态**：部分闭环；Ch1 p28–46 已逐批渲染，`page_check.py` 缺 0、白 0；全书低 dpi 渲染＋`--dup` 白页/重复页体检仍待后续补做。
+
+> 说明：后置 Answers/Index 用 A 系列编号，不适用正文 −27 偏移；`page_check.py --plan` 末页对账提示的差值来自这段不转录后置页，非缺页。
+
+## 9. 变更记录
+
+- **2026-12-25**：新建本册计划。结构探测：825 页、正文偏移 −27、38 章 ＋ 前言 ＋ 数学附录转录；前置封面/书名/版权/题献/目录、Answers、Index 不转录（用户拍板）。执行方式默认手动分批。
+- **2026-12-25**：按目录页＋Optima-Bold 标题字体复核骨架：正文 **330 个编号小节**、**19 个章末 Appendix**（第 4、5、6、8、9、11、12、14、15、20、21、22、23、25、27、32、33、34、37 章）；订正先前"无章末附录"的误判。批次粒度初拍板为**一小节一批**（正文 330 批）；附录两半切页开工核定。
+- **2026-12-25**：批次粒度改拍板为**每批 3–5 个完整小节**（对齐中文版粒度）：正文按 3–5 节/批分组为 **83 批** ＋ 前言 1 批 ＋ 数学附录 2 批 ＝ **全书 86 批**；章内逐批小节分组留待各章开工细表在 3–5 内核定。
+- **2026-12-25**：前 23 章插图按新裁图口径返工重裁（图注散文＋外框线不入图，只留图体；面板标号/轴标签/曲线保留；面板浅蓝底保留）。ch23 先完成：10 张重裁落盘，边检切字 0、audit PASS，新窗口 `ch23\misc\wins23_rework.json`；ch13–22 有 wins 与渲染页照同法，ch10–12 有页无 wins 需反推窗口，ch01–09 需先重渲染。md 正文与斜体图注行不动。
+- **2026-12-25**：ch22 Cost Curves 返工完成：11 张重裁落盘，边检切字 0、audit PASS，新窗口 `ch22\misc\wins22_rework.json`。多面板图（22-1/22-5/22-10）面板标号与两栏底部标签保留；底边/右侧标签以页内墨迹行/列探测定位干净白带，避免带入图注散文。
