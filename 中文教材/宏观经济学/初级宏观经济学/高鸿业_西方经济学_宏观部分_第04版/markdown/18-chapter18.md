@@ -93,12 +93,28 @@ $$U/N=\frac{l}{l+f}$$
 
 **表 18—1　高失业时期的经济损失额**
 
-| 时期 | 产出损失 |  |  |
-|---|---|---|---|
-|  | 平均失业率（%） | GDP 损失（10 亿美元，2003 年价格） | 占该时期 GDP 百分比 |
-| 大危机时期（1930—1939 年） | 18.2 | 2 560 | 27.6 |
-| 石油危机和通货膨胀时期（1975—1984 年） | 7.7 | 1 570 | 3.0 |
-| 新经济跌落后的时期（2001—2003 年） | 5.5 | 220 | 0.2 |
+![表 18—1　高失业时期的经济损失额](../images/chapter18/tab18-1-high-unemployment-output-loss.png)
+
+<!-- LaTeX 表格底稿：
+\begin{table}[htbp]
+\centering
+\caption{高失业时期的经济损失额}
+\label{tab:high-unemployment-output-loss}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\multirow{2}{*}{时期} & \multicolumn{3}{|c|}{产出损失} \\
+\cline{2-4}
+ & 平均失业率（\%） & GDP 损失（10 亿美元，2003 年价格） & 占该时期 GDP 百分比 \\
+\hline
+大危机时期（1930—1939 年） & 18.2 & 2 560 & 27.6 \\
+\hline
+石油危机和通货膨胀时期（1975—1984 年） & 7.7 & 1 570 & 3.0 \\
+\hline
+新经济跌落后的时期（2001—2003 年） & 5.5 & 220 & 0.2 \\
+\hline
+\end{tabular}
+\end{table}
+-->
 
 资料来源：Samuelson and Nordhaus, *Macroeconomics*, Eighteenth Edition, McGraw-Hill/Irwin, 2005, p.313。
 
