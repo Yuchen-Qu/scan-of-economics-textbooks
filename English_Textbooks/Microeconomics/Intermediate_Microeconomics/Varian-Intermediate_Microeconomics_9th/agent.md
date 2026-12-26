@@ -7,7 +7,7 @@
 
 **规范基准**：scanned-book-to-markdown（2026-12-25 口径）；本文档按该口径编写，口径变更见 §9 变更记录。
 
-> **当前批：24-01 已录（2026-12-25），第 24 章 Industrial Supply 1/3 批。** 下一批为 24-02（PDF p466–474，书页 439–447）。
+> **当前批：33-01 已录（2026-12-26），第 33 章 Production 首批（33.1–33.5，Fig 33.1–33.4，PDF p655–661 顶，书页 628–634），本章 1/3 批完成。** 下一批 33-02 Production（33.6–33.10，PDF p661 末起）。
 
 ## 1. 项目身份
 
@@ -87,16 +87,20 @@
 | 21-01 | Cost Minimization | 382–395 | 409–422 | 6 | 2 | ✓ |
 | 22-01 | Cost Curves | 396–412 | 423–439 | 7 | 2 | ✓ |
 | 23-01 | Firm Supply | 413–430 | 440–457 | 9 | 2 | ✓ |
-| 24-01 | Industrial Supply | 431–456 | 458–483 | 11 | 3 | — |
+| 24-01 | Industrial Supply | 431–456 | 458–483 | 11 | 3 | ✓ |
 | 25-01 | Monopoly | 457–478 | 484–505 | 7 | 2 | ✓ |
-| 26-01 | Monopoly Behavior | 479–502 | 506–529 | 10 | 2 | — |
-| 27-01 | Factor Markets | 503–514 | 530–541 | 3 | 1 | ✓ |
-| 28-01 | Oligopoly | 515–539 | 542–566 | 12 | 3 | — |
-| 29-01 | Game Theory | 540–555 | 567–582 | 8 | 2 | — |
+| 26-01 | Monopoly Behavior | 479–502 | 506–529 | 8 | 2 | ✓ |
+| 27-01 | Factor Markets | 503–514 | 530–541 | 4 | 1 | ✓ |
+| 28-01 | Oligopoly | 515–539 | 542–566 | 5 | 3 | ✓ |
+| 29-01 | Game Theory | 540–555 | 567–582 | 7 | 3 | — |
 | 30-01 | Game Applications | 556–584 | 583–611 | 7 | 2 | — |
-| 31-01 | Behavioral Economics | 585–600 | 612–627 | 5 | 1 | — |
-| 32-01 | Exchange | 601–627 | 628–654 | 13 | 3 | ✓ |
-| 33-01 | Production | 628–649 | 655–676 | 14 | 3 | ✓ |
+| 31-01 | Behavioral Economics | 585–600 | 612–627 | 5 | 1 | ✓ |
+| 32-01 | Exchange | 601–609 | 628–636 | 4 | 3 | ✓ |
+| 32-02 | Exchange | 609–615 | 636–642 | 5 | 1 | ✓ |
+| 32-03 | Exchange | 615–627 | 643–654 | 8 | 4 | ✓ |
+| 33-01 | Production | 628–634 | 655–661 | 5 | 4 | ✓ |
+| 33-02 | Production | 634–641 | 661–668 | 5 | 4 | — |
+| 33-03 | Production | 641–649 | 668–676 | 4 | 2 | — |
 | 34-01 | Welfare | 650–662 | 677–689 | 6 | 2 | ✓ |
 | 35-01 | Externalities | 663–685 | 690–712 | 7 | 2 | — |
 | 36-01 | Information Technology | 686–712 | 713–739 | 10 | 2 | — |
@@ -506,6 +510,161 @@
 - **强调**：加粗 producer's surplus；斜体 same marginal cost、total、change、total；行内数学 $p^*,y^*,c_v,F,R,T,z,y',y^*,MC_l,k(y),k^*,y_{\min},c_{\min},c'(y^*),c''(y^*)$ 等见正文。
 - **自查**：`audit_md.py` PASS（10 张图引用全解析；无脚注；`$$` 成对 46 个、tag 0 个；无格式化损伤；未命中项为断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（10 张，切字 0、灰带 0，浅蓝底 GRAYBG）；编码 LF、UTF8 无 BOM、无控制字符；抽 p450/454/457 页眉 423/427/430 = PDF−27 复核偏移。
 - **备注**：errata 新登记 1 条照印疑误——23.7 “consistent with definition of producer's surplus” 缺定冠词 the，应为 with the definition，正文照印未改。第 23 章 10 图 0 表全部收官，下一章为第 24 章 Industrial Supply（p458–483，书页 431–456）。
+
+- **状态**：已完成（章内首半批）；成品 `markdown/2401-chapter24.md` 本批 6 图（`fig24-1-industry-supply.png` p458 行业供给水平加总；`fig24-2-three-firms.png` p459 三企业短期均衡 A 零利润/B 正利润/C 亏损；`fig24-3-free-entry.png` p462 自由进入 1–4 企业供给曲线；`fig24-4-lr-segments.png` p463 长期均衡可行线段；`fig24-5-approx-lr.png` p464 近似长期水平供给；`fig24-6-taxation.png` p466 短期/长期计税归宿），0 表，0 脚注，无编号式。
+- **内容**：24.1 Short-Run Industry Supply（$S(p)=\sum S_i(p)$ 水平加总）；24.2 Industry Equilibrium in the Short Run（交点定 $p^*$；$p=c(y)/y$ 零利润、$p>AC$ 正利润、$p<AC$ 亏损；$p>AVC$ 短期仍经营）；24.3 Industry Equilibrium in the Long Run（自由进入/进入壁垒；相同成本函数，$y^*$、$p^*=c(y^*)/y^*$；$p'$ 为最低非负利润交点）；24.4 The Long-Run Supply Curve（剔除 $p^*$ 以下及被更多企业供给曲线相交的段；企业越多供给越平；自由进入利润趋零；常数规模报酬类比）；### EXAMPLE: Taxation in the Long Run and in the Short Run（短期税负分担消费者+企业，长期全部转嫁给消费者；$P'_S=P'_D-t$）。
+- **自查**：`audit_md.py` PASS；`check_figure_edges.py` EDGE-CHECK OK（6 张切字 0、灰带 0，浅蓝底 GRAYBG）；LF、UTF8 无 BOM。
+
+- **状态**：已完成（章内第二半批）；成品 `markdown/2401-chapter24.md` 追加至 238 行，本批 1 图（`fig24-7-economic-rent.png` p471 土地经济租盒），0 表，2 脚注（Note 1 Taxi 社论出处；Note 2 Farming 引文出处），1 编号式（24.1）。
+- **内容**：24.5 The Meaning of Zero Profits（零利润＝停止增长；各要素按市场价格/机会成本获酬；利润是资源配置信号）；24.6 Fixed Factors and Economic Rent（固定供给要素；土地/石油/人才/许可证；未计土地成本的“利润”即竞争性租，经济利润为零；历史成本无关；买入在位企业也是进入途径）；### EXAMPLE: Taxi Licenses in New York City（1986 牌照 \$100,000、日班 \$55/夜班 \$65、净 \$17,300/年、回报约 17%；提价只抬高牌照价值，司机工资不变）；24.7 Economic Rent（要素支付超出最低供给所需部分；石油/牌照/农地租；个人农户视角地租是成本；AVC 不含地租、AC 含地租；式 24.1 $rent=p^*y^*-c_v(y^*)$；等同生产者剩余）；24.8 Rental Rates and Prices（产出流量单位；出售价＝租金流现值）；### EXAMPLE: Liquor Licenses（密歇根每 1,500 居民一证；Ann Arbor 1983 牌照 \$80,000；现行执照持有者反对发证压价）；24.9 The Politics of Rent（法律限制进入创租；出租车牌照/酒类执照/烟草种植许可；在位者游说；**rent seeking** 纯社会浪费/无谓损失）；### EXAMPLE: Farming the Government（1996 前价格支持；1985 食品安全法限大农场，投资者拆地套补贴、拿补贴不种地；1996 法案拟 2002 退坡、1998 预算又恢复 60 亿补贴）。
+- **自查**：`audit_md.py` PASS（7 图引用全解析；`$$` 成对、tag 1；注 [1,2] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（7 张切字 0、灰带 0，浅蓝底 GRAYBG）；LF、UTF8 无 BOM、无控制字符。
+- **备注**：errata 新登记 2 条照印疑误——24.6 EXAMPLE “Limosine”（疑 Limousine）、24.8 EXAMPLE “undoubtably”（疑 undoubtedly），正文照印未改。下一批 24-03（PDF p474–483，书页 447–456）：24.10 Energy Policy、24.11 Carbon Tax Versus Cap and Trade、Summary、Review Questions。
+
+- **状态**：已完成（章末批，第 24 章收官）；成品 `markdown/2401-chapter24.md` 追加至 384 行，本批 4 图（`fig24-8-two-tiered-supply.png` p476 双轨制汽油供给跳段；`fig24-9-entitlement-program.png` p478  entitlement 计划供给曲线介于两条极端供给之间；`fig24-10-cost-emissions.png` p479 减排成本函数；`fig24-11-cap-trade-equilibrium.png` p480 碳税/许可证市场均衡），0 表，0 新脚注，0 新编号式（既有式 24.1 不变）。
+- **内容**：24.10 Energy Policy（1974 OPEC 提价；Two-Tiered Oil Pricing 国产油按旧价、进口油按市价，供给曲线在国产油耗尽处跳段；汽油价由边际成本/进口油决定，双轨制只是国内生产者向炼油商的转移，不影响汽油供给与价格；Price Controls 区域价差引发短途贩运，70 年代中期油荒；The Entitlement Program 购进口油配券购国产油、边际油价为加权平均，补贴实际由国产油生产者承担；计划终弃，改征国产油暴利税）；24.11 Carbon Tax Versus Cap and Trade（Optimal Production of Emissions：两企业边际减排成本相等；$\min_{x_1,x_2} c_1(x_1)+c_2(x_2)$ s.t. $x_1+x_2=T$；A Carbon Tax：$t=MC_1(x_1)$，税率 $t^*$ 即达目标 $T$；Cap and Trade：可交易排污许可证 $p=MC_1(x_1)$，均衡许可证价＝最优碳税率 $t^*$；许可证分配方式不影响效率，游说属 **rent seeking** 成本，碳税相对不易被政治操纵）；Summary（4 条）；Review Questions（7 题）。
+- **自查**：`audit_md.py` PASS（11 图引用全解析；`$$` 14 成对、tag 1；注 [1,2] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（11 张切字 0、灰带 0，浅蓝底 GRAYBG）；LF、UTF8 无 BOM、无控制字符。
+- **备注**：本批无新照印疑误。第 24 章 11 图 0 表全部收官，下一章为第 25 章 Monopoly（PDF p484–505，书页 457–478）。
+
+- **状态**：已完成（章内首半批）；成品 `markdown/2501-chapter25.md`，本批 3 图（`fig25-1-linear-demand-monopoly.png` p487 线性需求垄断利润盒；`fig25-2-constant-elasticity-demand.png` p489 常数弹性需求；`fig25-3-linear-demand-taxation.png` p490 线性需求计税归宿），0 表，0 脚注，2 编号式（25.1、25.2）。
+- **内容**：章引言（垄断＝*one* 企业、**monopoly**）；25.1 Maximizing Profits（$\max_y r(y)-c(y)$；$MR=MC$；$\Delta r/\Delta y=p+(\Delta p/\Delta y)y$；$MR(y)=p(y)[1+1/\epsilon(y)]$；式 25.1；不经营 $|\epsilon|<1$ 的无弹性段）；25.2 Linear Demand Curve and Monopoly（$p(y)=a-by$；$r(y)=ay-by^2$；$MR(y)=a-2by$；纵截距 $a$、MR 两倍陡；图 25.1）；25.3 Markup Pricing（式 25.2 $p(y)=MC(y^*)/(1-1/|\epsilon(y)|)$；加成率 $1/(1-1/|\epsilon(y)|)$；常数弹性常数加成；图 25.2）；### EXAMPLE: The Impact of Taxes on a Monopolist（常数边际成本；线性需求税分担一半：$a-2by=c+t$、$y=(a-c-t)/2b$、$\Delta p/\Delta t=1/2$；常数弹性 $\Delta p/\Delta t=1/(1-1/|\epsilon|)>1$；利润税 $\tau$ 不影响产量选择；图 25.3）。
+- **强调**：加粗 monopoly；斜体 one、all、inelastic、constant、more；行内数学 $p(y),c(y),r(y),\Delta y,\Delta p,\Delta r,\epsilon(y),|\epsilon|,y^*,p(y^*),AC(y^*),MC+t,\tau$ 等见正文。
+- **自查**：`audit_md.py` PASS（3 图引用全解析；无脚注；`$$` 成对、tag 2；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（3 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 7 页缺 0 白 0；LF、UTF8 无 BOM、无控制字符；抽 p485/488/490 页眉 458/461/463 = PDF−27 复核偏移。
+- **备注**：本批无新照印疑误。下一批 25-02（PDF p490–505，书页 463–478）：25.4 Inefficiency of Monopoly、25.5 Deadweight Loss of Monopoly、25.6 Natural Monopoly、25.7 What Causes Monopolies?、Summary、Review Questions、Appendix。
+
+- **状态**：已完成（章末批，第 25 章收官）；成品 `markdown/2501-chapter25.md` 追加，本批 4 图（`fig25-4-inefficiency-monopoly.png` p491 垄断 vs 竞争产出/价格；`fig25-5-deadweight-loss-monopoly.png` p493 消费者/生产者剩余 A/B/C 与无谓损失；`fig25-6-natural-monopoly.png` p497 自然垄断边际成本/平均成本定价亏损区；`fig25-7-demand-minimum-efficient-scale.png` p499 双面板 A/B 需求相对 MES 规模），0 表，4 脚注，0 新编号式。
+- **内容**：25.4 Inefficiency of Monopoly（垄断价高于边际成本；垄断产量低、消费者多受损；Pareto 效率判别；图 25.4）；25.5 Deadweight Loss of Monopoly（$p(y)>MC(y)$ 区间存在 Pareto 改进；生产者/消费者剩余 A 转移、B+C 无谓损失；图 25.5；### EXAMPLE: The Optimal Life of a Patent（专利 17 年；Nordhaus 17 年约达 90% 效率；Note 1）；### EXAMPLE: Patent Thickets（专利 length/width/height；Microsoft \$440M 购 InterTrust、\$900M 与 Sun 和解、2003-04 超 1,000 件；交叉授权筹码；初步禁令）；### EXAMPLE: Managing the Supply of Potatoes（Capper-Volstead 1922 豁免；United Potato Growers 2005、60% 面积、6.8M  sacks/100 磅、约 1.3B 份薯条；Note 2）；25.6 Natural Monopoly（固定成本大、边际成本小；$y_{MC}$ 有效但亏损；受规制厂位于 $(p_{AC},y_{AC})$；公共事业；补贴/国营两种方案；图 25.6）；25.7 What Causes Monopolies?（**minimum efficient scale (MES)** 相对需求规模；自由贸易缩小垄断势力；规制成本；合谋 **cartel**；历史偶然/进入阻止；图 25.7）；### EXAMPLE: Diamonds Are Forever（De Beers 1930、80%；库存/配额/混装盒/广告 \$110M；Note 3）；### EXAMPLE: Pooling in Auction Markets（拍卖围标 knockout；11/12 认罪、\$1,000–\$50,000、30 天居家监禁 \$30,000；Note 4）；### EXAMPLE: Price Fixing in Computer Memory Markets（DRAM；Infineon \$160M 罚金、四名高管入狱）；Summary（5 条）；Review Questions（12 题）；Appendix（$r(y)=p(y)y$；一阶 $r'(y)-c'(y)=0$；$p(y)+p'(y)y=c'(y)$；二阶 $r''(y)-c''(y)\le0$、$c''(y)\ge r''(y)$）。
+- **强调**：加粗 inframarginal、patent、patent thicket、natural monopoly、minimum efficient scale (MES)、cartel、deadweight loss；斜体 proportion、per se、relative 及书名/报刊名。
+- **自查**：`audit_md.py` PASS（7 图引用全解析；`$$` 52 成对、tag 2；注 [1,2,3,4] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（7 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 16 页缺 0 白 0；LF、UTF8 无 BOM、无控制字符。
+- **备注**：errata 新登记 1 条——25.7 EXAMPLE “several mechanism”（疑 mechanisms），正文照印未改。下一章为第 26 章 Monopoly Behavior（PDF p506–529，书页 479–502）。
+
+#### 26-01 Monopoly Behavior（PDF p506–519，书页 479–492）
+
+- **状态**：已完成（章首批，第 26 章 1/2 批）；成品 `markdown/2601-chapter26.md` 新建，本批 4 图（`fig26-1-step-demand-first-degree.png` p481 双面板 A/B 阶梯需求＋MC；`fig26-2-smooth-demand-first-degree.png` p482 双面板 A/B 平滑需求＋MC、$x_1^0/x_2^0$；`fig26-3-second-degree-self-selection.png` p484 三面板 A/B/C 自选择、$x_1^0/x_2^0/x_1^m$；`fig26-4-third-degree-linear-demand.png` p489 双需求 $D_1/D_2$、$p_1^*/p_2^*$、$y_2^*/y_1^*$），1 表（Table 26.1 软件组件支付意愿，GFM 管道表，留档 PNG `table26-1-willingness-pay-software.png` 不入正文），4 脚注（Note 1 Ding 航空；Note 2 Dupuit 翻译；Note 3 期刊定价 Hamaker/Astle；Note 4 Houbeck 密歇根大学图书馆），0 新编号式。
+- **内容**：章引言（竞争—垄断两端、垄断势力定价/差异化）；26.1 Price Discrimination（一级/二级/三级价格歧视分类）；26.2 First-Degree Price Discrimination（完全价格歧视＝按保留价出售、无消费者剩余、Pareto 有效；图 26.1/26.2；### EXAMPLE: First-degree Price Discrimination in Practice（Ding 系统、约低 30%；Note 1））；26.3 Second-Degree Price Discrimination（**nonlinear pricing**、批量折扣；自选择、**self select**；图 26.3 三面板；数量/质量歧视；### EXAMPLE: Price Discrimination in Airfares（yield management、unrestricted/restricted fare、头等/coach 舱；Dupuit 铁路定价引文；Note 2）；### EXAMPLE: Prescription Drug Prices（Zoloft 五国价格；支付能力/议价能力；单一价格利弊；Note 3、4））；26.4 Third-Degree Price Discrimination（两组逆需求 $p_1(y_1),p_2(y_2)$；$\max_{y_1,y_2} p_1y_1+p_2y_2-c(y_1+y_2)$；$MR_i=MC$；弹性条件 $p_i[1-1/|\epsilon_i|]=MC$；高价市场弹性更低；### EXAMPLE: Linear Demand Curves（$x_1=a-bp_1,x_2=c-dp_2$；图 26.4；只服务大市场情形）；### EXAMPLE: Calculating Optimal Price Discrimination（$D_1=100-p_1,D_2=100-2p_2,MC=20$；歧视价 $p_1^*=60,p_2^*=35$；统一定价 $y^*=70,p^*=43\frac13$）；### EXAMPLE: Price Discrimination in Academic Journals（图书馆 vs 个人、按地域；1984 北美图书馆高 67%、其他 34%；1986 英镑升值；Note 3、4））；26.5 Bundling（**bundles** 软件套件/杂志订阅；成本节约/互补/消费者行为；Table 26.1；分开卖 \$100 各、总收入 \$400）。
+- **强调**：加粗 First/Second/Third-degree price discrimination、perfect price discrimination、nonlinear pricing、self select、bundles；斜体 extra、all、and、pretend、quantity、quality 及书名/报刊名。
+- **自查**：`audit_md.py` PASS（4 图引用全解析；`$$` 34 成对、tag 0；注 [1,2,3,4] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（4 张切字 0、灰带 0，浅蓝底 GRAYBG；留档表 PNG ok）；`page_check.py` 24 章页缺 0 白 0；LF、UTF8 无 BOM、无控制字符。
+- **备注**：errata 新登记 3 条——26.3 两处 “willingess”（疑 willingness）；图 26.3 图注 “monpolist”（疑 monopolist）；26.5 “willingess”/“willingesses”（疑 willingness/willingnesses），正文照印未改。下一批 26-02（PDF p520–529，书页 493–502）：26.6 Two-Part Tariffs、26.7 Monopolistic Competition、26.8 A Location Model of Product Differentiation、26.9 Product Differentiation、26.10 More Vendors、Summary、Review Questions（图 26.5–26.8）。
+
+#### 26-02 Monopoly Behavior（PDF p520–529，书页 493–502）
+
+- **状态**：已完成（章末批，第 26 章 2/2 批收官）；成品 `markdown/2601-chapter26.md` 追加，本批 4 图（`fig26-5-two-part-tariff.png` p494 双份票价 Disneyland Dilemma 需求/MC/消费者剩余/骑行利润；`fig26-6-monopolistic-competition.png` p498 垄断竞争零利润均衡需求切 AC；`fig26-7-location-model.png` p499 选址模型双面板 A/B 市场份额；`fig26-8-no-equilibrium.png` p501 三厂商无纯策略均衡），0 表，3 脚注（Note 5 Oi 双份票价；Note 6 $p>c(y)/y$ 代数；Note 7 Hotelling 选址模型），0 新编号式。
+- **内容**：26.5 Bundling 续段（捆绑 \$220/份、净收入 \$440；### EXAMPLE: Software Suites（Microsoft Office \$750/ street \$450、分项 \$1,565；Lotus Smart Suite \$1,730；Steve Lohr 1993-10-15 New York Times、50% 捆绑、年超 \$1B；**network externalities** 第 36 章））；26.6 Two-Part Tariffs（**two-part tariff**；Polaroid/剃须刀类比；Disneyland Dilemma 三假设；$p^*$、$x^*$、$(p^*-MC)x^*$；$p=MC$＋入场费收消费者剩余最优；图 26.5）；26.7 Monopolistic Competition（行业＝近似替代品厂商集合；*exactly*/*similar*/*identical*；**product differentiation**、**monopolistic competition**；自由进入；三条件：在需求曲线上／利润最大化／利润为零；需求与 AC 相切；零利润仍 Pareto 无效率；**excess capacity**；图 26.6）；26.8 A Location Model of Product Differentiation（Atlantic City 板道摊商；单点居中；双点 1/4–3/4 社会最优；可向中间移动抢客；L/R 厂商；图 26.7 A/B；电台古典—重金属类比；*inefficient*）；26.9 Product Differentiation（差异化过少；*very* 长板道两端；*excessive* 差异化；品牌身份/广告定位；*and and* 重复照印）；26.10 More Vendors（三厂商无均衡；Shift right/left、Jump right；四厂商及以上有均衡；图 26.8）；Summary（6 条）；Review Questions（4 题，RQ2 弹性 $\epsilon_1/\epsilon_2$、边际成本 $c$）。
+- **强调**：加粗 two-part tariff、product differentiation、monopolistic competition、network externalities；斜体 each、lowest、marginal、exactly、similar、identical、positive、inefficient、very、excessive、no、too、its。
+- **自查**：`audit_md.py` PASS（8 图引用全解析；`$$` 34 成对、tag 0；注 [1–7] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（8 张切字 0、灰带 0，浅蓝底 GRAYBG；留档表 PNG ok）；`page_check.py` 10 页缺 0 白 0；LF、UTF8 无 BOM、无控制字符。
+- **备注**：errata 新登 4 条——26.5 续段两处 “willingess”（并入 26.5 条）；26.9 “model suggest”（疑 suggests）；26.9 “and and”（连词重复）；26.10 “simpley”（疑 simply），正文照印未改。第 26 章全部 10 小节＋Summary＋RQ 收官，实测 8 图＋1 表留档。
+
+#### 27-01 Factor Markets（PDF p530–541，书页 503–514）
+
+- **状态**：已完成（章末批，第 27 章 1/1 批收官）；成品 `markdown/2701-chapter27.md`，本批 4 图（`fig27-1-factor-demand-monopolist.png` p506 垄断厂商要素需求 MRP 在 pMP 之下；`fig27-2-monopsony.png` p508 买方垄断 MR=MC、w(L)=a+bL 反供给；`fig27-3-minimum-wage.png` p509 最低工资 A 竞争市场／B 买方垄断双面板；`fig27-4-upstream-downstream-monopoly.png` p512 上下游垄断 MR_U/MR_D/D），0 表，0 脚注，5 编号式（27.1–27.5）。
+- **内容**：27.1 Monopoly in the Output Market（边际收益=边际成本一般规则；$y=f(x)$、$R(y)=p(y)y$；**marginal product**、**marginal revenue**、**marginal revenue product**；$MRP_x=MR_y\times MP_x$；弹性形式 $p(y)[1-1/|\epsilon|]MP_x\le pMP_x$；垄断厂商 $MRP(x_m)=w$ 比竞争厂商 $pMP(x_c)=w$ 雇得少；图 27.1）；27.2 Monopsony（**monopsony**；**price taker**／**price maker**；$\max_x pf(x)-w(x)x$；$\Delta c=w\Delta x+x\Delta w$；$MC_x=w[1+1/\eta]$；线性供给 $w(x)=a+bx$、$MC_x=a+2bx$；图 27.2；### EXAMPLE: The Minimum Wage（竞争市场最低工资超额供给 $L_{mw}$；买方垄断下提最低工资至 $w_c$ 可增就业；图 27.3 A/B））；27.3 Upstream and Downstream Monopolies（**upstream monopolist**／**downstream monopolist**；$p(y)=a-by$、$y=x$；下游需求 $x=(a-k)/2b$；上游 $k=a-2bx$、$MR=a-4bx$、$y=(a-c)/4b$；集成垄断 $y=(a-c)/2b$，产量两倍；**double markup**；图 27.4）；Summary（7 条）；Review Questions（3 题）；Appendix（链式法则 $dR/dx=[p(y)+p'(y)y]f'(x)=MR\times MP$；买方垄断一阶条件 $pf'(x)=w(x)[1+1/\eta]$）。
+- **强调**：加粗 marginal product、marginal revenue、marginal revenue product、value of the marginal product、monopsony、price taker、price maker、upstream monopolist、downstream monopolist、double markup；斜体 given、reduce、increase、supply、perfectly、increase、twice、four。
+- **自查**：`audit_md.py` PASS（4 图引用全解析；`$$` 58 成对、tag 5；无脚注；无格式化损伤；多行公式压成单行 aligned）；`check_figure_edges.py` EDGE-CHECK OK（4 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 12 页缺 0 白 0；LF、UTF8 无 BOM、无 CR 污染。
+- **备注**：本章无照印疑误，errata 未新增。第 27 章 3 小节＋Example＋Summary＋RQ＋Appendix 收官，实测 4 图。
+
+#### 28-01 Oligopoly（PDF p542–551，书页 515–524；首批 28.1–28.3）
+
+- **状态**：已完成（章内首批，28.1–28.3）；成品 `markdown/2801-chapter28.md`，本批 3 图（`fig28-1-reaction-curve.png` p519 追随者反应曲线 f2(y1)、等利润线；`fig28-2-stackelberg-equilibrium.png` p522 Stackelberg／Cournot 均衡、厂商 1 等利润线；`fig28-3-price-leadership.png` p523 价格领导残余需求、MR、MC），0 表，2 脚注，3 编号式（28.1–28.3）。
+- **内容**：章引言（**oligopoly**；垄断竞争属差异化进入特例；寡头关注少数厂商战略互动）；28.1 Choosing a Strategy（**duopoly**；同质产品四变量；**price leader**／**price follower**、**quantity leader**／**quantity follower**、**sequential game**、**simultaneous game**；**collude**、**cooperative game**；### EXAMPLE: Pricing Matching 低价保证削弱降价动机）；28.2 Quantity Leadership（**Stackelberg model**；IBM 主导厂商例；追随者问题 $\max_{y_2}p(y_1+y_2)y_2-c_2(y_2)$；$MR_2=p(y_1+y_2)+\Delta p/\Delta y_2\,y_2=MC_2$；**reaction function** $y_2=f_2(y_1)$；线性需求 $p=a-b(y_1+y_2)$、零成本；**isoprofit lines**；图 28.1；$\pi_2=ay_2-by_1y_2-by_2^2=\bar\pi_2$；$MR_2=a-by_1-2by_2$、$y_2=(a-by_1)/2b$；领导者问题 $\max_{y_1}p[y_1+f_2(y_1)]y_1-c_1(y_1)$；式 28.1／28.2；$\pi_1=(a/2)y_1-(b/2)y_1^2$、$y_1^*=a/2b$、$y_2^*=a/4b$、行业总产出 $3a/4b$；图 28.2）；28.3 Price Leadership（追随者按 $p=MC_2$ 供给 $S(p)$；图 28.3；**residual demand curve** $R(p)=D(p)-S(p)$；$\pi_1(p)=(p-c)R(p)$；代数例 $D(p)=a-bp$、$c_2=y_2^2/2$、$c_1=cy_1$、$S(p)=p$、$R(p)=a-(b+1)p$；式 28.3；$MR_1=a/(b+1)-2/(b+1)y_1=c$、$y_1^*=[a-c(b+1)]/2$）。
+- **强调**：加粗 oligopoly、duopoly、price leader、price follower、quantity leader、quantity follower、sequential game、simultaneous game、collude、cooperative game、Stackelberg model、reaction function、isoprofit lines、residual demand curve；斜体 given、plus、lowest、residual。
+- **自查**：`audit_md.py` PASS（3 图引用全解析；`$$` 54 成对、tag 3；脚注 [1,2] 双向匹配；无格式化损伤；多行公式压成单行 aligned）；`check_figure_edges.py` EDGE-CHECK OK（3 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 10 页缺 0 白 0；LF、UTF8 无 BOM、无 CR 污染。
+- **备注**：本批无照印疑误，errata 未新增。脚注 1（下章详述博弈论）、脚注 2（Stackelberg 生平 *Marktform und Gleichgewicht* 1934）已随段落注。
+
+#### 28-02 Oligopoly（PDF p552–557，书页 525–530；续批 28.4–28.8）
+
+- **状态**：已完成（28.4–28.8）；成品 `markdown/2801-chapter28.md`，本批 1 图（`fig28-4-cournot-equilibrium.png` p527 双反应曲线交点、阶梯调整路径与五个时点标签），0 表，1 脚注（Note 3 Cournot 生平），1 编号式（28.4）。
+- **内容**：28.4 Comparing Price/Quantity Leadership（产量设定=产能选择；价格目录情形；模型适用性须看厂商实际决策）；28.5 Simultaneous Quantity Setting（**Cournot model**；期望产出 $y_2^e$；$\max_{y_1}p(y_1+y_2^e)y_1-c(y_1)$；反应函数 $y_1=f_1(y_2^e)$、$y_2=f_2(y_1^e)$；**Cournot equilibrium** 相互信念确认）；28.6 An Example of Cournot Equilibrium（线性需求零成本；$y_2=(a-by_1^e)/2b$、$y_1=(a-by_2^e)/2b$；图 28.4；对称解 $y_1^*=y_2^*=a/3b$、行业总产出 $2a/3b$）；28.7 Adjustment to Equilibrium（$y_1^{t+1}=f_1(y_2^t)$、$y_2^{t+1}=f_2(y_1^t)$；水平/垂直阶梯逼近；**stable equilibrium**；调整过程的预期不一致困难）；28.8 Many Firms in Cournot Equilibrium（$n$ 厂商、$Y=y_1+\cdots+y_n$；$p(Y)+\Delta p/\Delta Y\,y_i=MC(y_i)$；份额 $s_i=y_i/Y$；式 28.4 $p(Y)[1-s_i/|\epsilon(Y)|]=MC(y_i)$；垄断 $s_i=1$、竞争 $s_i\to0$ 退化两端）。
+- **强调**：加粗 Cournot model、Cournot equilibrium、stable equilibrium；斜体 simultaneously、expected、optimal、beliefs、assuming、expects、actual。
+- **自查**：`audit_md.py` PASS（4 图引用全解析；`$$` 92 成对、tag 4；脚注 [1,2,3] 双向匹配；无格式化损伤；多行公式压成单行 aligned）；`check_figure_edges.py` EDGE-CHECK OK（4 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 6 页缺 0 白 0；LF、UTF8 无 BOM、无 CR 污染。
+- **备注**：本批无照印疑误，errata 未新增。脚注 3（Cournot 生平 *Researches into the Mathematical Principles of the Theory of Wealth* 1838）已随段落注。
+
+#### 28-03 Oligopoly（PDF p557–566，书页 530–539；末批 28.9–28.12＋两例＋Summary＋RQ）
+
+- **状态**：已完成（章末批，第 28 章 3/3 批收官）；成品 `markdown/2801-chapter28.md`，本批 1 图（`fig28-5-cartel.png` p534 两厂商等利润线公切点轨迹、作弊诱惑），0 表，2 脚注（Note 4 Bertrand 生平、Note 5 Crandall 汽车配额引文），2 编号式（28.5、28.6）。
+- **内容**：28.9 Simultaneous Price Setting（**Bertrand competition**；同质产品压价至边际成本；$\hat p$、$\epsilon$；competitive bidding 逻辑；竞争均衡是唯一均衡）；28.10 Collusion（**cartel**；联合利润最大化 $\max_{y_1,y_2}p(y_1+y_2)[y_1+y_2]-c_1(y_1)-c_2(y_2)$；两最优性条件 $MC_1(y_1^*)=MC_2(y_2^*)$；作弊激励；式 28.5 边际利润 $\Delta\pi_1/\Delta y_1$；式 28.6 整理 $-\Delta p/\Delta Y\,y_2^*>0$；$\Delta\pi_1/\Delta y_1>0$；零成本线性需求卡特尔解 $y_1^*+y_2^*=a/2b$；图 28.5 公切点轨迹）；28.11 Punishment Strategies（**punishment strategy**；$\pi_m$／$\pi_c$／$\pi_d$；卡特尔现值 $\pi_m+\pi_m/r$；作弊现值 $\pi_d+\pi_c/r$；$r<(\pi_m-\pi_c)/(\pi_d-\pi_m)$；永久回归 Cournot 威胁不可信，下章重复博弈）；### EXAMPLE: Price Matching and Competition（beat any price 借顾客刺探对手价格、维持卡特尔；\$700／\$675）；### EXAMPLE: Voluntary Export Restraints（1980s 日本汽车 VER；政府充当卡特尔执法第三方；\$2500／\$1000／\$10 billion／\$160,000／\$2500 tariff；restrict 斜体）；28.12 Comparison of the Solutions（串谋产量最低价格最高、Bertrand 竞争均衡产量最高价格最低，其余模型居中；差异化产品／跨期序贯选择；信息不完全）；Summary（7 条）；Review Questions（6 题）。
+- **强调**：加粗 Bertrand competition、cartel、punishment strategy；斜体 restrict。
+- **自查**：`audit_md.py` PASS（5 图引用全解析；`$$` 120 成对、tag 6；脚注 [1,2,3,4,5] 双向匹配；无格式化损伤；多行公式压成单行 aligned）；`check_figure_edges.py` EDGE-CHECK OK（5 张切字 0、灰带 0，浅蓝底 GRAYBG）；`page_check.py` 9 页缺 0，p566 墨量 533 为 RQ 末页两题低墨量，目视确认非渲染失败；LF、UTF8 无 BOM、无 CR 污染。
+- **备注**：照印两处原文措辞，正文未改、errata 记：p533 引文 "joint industry projects"（疑为 profits 笔误）；p533 句 "firm 1 would want increase its output first"（疑缺 to）。脚注 4（Bertrand 法国数学家、Cournot 书评提出模型）、脚注 5（Robert Crandall, *The Brookings Review*, Summer 1984）已随段落注。
+
+#### 29-01 Game Theory（PDF p567–572，书页 540–545；首批 29.1–29.3＋RPS 例）
+
+- **状态**：已完成（章内首批，29.1–29.3＋RPS 例）；成品 `markdown/2901-chapter29.md`，本批 3 张支付矩阵截图（`table29-1-payoff.png` 表 29.1 占优策略均衡 1,2／0,1／2,1／1,0；`table29-2-nash.png` 表 29.2 纳什均衡 2,1／0,0／0,0／1,2；`table29-3-no-nash.png` 表 29.3 纯策略无纳什均衡 0,0／0,−1／1,0／−1,3），0 编号式，2 脚注（Note 1 Nash 生平、Note 2 Jennifer 8. Lee 引文）。
+- **内容**：章引言（**game theory**；策略互动一般分析，可用于博弈/政治/经济行为）；29.1 The Payoff Matrix of a Game（两人有限策略；**payoff matrix**；top/bottom × left/right；**dominant strategy**、equilibrium in dominant strategies）；29.2 Nash Equilibrium（无占优策略例；**Nash equilibrium** 互为最优；Cournot 均衡即纳什均衡；多重纳什均衡；Table 29.2 两均衡 (top, left) 与 (bottom, right)）；29.3 Mixed Strategies（**pure strategy**；*randomize*；**mixed strategy**；各以 1/2 混合时 A 平均利润 0、B 1/2；表 29.3 混合策略均衡 A 顶 3/4 底 1/4、B 左 1/2 右 1/2）；### EXAMPLE: Rock Paper Scissors（RPS 协会；随机出招；人类难完全随机；Jennifer 8. Lee 引文）。
+- **强调**：加粗 game theory、payoff matrix、dominant strategy、Nash equilibrium、pure strategy、mixed strategy；斜体 all、optimal、given、randomize。
+- **自查**：`audit_md.py` PASS（3 表图引用全解析；无块级公式；脚注 [1,2] 双向匹配；无格式化损伤）；`check_figure_edges.py` EDGE-CHECK OK（3 张切字 0、灰带 0）；`page_check.py` 本章 16 页缺 0 白 0；LF、UTF8 无 BOM、无 CR 污染。
+- **备注**：本批无照印疑误，errata 未新增。本章支付矩阵均为 2×2 带蓝底表头复杂矩阵，整框截图入 md 引用；脚注 1（Nash 1951、1994 诺奖、*A Beautiful Mind*）、脚注 2（Jennifer 8. Lee, *New York Times*, 2004-09-05）已随段落注。
+
+#### 29-02 Game Theory（PDF p572–577，书页 545–550；续批 29.4–29.6＋Airline 例）
+
+- **状态**：已完成（章内续批，29.4–29.6＋Airline 例）；成品 `markdown/2901-chapter29.md` 续批追加，本批 1 张支付矩阵截图（`table29-4-prisoner-dilemma.png` 表 29.4 囚徒困境 −3,−3／0,−6／−6,0／−1,−1，Confess/Deny 行 × Confess/Deny 列），0 编号式，3 脚注（Note 3 Axelrod、Note 4 Porter JEC、Note 5 Nomani 航司引文）。
+- **内容**：29.4 The Prisoner's Dilemma（**prisoner's dilemma**；两人分室供认/否认；单方供认对方 6 月、双方否认 1 月、双方供认 3 月；支付=刑期负值；双方供认为唯一纳什均衡兼占优策略均衡；(deny,deny) Pareto 有效、(confess,confess) Pareto 无效；军备控制例、卡特尔作弊例；一次博弈 vs 不定次重复）；29.5 Repeated Games（固定次数末轮逆向 unravels；无限次重复可维持合作；Robert Axelrod 锦标赛；**tit for tat** 首轮合作、其后复制上轮对手行为；即时惩罚且宽容）；29.6 Enforcing a Cartel（双寡头定价博弈同囚徒困境结构；无限次重复 tit for tat 威胁维持高价；Joint Executive Committee 1881/1884/1885 价格战惩罚作弊者）；### EXAMPLE: Tit for Tat in Airline Pricing（Northwest 明尼阿波利斯夜航降价、Continental 跟进、Houston 主场反击；短到期票价作为信号；Golden Rule 反击威胁维持高价）。
+- **强调**：加粗 prisoner's dilemma；斜体 whatever、fixed、indefinite、do、all。
+- **自查**：`audit_md.py` PASS（4 表图引用全解析；无块级公式；脚注 [1,2,3,4,5] 双向匹配；无格式化损伤；p577 未命中词属 29.7 内容，归 29-03 边界）；`check_figure_edges.py` EDGE-CHECK OK（4 张切字 0、灰带 0）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：本批无照印疑误，errata 未新增；脚注 3（Axelrod, *The Evolution of Cooperation*, Basic Books 1984）、脚注 4（Porter, *The Bell Journal of Economics*, 14, 2, Autumn 1983, 301–25）、脚注 5（Nomani, *Wall Street Journal*, 1990-10-09, B1）已随段落注。
+
+#### 29-03 Game Theory（PDF p577–582，书页 550–555；末批 29.7–29.8＋Summary＋RQ）
+
+- **状态**：已完成（章末批，第 29 章 3/3 批收官）；成品 `markdown/2901-chapter29.md` 续批追加，本批 1 张支付矩阵截图（`table29-5-sequential.png` 表 29.5 序贯博弈 1,9／1,9／0,0／2,1）＋2 张博弈树图（`fig29-1-extensive.png` 图 29.1 扩展式、`fig29-2-entry-deterrence.png` 图 29.2 进入威慑），0 编号式，0 新脚注（本章共 5 脚注已随前两批落）。
+- **内容**：29.7 Sequential Games（同时博弈 vs 序贯；Stackelberg 领导者/跟随者；Table 29.5 两纳什均衡 (top,left) 与 (bottom,right)；**extensive form** 博弈树；逆向归纳得 (bottom,right) 均衡 A 得 2、B 得 1；(top,left) 不可信；B 承诺（*commit*／*limiting*）与雇佣律师约束选择）；29.8 A Game of Entry Deterrence（在位者/进入者序贯；Stay Out 1,9；Enter-Fight 0,2、Enter-Don't fight 2,1；均衡进入者进入、在位者不打；威胁不可信；过剩产能投资使反击威胁可信，进入者留在场外）；Summary（6 条）；Review Questions（6 题）。
+- **强调**：斜体 commit、limiting、regardless、not。
+- **自查**：`audit_md.py` PASS（7 图引用全解析；无块级公式；脚注 [1,2,3,4,5] 双向匹配；无格式化损伤；未命中均为行末断词碎片）；`check_figure_edges.py` EDGE-CHECK OK（7 张切字 0、灰带 0；两博弈树 GRAYBG 为图版自身浅蓝底）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：照印一处原文缺图号，已记 errata：p581／554 句 "This changes the game tree to the form depicted in ."（按上下文应为 Figure 29.2）。本章 5 个支付矩阵/博弈树均为 2×2 带蓝底表头或浅蓝底图版，整框/整图截图入 md 引用。
+
+#### 30-01 Game Applications（PDF p583–591 上半，书页 556–564；首批 30.1–30.3）
+
+- **状态**：已完成（第 30 章 1/2 批）；成品 `markdown/3001-chapter30.md` 新建，本批 6 张支付矩阵截图（Table 30.1–30.6）＋1 张反应曲线图（Figure 30.1），0 新脚注。
+- **内容**：30.1 Best Response Curves（best response 定义；Table 30.1 2,1／0,0／0,0／1,2；两张内嵌 best-response 小表；$c^*=b_c(r^*)$、$r^*=b_r(c^*)$；Nash 均衡＝信念与行动相互一致）；30.2 Mixed Strategies（Table 30.2 同格值；$r$/$c$ 概率记号；概率组合表；Row/Column 期望支付与 Δpayoff 分解；$c=1/3$、$r=2/3$ 临界点；Figure 30.1 三交点 (0,0)、(2/3,1/3)、(1,1)）；30.3 Games of Coordination（coordination games；Battle of the Sexes Table 30.3 2,1／0,0／0,0／1,2，focal point；Prisoner's Dilemma Table 30.4 −3,−3／0,−6／−6,0／−1,−1，重复博弈与签约两条出路；Assurance Games Table 30.5 4,4／1,3／3,1／2,2，先动＋可核查取信；Chicken Table 30.6 0,0／−1,1／1,−1／−2,−2，承诺锁定方向盘；How to Coordinate 五种协调情形对照）。
+- **强调**：加粗 best response curves、best response、Nash equilibrium、coordination games、focal point；斜体 and、beliefs、actions、one、any、assurance。
+- **自查**：`audit_md.py` PASS（7 图引用全解析；14 条 $$ 成对；无格式化损伤；未命中词均为行末断词碎片，p591 未命中段归 30-02 边界）；`check_figure_edges.py` EDGE-CHECK OK（7 张切字 0；fig30.1 GRAYBG 为图版自身浅蓝底；table30-6 BAND:B 为矩阵黑框下线，目视确认非残留灰带）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：照印一处原文拼写 "choses"（p586／559 "If column choses c = 0"），已放大像素核实照印，未记 errata；本批无其他疑误。两张内嵌小表（best-response、概率组合）规整 3 列/2 列，走 GFM 管道表。
+
+#### 30-02 Game Applications（PDF p591 中段–611，书页 564–584；末批 30.4–30.7＋例题＋Summary＋RQ）
+
+- **状态**：已完成（第 30 章 2/2 批，本章收官）；成品追加到 `markdown/3001-chapter30.md`，本批 4 张支付矩阵截图（Table 30.7–30.10）＋10 张图（Figure 30.2–30.11），2 条脚注。
+- **内容**：30.4 Games of Competition（zero-sum games、mixed strategy；Table 30.7 50,−50／80,−80／90,−90／20,−20；Row 期望 $50p+90(1-p)$、$80p+20(1-p)$ 得 $p=.7$；Column 期望 $50q+80(1-q)$、$90q+20(1-q)$ 得 $q=.6$；均衡期望支付 62；Figure 30.2 Row's strategy、30.3 Column's strategy、30.4 Best response curves）；30.5 Games of Coexistence（hawk-dove game；Table 30.8 −2,−2／4,0／0,4／2,2；$H=-2p+4(1-p)$、$D=2(1-p)$、均衡 $p=1/2$；evolutionarily stable strategy／ESS；Figure 30.5；脚注 1 Maynard Smith）；30.6 Games of Commitment（simultaneous moves、sequential moves、commitment；The Frog and the Scorpion Figure 30.6 末叶 −10,5／5,3／0,0、Figure 30.7 善良版本 −10,2／5,3／0,0；The Kindly Kidnapper Figure 30.8 −5,5／5,3／−3,−10；When Strength Is Weakness Table 30.9 0,0／4,1／0,5／2,3，脚注 2 Baldwin and Meese；Savings and Social Security Table 30.10 2,−1／1,0／3,−1／−2,−2，Figure 30.9 扩展形式博弈树；EXAMPLE: Dynamic inefficiency of price discrimination；Hold Up Figure 30.10 1300,0／0,−100／0,1300）；30.7 Bargaining（Nash bargaining model、Rubinstein bargaining model；Alice/Bob 日折现 α/β，三期议价；Figure 30.11 双面板；无限期解 Payoff to Alice $=(1-\beta)/(1-\alpha\beta)$、Payoff to Bob $=\beta(1-\alpha)/(1-\alpha\beta)$；The Ultimatum Game、social norms）；Summary 8 条；Review Questions 5 题。
+- **强调**：加粗 zero-sum games、mixed strategy、hawk-dove game、evolutionarily stable strategy、ESS、simultaneous moves、sequential moves、commitment、Nash bargaining model、Rubinstein bargaining model、social norms；斜体 minimum、maximize、$x_A$、$x_B$。
+- **自查**：`audit_md.py` PASS（21 图引用全解析；28 条 $$ 成对；脚注 [1, 2] 双向匹配；无格式化损伤；未命中词均为行末断词碎片与图内轴标签/末叶标签）；`check_figure_edges.py` EDGE-CHECK OK（21 张切字 0；fig 系列 GRAYBG 为图版自身浅蓝底；table30-6 BAND:B 为矩阵黑框下线，目视确认非残留灰带）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：errata 新登记 3 条照印疑误——30.5 "indispensible"（indispensable）、30.6 Hold Up "buy has to pay"（but）、30.7 Ultimatum "We will the ultimatum game"（漏动词），正文照印未改。表图按表格口径完整保留表号行与表题（与插图"图注不入图"口径相反）；图 30.10/30.11 图版内的图注散文已甩出图外。
+
+#### 31-01 Behavioral Economics（PDF p612–627，书页 585–600；末批 31.1–31.5＋例题＋Summary＋RQ）
+
+- **状态**：已完成（第 31 章 1/1 批，本章收官）；成品 `markdown/3101-chapter31.md` 新建；纯文字章、0 图 0 表，15 条脚注。
+- **内容**：31.1 Framing Effects in Consumer Choice（The Disease Dilemma Treatment A/B/C/D；Anchoring Effects；Bracketing；Too Much Choice；Constructed Preferences）；31.2 Uncertainty（Law of Small Numbers；Asset Integration and Loss Aversion）；31.3 Time（Discounting 三期效用 $u(c_1)+\delta u(c_2)+\delta^2 u(c_3)$、$MRS_{12}=\delta MU(c_2)/MU(c_1)$、$MRS_{23}=\delta MU(c_3)/MU(c_2)$、双曲贴现因子 $1/(1+kt)$；Self-control；EXAMPLE: Overconfidence）；31.4 Strategic Interaction and Social Norms（Ultimatum Game；Fairness、punishment games）；31.5 Assessment of Behavioral Economics；Summary 12 条；Review Questions 5 题。
+- **强调**：加粗 behavioral economics、framed、framing effects、positive framing、negative framing、anchoring effect、asset integration hypothesis、excess risk aversion、risk averse、loss averse、sunk cost fallacy、exponential discounting、hyperbolic discounting、time inconsistency、self-control、commitment devices、overconfidence、behavioral game theory、ultimatum game、strategy method、fairness norms、punishment games；斜体 were、discovering、explain、same、next、before、do。
+- **自查**：`audit_md.py` PASS（0 图引用；6 条 $$ 成对；脚注 [1–15] 双向匹配；无格式化损伤；未命中词均为行末断词碎片）；本章无图，不跑 `check_figure_edges.py`；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：errata 新登记 6 条照印疑误——31.2 "loosing"（losing）；31.3 Self-control "another desert"×2（dessert）；Summary 8 "Peole"（People）；Summary 11 "unfairm"（unfair）；Summary 12 "even if harms themselves"（it harms）；脚注 11 作者 "J. L. Kitsch"（Knetsch，照印待核），正文照印未改。
+
+#### 32-01 Exchange（PDF p628–636，书页 601–609；首批 32.1–32.4）
+
+- **状态**：已完成（第 32 章 1/3 批，本章进行中）；成品 `markdown/3201-chapter32.md` 新建；3 图（Fig 32.1–32.3）、0 表、脚注 1–2。
+- **内容**：32.1 The Edgeworth Box（两人两商品、$X_A=(x_A^1,x_A^2)$、$X_B=(x_B^1,x_B^2)$、可行分配两式、初始禀赋分配、final allocation）；32.2 Trade（禀赋点 $W$、透镜状互利区域、移到 $M$、绝对差交换量）；32.3 Pareto Efficient Allocations（四条等价表述、内部相切、Pareto set／contract curve、合同曲线由 A 原点到 B 原点）；32.4 Market Trade（拍卖人、gross/net/excess demand、$e_A^1=x_A^1-\omega_A^1$、disequilibrium、market／competitive／Walrasian equilibrium、两代理人无差异曲线相切）。
+- **强调**：加粗 partial equilibrium、general equilibrium、pure exchange、Edgeworth box、allocation、feasible allocation、initial endowment allocation、final allocation、Pareto efficient allocation、Pareto set、contract curve、gross demand、net demand、excess demands、disequilibrium、equilibrium、market equilibrium、competitive equilibrium、Walrasian equilibrium；斜体 will、pair、total、his、our、both、some、all、particular、types、same。
+- **自查**：`audit_md.py` PASS（3 图引用解析 0 失败；6 条 $$ 成对；脚注 [1,2] 双向匹配；无格式化损伤；未命中词均为行末断词碎片及 32.5 节边界内容）；`check_figure_edges.py` OK（CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 32.4 尾段 "the two agents' indifference curves must be tangent to each other."；下一批 32-02 收 32.5 The Algebra of Equilibrium、32.6 Walras' Law、32.7 Relative Prices、EXAMPLE: An Algebraic Example of Equilibrium、32.8 The Existence of Equilibrium（含 Fig 32.4）。
+
+#### 32-02 Exchange（PDF p636–642 中部，书页 609–615；第二批 32.5–32.8＋EXAMPLE）
+
+- **状态**：已完成（第 32 章 2/3 批，本章进行中）；成品 `markdown/3201-chapter32.md` 追加；1 图（Fig 32.4）、0 表、无新脚注。
+- **内容**：32.5 The Algebra of Equilibrium（总需求=总供给两式改写为净需求和为零、$e_A^1=x_A^1-\omega_A^1$、aggregate excess demand $z_1=e_A^1+e_B^1$）；32.6 Walras' Law（$p_1z_1+p_2z_2\equiv0$，由两代理人预算约束相加推得，$k$ 商品只需 $k-1$ 个市场出清、第 $k$ 个自动出清，需 $p_2>0$）；32.7 Relative Prices（仅 $k-1$ 个独立价格、价格乘 $t>0$ 预算集不变、numeraire price、$t=1/p_1$）；EXAMPLE: Cobb-Douglas $u_A=(x_A^1)^a(x_A^2)^{1-a}$、B 方参数 $b$、四需求函数、$m_A/m_B$ 由禀赋定值、令 $p_2=1$ 后 $p_1^*=\frac{a\omega_A^2+b\omega_B^2}{(1-a)\omega_A^1+(1-b)\omega_B^1}$；32.8 The Existence of Equilibrium（存在性问题、方程数=未知数数论证被证谬误、关键假设 aggregate excess demand 连续：个人需求连续需凸偏好，或消费者相对市场规模都很小）。
+- **强调**：加粗 net demands、aggregate excess demand function、net demand、excess demand、aggregate excess demand、Walras' law、numeraire、existence of a competitive equilibrium、continuous function；斜体 value of aggregate excess demand is identically zero、all、value of agent A's net demand is zero、one、independent、equilibrium、any。
+- **自查**：`audit_md.py` PASS（4 图引用解析 0 失败；72 条 $$ 成对；脚注 [1,2] 双向匹配；无格式化损伤；未命中词均为行末断词碎片及 32.9 节边界内容）；`check_figure_edges.py` OK（4 张 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 32.8 尾段 "the equilibrium theory will have content."；下一批 32-03 收 32.9–32.13、EXAMPLE: Monopoly in the Edgeworth Box、Summary、Review Questions（含 Fig 32.5–32.8）。
+
+#### 32-03 Exchange（PDF p642 下半–654，书页 615–627；收官批 32.9–32.13＋Appendix）
+
+- **状态**：已完成（第 32 章 3/3 批，本章收官）；成品 `markdown/3201-chapter32.md` 追加；4 图（Fig 32.5–32.8）、0 表、无新脚注。
+- **内容**：32.9 Equilibrium and Efficiency（竞争均衡是 Pareto 有效、两组偏好集不相交的图示论证）；32.10 The Algebra of Efficiency（反证法、(32.1)–(32.4) 可行与偏好式、两式相加得矛盾，First Theorem of Welfare Economics）；EXAMPLE: Monopoly in the Edgeworth Box（price offer curve、A 取 B offer curve 上效用最高点、相切于 B offer curve 而非 B 无差异曲线，垄断配置 Pareto 无效；完全差别垄断者沿 B 过 W 的无差异曲线压价，抽取全部 B 剩余，配置有效）；32.11 Efficiency and Equilibrium（Second Theorem：凸偏好下 Pareto 有效配置可为某组价格下的均衡，非凸偏好反例 Fig 32.8）；32.12 Implications of the First Welfare Theorem（消费外部性、竞争性行为假设、消费者相对市场足够小；竞争市场信息节约）；32.13 Implications of the Second Welfare Theorem（配置与分配可分离、价格两角色、lump-sum 转移 vs 从价扭曲税、劳动禀赋课税不可观测的现实问题）；Summary 9 条、Review Questions 5 条；Appendix（B 方效用固定下最大化 A 效用的 Lagrangian、四个 FOC、$MRS_A=MRS_B=\mu_1/\mu_2$、与消费者选择条件 $p_1/p_2$ 对照、shadow prices / efficiency prices）。
+- **强调**：加粗 First Theorem of Welfare Economics、price offer curve、Second Theorem of Welfare Economics、consumption externality、distortionary tax、shadow prices、efficiency prices；斜体 is、not、y-allocation、x-allocation、X、W、offer curve、allocative、distributive、endowment、choices、could、might、imagine。
+- **自查**：`audit_md.py` PASS（8 图引用解析 0 失败；114 条 $$ 成对；tag 8 个；脚注 [1,2] 双向匹配；无格式化损伤；未命中词均为行末断词碎片）；`check_figure_edges.py` OK（8 张 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 Appendix 末句 "the conditions describing individual maximization in a market environment are virtually the same."；第 32 章收官，下一批 33-01 Production（PDF p655 起）。
+
+#### 33-01 Production（PDF p655–661 顶，书页 628–634；首批 33.1–33.5）
+
+- **状态**：已完成（第 33 章 1/3 批）；成品 `markdown/3301-chapter33.md` 新建；4 图（Fig 33.1–33.4）、0 表、无脚注。
+- **内容**：章首两段（纯交换一般均衡扩展到生产；最小主体集＝一消费者一厂商两商品，**Robinson Crusoe economy**）；33.1 The Robinson Crusoe Economy（双重角色、闲暇/椰子偏好、劳动横轴、生产函数递减报酬、无差异曲线斜率＝生产函数斜率，MPL＝MRS）；33.2 Crusoe, Inc.（角色轮换、劳动市场与椰子市场、Crusoe, Inc. 唯一股东、工资率待确定、椰子 numeraire、均衡时椰子供需与劳动供需相等）；33.3 The Firm（利润 $\pi=C-wL$、$C=\pi+wL$、isoprofit lines、相切条件 MPL＝$w$、垂直截距＝以椰子计的最大利润 $\pi^*$、派股息给 Robinson）；33.4 Robinson's Problem（收 $\pi^*$ 股息、劳动—消费选择、无差异曲线正斜率、最大劳动量 $\bar L$、禀赋点 $(\pi^*,0)$、最优处消费—闲暇 MRS＝工资率）；33.5 Putting Them Together（叠加 33.2/33.3 得 Fig 33.4；市场结果与直接决策相同；MRS＝MPL；一人经济用市场多余，多人经济分散决策才有意义；价格反映消费者边际评价）。
+- **强调**：加粗 Robinson Crusoe economy、production function；斜体 extra。
+- **自查**：`audit_md.py` PASS（4 图引用解析 0 失败；4 条 $$ 成对；tag 0；脚注空集；无格式化损伤；未命中词均为行末断词碎片，p661 未命中属 33.6 边界归 33-02）；`check_figure_edges.py` OK（4 张 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 33.5 末句 "the decisions will reflect the marginal values that consumers place on the goods."；下一批 33-02 收 33.6–33.10（Fig 33.5–33.8）。
+
 
 
 

@@ -37,7 +37,7 @@ images/
 
 ## 全书扫描进度总览
 
-全书 = 1 篇前言 ＋ 38 章（330 小节）＋ 数学附录；**共 86 批**（正文 83 ＋ 前言 1 ＋ 附录 2）。已完成 51/86 批，第 24 章 Industrial Supply 进行中（1/3 批）。书页 = PDF 页 − 27；后置附录为 A 系列编号。
+全书 = 1 篇前言 ＋ 38 章（330 小节）＋ 数学附录；**共 86 批**（正文 83 ＋ 前言 1 ＋ 附录 2）。已完成 70/86 批，第 33 章 Production 进行中（1/3 批）。书页 = PDF 页 − 27；后置附录为 A 系列编号。
 
 | 条目 | PDF 页 | 书页 | 状态 |
 | --- | --- | --- | --- |
@@ -65,16 +65,16 @@ images/
 | 21 Cost Minimization | 409–422 | 382–395 | 已完成（2/2 批） |
 | 22 Cost Curves | 423–439 | 396–412 | 已完成（2/2 批） |
 | 23 Firm Supply | 440–457 | 413–430 | 已完成（2/2 批） |
-| 24 Industrial Supply | 458–483 | 431–456 | 进行中（1/3 批） |
-| 25 Monopoly | 484–505 | 457–478 | 未扫描 |
-| 26 Monopoly Behavior | 506–529 | 479–502 | 未扫描 |
-| 27 Factor Markets | 530–541 | 503–514 | 未扫描 |
-| 28 Oligopoly | 542–566 | 515–539 | 未扫描 |
-| 29 Game Theory | 567–582 | 540–555 | 未扫描 |
-| 30 Game Applications | 583–611 | 556–584 | 未扫描 |
-| 31 Behavioral Economics | 612–627 | 585–600 | 未扫描 |
-| 32 Exchange | 628–654 | 601–627 | 未扫描 |
-| 33 Production | 655–676 | 628–649 | 未扫描 |
+| 24 Industrial Supply | 458–483 | 431–456 | 已完成（3/3 批） |
+| 25 Monopoly | 484–505 | 457–478 | 已完成（2/2 批） |
+| 26 Monopoly Behavior | 506–529 | 479–502 | 已完成（2/2 批） |
+| 27 Factor Markets | 530–541 | 503–514 | 已完成（1/1 批） |
+| 28 Oligopoly | 542–566 | 515–539 | 已完成（3/3 批） |
+| 29 Game Theory | 567–582 | 540–555 | 已完成（3/3 批） |
+| 30 Game Applications | 583–611 | 556–584 | 已完成（2/2 批） |
+| 31 Behavioral Economics | 612–627 | 585–600 | 已完成（1/1 批） |
+| 32 Exchange | 628–654 | 601–627 | 已完成（3/3 批） |
+| 33 Production | 655–676 | 628–649 | 进行中（1/3 批） |
 | 34 Welfare | 677–689 | 650–662 | 未扫描 |
 | 35 Externalities | 690–712 | 663–685 | 未扫描 |
 | 36 Information Technology | 713–739 | 686–712 | 未扫描 |
@@ -82,7 +82,7 @@ images/
 | 38 Asymmetric Information | 764–785 | 737–758 | 未扫描 |
 | Mathematical Appendix | 786–795 | A1–A10 | 未扫描 |
 
-**下一批指针**：24-02 Industrial Supply（PDF p466–474，书页 439–447）。第 24 章 1/3 批已录。逐节细表在每章开工时列出。
+**下一批指针**：第 33 章 Production 33-02（PDF p661 末起）。33-01 已录完：33.1 The Robinson Crusoe Economy、33.2 Crusoe, Inc.、33.3 The Firm、33.4 Robinson's Problem、33.5 Putting Them Together（PDF p655–661 顶，书页 628–634），含 Fig 33.1–33.4。
 
 ## 成品排版规范（摘要）
 

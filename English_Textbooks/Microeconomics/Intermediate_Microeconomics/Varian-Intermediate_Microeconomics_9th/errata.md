@@ -40,6 +40,27 @@
 | 22.4 | 431／404 | 在线广告成本曲线段首句 | “How does the advertising discover its cost curve?” | 用词误植，应为 the advertiser | 照印保留（未改） |
 | 23.7 | 449／422 | 生产者剩余第三种度量段末 | “Note that this is consistent with definition of producer's surplus given in Chapter 14.” | 缺定冠词 the，应为 with the definition | 照印保留（未改） |
 | 24.3 | 461／434 | 供给曲线水平加总段 | “the total amount supplied if 2 firms are in the market is just twice as much as when 1 firm is the market” | 介词误植，应为 in the market | 照印保留（未改） |
+| 24.6 EXAMPLE | 469／442 | Taxi Licenses in New York City 第一段 | “New York Taxi and Limosine Commission” | 拼写变体，标准拼法 Limousine | 照印保留（未改） |
+| 24.8 EXAMPLE | 472／445 | Liquor Licenses 第二段末 | “issuing more liquor licenses would undoubtably lower the resale value” | 拼写变体，标准拼法 undoubtedly | 照印保留（未改） |
+| 25.7 EXAMPLE | 501／474 | Diamonds Are Forever 第一段 | “De Beers has developed several mechanism to maintain control of the diamond market.” | 单复数误植，应为 mechanisms | 照印保留（未改） |
+| 26.3 | 510／483 | self-selection 问题段（两处） | “the high-willingess-to-pay person” / “the low-willingess-to-pay person” | 拼写变体，标准拼法 willingness | 照印保留（未改） |
+| 26.3 图 26.3 | 511／484 | 图 26.3 图注 Panel B 句 | “Panel B shows what happens if the monpolist reduces the output targeted for consumer 1…” | 拼写变体，标准拼法 monopolist | 照印保留（未改） |
+| 26.5 | 519／492；520／493 | Bundling 末段及续段 | “the willingess to pay for the bundle…” / “the sum of the willingesses to pay”；“the lowest willingess to pay” / “dispersion of willingess to pay” | 拼写变体，标准拼法 willingness / willingnesses | 照印保留（未改） |
+| 26.9 | 527／500 | Product Differentiation 首段 | “The boardwalk model suggest that monopolistic competition…” | 主谓不一致，应为 suggests | 照印保留（未改） |
+| 26.9 | 527／500 | 品牌身份段 | “…a better marriage, and and a generally happier life…” | 连词重复，应为 and a | 照印保留（未改） |
+| 26.10 | 528／501 | Product Differentiation 末段 | “‘excessive variety’ may simpley be a consequence…” | 拼写变体，标准拼法 simply | 照印保留（未改） |
+| 28.11 | 561／534 | 惩罚策略厂商宣言引文 | “If you stay at the production level that maximizes joint industry projects, fine.” | 用词疑误，应为 joint industry profits | 照印保留（未改） |
+| 28.10 | 560／533 | 续段首句 | “firm 1 would want increase its output first and make its profits while it can!” | 不定式残缺，疑缺 to，应为 want to increase | 照印保留（未改） |
+| 29.8 | 581／554 | 过剩产能段第三句 | “This changes the game tree to the form depicted in .” | 句末图号缺失，按上下文应为 Figure 29.2 | 照印保留（未改） |
+| 30.5 | 596／569 | 动物行为段末句 | “…biologists have come to regard game theory as an indispensible tool…” | 拼写变体，标准拼法 indispensable | 照印保留（未改） |
+| 30.6 Hold Up | 606／579 | 找另一名油漆工段第二句 | “He gets the color he wants which is worth $1500, buy has to pay $1600 in direct costs and delay costs…” | 连词误植，应为 but | 照印保留（未改） |
+| 30.7 Ultimatum | 609／582 | 末段末句 | “We will the ultimatum game in more detail in the next chapter.” | 漏动词，应为 We will discuss / return to the ultimatum game | 照印保留（未改） |
+| 31.2 | 619／592 | 手机保险段 | “people buy insurance against loosing their cell phone…” | 拼写变体，标准拼法 losing | 照印保留（未改） |
+| 31.3 Self-control | 622／595 | 意志力段第二句 | “I am likely to yield to the temptation to have another desert tomorrow, I may as well have another desert today.” | 拼写变体，标准拼法 dessert（两处） | 照印保留（未改） |
+| 31 Summary 8 | 626／599 | Summary 第 8 条 | “Peole tend to exhibit excess risk aversion in experimental settings.” | 拼写变体，标准拼法 People | 照印保留（未改） |
+| 31 Summary 11 | 626／599 | Summary 第 11 条 | “Conventional game theory predicts very unfairm divisions.” | 多排一个 m，标准拼法 unfair | 照印保留（未改） |
+| 31 Summary 12 | 626／599 | Summary 第 12 条 | “…will punish those who behave unfairly, even if harms themselves.” | 缺主语，应为 even if it harms themselves | 照印保留（未改） |
+| 31 Note 11 | 619／592 | 脚注 11 作者署名 | “D. Kahneman, J. L. Kitsch, and R. Thaler, 1990…” | 作者名疑误，应为 J. L. Knetsch（待核） | 照印保留（未改） |
 
 ## 体例异常（另起一组）
 
