@@ -322,11 +322,26 @@ D、GDP 缩减指数反映的是生产者和消费者购买的所有商品和服
 
 **4.** 一个国家生产苹果和运动鞋两种商品，2015 年和 2016 年生产两种商品的数量和价格分别为：
 
-| 商品 | 2015 年 |  | 2016 年 |  |
-|---|---|---|---|---|
-|  | 产量 | 价格 | 产量 | 价格 |
-| 苹果 | 80 | 2 | 100 | 2.2 |
-| 运动鞋 | 15 | 60 | 20 | 63 |
+![苹果与运动鞋 2015 年、2016 年产量与价格表](../images/chapter12/tab12-4-apple-sneakers.png)
+
+<!-- LaTeX 表格底稿：
+\begin{table}[htbp]
+\centering
+\caption{苹果与运动鞋 2015 年、2016 年产量与价格}
+\label{tab:apple-sneakers}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{} & \multicolumn{2}{c|}{2015 年} & \multicolumn{2}{c|}{2016 年} \\
+\hline
+\multicolumn{1}{|c|}{} & 产量 & 价格 & 产量 & 价格 \\
+\hline
+苹果 & 80 & 2 & 100 & 2.2 \\
+\hline
+运动鞋 & 15 & 60 & 20 & 63 \\
+\hline
+\end{tabular}
+\end{table}
+-->
 
 请回答如下问题：
 
