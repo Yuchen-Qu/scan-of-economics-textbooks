@@ -253,6 +253,20 @@
 - **疑误说明**：“so is involves” 中 “is” 疑应为 “it”（it involves）；300 dpi 放大确认印的是 “so is involves”。
 - **处置**：照印保留（未改）。
 
+#### 11-04 §E11.4 Transaction cost theory　PDF p420（书页 396）
+
+- **位置**：Extensions E11.4 式 (ix)、(x) 一阶条件
+- **原书原文**：$\frac{\partial \alpha}{\partial x_F}[S(x_F^*,x_G^*) - x_F^* - x_G^*] = 1$；$\frac{\partial \alpha}{\partial x_G}[\cdots] = 1$
+- **疑误说明**：haggling 份额 $\alpha$ 是 $h_F, h_G$ 的函数，一阶条件应对 $h_F$／$h_G$ 求偏导；原书偏导下标排作 $x_F$／$x_G$，疑为 $h_F$／$h_G$ 之误。
+- **处置**：照印保留（未改）。
+
+#### 13-03 §13.5.9 Example 13.3 式 13.51　PDF p497（书页 473）
+
+- **位置**：Example 13.3 式 (13.51)，person $B$ 的 MRS
+- **原书原文**：$MRS = \frac{\partial U_B/\partial x_B}{\partial U_B/\partial y_B} = 0.5\frac{y_A}{x_A} = 0.5\frac{800}{500} = 0.8$
+- **疑误说明**：$U_B = x_B^{1/3} y_B^{2/3}$，其 MRS 应按 $B$ 自身用量 $y_B/x_B$ 计算（系数 $0.5$ 正确）；式中下标排作 $y_A/x_A$，而数值 $800$ 实为 $y_B$、$500$ 实为 $x_B$，疑下标 $A$ 之误。
+- **处置**：照印保留（未改）。
+
 ## 体例异常（不属疑误，照印保留）
 
 #### 待登记

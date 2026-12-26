@@ -2,7 +2,7 @@
 
 Walter Nicholson、Christopher M. Snyder，*Microeconomic Theory: Basic Principles and Extensions*, Twelfth Edition（Cengage Learning, 2017）的逐页精读稿。
 
-**进度：全书 45/89 批已录，下一批 `11-03`。**（2026-12-25）
+**进度：全书 56/89 批已录，下一批 13-04（第 13 章末批，13.6–13.7＋Extensions＋Summary＋Problems＋SFR）。**（2026-12-26）
 
 **文档分工**（接手先读这三份，职责不重叠）：
 
@@ -39,7 +39,10 @@ markdown/
   0400-part4-opening.md        # 第 4 篇 Production And Supply（PDF 319–320，书页 295–296，已完成）
   0901-chapter09.md            # 第 9 章 Production Functions（PDF 321–348，书页 297–324，已完成）
   1001-chapter10.md            # 第 10 章 Cost Functions（PDF 349–386，书页 325–362，已完成）
-  1101-chapter11.md            # 第 11 章 Profit Maximization（PDF 387–422，书页 363–398，进行中 2/4）
+  1101-chapter11.md            # 第 11 章 Profit Maximization（PDF 387–421，书页 363–397，已完成；p422 装饰照片页不录）
+  0500-part5-opening.md        # 第 5 篇 Competitive Markets（PDF 423–424，书页 399–400，已完成；p424 装饰背页不录正文）
+  1201-chapter12.md            # 第 12 章 The Partial Equilibrium Competitive Model（PDF 425–471，书页 401–447，5/5；p472 装饰背景页不录）
+  1301-chapter13.md            # 第 13 章 General Equilibrium and Welfare（PDF 473–499，书页 449–475，3/4）
   …                            # 第 3–19 章，批号与区间见 agent.md §4
   0819-chapter19.md            # 第 19 章 Externalities and Public Goods（PDF 707–740，书页 683–716）
   9000-glossary.md             # Glossary of Frequently Used Terms（PDF 765–772，书页 741–748）
@@ -51,7 +54,7 @@ images/
 
 ## 全书扫描进度总览
 
-全书 = 前言 1 批 ＋ 8 篇扉页 ＋ 19 章（165 节 / 79 批）＋ 术语表 1 批；**共 89 批**，已完成 45/89。书页 = PDF 页 − 24。
+全书 = 前言 1 批 ＋ 8 篇扉页 ＋ 19 章（165 节 / 79 批）＋ 术语表 1 批；**共 89 批**，已完成 56/89。书页 = PDF 页 − 24。
 
 | 单元 | PDF 页 | 书页 | 批数 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -70,10 +73,10 @@ images/
 | 第 4 篇 Production And Supply | 319–320 | 295–296 | 1 | 已完成（2026-12-25） |
 | 9. Production Functions | 321–348 | 297–324 | 3 | 已完成（3/3，2026-12-25） |
 | 10. Cost Functions | 349–386 | 325–362 | 3 | 已完成（3/3，2026-12-25） |
-| 11. Profit Maximization | 387–422 | 363–398 | 4 | 进行中（2/4，2026-12-25） |
-| 第 5 篇 Competitive Markets | 423–424 | 399–400 | 1 | 未扫描 |
-| 12. The Partial Equilibrium Competitive Model | 425–472 | 401–448 | 5 | 未扫描 |
-| 13. General Equilibrium And Welfare | 473–512 | 449–488 | 4 | 未扫描 |
+| 11. Profit Maximization | 387–421 | 363–397 | 4 | 已完成（4/4，2026-12-26；p422 装饰照片页不录） |
+| 第 5 篇 Competitive Markets | 423–424 | 399–400 | 1 | 已完成（2026-12-26；p424 装饰背页不录正文） |
+| 12. The Partial Equilibrium Competitive Model | 425–472 | 401–448 | 5 | 5/5 已完成（2026-12-26；p472 装饰背景页不录） |
+| 13. General Equilibrium And Welfare | 473–512 | 449–488 | 4 | 3/4 已录（2026-12-26；13-01 导语＋13.1–13.2，13-02 13.3–13.4，13-03 13.5 Exchange，PDF 473–499／书页 449–475） |
 | 第 6 篇 Market Power | 513–514 | 489–490 | 1 | 未扫描 |
 | 14. Monopoly | 515–548 | 491–524 | 4 | 未扫描 |
 | 15. Imperfect Competition | 549–596 | 525–572 | 6 | 未扫描 |
@@ -85,7 +88,7 @@ images/
 | 19. Externalities And Public Goods | 707–740 | 683–716 | 4 | 未扫描 |
 | Glossary of Frequently Used Terms | 765–772 | 741–748 | 1 | 未扫描 |
 
-**下一批指针**：`11-03` 第 11 章 Profit Maximization 第三批（11.6 Profit Maximization and Input Demand，PDF p405 起，书页 381，12 页）。`11-02` 已录（PDF p396–405，书页 372–381，10 页；Example 11.2 常弹性需求边际收益收尾 式 11.15–11.17＋QUERY；11.4 Short-Run Supply by a Price-Taking Firm（11.4.1 Profit-maximizing decision，Fig 11.3，注 3 市场价格记号／注 4 二阶条件；11.4.2 The firm's short-run supply curve；11.4.3 The shutdown decision，DEFINITION 框 Short-run supply curve，注 5 停产代数；Example 11.3 Short-Run Supply 式 11.18–11.24＋QUERY，注 6 固定资本递增 MC／注 7 短期供给弹性；11.5 Profit Functions（式 11.25，DEFINITION 框 Profit function 式 11.26；11.5.1 Properties 齐次性／非减／非增／凸性 式 11.27–11.28，注 8 市场势力／注 9 加权价格；11.5.2 Envelope results 式 11.29–11.31，注 10 Hotelling's lemma／注 11 非条件投入需求；11.5.3 Producer surplus in the short run 式 11.32–11.36，Fig 11.4，DEFINITION 框 Producer surplus；Example 11.4 A Short-Run Profit Function 式 11.37–11.43＋QUERY，注 12 零利润＝P=SAC）。执行方式＝手动逐批（2026-12-25 第 5 章开工重问确认）。第 11 章分节与节界见 `agent.md` §4。
+**下一批指针**：13-04 第 13 章 General Equilibrium And Welfare 末批（13.6 A Mathematical Model of Production and Exchange、13.7 Computable General Equilibrium Models＋Extensions＋Summary＋Problems＋SFR，p499 中段→p512 页末）。`13-03` 已录（PDF p488 中段–p499 顶，书页 464–475，12 页；13.5 A Mathematical Model of Exchange，Fig 13.7–13.9，注 9–17，式 13.26–13.55，Example 13.3）。执行方式＝手动逐批（2026-12-26 本章开工重问确认）。第 13 章分节与节界见 `agent.md` §4。
 
 ## 成品排版规范（摘要）
 
