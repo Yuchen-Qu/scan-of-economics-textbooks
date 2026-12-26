@@ -553,10 +553,26 @@ $$\frac{M}{H}=\frac{C_u+D}{C_u+R_d+R_e}=\frac{\frac{C_u}{D}+1}{\frac{C_u}{D}+\fr
 
 ![政府与工会的博弈树](../images/chapter17/fig17-8-game-tree.png)
 
-| 工会 | 政府不增 | 政府增 |
-|---|---|---|
-| 不增 | （5，5） | （1，7） |
-| 增 | （7，1） | （2，2） |
+![工会与政府博弈矩阵](../images/chapter17/tab17-1-game-matrix.png)
+
+<!-- LaTeX 表格底稿：
+\begin{table}[htbp]
+\centering
+\caption{工会与政府博弈矩阵}
+\label{tab:union-government-matrix}
+\begin{tabular}{|c|c|c|c|}
+\hline
+ & & \multicolumn{2}{c|}{政府} \\
+\cline{3-4}
+ & & 不增 & 增 \\
+\hline
+\multirow{2}{*}{工会} & 不增 & （5，5） & （1，7） \\
+\hline
+ & 增 & （7，1） & （2，2） \\
+\hline
+\end{tabular}
+\end{table}
+-->
 
 从工会和政府共同的观点看：最优选择（不增，不增）；不稳定；
 
