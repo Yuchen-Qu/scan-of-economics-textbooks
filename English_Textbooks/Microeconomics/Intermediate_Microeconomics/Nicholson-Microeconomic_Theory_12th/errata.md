@@ -267,6 +267,132 @@
 - **疑误说明**：$U_B = x_B^{1/3} y_B^{2/3}$，其 MRS 应按 $B$ 自身用量 $y_B/x_B$ 计算（系数 $0.5$ 正确）；式中下标排作 $y_A/x_A$，而数值 $800$ 实为 $y_B$、$500$ 实为 $x_B$，疑下标 $A$ 之误。
 - **处置**：照印保留（未改）。
 
+#### 13-04 §13.7 Problem 13.7(b)　PDF p508（书页 484）
+
+- **位置**：Analytical/Problems 13.7(b)，反转生产函数的引用
+- **原书原文**：Reverse the production functions in Equation 13.58 so that $x$ becomes the capital-intensive good.
+- **疑误说明**：两商品生产函数见于式 (13.63) $x = k_x^{0.2}l_x^{0.8}$, $y = k_y^{0.8}l_y^{0.2}$；式 (13.58) 为 Walras 法预算约束求和式，与生产函数无关。题中 “Equation 13.58” 疑应为 “Equation 13.63”。
+- **处置**：照印保留（未改）。
+
+#### 14-01 §14.2.2 Monopoly profits / Fig 14.1 图注　PDF p519（书页 495）、p518（书页 494）
+
+- **位置**：14.2.2 第 1 段利润矩形字母；Fig 14.1 图注末句
+- **原书原文**：正文作 “the rectangle $P_m EAC_m$”；图注作 “profits can be read as the rectangle of $P_m ABAC_m$”
+- **疑误说明**：Fig 14.1 上利润矩形四角对应图内点 $A$、$B$、$C$（及 $AC_m$）；正文矩形字母排作 $E,A,C_m$，图注排作 $A,B,A,C_m$，两处字母互不一致，且与图上 $A/B/C$ 点标号对不齐，疑为字母排印脱漏／错置。
+- **处置**：照印保留（未改）。
+
+#### 14-03 §14.8.4 A formal model　式 14.53　PDF p540（书页 516）
+
+- **位置**：式 14.53 第三行一阶条件 $\partial\mathcal{L}/\partial\lambda$
+- **原书原文**：$\partial\mathcal{L}/\partial\lambda = wl - + \bar{s}k - pf(k,l) = 0$（$wl$ 后排作减号、空位、再加号）
+- **疑误说明**：约束项来自式 14.51 $\mathcal{L} = pf(k,l)-wl-vk+\lambda[wl+\bar{s}k-pf(k,l)]$，对 $\lambda$ 求导第三行应为 $wl+\bar{s}k-pf(k,l)=0$；原书 $wl$ 后首符号排作 “−”，空位后又补 “+”，疑为减号排印误植（600 dpi 放大确认）。
+- **处置**：照印保留（未改）。
+
+#### 15-06 §Analytical Problem 15.12(e)　PDF p589（书页 565）
+
+- **位置**：Analytical Problem 15.12 Signaling with entry accommodation，e 问首句
+- **原书原文**：e. Consider a signaling variant of the model chat has two periods.
+- **疑误说明**：「the model chat has two periods」疑应为「the model that has two periods」（chat 系 that 排印之误）；300 dpi 放大确认印的是 chat。
+- **处置**：照印保留（未改）。
+
+#### 15-06 §Behavioral Problem 15.13　PDF p589（书页 565）
+
+- **位置**：Behavioral Problem 15.13 Can competition unshroud prices?，Gabaix–Laibson 模型段
+- **原书原文**：Their only way of avoiding the fee is void the entire transaction.
+- **疑误说明**：「is void the entire transaction」疑应为「is to void the entire transaction」（漏不定式 to）；300 dpi 放大确认印的是 is void。
+- **处置**：照印保留（未改）。
+
+#### 15-06 §E15.4 Cournot model　PDF p592（书页 568）
+
+- **位置**：Extensions E15.4 Cournot model 末句作者引用
+- **原书原文**：For a more detailed discussion see Bulow, Geanakoplous, and Klemperer (1985).
+- **疑误说明**：正文作者名排作 “Geanakoplous”，本章 References 条（p595）规范作 “Geanakoplos”；正文脱一个 o，与参考文献不一致；300 dpi 放大确认正文印的是 Geanakoplous。
+- **处置**：照印保留（两处各按原样，未改）。
+
+#### 16-03 §16.9 Analytical Problems　PDF p621（书页 597）
+
+- **位置**：Analytical Problem 16.9 Compensating wage differentials for risk，Hint 段后的统计恒等式
+- **原书原文**：$E(x^2) = \operatorname{Var}x + E(x^2)$
+- **疑误说明**：方差恒等式应为 $E(x^2) = \operatorname{Var}x + [E(x)]^2$；原书右端第二项误印作 $E(x^2)$（应为均值平方 $[E(x)]^2$）；300 dpi 放大确认。
+- **处置**：照印保留（未改）。
+
+#### 17-01 §17.2.6 Fig 17.3 图注　PDF p629（书页 605）
+
+- **位置**：Figure 17.3 Determination of the Equilibrium Price of Future Goods 图版说明句
+- **原书原文**：The equilibrium price of future goods determines the rate of return via Equation 17.16.
+- **疑误说明**：图注所指由 $p_1$ 求 $r$ 的关系式应为式 17.6（$p_1 = 1/(1+r)$）；式 17.16 是 Example 17.1 的 CES 效用函数，与图注无关；300 dpi 放大确认印的是 Equation 17.16。
+- **处置**：照印保留（未改）。
+
+#### 17-01 §17.2.8 Real and nominal interest rates　PDF p631（书页 607）
+
+- **位置**：式 17.22（$1+i = 1+r+\dot p_e+r\dot p_e$）前一句
+- **原书原文**：Expansion of Equation 17.17 yields
+- **疑误说明**：式 17.22 是对式 17.21（$1+i=(1+r)(1+\dot p_e)$）作展开；式 17.17 是 Example 17.1 的跨期消费比 $c_1/c_0$，与本式无关；300 dpi 放大确认印的是 Equation 17.17。
+- **处置**：照印保留（未改）。
+
+#### 17-02 §17.3.2 Systematic and idiosyncratic risk　PDF p634（书页 610）
+
+- **位置**：17.3.2 节论述 $m$ 与 $x_i$ 相关性的第二段，开头引出资产的句子
+- **原书原文**：Consider a risky assets whose payoff is positively correlated with “good times” in the economy as a whole.
+- **疑误说明**：不定冠词 $a$ 配复数名词 $assets$，单复数不一致，疑应为 “a risky asset”；300 dpi 放大确认印的是 risky assets。
+- **处置**：照印保留（未改）。
+
+#### 17-02 §17.5.1.1 General case　PDF p638（书页 614）
+
+- **位置**：式 17.46（$e^{-r(s-t)}v(s)e^{-d(s-t)}=e^{(r+d)t}v(s)e^{-(r+d)s}$）前一句，说明 $r$ 性质的括注
+- **原书原文**：(if $r$ is real the interest rate)
+- **疑误说明**：语序疑应为 “the real interest rate”；300 dpi 放大确认印的是 real the interest rate。
+- **处置**：照印保留（未改）。
+
+#### 17-03 §17.6.2.2 Substitution　PDF p643（书页 619）
+
+- **位置**：17.6.2.2 段论述完美替代品未来可得性一句
+- **原书原文**：If this new resource is available in perfectly elastic supply, then its availability would put a cap on the price or the original resource; this also would have implications for $p_0$ (see Problem 17.7).
+- **疑误说明**：连接词 $or$ 疑应为 $of$（“the price of the original resource”）；300 dpi 放大确认印的是 or the original resource。
+- **处置**：照印保留（未改）。
+
+#### 17-04 §Analytical Problem 17.12(d)　PDF p647（书页 623）
+
+- **位置**：17.12 More on the rate of return on a risky asset，d 条 Approximating the CV of $m$
+- **原书原文**：Let the standard deviation of the logarithm consumption growth be given by $\sigma_{\ln\Delta c}$.
+- **疑误说明**：前一句作 “the logarithm of consumption growth”，本句漏介词 $of$，应为 “the logarithm of consumption growth”；300 dpi 放大确认印的是 logarithm consumption growth。
+- **处置**：照印保留（未改）。
+
+#### 17-04 §Analytical Problem 17.12(e)　PDF p647（书页 623）
+
+- **位置**：17.12 e 条 Equity premium paradox，首句
+- **原书原文**：Use this result together with the rough estimate that $\sigma_{\ln\Delta c} \approx .01$ to show that parts (c) and (d) of this problem imply a very high value individual’s relative risk aversion parameter $\gamma$.
+- **疑误说明**：“a very high value individual’s” 疑脱介词 $of$（“a high value of an individual’s”），且所有格 $individual$’$s$ 单数缺冠词，应为 “an individual’s” 或 “individuals’”；300 dpi 放大确认印的是 value individual’s。
+- **处置**：照印保留（未改）。
+
+#### 90-01 Glossary · Cobb-Douglas Function　PDF p765（书页 741）
+
+- **位置**：C 组 Cobb-Douglas Function 定义末句
+- **原书原文**：An example of a Cobb-Douglas utility function is $U(x,y)=\alpha^x\beta^y$.
+- **疑误说明**：标准 Cobb-Douglas 效用函数应为 $U(x,y)=x^\alpha y^\beta$；原书把 $\alpha,\beta$ 误排为指数、$x,y$ 误排为底数，300 dpi 放大确认。
+- **处置**：照印保留（未改）。
+
+#### 90-01 Glossary · Risk Aversion　PDF p771（书页 747）
+
+- **位置**：R 组 Risk Aversion 定义首句
+- **原书原文**：Arises when an individual's utility of wealth function is concave, i.e. when $U''(W)>0$.
+- **疑误说明**：凹函数二阶导数应小于 0，原书印 $U''(W)>0$，符号疑反；300 dpi 放大确认。
+- **处置**：照印保留（未改）。
+
+#### 90-01 Glossary · Tragedy of the Commons　PDF p772（书页 748）
+
+- **位置**：T 组 Tragedy of the Commons 定义首句
+- **原书原文**：Environmental problem of overconsumption arising when scare resources are treated as common property.
+- **疑误说明**：“scare” 应为 “scarce”；300 dpi 放大确认。
+- **处置**：照印保留（未改）。
+
+#### 90-01 Glossary · Vickery-Clarke-Groves Mechanism　PDF p772（书页 748）
+
+- **位置**：V 组条目名
+- **原书原文**：Vickery-Clarke-Groves Mechanism
+- **疑误说明**：人名标准拼写为 Vickrey（William Vickrey），原书印作 Vickery；300 dpi 放大确认。
+- **处置**：照印保留（未改）。
+
 ## 体例异常（不属疑误，照印保留）
 
 #### 待登记

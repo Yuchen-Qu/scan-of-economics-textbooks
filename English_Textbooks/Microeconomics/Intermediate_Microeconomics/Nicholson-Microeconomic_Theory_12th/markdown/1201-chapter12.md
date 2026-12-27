@@ -242,13 +242,9 @@ In previous chapters we established many reasons why either a demand curve or a 
 
 It seems likely that the types of changes described in Table 12.1 are constantly occurring in real-world markets. When either a supply curve or a demand curve does shift, equilibrium price and quantity will change. In this section we investigate graphically the relative magnitudes of such changes. In the next section we show the results mathematically.
 
-**Table 12.1　Reasons for Shifts in Demand or Supply Curves**
+![Table 12.1](../images/chapter12/table12-1-reasons-shifts-demand-supply.png)
 
-| Demand Curves Shift Because | Supply Curves Shift Because |
-| --- | --- |
-| Incomes change | Input prices change |
-| Prices of substitutes or complements change | Technology changes |
-| Preferences change | Number of producers changes |
+*Table 12.1　Reasons for Shifts in Demand or Supply Curves*
 
 ### 12.5.1 Shifts in supply curves: Importance of the shape of the demand curve
 
