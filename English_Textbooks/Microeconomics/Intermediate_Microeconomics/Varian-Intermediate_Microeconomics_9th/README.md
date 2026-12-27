@@ -37,7 +37,7 @@ images/
 
 ## 全书扫描进度总览
 
-全书 = 1 篇前言 ＋ 38 章（330 小节）＋ 数学附录；**共 86 批**（正文 83 ＋ 前言 1 ＋ 附录 2）。已完成 70/86 批，第 33 章 Production 进行中（1/3 批）。书页 = PDF 页 − 27；后置附录为 A 系列编号。
+全书 = 1 篇前言 ＋ 38 章（330 小节）＋ 数学附录；**共 86 批**（正文 83 ＋ 前言 1 ＋ 附录 2）。已完成 86/86 批，第 37 章 Public Goods 已完成（4/4 批），第 38 章 Asymmetric Information 已完成（5/5 批），数学附录已完成（2/2 批）；全书转录收官。书页 = PDF 页 − 27；后置附录为 A 系列编号。
 
 | 条目 | PDF 页 | 书页 | 状态 |
 | --- | --- | --- | --- |
@@ -74,15 +74,15 @@ images/
 | 30 Game Applications | 583–611 | 556–584 | 已完成（2/2 批） |
 | 31 Behavioral Economics | 612–627 | 585–600 | 已完成（1/1 批） |
 | 32 Exchange | 628–654 | 601–627 | 已完成（3/3 批） |
-| 33 Production | 655–676 | 628–649 | 进行中（1/3 批） |
-| 34 Welfare | 677–689 | 650–662 | 未扫描 |
-| 35 Externalities | 690–712 | 663–685 | 未扫描 |
-| 36 Information Technology | 713–739 | 686–712 | 未扫描 |
-| 37 Public Goods | 740–763 | 713–736 | 未扫描 |
-| 38 Asymmetric Information | 764–785 | 737–758 | 未扫描 |
-| Mathematical Appendix | 786–795 | A1–A10 | 未扫描 |
+| 33 Production | 655–676 | 628–649 | 已完成（3/3 批） |
+| 34 Welfare | 677–689 | 650–662 | 已完成（3/3 批） |
+| 35 Externalities | 690–712 | 663–685 | 已完成（3/3 批） |
+| 36 Information Technology | 713–739 | 686–712 | 已完成（4/4 批） |
+| 37 Public Goods | 740–763 | 713–736 | 已完成（4/4 批） |
+| 38 Asymmetric Information | 764–785 | 737–758 | 已完成（5/5 批） |
+| Mathematical Appendix | 786–795 | A1–A10 | 已完成（2/2 批） |
 
-**下一批指针**：第 33 章 Production 33-02（PDF p661 末起）。33-01 已录完：33.1 The Robinson Crusoe Economy、33.2 Crusoe, Inc.、33.3 The Firm、33.4 Robinson's Problem、33.5 Putting Them Together（PDF p655–661 顶，书页 628–634），含 Fig 33.1–33.4。
+**下一批指针**：全书 86 批已全部转录完成，无剩余批次。90-02 已录完：A.9 Absolute Values and Logarithms … A.15 Constrained Optimization，0 编号图、0 表、0 脚注，PDF p791 中–p795，书页 A6 中–A10。90-01 已录完：A.1 Functions … A.8 Slopes and Intercepts，Fig A.1/A.2，0 脚注，PDF p786–p791 顶，书页 A1–A6 顶。38-05 已录完：38.8 Asymmetric Information，EXAMPLE Monitoring Costs、The Grameen Bank，注 7，Summary 8 条＋Review Questions 5 题，0 编号图，PDF p781–785，书页 754–758；第 38 章 Asymmetric Information 五批收官。38-04 已录完：38.7 Incentives，EXAMPLE Voting Rights in the Corporation、Chinese Economic Reforms，注 6，0 编号图，PDF p776–781，书页 749–754。38-03 已录完：38.6 Signaling，EXAMPLE Sheepskin Effect，注 3/4/5，0 编号图，PDF p772–776，书页 745–749。38-02 已录完：38.3 Adverse Selection＋38.4 Moral Hazard＋38.5 Moral Hazard and Adverse Selection，0 编号图，0 新脚注，PDF p768–772，书页 741–745。38-01 已录完：章首引言＋38.1 The Market for Lemons＋38.2 Quality Choice，Fig 38.1，注 1/2，PDF p764–768，书页 737–741。37-04 已录完：37.10 Examples of VCG＋37.11 Problems with the VCG＋Summary＋Review Questions＋Appendix，式 (37.2)，0 编号图，PDF p759–763，书页 732–736；第 37 章 Public Goods 四批收官。37-03 已录完：37.8 Voting＋37.9 The Vickrey-Clarke-Groves Mechanism，Fig 37.3，EXAMPLE Agenda Manipulation，注 3，PDF p754–759，书页 727–732。37-02 已录完：37.4 Different Levels of the Public Good＋37.5 Quasilinear Preferences and Public Goods＋37.6 The Free Rider Problem＋37.7 Comparison to Private Goods，Fig 37.1/37.2，EXAMPLE Pollution Revisited，PDF p747–754，书页 720–727。37-01 已录完：章首引言＋37.1 When to Provide a Public Good?＋37.2 Private Provision of the Public Good＋37.3 Free Riding，Table 37.1 博弈矩阵表图，注 1/2，式 (37.1)，PDF p740–747，书页 713–720。
 
 ## 成品排版规范（摘要）
 

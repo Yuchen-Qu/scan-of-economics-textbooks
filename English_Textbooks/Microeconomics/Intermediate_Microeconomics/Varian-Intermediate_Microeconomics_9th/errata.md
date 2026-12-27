@@ -61,7 +61,19 @@
 | 31 Summary 11 | 626／599 | Summary 第 11 条 | “Conventional game theory predicts very unfairm divisions.” | 多排一个 m，标准拼法 unfair | 照印保留（未改） |
 | 31 Summary 12 | 626／599 | Summary 第 12 条 | “…will punish those who behave unfairly, even if harms themselves.” | 缺主语，应为 even if it harms themselves | 照印保留（未改） |
 | 31 Note 11 | 619／592 | 脚注 11 作者署名 | “D. Kahneman, J. L. Kitsch, and R. Thaler, 1990…” | 作者名疑误，应为 J. L. Knetsch（待核） | 照印保留（未改） |
+| 36.8 A Model of Two-sided Markets | 732／705 | generalize 句 | “Let us generalize the model used in section 34.5 to apply to two-sided markets.” | 章节号存疑：本章承接的 reservation price × n 模型出自 36.5 Markets with Network Externalities，34 章为 Welfare，“34.5” 疑为 “36.5” 之误；像素 1:1 确认原书印 34.5 | 照印保留（未改） |
 
+| 36.9 EXAMPLE Video Rental | 735／708 | 新旧片出租期段 | “New releases are rented for short periods, since the the profits from other renters being excluded are very substantial.” | 重复定冠词 the，应为 since the profits | 照印保留（未改） |
+| 36.10 Sharing Intellectual Property | 736／709 | clubs 分组段 | “the consumers with high values associate with each other, and the consumers with low-values associate with each other.” | 连字符不对称：high values 无连字符、low-values 有连字符，标准写法应为 low values | 照印保留（未改） |
+| 36.10 EXAMPLE Online Two-sided Markets | 738／711 | eBay 段末 | “…now sells a variety of mechandise.” | 拼写变体，标准拼法 merchandise | 照印保留（未改） |
+| 36 Summary 2 | 738／711 | 小结第 2 条 | “…then they will both set their prices lower than they would than if they set them independently.” | 重复连词 than，应为 lower than they would if | 照印保留（未改） |
+| 37.1 | 744／717 | 财富分布段 | “It perfectly possible that for some distributions of wealth $r_1 + r_2 > c$, and for other distributions of wealth $r_1 + r_2 < c$.” | 缺系动词 is，应为 “It is perfectly possible” | 照印保留（未改） |
+| 38.2 | 767／740 | 均衡区间段后句 | “Any value of q between 1 and 7/12 is an equilibrium.” | 区间语序颠倒：按模型 $q\in[7/12,1]$，应为 between 7/12 and 1（前句 “between 7/12 and 1” 正确），像素 1:1 确认原书印 1 and 7/12 | 照印保留（未改） |
+| 38.6 EXAMPLE Sheepskin | 776／749 | 第 16 年教育回报段 | “the economic return to the 16th year of schooling are about three times as high as the return to the 15th year of schooling.” | 主谓不一致：return 单数，应为 is；像素 1:1 确认原书印 are | 照印保留（未改） |
+| 38.7 EXAMPLE Voting Rights | 780／753 | 公司利润段首句 | “If a corporation produces $X$ dollars of profit in a given years…” | 单复数误植，应为 given year；像素 1:1 确认原书印 years | 照印保留（未改） |
+| 38 Summary 1 | 784／757 | Summary 第 1 条 | “the nature of market equilbrium.” | 拼写缺 i，标准拼法 equilibrium | 照印保留（未改） |
+| 38 Summary 6 | 784／757 | Summary 第 6 条 | “Investment in signals may be privately beneficial but publically wasteful.” | 拼写变体，标准拼法 publicly | 照印保留（未改） |
+| 38.8 EXAMPLE Grameen | 783／756 | 第三条 bullet 末 | “The moneylender is in a better position to monitor the progress of the loan payments to insure repayment.” | ensure/insure 混用，“确保”义标准为 ensure，照印待核 | 照印保留（未改） |
 ## 体例异常（另起一组）
 
 > 三选项/五选项等选项个数异常、题号缺号等，不属疑误，照印不补不删，记于此组。

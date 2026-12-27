@@ -7,7 +7,7 @@
 
 **规范基准**：scanned-book-to-markdown（2026-12-25 口径）；本文档按该口径编写，口径变更见 §9 变更记录。
 
-> **当前批：33-01 已录（2026-12-26），第 33 章 Production 首批（33.1–33.5，Fig 33.1–33.4，PDF p655–661 顶，书页 628–634），本章 1/3 批完成。** 下一批 33-02 Production（33.6–33.10，PDF p661 末起）。
+> **当前批：90-02 已录（2026-12-27），Mathematical Appendix 后半 A.9–A.15（Absolute Values … Constrained Optimization，PDF p791 中–p795，书页 A6 中–A10）。** 全书 86 批全部收官；Answers、Index 不转录。
 
 ## 1. 项目身份
 
@@ -99,21 +99,35 @@
 | 32-02 | Exchange | 609–615 | 636–642 | 5 | 1 | ✓ |
 | 32-03 | Exchange | 615–627 | 643–654 | 8 | 4 | ✓ |
 | 33-01 | Production | 628–634 | 655–661 | 5 | 4 | ✓ |
-| 33-02 | Production | 634–641 | 661–668 | 5 | 4 | — |
-| 33-03 | Production | 641–649 | 668–676 | 4 | 2 | — |
-| 34-01 | Welfare | 650–662 | 677–689 | 6 | 2 | ✓ |
-| 35-01 | Externalities | 663–685 | 690–712 | 7 | 2 | — |
-| 36-01 | Information Technology | 686–712 | 713–739 | 10 | 2 | — |
-| 37-01 | Public Goods | 713–736 | 740–763 | 11 | 3 | ✓ |
-| 38-01 | Asymmetric Information | 737–758 | 764–785 | 8 | 2 | — |
+| 33-02 | Production | 634–641 | 661–668 | 5 | 4 | ✓ |
+| 33-03 | Production | 641–649 | 668–676 | 4 | 2 | ✓ |
+| 34-01 | Welfare | 650–654 | 677–682 | 2 | 0 | ✓ |
+| 34-02 | Welfare | 655–658 | 682–685 | 3 | 2 | ✓ |
+| 34-03 | Welfare | 659–662 | 686–689 | 1 | 1 | ✓ |
+| 35-01 | Externalities | 663–668 | 690–696 | 2 | 2 | ✓ |
+| 35-02 | Externalities | 669–677 | 696–705 | 3 | 1 | ✓ |
+| 35-03 | Externalities | 678–685 | 705–712 | 2 | 1 | ✓ |
+| 36-01 | Information Technology | 686–693 | 713–720 | 2 | 0 | ✓ |
+| 36-02 | Information Technology | 693–699 | 720–726 | 3 | 1 | ✓ |
+| 36-03 | Information Technology | 700–706 | 727–734 | 3 | 4 | ✓ |
+| 36-04 | Information Technology | 707–712 | 733–739 | 2 | 0 | ✓ |
+| 37-01 | Public Goods | 713–720 | 740–747 | 3 | 1 | ✓ |
+| 37-02 | Public Goods | 720–727 | 747–754 | 4 | 2 | ✓ |
+| 37-03 | Public Goods | 727–732 | 754–759 | 2 | 1 | ✓ |
+| 37-04 | Public Goods | 732–736 | 759–763 | 2 | 0 | ✓ |
+| 38-01 | Asymmetric Information | 737–741 | 764–768 | 2 | 1 | ✓ |
+| 38-02 | Asymmetric Information | 741–745 | 768–772 | 3 | 0 | ✓ |
+| 38-03 | Asymmetric Information | 745–749 | 772–776 | 1 | 0 | ✓ |
+| 38-04 | Asymmetric Information | 749–754 | 776–781 | 1 | 0 | ✓ |
+| 38-05 | Asymmetric Information | 754–758 | 781–785 | 1 | 0 | ✓ |
 
 补充单元（不在上表连续编号内；编号为罗马/A 系列，不参与正文连续页码对账）：
 
 | 批号 | 单元 | 后置编号 | PDF 页 | 状态 |
 | --- | --- | --- | --- | --- |
 | 00-01 | Preface | 罗马 XX–XXV | 20–26 | 已录（2026-12-25） |
-| 90-01 | Mathematical Appendix（前半：Functions…Slopes and Intercepts） | A1–A5 | 786–790 | 未扫描 |
-| 90-02 | Mathematical Appendix（后半：Absolute Values…Constrained Optimization） | A6–A10 | 791–795 | 未扫描 |
+| 90-01 | Mathematical Appendix（前半：A.1 Functions … A.8 Slopes and Intercepts） | A1–A6（顶） | 786–791（顶） | 已录（2026-12-27） |
+| 90-02 | Mathematical Appendix（后半：A.9 Absolute Values … A.15 Constrained Optimization） | A6（中）–A10 | 791（中）–795 | 已录（2026-12-27） |
 
 ### 逐批记录
 
@@ -665,8 +679,21 @@
 - **自查**：`audit_md.py` PASS（4 图引用解析 0 失败；4 条 $$ 成对；tag 0；脚注空集；无格式化损伤；未命中词均为行末断词碎片，p661 未命中属 33.6 边界归 33-02）；`check_figure_edges.py` OK（4 张 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF-8 无 BOM、LF 行尾。
 - **备注**：本批无新登记照印疑误。止于 33.5 末句 "the decisions will reflect the marginal values that consumers place on the goods."；下一批 33-02 收 33.6–33.10（Fig 33.5–33.8）。
 
+#### 33-02 Production（PDF p661 末–668 上半，书页 634–641；第二批 33.6–33.10）
 
+- **状态**：已完成（第 33 章 2/3 批）；成品 `markdown/3301-chapter33.md` 追加；4 图（Fig 33.5–33.8，33.8 为 A/B/C 三面板作一张）、0 表、无脚注。
+- **内容**：33.6 Different Technologies（递减报酬→递减规模报酬；CRS 单投入生产函数为过原点直线、竞争厂商零利润；IRS 下平均成本>边际成本、负利润、不存在使需求=供给的价格；**nonconvexity** 生产集非凸；凸技术凸偏好下价格已足，非凸需远离当前位置的斜率信息；小范围 IRS 无碍竞争市场）；33.7 Production and the First Welfare Theorem（生产经济 First Theorem：竞争均衡 Pareto 有效；三点保留意见：与分配无关、均衡须存在、排除 **production externalities** 与 **consumption externalities**）；33.8 Production and the Second Welfare Theorem（生产集也须凸，排除 IRS；CRS/DRS 下 Second Theorem 成立，需再分配禀赋与所有权份额）；33.9 Production Possibilities（另商品 fish；**production possibilities set** 与 **production possibilities frontier**；Robinson 10 磅鱼/20 磅椰子每小时，$F=10L_f$、$C=20L_c$、$L_c+L_f=10$，解得 $F/10+C/20=10$；**marginal rate of transformation**，2:1）；33.10 Comparative Advantage（Friday 20 磅鱼/10 磅椰子每小时，$F/20+C/10=10$；Friday MRT $-1/2$、Robinson MR $-2$；Friday 鱼、Robinson 椰子各有 **comparative advantage**；联合生产可能性集先按 Friday 斜率 $-1/2$ 后 Robinson 斜率 $-2$，单一 kink；多种方式呈 rounded 结构）。
+- **强调**：加粗 nonconvexity、production externalities、consumption externalities、production possibilities set、production possibilities frontier、marginal rate of transformation、comparative advantage；斜体 no、output、linear、kink、rounded。
+- **自查**：`audit_md.py` PASS（8 图引用解析 0 失败；24 条 $$ 成对；tag 0；脚注空集；无格式化损伤；未命中词均为断词碎片，p668 未命中属 33.11 边界归 33-03）；`check_figure_edges.py` OK（8 张 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 33.10 末句 "as depicted in Figure 33.7."；下一批 33-03 收 33.11–33.14＋Summary、Review Questions、Appendix（Fig 33.9–33.10）。
 
+#### 33-03 Production（PDF p668 下半–676，书页 641–649；收官批 33.11–33.14＋Summary/RQ/Appendix）
+
+- **状态**：已完成（第 33 章 3/3 批收官）；成品 `markdown/3301-chapter33.md` 追加；2 图（Fig 33.9–33.10）、0 表、无脚注。
+- **内容**：33.11 Pareto Efficiency（总消费束 $(X^1,X^2)$、Edgeworth box 套在生产可能性前沿上；Pareto set＝相互相切轨迹；消费 MRS 相等到 MRT；MRS=1、MRT=2 例；均衡生产点与均衡消费点）；33.12 Castaways, Inc.（Robinson/Friday 两股东、四商品；利润最大化问题 $\max p_C C+p_F F-w_C L_C-w_F L_F$；$L^*=w_C L_C^*+w_F L_F^*$；$\pi=p_C C+p_F F-L^*$；等利润线 $C=(\pi+L^*)/p_C-p_F F/p_C$；相切条件 MRT=$-p_F/p_C$；任意多家厂商同价同条件；价格比衡量 MRT＝机会成本）；33.13 Robinson and Friday as Consumers（工资＋股息回流、Walras' law 变体；MRS＝价格比＝MRT；价格是相对稀缺性信号，含技术稀缺与消费稀缺）；33.14 Decentralized Resource Allocation（私人效用目标与社会效率目标；凸禀赋再分配下 Second Theorem；竞争市场去中心化、利润信号；逐个体决策）；Summary 7 条；Review Questions 5 条（RQ1 椰子 \$6/鱼 \$3 比价）；Appendix（$X^1=x_A^1+x_B^1$、$X^2=x_A^2+x_B^2$；**transformation function** $T(X^1,X^2)=0$；MRT=$dX^2/dX^1=-(\partial T/\partial X^1)/(\partial T/\partial X^2)$；双人效用最大化问题、Lagrangian、四 FOC、两比率式得 MRS=MRT）。
+- **强调**：加粗 isoprofit lines、transformation function；斜体 given、transformed、decentralized、private、social。
+- **自查**：`audit_md.py` PASS（10 图引用解析 0 失败；62 条 $$ 成对；tag 0；脚注空集；无格式化损伤；未命中词均为断词碎片）；`check_figure_edges.py` 目视复核 OK（CUT 报警经回 orig 顶行确认是蓝外框线残留、非切字，BAND=0；GRAYBG 为图版自身浅蓝底）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 Appendix 末句 "there would be some way to increase that individual's utility while not affecting anyone else's consumption."；第 33 章 Production 三批全部收官，下一批 34-01 Welfare（PDF p677 起）。
 
 > 第 7 章含两个 "Optional" 小节（p152、p156，对应 Checking WARP 与 How to Check SARP）；随所在合并批转录，不单独跳过，章开工目视复核标题归属。附录两半的具体切页在附录开工时按小节边界核定。
 
@@ -718,3 +745,160 @@
 - **2026-12-25**：批次粒度改拍板为**每批 3–5 个完整小节**（对齐中文版粒度）：正文按 3–5 节/批分组为 **83 批** ＋ 前言 1 批 ＋ 数学附录 2 批 ＝ **全书 86 批**；章内逐批小节分组留待各章开工细表在 3–5 内核定。
 - **2026-12-25**：前 23 章插图按新裁图口径返工重裁（图注散文＋外框线不入图，只留图体；面板标号/轴标签/曲线保留；面板浅蓝底保留）。ch23 先完成：10 张重裁落盘，边检切字 0、audit PASS，新窗口 `ch23\misc\wins23_rework.json`；ch13–22 有 wins 与渲染页照同法，ch10–12 有页无 wins 需反推窗口，ch01–09 需先重渲染。md 正文与斜体图注行不动。
 - **2026-12-25**：ch22 Cost Curves 返工完成：11 张重裁落盘，边检切字 0、audit PASS，新窗口 `ch22\misc\wins22_rework.json`。多面板图（22-1/22-5/22-10）面板标号与两栏底部标签保留；底边/右侧标签以页内墨迹行/列探测定位干净白带，避免带入图注散文。
+
+#### 34-01 Welfare（PDF p677–682 顶，书页 650–654；首批 章首＋34.1＋34.2）
+
+- **状态**：已完成（第 34 章 1/3 批）；成品 `markdown/3401-chapter34.md` 新建；0 图、2 表（Table 34.1、34.2）、脚注 1–3。
+- **内容**：章首两段（Pareto 效率不涉及福利分配、多解间如何选择；welfare function 给不同效用分布排序）；34.1 Aggregation of Preferences（分配 x/y、社会偏好；多数投票悖论 Table 34.1 三人三方案 x≻y≻z≻x、投票顺序操纵；排序投票 Table 34.2 引入 z 后 x/y 排序翻转；两种投票都可被操纵；Arrow 不可能定理：满足一致性、全员一致、无关方案独立性三条即独裁）；34.2 Social Welfare Functions（效用 u_i(x)、效用加总 sum u_i；社会福利函数 W(u_1,...,u_n) 关于各效用递增；classical utilitarian/Benthamite、weighted-sum-of-utilities、minimax/Rawlsian min{u_1,...,u_n}）。
+- **强调**：加粗 welfare function、social preference、Arrow's Impossibility Theorem、social welfare function、classical utilitarian、Benthamite、weighted-sum-of-utilities welfare function、minimax、Rawlsian；斜体 unique。
+- **自查**：`audit_md.py` PASS（0 图引用；8 条 $$ 成对；tag 0；脚注标记与定义双向匹配 [1,2,3]；无格式化损伤；未命中词均为断词碎片；p682 的 34.3 段归 34-02，属边界误报）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 34.2 末句 "increasing in each consumer's utility."；下一批 34-02 收 34.3 Welfare Maximization、34.4 Individualistic Social Welfare Functions、34.5 Fair Allocations（Fig 34.1–34.2）。
+
+#### 34-02 Welfare（PDF p682 中段–686 顶，书页 655–658；34.3＋34.4＋34.5）
+
+- **状态**：已完成（第 34 章 2/3 批）；成品 `markdown/3401-chapter34.md` 追加；2 图（Fig 34.1、34.2）、0 表、脚注 4。
+- **内容**：34.3 Welfare Maximization（记号 $x_i^j$、分配向量 **x**；福利最大问题 $\max W(u_1(\mathbf{x}),\dots,u_n(\mathbf{x}))$ 受各商品总量约束；福利最大必为 Pareto 有效；效用可能性集/前沿、isowelfare curves、Welfare maximum；凸集下前沿每点都是加权和福利最大）；34.4 Individualistic Social Welfare Functions（$W=W(u_1(x_1),\dots,u_n(x_n))$，个体主义/Bergson–Samuelson 福利函数；无消费外部性、竞争均衡与 Pareto 有效相互对应；福利最大与竞争均衡相互对应）；34.5 Fair Allocations（平等分割、对称性；平等分割未必 Pareto 有效；A/B/C 交易例中 B 嫉妒 A，交易破坏原对称；寻求既 Pareto 有效又公平的分配）。
+- **强调**：加粗 utility possibilities set、utility possibilities frontier、isowelfare curves、individualistic welfare function、Bergson-Samuelson welfare function、fair allocations、envy；斜体 any、symmetric。
+- **自查**：`audit_md.py` PASS（图引用 2；18 条 $$ 成对；tag 0；脚注标记与定义双向匹配 [1,2,3,4]；无格式化损伤；p683/685/686 未命中词为断词碎片，p686 下半 34.6 内容归 34-03 属边界误报）；边检 CUT=0、BAND=0（GRAYBG 为图版自身浅蓝底，提示项）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 34.5 末句 "Is there any way to get an allocation that is both Pareto efficient and equitable at the same time?"；下一批 34-03 收 34.6 Envy and Equity、Summary、Review Questions、Appendix（Fig 34.3）。
+
+#### 34-03 Welfare（PDF p686 中段–689，书页 659–662；收官批 34.6＋Summary＋RQ＋Appendix）
+
+- **状态**：已完成（第 34 章 3/3 批，本章收官）；成品 `markdown/3401-chapter34.md` 收官；1 图（Fig 34.3）、0 表、无新脚注。
+- **内容**：34.6 Envy and Equity（equitable/envies/fair allocation 定义；Edgeworth box 中 swapped allocation 判定公平；竞争均衡从平等分割出发必为公平分配，偏好公式与预算不等式反证矛盾）；Summary 5 条；Review Questions 5 条；Appendix（个体主义福利最大化问题、Lagrangian、四 FOC、两比率式得 MRS=MRT，与 Pareto 有效一阶条件一致）。
+- **强调**：加粗 equitable、envies、fair allocation；斜体 everyone、best off。
+- **自查**：`audit_md.py` PASS（图引用 3；40 条 $$ 成对；tag 0；脚注标记与定义双向匹配 [1,2,3,4]；无格式化损伤；p686/688/689 未命中词为断词碎片）；边检 CUT=0、BAND=0（GRAYBG 为图版自身浅蓝底，提示项）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 Appendix 末句 "welfare maxima and Pareto efficient allocations have to satisfy the same first-order conditions."；下一批 35-01 Externalities（PDF p690 起）。
+
+#### 35-01 Externalities（PDF p690–696 顶，书页 663–668；首批 章首＋35.1＋35.2）
+
+- **状态**：已完成（第 35 章 1/3 批）；成品 `markdown/3501-chapter35.md` 新建；2 图（Fig 35.1、35.2）、0 表、脚注 1（Coase）。
+- **内容**：章首外部性定义（consumption/production externality、negative/positive；市场缺失导致问题）；35.1 Smokers and Nonsmokers（Edgeworth box 烟民/不吸烟者模型，money 横轴、smoke 纵轴；禀赋 E/E′、均衡 X/X′、契约曲线；产权界定不清导致外部性低效）；35.2 Quasilinear Preferences and the Coase Theorem（拟线性偏好无收入效应，外部性有效量独立于产权分配）。
+- **强调**：加粗 consumption externality、production externality、quasilinear、Coase Theorem；斜体 negative、positive、not，以及整句 "The practical problems with externalities generally arise because of poorly defined property rights."。
+- **自查**：`audit_md.py` PASS（图引用 2；$$ 0 对；tag 0；脚注标记与定义双向匹配 [1]；无格式化损伤；p690–695 未命中词为断词碎片，p696 未命中词均属 35.3 归 35-02 边界误报）；边检两张 CUT 为图版浅蓝底外沿灰度触发的误报，1:1 目视标签与框线完整、无切字（GRAYBG 为图版自身浅蓝底，提示项）；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。止于 35.2 末句 "the amount of the externality—the amount of smoke—will be independent of the distribution of wealth."；下一批 35-02 Externalities（35.3 Production Externalities＋35.4 Interpretation of the Conditions＋35.5 Market Signals，Fig 35.3，脚注 2–3）。
+
+#### 35-02 Externalities（PDF p696 中段–705 顶，书页 669–677；35.3＋35.4＋35.5）
+
+- **状态**：已完成（第 35 章 2/3 批）；成品 `markdown/3501-chapter35.md` 追加；1 图（Fig 35.3）、0 表、脚注 2/3/4。
+- **内容**：35.3 Production Externalities（钢铁厂 S 与渔业 F 成本函数；独立厂 FOC；合并厂内部化、社会成本条件；式 35.1–35.3，私人边际成本为零 vs 社会边际成本合计为零；Fig 35.3 私人/社会最优污染量）；EXAMPLE: Pollution Vouchers（排污配额交易、两企业边际减排成本均等化）；35.4 Interpretation of the Conditions（征税即 Pigouvian tax；缺失市场；产权双向配置等价，式 35.4–35.11）；35.5 Market Signals（兼并激励内化外部性，市场信号自发纠正）；EXAMPLE: Bees and Almonds（杏仁授粉市场跨州引入蜂群）。
+- **强调**：加粗 social cost、internalized、sum、private costs、Pigouvian tax；斜体 less、negative、same、more than、already、would，以及整句 "The objective of profit maximization itself should encourage the internalization of production externalities."。
+- **自查**：`audit_md.py` PASS（图引用 3；66 条 $$ 成对；tag 11 个 = 式 35.1–35.11；脚注标记与定义双向匹配 [1,2,3,4]；无格式化损伤；p697/p703 未命中 0；p699 未命中为图内标签；p705 未命中词均属 35.6 归 35-03 边界误报）；边检 Fig 35.3 无 CUT/BAND（GRAYBG 为图版自身浅蓝底）；Fig 35.1/35.2 顶部 CUT 仍为浅蓝底灰度误报，1:1 目视完整；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。脚注 4（Anna Oberthur, AP）随 Bees and Almonds 例归本批；止于 35.5 末句 "in 2004, bee pollination services sold for $54 per hive."；下一批 35-03 Externalities（35.6 The Tragedy of the Commons＋35.7 Automobile Pollution＋Summary＋Review Questions，Fig 35.4，脚注 5–8）。
+
+#### 35-03 Externalities（PDF p705 顶–712，书页 678–685；35.6＋35.7＋Summary＋RQ，收官批）
+
+- **状态**：已完成（第 35 章 3/3 批收官）；成品 `markdown/3501-chapter35.md` 追加；1 图（Fig 35.4）、0 表、脚注 5/6/7/8。
+- **内容**：35.6 The Tragedy of the Commons（村庄公共牧场两机制对比：私有最优 $\max_c f(c)-ac$，条件 $MP(c^*)=a$；公共自由进入直到平均产品等于 $a$，牛数 $\hat c$ 满足 $f(\hat c)/\hat c=a$；自由进入零利润条件 $f(\hat c)-a\hat c=0$；Fig 35.4 AP/MP 曲线、Efficient/Equilibrium output）；EXAMPLE: Overfishing（国际水域过度捕捞、新英格兰渔业管理委员会限额）；EXAMPLE: New England Lobsters（龙虾产卵雌虾/规格回捕、缅因丰收与南部衰退、海胆/变暖水温）；35.7 Automobile Pollution（White 控污成本 $600 设备＋$180 维护＋$670 油耗/无铅汽油＝$1450（1981 美元）；现行标准两问题：一刀切、责任在厂商不在使用者；替代方案 effluent fees，年检＋里程表＋排放检测按里程收费）；Summary 7 条、Review Questions 4 条。
+- **强调**：加粗 social cost；斜体 other、everyone、effluent fees；刊名/书名斜体（Science、New York Times、The Economist、White 专著）。
+- **自查**：`audit_md.py` PASS（图引用 4；74 条 $$ 成对；tag 11 个 = 式 35.1–35.11；脚注标记与定义双向匹配 [1,2,3,4,5,6,7,8]；无格式化损伤；p706/p712 未命中 0，其余未命中词均为换行断词碎片）；边检 Fig 35.4 无 CUT/BAND（GRAYBG 为图版自身浅蓝底，提示项）；Fig 35.1/35.2 顶部 CUT 仍为前批浅蓝底灰度误报，1:1 目视完整；CR=0、UTF-8 无 BOM、LF 行尾。
+- **备注**：本批无新登记照印疑误。脚注 5（G. Hardin, *Science*）、6（NYT "Plenty of Fish in the Sea?"）、7（*The Economist* "Claws!"＋Cornelia Dean, NYT）、8（Lawrence White 专著）；止于 RQ 4 "what methods exist for achieving the efficient level of use?"；第 36 章 Information Technology 起于 p713 不录；下一批 36-01 Information Technology（PDF p713 起，开工细表待核定）。
+
+#### 36-01 Information Technology（PDF p713–720 中部，书页 686–693；章首＋36.1＋36.2）
+
+- **状态**：已完成（第 36 章 1/4 批）；成品 `markdown/3601-chapter36.md` 新建；0 图、0 表、脚注 1/2/3/4。
+- **内容**：章首导语（信息经济／信息革命／技术革命；bits 与 atoms 之辩；经济学仍以 people/goods 为核心，网络、转换成本、权利管理三模型）；36.1 Systems Competition（**complements**；IT 系统多组件互补；left/right shoes 类比；与 complementors 竞争同样重要；Apple 软件开发者关系）；36.2 The Problem of Complements（CPU＋OS 互补品定价；Intel/Motorola、IBM/Motorola/Apple PowerPC、Apple OS/IBM AIX、BSD/GNU-Linux；需求 $D(p_1+p_2)$；两厂商利润最大化问题 $\max_{p_1}(p_1-c_1)D(p_1+p_2)-F_1$、$\max_{p_2}(p_2-c_2)D(p_1+p_2)-F_2$；线性需求 $D(p)=a-bp$；忽略边际成本；反应函数 $p_1=(a-bp_2)/2b$、$p_2=(a-bp_1)/2b$；Nash 均衡 $p_1=p_2=a/3b$，系统价 $p_1+p_2=2a/3b$；合并一体化厂商 $\max_p p(a-bp)$，定价 $p=a/2b$；合并后价更低、联合利润更高；互补品垄断合并降本增利的 Cournot 结果；### Relationships among Complementors（捆绑销售 Apple；收入分成 Boeing/GE；DVD Sony/Philips 广泛授权；"commoditize the complement"；标准化推高硬件竞争）；### EXAMPLE: Apple's iPod and iTunes（60 亿首歌、70%/88% 份额；剃须刀—刀片模型反转；iTunes 99 美分→2009-03 部分新歌 $1.29；versioning 差异定价）；### EXAMPLE: Who Makes an iPod?（451 零件；30GB 视频 iPod $299；东芝硬盘 $73、显示屏 $20、多媒体芯片 $8、控制芯片 $5、中国组装 $4；$163 由美国公司/工人获取：分销零售 $75、Apple $80、本土元件商 $8；日本 $26、韩国 <$1；中国组装仅 1% 却计 $150 双边贸易逆差；比较优势）；### EXAMPLE: AdWords and AdSense（**complementarity**；搜索定向／上下文定向广告；按点击拍卖定价；收入分成；AdSense 激励内容生产反哺搜索）。
+- **强调**：加粗 information economy／technological revolution／economic、complements、Nash equilibrium、complementarity；斜体 goods、information、kind、people、these、systems、either、both、less、and、independent、always；书名/刊名斜体（*Information Rules: A Strategic Guide to the Network Economy*、*Co-opetition*、*Communications of the ACM*）。
+- **自查**：`page_check.py` p713–719 缺 0、白 0（7 页；p720 补渲 1 页核定 36.2/36.3 边界）；`audit_md.py` PASS（图引用 0；30 条 $$ 成对；tag 0 个；脚注标记与定义双向匹配 [1,2,3,4]；无格式化损伤；未命中项为行末断词碎片，p720 未命中词均属 36.3 归 36-02 边界误报）；本批 0 图，无边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记照印疑误。脚注 1（Shapiro & Varian, *Information Rules*）、2（Cournot，见 Ch 28）、3（Brandenburger & Nalebuff, *Co-opetition*）、4（Linden/Kraemer/Dedrick, *Communications of the ACM* 52(3), 140–144）；止于 AdWords/AdSense 末句 "Google makes its search service more valuable."；下一批 36-02（36.3 Lock-In＋36.4 Network Externalities＋36.5 Markets with Network Externalities，Fig 36.1，脚注 5–7）。
+#### 36-02 Information Technology（PDF p720 下部–726，书页 693–699；36.3＋36.4＋36.5）
+
+- **状态**：已完成（第 36 章 2/4 批）；成品 `markdown/3601-chapter36.md` 追加；1 图（Fig 36.1）、0 表、脚注 5/6/7。
+- **内容**：36.3 Lock-In（**lock-in**；Macintosh→Windows 转换成本；锁定用户需求无弹性、卖方抬价；买方议价＋卖方前期竞争折扣；ISP 例；### A Model of Competition with Switching Costs：服务成本 $c$、转换成本 $s$、首月折扣 $d$、月利率 $r$；切换条件 $(p-d)+p/r+s<p+p/r$； indifferent 条件 $(p-d)+s=p$，故 $d=s$；零利润条件 (36.1) $(p-s)-c+(p-c)/r=0$；整理 (36.2) $p-c+(p-c)/r=s$；(36.3) $p=c+\frac{r}{1+r}s$； markup 与转换成本成比例；AOL 广告收入；含广告的零利润 (36.4) $(p-s)+a-c+(p+a-c)/r=0$；解 $p=c-a+\frac{r}{1+r}s$；净服务成本 $c-a$）；### EXAMPLE: Online Bill Payment（银行免费/付费吸引网银；Bank of America 研究转换率降 80%；脚注 5）；### EXAMPLE: Number Portability on Cell Phones（携号前限制转换成本；免费手机/免费分钟/rollover/cell-to-cell 折扣；行业游说；FCC 施压；2003-06 Verizon 转向，满意度领先最终获益；服务质量才是留存关键）；36.4 Network Externalities（**externalities**／**Network externalities**；fax/modem 互通互补；VCR/录像带间接互补；脚注 6 utility 可依赖其他用户身份）；36.5 Markets with Network Externalities（1000 人按 $v=1,\ldots,1000$ 索引，**reservation price**；标准需求 $1000-p$；网络外部性下估值 $vn$；边际 indifferent 者 $\hat v$，(36.5) $p=\hat v n$；(36.6) $n=1000-\hat v$；均衡条件 $p=n(1000-n)$；需求驼峰；CRS 供给为水平平均成本线；三交点：低水平均衡 $n^*=0$（pessimistic expectations）、中间小网络均衡、高水平均衡 $n_H$；Fig 36.1 需求驼峰＋水平供给＋三黑点；脚注 7 $n$ 应理解为预期消费人数）。
+- **强调**：加粗 lock-in、externalities、Network externalities、reservation price；斜体 inelastic、initial、monthly、net、number、identity、each、higher、expected；刊名斜体（*Wall Street Journal*）。
+- **自查**：`page_check.py` p721–726 缺 0、白 0（6 页；p720 已在 36-01 渲染，核定 36.2/36.3 边界）；`audit_md.py` PASS（图引用 1 全解析；50 条 $$ 成对；tag 6 个 = 式 36.1–36.6；脚注标记与定义双向匹配 [1,2,3,4,5,6,7]；无格式化损伤；未命中项为行末断词碎片，p726 未命中词均属 36.6 归 36-03 边界误报）；边检 Fig 36.1：CUT top/left/right 经回源三边放大目视确认为浅蓝底抗锯齿误报，无切字；GRAYBG 为图版自身浅蓝底；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记照印疑误。注意式 (36.3) 与广告解式分母为 $1+r$（文字层误识为 $1+rs$，以渲染像素为准）。脚注 5（Michelle Higgins, *Wall Street Journal*, 2002-09-04）、6（utility 依赖身份）、7（$n$ 为预期消费人数）；止于高水平均衡 $n_H$ 段 "even though the market is very large."；下一批 36-03（36.6 Market Dynamics＋36.7 Implications＋36.8 Two-sided Markets，Fig 36.2/36.3/36.4/36.5）。
+
+#### 36-03 Information Technology（PDF p727–734，书页 700–706；36.6＋36.7＋36.8）
+
+- **状态**：已完成（第 36 章 3/4 批）；成品 `markdown/3601-chapter36.md` 追加；4 图（Fig 36.2/36.3/36.4/36.5）、0 表、脚注 8。
+- **内容**：36.6 Market Dynamics（低水平/高水平均衡稳定、中间均衡不稳定；成本随技术进步下降；扰动越过不稳定均衡后升至高水平均衡；critical mass；传真机 12 年价格与出货量折线 Fig 36.4；### EXAMPLE: Computer Software（Adobe PostScript 允许竞品 clone 成行业标准、保留高利润专有技术；Acrobat Reader 免费；Netscape 免费浏览器 "lost money on every sale, but made up for it in volume"）；脚注 8 Economides & Himmelberg 传真市场 critical mass，另引 Katz & Shapiro 网络效应综述）；36.7 Implications of Network Externalities（critical mass 早期培育；政府政策：Internet 由 NSF 连 12 台超算起步，网络外部性致邮件互通；Yellow Pages $14 billion 行业、电话公司份额 95%→85%、Yellow Book 降价抢发；Radio Ads 1910 ship-to-shore、David Sarnoff "radio music box"、*Wireless World* 刊名斜体；五种融资方式 bullet：general taxation／public donations／hardware makers subsidize content／advertising-supported／vacuum tube tax；真空管税胜出；BBC 电视税、NPR 捐赠；1922 年 30 家电台/10 万收音机，1923 年 556 台/50 万接收机）；36.8 Two-sided Markets（**two-sided market**；*indirect* 斜体；Blu-ray／信用卡／PDF Reader/Distiller 例；razor-blade 类比；Apple iPod+iTunes 送 blades 卖 razors；模型：$U_1=v_1n_2$、$U_2=v_2n_1$；边际采用者 $\hat v_1 n_2=p_1$、$\hat v_2 n_1=p_2$；$n_1=1000-\hat v_1$、$n_2=1000-\hat v_2$；联立 $(1000-n_1)n_2=p_1$、$(1000-n_2)n_1=p_2$；恒等均衡 $n_1=n_2=0$；一般情形三均衡，Fig 36.5 相图向量场＋三黑点）。
+- **强调**：加粗 two-sided market；斜体 indirect；刊名斜体（*Wireless World*、*Journal of Economic Perspectives*）。
+- **自查**：`page_check.py` p727–734 缺 0、白 0；`audit_md.py` PASS（图引用 5 全解析；62 条 $$ 成对；tag 6 个 = 式 36.1–36.6；脚注标记与定义双向匹配 [1,2,3,4,5,6,7,8]；无格式化损伤；未命中项为行末断词碎片，p733/p734 未命中词均属 36.9/36.10 归 36-04 边界误报）；边检 Fig 36.2–36.5：CUT=0、BAND=0；GRAYBG 为图版自身浅蓝底；浅墨轴标签（TIME、年份、轴名）经手定窗口 PIL 直裁补回；Fig 36.4 右窗初裁出头横线被切，放宽至 x1=1945 重裁 CUT 清零；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 1 条（errata.md）：p732（印刷页 705）"Let us generalize the model used in section 34.5 to apply to two-sided markets." 像素 1:1 确认原书印 34.5；本章承接模型出自 36.5，34 章为 Welfare，"34.5" 疑为 "36.5" 之误；正文照印保留。脚注 8（Nicholas Economides and Charles Himmelberg, "Critical Mass and Network Size with Applications to the US Fax Market," Discussion Paper no. EC-95-11, Stern School of Business, N.Y.U., 1995；另引 Michael L. Katz and Carl Shapiro, "Systems Competition and Network Effects," *Journal of Economic Perspectives*, 8 (1994), 93–116）；止于 36.8 末句 "more profits for other goods you sell."；下一批 36-04（36.9 Rights Management＋36.10 Sharing Intellectual Property＋Summary＋RQ，0 图）。
+
+#### 36-04 Information Technology（PDF p733 下部–739，书页 707–712；36.9＋36.10＋Summary＋RQ，本章收官批）
+
+- **状态**：已完成（第 36 章 4/4 批，本章收官）；成品 `markdown/3601-chapter36.md` 追加；0 图、0 表、本批无新增脚注（累计 [1–8]）。
+- **内容**：36.9 Rights Management（IP 交易形式：卖断/图书馆借阅/售卖或出租/特许使用/shareware 自愿付费；版权保护、与朋友分享、站点许可等决策；纯数字品无生产成本；(36.7) $\max_y p(y)y$；最优 $(p^*, y^*)$；trial period 由 1 周延到 1 月两效应：抬升需求、也可能减少售出；$Y=by$（$b>1$）、$P(Y)=ap(Y)$（$a>1$）；新问题 $\max_Y P(Y)y$（乘售出量 $y$ 非消费量 $Y$）；换算 $\max_Y ap(Y)\frac{Y}{b}=\max_Y \frac{a}{b}p(Y)Y$，常数 $a/b$ 不改变最优选择，故 $Y^*=y^*$；三结论 bullet：消费量 $Y^*$ 与条款无关、产量 $y^*/b<y^*$、利润升降取决于 $a/b$ 与 1 的大小；### EXAMPLE: Video Rental（租期越长对消费者越有价值、对店方越不利；新片短租、老片长租的产品差别化）；36.10 Sharing Intellectual Property（图书馆、录像店、馆际互借、二手教材；“rule of five” 馆际互借最多五次后须付版税；数字信息可完美复制；乡村歌手反对二手 CD；(36.8) $\max_y p(y)y-cy-F$，无共享产量 $y_n$；开放租赁后观看数 $x=ky$；消费者按高低价值分组进入 clubs；边际个人 $p(x)=p(ky)$，交易成本 $t$ 使意愿支付 $p(x)-t$；(36.9) $P(y)=k[p(ky)-t]$；两效应：观看多于售出压低意愿支付、成本多人分摊抬升意愿支付；换算 $\max_y k[p(ky)-t]y-cy-F$、$\max_y p(ky)ky-(\frac{c}{k}+t)ky-F$、$\max_x p(x)x-(\frac{c}{k}+t)x-F$；边际成本由 $c$ 变为 $c/k+t$；租赁更盈利 iff $\frac{c}{k}+t<c$，整理 $\frac{k}{k+1}t<c$；生产成本大而租赁成本小则少产 copies 高价出租，反之禁止租赁更有利；### EXAMPLE: Online Two-sided Markets（eBay 集散交易；Facebook/MySpace/LinkedIn 社交网络；Facebook 2004-02 上线、当年 12 月 100 万活跃用户、2009-09 全球超 3 亿））；## Summary 9 条；## REVIEW QUESTIONS 3 条。
+- **强调**：斜体 viewed、all、down、up；“profits will be larger when rental is possible than when it is not if and only if” 整句斜体；Summary 3 的 and 斜体。
+- **自查**：`page_check.py` p733–739 缺 0、白 0（7 页）；`audit_md.py` PASS（图引用 5 全解析；84 条 $$ 成对；tag 9 个 = 式 36.1–36.9；脚注标记与定义双向匹配 [1,2,3,4,5,6,7,8]；无格式化损伤；未命中项为行末断词碎片 differentiation/definitions/tradeoff，正文已录）；本批 0 图无边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 4 条（errata.md）：① 36.9 Video Rental “since the the profits” 重复 the；② 36.10 clubs 段 “low-values” 连字符与 “high values” 不对称；③ Online Two-sided Markets “mechandise”（标准 merchandise）；④ Summary 2 “lower than they would than if” 重复 than。止于 RQ 3 “Does a producer make more money by selling the video or by renting it?”；第 37 章 Public Goods 起于 p740 不录；下一批 37-01（Public Goods 首批，PDF p740 起，开工细表待核定）。
+
+#### 37-01 Public Goods（PDF p740–747，书页 713–720；章首＋37.1＋37.2＋37.3）
+
+- **状态**：已完成（第 37 章 1/4 批）；成品 `markdown/3701-chapter37.md` 新建；1 张博弈矩阵表图 `table37-1-free-riding.png`；累计脚注 [1,2]。
+- **内容**：章首引言（承接第 35 章外部性：两人消费外部性可清晰界定产权后交易解决，生产外部性由市场利润信号梳理，共有产权可消除无效；三人以上则难达成一致；三室友烟的负外部性；公共 good 定义——须向所有受影响消费者提供同一数量；街道/人行道、国防等政府提供例；公共品是特殊消费外部性，分散市场解失效）；37.1 When to Provide a Public Good?（两室友买电视，电视置客厅、两人共享；预算约束 $x_1+g_1=w_1$、$x_2+g_2=w_2$，贡献和 $g_1+g_2\ge c$；效用 $u_i(x_i,G)$，$G=0/1$；**reservation price** 定义：愿为电视支付的最高金额，$u_1(w_1-r_1,1)=u_1(w_1,0)$；Pareto 改进判据；$r_1>g_1$、$r_2>g_2$ 为必要条件；(37.1) $r_1+r_2>g_1+g_2=c$ 为充分条件；条件只依赖各自意愿支付与总成本；一般随财富分布而变，拟线性偏好 $u_i=x_i+v_i(G)$ 下 reservation price 独立于财富，$r_i=v_i(1)$）；37.2 Private Provision of the Public Good（合作并如实披露估值方可达成一致；隐瞒价值有激励；**free ride** 搭便车）；37.3 Free Riding（与第 29 章囚徒困境相似但不等同；每人财富 $500、估值 $100、电视成本 $150；Table 37.1 支付矩阵：Buy/Buy $(-50,-50)$、Buy/Don't buy $(-50,100)$、Don't buy/Buy $(100,-50)$、Don't buy/Don't buy $(0,0)$；占优策略均衡为两人都不买；若 A 买、B 给 sidepayment $\$51$ 双方改善，$\$50$–$\$100$ 间任意支付均构成 Pareto 改进；清洁客厅例；多人搭便车从个体视角最优、社会视角无效）。
+- **强调**：斜体 three、services、willing、able、inefficient、necessary、sum、sufficient、willingness、exist、not、same、individual、首个 right；加粗 **public good**、**reservation price**、**Pareto improvement**、**free ride**。
+- **自查**：`page_check.py` p740–747 缺 0、白 0（8 页）；`audit_md.py` PASS（图引用 1 全解析；42 条 $$ 成对；tag 1 个 = 式 37.1；脚注标记与定义双向匹配 [1,2]；无格式化损伤）；边检 Table 37.1：CUT=0、BAND=0，GRAYBG 为图内浅灰策略格；表图已甩出上下两条版式装饰线与右侧竖排 Table 37.1 图号，只留矩阵本体＋图注标题；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 1 条（errata.md）：37.1 财富分布段 “It perfectly possible that for some distributions of wealth $r_1+r_2>c$…” 缺系动词 is，应为 “It is perfectly possible”，正文照印保留。注 1（watching TV 或应记负效用）随 37.1 拟线性段；注 2（意愿支付须 ≤ 能力支付，$r_i\le w_i$）随 37.1 尾段。止于 37.3 末句 “Pareto inefficient from the viewpoint of society as a whole.”；下一批 37-02（37.4＋37.5＋37.6＋37.7，Fig 37.1/37.2，EXAMPLE Pollution Revisited，PDF p747–754）。
+
+#### 37-02 Public Goods（PDF p747–754，书页 720–727；37.4＋37.5＋37.6＋37.7）
+
+- **状态**：已完成（第 37 章 2/4 批）；成品 `markdown/3701-chapter37.md` 追加；2 张编号图 `fig37-1-efficient-public-good.png`、`fig37-2-free-rider.png`；本批无新脚注、无新 errata。
+- **内容**：37.4 Different Levels of the Public Good（由 either/or 决策转为公共品数量选择；预算 $x_1+x_2+c(G)=w_1+w_2$；固定 person 2 效用 $\bar u_2$ 后 $\max u_1(x_1,G)$；效率条件 $|MRS_1|+|MRS_2|=MC(G)$，展开 $|\Delta x_1/\Delta G|+|\Delta x_2/\Delta G|=MU_G/MU_{x_1}+MU_G/MU_{x_2}=MC(G)$；两例：MRS 和 < MC（$MC=1$、$|MRS_1|=1/4$、$|MRS_2|=1/2$）与 MRS 和 > MC（$2/3$、$1/2$）；MRS 即边际意愿支付；私人品各人 MRS=MC，公共品 MRS 之和=MC；私人品各人消费量不同但边际估值相同，公共品消费量相同但边际估值可不同；Fig 37.1 MRS 垂直加总曲线与 MC 交于 $G^*$）；37.5 Quasilinear Preferences and Public Goods（拟线性 $u_i(x_i,G)=x_i+v_i(G)$，私人品边际效用恒为 1，$|MRS_i|=\Delta v_i(G)/\Delta G$，条件化为 $\Delta v_1(G)/\Delta G+\Delta v_2(G)/\Delta G=MC(G)$；$G$ 唯一高效、与 $x_1/x_2$ 无关；无差异曲线互为平移，再分配私人品不改变 MRS 和，所有 Pareto 高效配置仅私人品再分配、公共品量固定）；EXAMPLE: Pollution Revisited（第 35 章钢厂＋两渔场，污染是公共品／公共 bad；最大化三厂商利润和，最优条件为三厂商边际污染成本之和=0）；37.6 The Free Rider Problem（禀赋 $w_i$、私人消费 $x_i$、贡献 $g_i$，$c(G)\equiv G$，$G=g_1+g_2$；Nash 均衡 $\max_{x_1,g_1} u_1(x_1,g_1+\bar g_2)$ s.t. $x_1+g_1=w_1$；两人都购买时 $|MRS_1|=|MRS_2|=1$；约束 $g_1\ge 0$、$g_2\ge 0$，只能正向贡献；Fig 37.2 两面板：A 仅 person 1 贡献 $g_1=G$，B person 2 预算约束粗折线、偏好搭便车；自愿均衡公共品供给偏少）；37.7 Comparison to Private Goods（私人品竞争市场达高效，公共品市场解难达高效；社会机构分 **command mechanism** 与 **voting system**）。
+- **强调**：斜体 either/or、how much、sum、marginal、increase、other、public goods、different；加粗 **command mechanism**、**voting system**。
+- **自查**：`audit_md.py` PASS（图引用 3 张全解析；68 条 $$ 成对；tag 1 个 = 式 37.1；脚注标记与定义双向匹配 [1,2]；无格式化损伤；p747–753 未命中词均为断词碎片，p754 未命中词属 37.8 下一批）；边检两编号图 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底（提示非缺陷）；两图已甩出图注散文、竖排 Figure 号与上下版式装饰线，只留坐标轴/曲线/图内标签/面板标号；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记疑误。止于 37.7 末句 “how some methods work below.”；下一批 37-03（37.8 Voting＋37.9 The VCG Mechanism，Fig 37.3，EXAMPLE Agenda Manipulation，注 3，PDF p754–759）。
+
+#### 37-03 Public Goods（PDF p754–759，书页 727–732；37.8＋37.9）
+
+- **状态**：已完成（第 37 章 3/4 批）；成品 `markdown/3701-chapter37.md` 追加；1 张编号图 `fig37-3-preference-shapes.png`；新增脚注 [3]。
+- **内容**：37.8 Voting（私人品由市场有效、公共品市场解存疑；$n$ 个消费者、$n$ 取奇数避免平票；投票决定公共品规模；三人对 A/B/C 开支档位多数偏好 A>B、B>C、C>A，社会偏好非传递、可能 cycle；单次投票结果取决于备选呈现顺序；“paradox of voting”；single-peaked 偏好，Fig 37.3 A 单峰、B 多峰，net utility 随开支先升后降；单峰偏好下多数投票不循环，结果为 **median expenditure**；中位结果一般不高效（只知一半要多一半要少，不知多多少）；即便真实偏好单峰，个人也可能误报以操纵结果）；EXAMPLE: Agenda Manipulation（投票序列结果取决于投票顺序；美国国会修正案先于法案表决；1956 众议院联邦学校援助法案，修正案要求仅援助整合学校的州；Republicans／Northern Democrats／Southern Democrats 三派等规模，各自排序 no bill–amended–original、amended–original–no bill、original–no bill–amended；修正案表决 Rep＋Northern 多数通过，再表决修正案 Rep＋Southern 多数否决，而原案被修正前曾有多数票）；37.9 The Vickrey-Clarke-Groves Mechanism（一般框架：选 outcome 最大化各方效用和，难点是不知真实效用函数、消费者无激励披露真实值；最简单 0–1 决策 $x=1$ 建路灯、$x=0$ 不建，$u_i(x)$，目标 $\max_x \sum_i u_i(x)$；**economic mechanism** 即 **Vickrey-Clarke-Groves mechanism**／**VCG mechanism**；Groves Mechanism 三步：中心问询报告效用 $r_i(x)$、选最大化报告效用和的 $x^*$（$R=\sum_{i=1}^n r_i(x)$）、每人拿侧付 $R_i=\sum_{j\neq i}r_j(x^*)$；如实披露是 **dominant strategy**，总支付 $u_i(x)+\sum_{j\neq i}r_j(x)$，令 $r_i(x)=u_i(x)$ 即可；Groves 本质 “internalizes the externality”；The VCG Mechanism：Groves 成本高，可征独立于 $i$ 选择的税；便利税＝排除 $i$ 的报告效用最大和；净税 $W_i-R_i=\sum_{j\neq i}r_j(x)-\max_z\sum_{j\neq i}r_j(z)$，非负，度量 $i$ 在场相对缺席给他人造成的净成本；VCG 步骤 3 算无 $i$ 时最大报告效用和 $W_i$，步骤 4 每人缴税 $W_i-R_i$）。
+- **强调**：斜体 how much、true、reported、maximum；加粗 **voting**、**single-peaked**、**median expenditure**、**economic mechanism**、**Vickrey-Clarke-Groves mechanism**、**VCG mechanism**、**Groves mechanism**、**dominant strategy**。
+- **自查**：`audit_md.py` PASS（图引用 4 张全解析；76 条 $$ 成对；tag 1 个 = 式 37.1；脚注标记与定义双向匹配 [1,2,3]；无格式化损伤；p754/756/757 未命中词均为断词碎片，p759 未命中词全属 37.10 下一批）；边检 Fig 37.3 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底（提示非缺陷）；图已甩出图注散文、竖排 Figure 号与上下版式装饰线，只留坐标轴/曲线/图内标签/面板标号 A、B；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记疑误。止于 37.9 步骤 4 “Each agent $i$ pays a tax equal to $W_i-R_i$.”；37.10 Examples of VCG 及其 Vickrey Auction、Clarke-Groves Mechanism 子标题段全部归下批；下一批 37-04（37.10＋37.11＋Summary＋RQ＋Appendix，式 (37.2)，PDF p759–763）。
+
+#### 37-04 Public Goods（PDF p759–763，书页 732–736；37.10＋37.11＋Summary＋RQ＋Appendix）
+
+- **状态**：已完成（第 37 章 4/4 批，收官）；成品 `markdown/3701-chapter37.md` 追加；0 编号图；无新增脚注。
+- **内容**：37.10 Examples of VCG（上一节偏抽象，看具体案例；**Vickrey Auction** 子标题：第 18 章已述；$v_1>v_2$ 为两人真实价值、$r_1>r_2$ 为报告价值；agent 1 在场得效用 $v_1$，缺席则标的给对方，总支付 $v_1-r_2$，agent 2 支付恒为 0；每人有激励如实报告，达最优结果；**Clarke-Groves Mechanism** 子标题：沿 Table 37.1 买电视博弈，两室友决定买不买；$c_i$ 为成交后 agent $i$ 应付份额，电视总价 \$150，$c_1+c_2=150$；每人报告价值 $r_i$，$r_1+r_2>150$ 则购买并按机制付款，$x=1$ 购买、$x=0$ 不买；朴素机制：各自报告价值、和超成本就买；$v_1-c_1>0$ 则 person 1 报一百万确保买到，$v_1<c_1$ 则报负一百万，各自无理由顾及对方价值，有强烈激励夸大报告值；VCG 支付 $(v_1-c_1)x+(r_2-c_2)x-\max_y(r_2-c_2)y$：首项电视净效用（价值减所付成本）、次项室友报告净效用、末项 agent 1 缺席时室友最大效用（无法影响，暂忽略）；前两项整理为 $[(v_1+r_2)-(c_1+c_2)]x$；如实报告 $r_1=v_1$ 可确保购买或不买，如实报告最优，agent 2 同理；两人如实时仅当 $v_1+v_2>150$ 才买，即最优；agent $i$ 仅在改变社会决策时须付款，称 **pivotal**，付款额即他强加给他人的成本）；37.11 Problems with the VCG（VCG 引致如实披露与最优公共品量，但非无问题：① 只适用拟线性偏好，支付额不能影响公共品需求，公共品须有唯一最优水平；② 不真正产生 Pareto 高效结果：公共品量最优但私人消费本可更高，源于税收征管；pivotal 者须缴税反映对他人伤害，税收不能转给决策过程中任何人（否则影响其决策），必须从系统消失；税实际须缴则私人消费低于可能水平、Pareto 低效；仅 pivotal 者缴税，参与者多时任一 pivotal 概率不大，税收通常较小；③ 易受合谋：三人参与电视拍卖、两人合谋，合谋者各声称从电视得 \$1 million 净收益确保购买，两合谋者均非 pivotal、均不必缴税；④ 内在公平与效率权衡：支付方案须事先固定，常有部分人因提供公共品变差，即便提供的是 Pareto 高效量；Pareto 高效指存在某支付方案使人人变好，不意味任意方案下人人变好；VCG 保证「若人人本可因提供而变好则提供」，不保证人人实际变好；理想方案须同时定是否提供并以 Pareto 高效方式付款，但此类一般方案不可得）；Summary 5 条；REVIEW QUESTIONS 1 题（10 人住一条街，每人愿为每多一盏路灯付 \$2，与路灯数无关，$c(x)=x^2$，求 Pareto 高效路灯数）；Appendix（拉格朗日推导：$\max_{x_1,x_2,G}u_1(x_1,G)$，s.t. $u_2(x_2,G)=\bar u_2$、$x_1+x_2+c(G)=w_1+w_2$；Lagrangian；对 $x_1,x_2,G$ 求三偏导；第三式除以 $\mu$ 整理得式 (37.2)；由第一式解出 $\mu=\partial u_1/\partial x_1$、第二式解出 $\mu/\lambda=-\partial u_2/\partial x_2$；代入 (37.2) 得比值式，即 $MRS_1+MRS_2=MC(G)$，与正文一致）。
+- **强调**：斜体 reported、amount、some、arbitrary、could；加粗 **Vickrey auction**、**pivotal**。
+- **自查**：`audit_md.py` PASS（图引用 4 张全解析；102 条 $$ 成对；tag 2 个 = 式 37.1、37.2；脚注标记与定义双向匹配 [1,2,3]；无格式化损伤；p759/761/762 未命中词均为连字/断词碎片，p760/763 未命中 0）；本批 0 编号图，无边检；`page_check.py` p759–763 五页缺 0、白 0；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记疑误。止于 Appendix 末句 “as given in the text.”；第 37 章 Public Goods 四批全部收官；下一批 38-01 Asymmetric Information（PDF p764 起，开工细表待核定）。
+
+#### 38-01 Asymmetric Information（PDF p764–768，书页 737–741；章首＋38.1＋38.2）
+- **状态**：已完成（第 38 章 1/5 批）；成品 `markdown/3801-chapter38.md` 新建；1 张编号图 `fig38-1-equilibrium-quality.png`；累计脚注 [1,2]。
+- **内容**：章首引言（此前市场模型假设买卖双方对商品质量完全信息；质量易验证则价格反映质量差异；质量信息 costly 则买卖双方信息不再对称；劳动力市场例：劳动同质是 drastic simplification，厂商难判员工生产率；消费品市场例：二手车难判好坏，卖家较清楚车况，**asymmetric information** 可能损害市场有效运行）；38.1 The Market for Lemons（100 人卖、100 人买，50 plum 50 lemon；车主知质量、买家不知；lemon 车主愿 \$1000、plum 车主愿 \$2000 出手；买家愿付 plum \$2400、lemon \$1200；质量可验证则分别成交；买家 **can’t** 观察质量时按期望价值出价 $\frac{1}{2}1200+\frac{1}{2}2400=\$1800$；plum 车主需 ≥\$2000 不愿售，\$1800 仅 lemon 挂牌；若确知 lemon 买家不愿付 \$1800，均衡价介于 \$1000–\$1200，只有 lemon 成交，plum 全无交易；市场失灵源于好车坏车卖家间外部性：卖坏车影响买家对平均质量的感知，压低平均车价格，伤害好车卖家；最想脱手的车最可能挂牌，出售行为本身向潜在买家发送质量信号；低质品过多使高质品难卖）；38.2 Quality Choice（固定车数模型的变体，质量由生产者决定；每人买一把伞，高质估值 \$14、低质 \$8；店内无法判别质量，几场雨后才知；两类伞生产成本均 \$11.50，行业完全竞争；消费者按市场 *average* 质量判断，高质比例 $q$ 时愿付 $p=14q+8(1-q)$；三情形：*Only low-quality manufacturers produce.* 仅愿付 \$8，成本 \$11.50，无一售出；*Only high-quality manufacturers produce.* 价格压到边际成本 \$11.50，消费者愿付 \$14，有消费者剩余；*Both qualities are produced.* 价格 \$11.50，平均质量价值须 ≥\$11.50，$14q+8(1-q)\geq11.50$，最低 $q=7/12$；Fig 38.1 横轴 $q$、纵轴意愿支付，供给条件为 \$11.50 水平线；消费者仅 $14q+8(1-q)\geq11.50$ 时购买，虚线为边界，$q\in[7/12,1]$ 为均衡；均衡价 \$11.50，平均伞价值介于 \$11.50–\$14，视高质比例；各均衡社会视角不等价，纯竞争＋常边际成本下生产者剩余为 0，只看消费者剩余，平均质量越高消费者越好，最佳均衡为只生产高质品）；Choosing the Quality 子标题（改模型：生产者自选质量，高质成本 \$11.50、低质 \$11；高质生产者比例 $q$，$0<q<1$；单个生产者竞争性行事、自认对市价影响可忽略，总愿只产低质伞；人人如此推理则只产低质；消费者仅愿为低质付 \$8，无均衡——或唯一均衡为 *either* 质量零产量！低质生产的可能性摧毁了 *both* 质量的市场）。
+- **自查**：`page_check.py` p764–768 缺 0、白 0（5 页）；`audit_md.py` PASS（图引用 1 张全解析；2 条 $$ 成对；脚注标记与定义双向匹配 [1,2]；无格式化损伤；p764/765 未命中为断词碎片，p768 未命中属 38.3 下一批与图注散文）；边检 Fig 38.1 CUT=0、BAND=0，GRAYBG 为图版自身浅蓝底（提示非缺陷）；图已甩出图注散文、竖排 Figure 号与上下版式装饰线，只留坐标轴/斜线/横线/虚线/刻度/图内标签；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 1 条（errata.md）：38.2 均衡区间段后句 “Any value of q between 1 and 7/12 is an equilibrium.” 语序颠倒，按模型应为 between 7/12 and 1（前句已正确），正文照印保留。注 1（Akerlof《The Market for Lemons》QJE 84, 1970, pp.488-500，2001 Nobel）随 38.1 首段；注 2（plum／lemon 俚语）随 38.1 第二段。止于 38.2 末句 “destroyed the market for both qualities of the good!”；下一批 38-02（38.3 Adverse Selection＋38.4 Moral Hazard＋38.5 Moral Hazard and Adverse Selection，PDF p768–772）。
+#### 38-02 Asymmetric Information（PDF p768–772，书页 741–745；38.3＋38.4＋38.5）
+
+- **状态**：已完成（第 38 章 2/5 批）；追加到 `markdown/3801-chapter38.md`；0 编号图、0 新脚注（累计脚注仍 [1,2]）。
+- **内容**：38.3 Adverse Selection（上节所述现象即 **adverse selection** 实例：高信息获取成本下低质品挤出高质品；问题严重到可摧毁市场；自行车盗窃险例：按平均失窃率定价，安全社区不需要保险、高失窃社区最想买，理赔多来自高风险区，平均概率定价误导，公司得到的是 *adverse selection* 而非无偏客户群；“adverse selection”一词最早用于保险业；保本须按“worst-case”预测定价，低风险但非可忽略者不愿买高价保险；健康险类似：不能按人口平均发病率、只能按潜在购买者群体平均定价，最想买者最需要；强制购买反映人口平均风险的保险可使人人变好：高风险者以低于实际风险的费率投保受益，低风险者得到比 *only* 高风险者投保时更有利的保险；强制购买计划主导均衡对多数经济学家反直觉——通常“more choice is better”，限制选择反成 Pareto 改进，悖论源于低风险与高风险人群间外部性；社会机构缓解：雇主把健康险作为 fringe benefit 包的一部分，公司按全体雇员平均定价且必须 *all* 员参保，消除 adverse selection）；38.4 Moral Hazard（保险业另一问题 **moral hazard**；盗抢险再设例：简化为所有人居住失窃概率相同、无逆向选择；但失窃概率受车主 *actions* 影响：不锁车／薄锁更易被盗；健康生活方式则较少需要保险；影响事件发生概率的行为称 *taking care*；定价须考虑消费者适当 care 激励：无保险时有激励采取最大 care，买不到盗抢险则都用大贵锁，个人承担行为全部成本，“invest”care 直到边际收益＝边际成本；买保险后个人承担的被盗成本大减，丢车报案领保险金替换，完全赔付时毫无 care 激励，这种激励缺失即 **moral hazard**；权衡：保险太少承担大量风险，保险太多 care 不足；care 可观察则无问题：公司按 care 量定价，现实中对装喷淋系统的企业、吸烟者／非吸烟者差别定价；公司无法观察被保者全部相关行为，权衡：全额保险 care 太少；合同类型：公司不愿提供“complete”保险，总要消费者承担部分风险，故保单含“deductible”免赔额；让消费者付部分索赔以保持其采取 *some* care 的激励；即使能核实 care 量愿全额承保，但消费者可 *choose* care 量，公司无法观察 care 水平时不允许想买多少买多少；与标准市场分析的悖论：竞争市场交易量由需求＝供给决定（边际意愿支付＝边际意愿出售），moral hazard 均衡下每个消费者想买更多保险、公司也愿提供更多（若保持同 care 量），但交易不会发生——能买更多就会理性选择更少 care）；38.5 Moral Hazard and Adverse Selection（moral hazard：一方无法观察另一方行为，又称 **hidden action** problem；adverse selection：一方无法观察另一方商品“type”或质量，又称 **hidden information** problem；hidden action 市场均衡通常含某种 rationing：公司想多提供但不愿，因会改变客户激励；hidden information 均衡通常因“good”/“bad”类型间外部性而交易过少；均衡结果看似无效，须谨慎：“inefficient relative to what?”相对完全信息均衡总是无效，但对政策帮助不大；真正问题：即便政府与公司信息问题相同，政府干预能否改善效率；hidden action 情形答案通常“no”：政府不能观察 care 则不比保险公司好；政府或有公司没有的工具——强制特定 care、对未尽责设刑事惩罚；但若只能定价格数量，不比私人市场好；hidden information 类似：政府 *compel* 各风险等级人群投保可使人人变好，表面是干预好例；但干预也有成本，政府法令决策未必比私人公司成本有效；有政府行动能改善社会福利不代表会被采取；adverse selection 也可有纯私人解：健康险作 fringe benefit 有助消除问题）。
+- **自查**：`page_check.py` p768–772 缺 0、白 0（5 页）；`audit_md.py` PASS（图引用 1 张全解析；2 条 $$ 成对；脚注标记与定义双向匹配 [1,2]；无格式化损伤；p768/769/770/771 未命中为断词碎片，p772 未命中全属 38.6 Signaling 下一批）；本批 0 编号图、0 表，无图版边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记疑误。止于 38.5 末句 “help to eliminate the adverse selection problem.”；下一批 38-03（38.6 Signaling，EXAMPLE Sheepskin Effect，注 3/4/5，PDF p772–776）。
+#### 38-03 Asymmetric Information（PDF p772–776，书页 745–749；38.6 Signaling）
+
+- **状态**：已完成（第 38 章 3/5 批）；追加到 `markdown/3801-chapter38.md`；0 编号图、0 表；新增脚注 [3,4,5]（累计 [1,2,3,4,5]）。
+- **内容**：38.6 Signaling（二手车市场回顾：车主知质量、买家猜测，信息不对称致交易过少；好车车主有激励向潜在买家 **signal** 车况；一个合理信号是提供 **warranty**——承诺在车成 lemon 时赔付约定金额，好车车主负担得起、lemon 车主负担不起；信号可改善市场，但也可能使市场表现变差；Spence 教育市场模型：两类工人 able/unable，边际产品 $a_2$/$a_1$（$a_2>a_1$），比例 $b$ able、$1-b$ unable；线性生产函数总产出 $a_1L_1+a_2L_2$；竞争劳动市场；质量可观察则 $w_2=a_2$、$w_1=a_1$，付边际产品，有效均衡；不可观察边际产品则给平均工资 $w=(1-b)a_1+ba_2$，好坏工人都接受则无 adverse selection，产出利润同可观察；信号为教育：$e_1$/$e_2$ 教育量，成本 $c_2e_2$/$c_1e_1$（含学费、机会成本、努力成本）；工人选教育量、厂商按教育量定工资；极端假设教育完全不影响生产率；均衡取决于教育成本：$c_2<c_1$（able 边际教育成本更低），$e^*$ 满足 $(a_2-a_1)/c_1<e^*<(a_2-a_1)/c_2$；able 选 $e^*$、unable 选 0，厂商付 $e^*$ 者 $a_2$、以下 $a_1$；unable 买教育收益 $a_2-a_1$、成本 $c_1e^*$，$a_2-a_1<c_1e^*$ 故选 0 最优；able 条件 $a_2-a_1>c_2e^*$ 成立；工资模式确为均衡，教育水平在均衡中作为生产率信号，称 **separating equilibrium**；另一可能 **pooling equilibrium**，两类工人做 *same* 选择；若 $c_2>c_1$，able 教育成本更高，唯一均衡为按平均能力付工资、无信号发生；分离均衡社会视角无效：able 为获取信号付费但不改变生产率，产出与无信号时相同，信号获取社会视角是纯浪费；无效性源于外部性：都按平均产品付则 able 工资被 unable 拖累，故有激励投资信号区别于较不能者，投资有私人收益无社会收益；信号不总致无效，二手车质保类促进交易，有信号均衡优于无信号，信号可好可坏逐案评判）；EXAMPLE: The Sheepskin Effect（极端信号模型教育不影响生产率，在校年限仅信号固定能力；夸张：11 年比 10 年更有生产率；回报部分信号、部分技能；劳动经济学家观察：高中毕业者收入远高于仅完成 3 年高中者；高中毕业带来收入提升是完成一年未毕业高中的 5–6 倍；大学毕业同样跳跃；第 16 年教育回报约为第 15 年的 3 倍；意外是高中毕业收入巨大跳跃，称 **sheepskin effect**（文凭写羊皮）；毕业是某种信号，信号什么？前述模型教育水平是能力信号；Andrew Weiss 研究设备装配工人首月产出：教育对产出影响很小，每多一年中学教育产出增约 1.3%，毕业生与非毕业生产出基本相同；另一数据集：毕业生辞职率、缺勤率显著更低；高工资因更有生产率，更有生产率是因留任更久、缺勤更少；信号模型洞见真实劳动市场，但教育成就发出的实际信号比最简模型复杂）。
+- **自查**：`page_check.py` p772–776 缺 0、白 0（5 页）；`audit_md.py` PASS（图引用 1 张全解析；4 条 $$ 成对；脚注标记与定义双向匹配 [1,2,3,4,5]；无格式化损伤；p772–775 未命中为断词碎片，p776 未命中多属 38.7 Incentives 下一批）；本批 0 编号图、0 表，无图版边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 1 条（errata.md）：38.6 EXAMPLE Sheepskin 段 “the economic return to the 16th year of schooling are about three times…” 主谓不一致，return 单数应为 is，像素确认原书印 are。注 3（Spence, *Market Signaling*, Harvard UP, 1974）随 Spence 模型段；注 4（Hungerford & Solon, *Review of Economics and Statistics*, 69, 1987, 175–77）随第 16 年回报句；注 5（Weiss, *JPE* 96, 4, 1988, 785–820）随 Andrew Weiss 段。止于 38.6 末句 “the simplest version of the signaling model suggests.”；下一批 38-04（38.7 Incentives，EXAMPLE Voting Rights in the Corporation、Chinese Economic Reforms，注 6，PDF p776–781）。
+
+#### 38-04 Asymmetric Information（PDF p776–781，书页 749–754；38.7 Incentives）
+
+- **状态**：已完成（第 38 章 4/5 批）；追加到 `markdown/3801-chapter38.md`；0 编号图、0 表；新增脚注 [6]（累计 [1,2,3,4,5,6]）。
+- **内容**：38.7 Incentives（激励系统设计问题；自拥土地雇人耕种，定何种报酬体系；一次性定额报酬无激励，好计划须使报酬依赖产出，设计核心是报酬对产出的敏感度；模型：$x$ 努力量、$y=f(x)$ 产出、产出价格 1、$s(y)$ 付酬，选 $s(y)$ 最大化利润 $y-s(y)$；工人视角：$c(x)$ 努力成本，效用 $s(y)-c(x)=s(f(x))-c(x)$，备选效用 $\bar u$；**participation constraint** 参与约束 $s(f(x))-c(x)\geq\bar u$；诱导工人选使剩余最大的努力 $\max_x f(x)-s(f(x))$ s.t. 参与约束；约束取等后代入得无约束最大化 $\max_x f(x)-c(x)-\bar u$，选 $x^*$ 使边际产品＝边际成本 $MP(x^*)=MC(x^*)$；激励相容约束 $s(f(x^*))-c(x^*)\geq s(f(x))-c(x)$ for all $x$，**incentive compatibility constraint**；两条件：给工人总效用 $\bar u$、$x^*$ 处边际产品＝边际成本；三种等价最优方案：*Rent* 租地 $s(f(x))=f(x)-R$，$R=f(x^*)-c(x^*)-\bar u$；*Wage labor* 雇佣劳动 $s(x)=wx+K$，$w=MP(x^*)$，$K$ 满足参与约束；*Take-it-or-leave-it* 要么接受要么走人，干 $x^*$ 付 $B^*$、否则 0，$B^*=\bar u+c(x^*)$；三方案都给工人效用 $\bar u$、激励最优 $x^*$，一般层面无理由择一；非最优例 *Sharecropping* 分成制 $s(x)=\alpha f(x)+F$、$\alpha<1$，低效，工人选 $\hat x$ 使 $\alpha MP(\hat x)=MC(\hat x)$，不满足 $MP(x)=MC(x)$ 效率条件；小结：高效激励须使努力决策者成为产出的 **residual claimant** 剩余索取者，激励计划须给工人等于边际产品的边际收益）；EXAMPLE: Voting Rights in the Corporation（股东有投票权、债权人没有；公司利润 $X$，债权人优先索取 $B$，股东得 $X-B$，股东为剩余索取者，有激励做大 $X$；债权人只须确保 $X\geq B$；给股东决策权一般带来更大利润）；EXAMPLE: Chinese Economic Reforms（1979 前公社体制按贡献粗估付酬，5% 自留地、不许进城卖私人农场产出，交易经政府管制市场；1978 末推行 responsibility system 责任制度，超定额产量归农户、可私人市场出售，取消自留地限制、增加私耕土地；1984 末 97% 农户实行；结构近似最优激励机制：付公社一次性定额、超额自留，*marginal* 激励经济上恰当；1978–1984 农业产出增超 61%，但同期政府也改农产品管制价格；三位经济学家分解增长：超四分之三归功激励改善、仅四分之一归功价格改革，注 6）。
+- **自查**：`page_check.py` p776–781 缺 0、白 0（6 页）；`audit_md.py` PASS（图引用 1 张全解析；$$ 成对 30 个；脚注标记与定义双向匹配 [1,2,3,4,5,6]；无格式化损伤；p776 未命中为 38.6 尾段断词碎片，p779/780 未命中为行末断词碎片，p781 未命中全属 38.8 下一批）；本批 0 编号图、0 表，无图版边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 1 条（errata.md）：38.7 EXAMPLE Voting Rights 段 “in a given years”（应为 given year），像素确认原书印 years。注 6（McMillan, Whalley & Zhu, *JPE* 97, 4, 1989, 781–807）随 Chinese Economic Reforms 增长分解句。止于 Chinese 例末句 “only one-fourth was due to the price reforms.”；下一批 38-05（38.8 Asymmetric Information，EXAMPLE Monitoring Costs、The Grameen Bank，注 7，Summary＋Review Questions，PDF p781–785）。
+
+#### 38-05 Asymmetric Information（PDF p781–785，书页 754–758；38.8 Asymmetric Information＋Summary＋Review Questions）
+
+- **状态**：已完成（第 38 章 5/5 批，章收官）；追加到 `markdown/3801-chapter38.md`；0 编号图、0 表；新增脚注 [7]（累计 [1,2,3,4,5,6,7]）。
+- **内容**：38.8 Asymmetric Information（前述分析过度：若努力可完全观察，地租/工资劳动优于分成制，但现实中分成制沿用千年，模型遗漏不完全信息；努力难观察，产出只是努力的 *signal*，受天气、投入质量等 “noise” 影响，按产出付酬不等于按努力付酬；工人可选努力、业主无法完全观察，须从产出推断努力，最优激励方案须反映这一推断问题；四方案在努力与产出非完全相关时的缺陷：*Rent* 工人承担全部随机风险，工人更厌恶风险时低效；*Wage labor* 须观察劳动投入量，只看工时不够，无法观察投入则方案不可行；*Take-it-or-leave-it* 按劳动投入则同 wage labor 问题，按产出则工人承担全部风险，略欠目标产出即零报酬；*Sharecropping* 折中：部分按产出、风险共担；不对称信息使激励评价大变：wage labor 不可行，Rent 与 take-it-or-leave-it 风险过重，分成制是两极端间折中）；EXAMPLE: Monitoring Costs（便利店员努力难观察，货架/销量可见、礼貌难观察；东欧前共产主义国家服务恶劣；匈牙利企业家 Gabor Varszegi 布达佩斯照相馆高质服务致富；不招共产党时期雇员、付四倍市场工资，单店人少、监督成本高，被解雇代价高可减少偷懒、显著降低监督成本，注 7）；EXAMPLE: The Grameen Bank（孟加拉乡村放债人年息超 150%，Citibank 不如放债人；放债人三点比较优势：适应小规模放贷、优劣信用风险信息更全、更能监督还款；三问题——规模报酬、adverse selection、moral hazard——使其维持地方垄断；欠发达国家地方垄断有害，150% 利息下许多盈利项目无人做；Muhammad Yunus 创立 Grameen Bank（乡村银行）：多人组贷，先放两名成员，成功还款再放两名，最后放组长；组内成员相互挑选、互助共享专长，选人与监督由农民自己完成；月放 47.5 万笔、均额 $70，回收率约 98%（孟加拉传统放债人 30–40%），已推广到南北美其他贫困地区）；Summary 8 条（不对称信息致市场均衡迥异；adverse selection 类型不可观察；逆向选择市场交易过少、强制交易可使人人变好；moral hazard 一方无法观察另一方行动；signaling 投资者投资信号区分彼此；信号投资私人有益但公共浪费、也有助解决信息不对称；完全可观察努力下剩余索取者 equate 边际收益与边际成本；信息不完全时须风险共担兼提供激励的方案）；Review Questions 5 题。
+- **自查**：`page_check.py` p781–785 缺 0、白 0（5 页）；`audit_md.py` PASS（图引用 1 张全解析；$$ 成对 30 个；脚注标记与定义双向匹配 [1,2,3,4,5,6,7]；无格式化损伤；未命中全为行末断词碎片）；本批 0 编号图、0 表，无图版边检；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：登记照印疑误 3 条（errata.md）：Summary 1 “equilbrium”（应为 equilibrium）；Summary 6 “publically”（标准拼法 publicly）；Grameen Bank bullet 3 “insure repayment”（ensure/insure 混用，待核）。注 7（Greenhouse, *New York Times*, June 5, 1990, A1）随 Monitoring Costs 段。第 38 章 Asymmetric Information 五批全部收官；下一批为 Mathematical Appendix（PDF p786–795，A1–A10，拆 90-01/90-02）。
+
+#### 90-01　Mathematical Appendix（PDF p786–p791 顶，书页 A1–A6 顶；A.1 Functions … A.8 Slopes and Intercepts）
+
+- **状态**：已完成（附录 1/2 批）；新建 `markdown/9000-math-appendix.md`；2 张编号图（Fig A.1/A.2）；0 表；0 脚注。
+- **内容**：A.1 Functions（**function**、**transformations**、**independent variable**、**dependent variable**，*unique*，$y=f(x)$）；A.2 Graphs（**graph**，Figure A.1 两面板 $y=2x$／$y=x^2$；数学与经济学坐标轴习惯相反）；A.3 Properties of Functions（**continuous function**、**smooth**、**monotonic function**、**positive/negative monotonic function**）；A.4 Inverse Functions（**inverse function**；$y=2x$ 反函数 $x=y/2$；$y=x^2$ 无反函数 $\pm\sqrt y$）；A.5 Equations and Identities（**equation**、**solution**、**identity**、**satisfies**；三式 $2x=8$、$x^2=9$、$f(x)=0$；恒等式 $(x+y)^2\equiv x^2+2xy+y^2$、$2(x+1)\equiv 2x+2$；$\equiv$ 记号）；A.6 Linear Functions（**linear function**、**affine function**；$y=ax+b$；$y=2x+3$、$y=x-99$；隐式 $ax+by=c$ 标准化 $y=c/b-a/b\,x$）；A.7 Changes and Rates of Change（$\Delta x$；**marginal change**、**rate of change**；$\Delta y/\Delta x$ 定义；线性函数变化率恒为 $b$；非线性 $y=x^2$ 变化率 $2x+\Delta x$，小变化近似 $2x$）；A.8 Slopes and Intercepts（**slope**、**vertical intercept**、**horizontal intercept**、**tangent**；Fig A.2 两面板 $y=-2x+4$ 与 $y=x^2$ 切线；通式截距 $y^*=b$、$x^*=-b/a$；隐式 $a_1x_1+a_2x_2=c$ 的 $x_1^*=c/a_1$、$x_2^*=c/a_2$、斜率 $-a_1/a_2$；切线定义；正负斜率判据）。
+- **自查**：`page_check.py` p786–791 缺 0、白 0（6 页）；`audit_md.py` PASS（图引用 2 张全解析；$$ 成对 30 个；无脚注；无格式化损伤；p786–789 未命中为断词/连字碎片，p791 未命中全属 A.9/A.10 下一批）；图版边检 EDGE-CHECK OK（2 张，切字 0、灰带 0，四边 GRAYBG 为浅蓝图版底）；CR=0、UTF-8 无 BOM、LF 行尾、无连续空行。
+- **备注**：本批无新登记照印疑误。批次边界按「不切断小节」微调：90-01 收 A.1–A.8 完整小节，止于 p791 顶末句 “be negative.”；A.9 Absolute Values and Logarithms 标题起归 90-02。两张图甩掉图注散文与装饰外框线，保留坐标轴/刻度/曲线/面板标号/图内标签。
+
+#### 90-02　Mathematical Appendix（PDF p791 中–p795，书页 A6 中–A10；A.9 Absolute Values and Logarithms … A.15 Constrained Optimization）
+
+- **状态**：已完成（附录 2/2 批，全书收官）；并入 `markdown/9000-math-appendix.md`；0 编号图、0 表、0 脚注。
+- **内容**：A.9 Absolute Values and Logarithms（**absolute value** 分段定义、**logarithm**/**log**、$\ln(xy)=\ln x+\ln y$、$\ln e=1$、$\ln(x^y)=y\ln x$）；A.10 Derivatives（**derivative** 极限定义、$f'(x)$、线性 $y=ax+b$ 导数 $a$、$x^2$ 导数 $2x$、$\ln x$ 导数 $1/x$）；A.11 Second Derivatives（**second derivative**、凹/凸/平判据）；A.12 The Product Rule and the Chain Rule（乘积法则、**composite function**、**chain rule**、$2\times 2x=4x$ 例）；A.13 Partial Derivatives（**partial derivative** 两式、holding $x_2$ fixed、全导数链式法则）；A.14 Optimization（**maximum**/**minimum**、**first-order**/**second-order condition**、二元偏导一阶条件）；A.15 Constrained Optimization（$\max$ 记号、**objective function**、**constraint**，指向 Chapter 5 Appendix）。
+- **自查**：`page_check.py` p791–795 缺 0、白 0（5 页）；`audit_md.py` PASS（图引用 2 张全解析；$$ 成对 84 个；无脚注；无格式化损伤；词覆盖仅 p792 断词碎片 1 个）；编码 UTF-8 无 BOM、LF、无连续空行。
+- **备注**：本批无新登记照印疑误。附录 A.1–A.15 全部转录完成；Answers（p796–815）、Index（p816–825）按既定拍板不转录。
