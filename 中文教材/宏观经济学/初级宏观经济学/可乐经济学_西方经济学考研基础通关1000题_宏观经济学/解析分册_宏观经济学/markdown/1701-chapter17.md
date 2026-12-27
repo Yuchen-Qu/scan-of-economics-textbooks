@@ -559,16 +559,16 @@ $$\frac{M}{H}=\frac{C_u+D}{C_u+R_d+R_e}=\frac{\frac{C_u}{D}+1}{\frac{C_u}{D}+\fr
 \begin{table}[htbp]
 \centering
 \caption{工会与政府博弈矩阵}
-\label{tab:union-government-matrix}
+\label{tab:game-matrix}
 \begin{tabular}{|c|c|c|c|}
-\hline
- & & \multicolumn{2}{c|}{政府} \\
 \cline{3-4}
- & & 不增 & 增 \\
+\multicolumn{2}{c|}{} & \multicolumn{2}{c|}{政府} \\
+\cline{3-4}
+\multicolumn{2}{c|}{} & 不增 & 增 \\
 \hline
-\multirow{2}{*}{工会} & 不增 & （5，5） & （1，7） \\
-\hline
- & 增 & （7，1） & （2，2） \\
+\multirow{2}{*}{工会} & 不增 & (5, 5) & (1, 7) \\
+\cline{2-4}
+ & 增 & (7, 1) & (2, 2) \\
 \hline
 \end{tabular}
 \end{table}

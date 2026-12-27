@@ -97,12 +97,28 @@ transcribed: "2026-12-09"
 
 **【刘十七点拨】×。** 宏观经济政策搭配：
 
-| 经济状况 | 财政政策 | 货币政策 |
-|---|---|---|
-| 失业、衰退、国际收支逆差 | 扩张 | 紧缩 |
-| 通货膨胀、国际收支逆差 | 紧缩 | 紧缩 |
-| 通货膨胀、国际收支顺差 | 紧缩 | 扩张 |
-| 失业、衰退、国际收支顺差 | 扩张 | 扩张 |
+![宏观经济政策搭配](../images/chapter18/tab18-1-policy-mix.png)
+
+<!-- LaTeX 表格底稿：
+\begin{table}[htbp]
+\centering
+\caption{宏观经济政策搭配}
+\label{tab:policy-mix}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{经济状况} & \textbf{财政政策} & \textbf{货币政策} \\
+\hline
+失业、衰退、国际收支逆差 & 扩张 & 紧缩 \\
+\hline
+通货膨胀、国际收支逆差 & 紧缩 & 紧缩 \\
+\hline
+通货膨胀、国际收支顺差 & 紧缩 & 扩张 \\
+\hline
+失业、衰退、国际收支顺差 & 扩张 & 扩张 \\
+\hline
+\end{tabular}
+\end{table}
+-->
 
 **9.【考点对应】考点 6**
 
