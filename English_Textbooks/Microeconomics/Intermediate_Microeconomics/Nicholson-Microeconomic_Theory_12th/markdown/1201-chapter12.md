@@ -445,13 +445,13 @@ or
 
 $$2q^2 - 20q = \frac{8{,}000}{q}$$
 
-which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of $500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P = \$500$, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
+which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of \$500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P = \$500$, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
 
 If demand in this problem were to increase to
 
 $$Q_D = D(P) = 3{,}000 - 3P, \tag{12.47}$$
 
-then we would expect long-run output and the number of frames to increase. Assuming entry into the frame market is free and that such entry does not alter costs for the typical bicycle maker, the long-run equilibrium price will remain at $500 and a total of 1,500 frames per month will be demanded. That will require 75 frame makers, so 25 new firms will enter the market in response to the increase in demand.
+then we would expect long-run output and the number of frames to increase. Assuming entry into the frame market is free and that such entry does not alter costs for the typical bicycle maker, the long-run equilibrium price will remain at \$500 and a total of 1,500 frames per month will be demanded. That will require 75 frame makers, so 25 new firms will enter the market in response to the increase in demand.
 
 **QUERY:** Presumably, the entry of frame makers in the long run is motivated by the short-run profitability of the industry in response to the increase in demand. Suppose each firm’s short-run costs were given by $SC = 50q^2 - 1{,}500q + 20{,}000$. Show that short-run profits are zero when the industry is in long-term equilibrium. What are the industry’s short-run profits as a result of the increase in demand when the number of firms stays at 50?
 
