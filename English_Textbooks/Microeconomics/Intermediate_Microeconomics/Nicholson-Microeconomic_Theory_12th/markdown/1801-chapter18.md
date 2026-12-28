@@ -1081,15 +1081,15 @@ Filled circles are average expenditures for different copayments from the Mannin
 
 The four points from Table 18.2 are graphed in Figure E18.1 as dots.[E2] The size of the dots is proportional to the number of individuals assigned that copayment. Assuming the average individual’s demand is linear, it can be estimated as the regression line labeled $p(q)$ that best fits the points (weighted by their size), which turns out to have the equation
 
-$$p = 288 - 0.39q. \tag{\mathrm{i}}$$
+$$p = 288 - 0.39q. \tag{i}$$
 
 The dotted line is the marginal cost curve for health care, $mc(q)$. Given that we are using dollars expended as the measure of the quantity of health care utilized by the consumer, it is natural to take $mc(q)$ as a horizontal line of height 1 (or equivalently 100 percent).[E3] The demand and cost curves can be used to compute consumer surplus and welfare here for health care as we did for other sorts of goods. As usual, the socially efficient outcome is as usual given by point at which demand intersects marginal cost. Hence first-best surplus is given by the area of shaded triangle $ABC$. Using Equation i, one can derive the coordinates of points $A$, $B$, and $C$ and use these to compute the area of triangle $ABC$:
 
-$$\frac{1}{2}(AB)(BC) = \frac{1}{2}(288 - 100)(483) \approx 45,400. \tag{\mathrm{ii}}$$
+$$\frac{1}{2}(AB)(BC) = \frac{1}{2}(288 - 100)(483) \approx 45,400. \tag{ii}$$
 
 Reducing the copayment below 100 percent leads to overconsumption. In the extreme, with no copayment, the consumer utilizes health care up to point $E$. The deadweight loss from this overconsumption is given by the area of triangle $CDE$. Again using Equation i, one can find the coordinates of points $D$ and $E$ and use these one can use to compute area of triangle $CDE$:
 
-$$\frac{1}{2}(CD)(DE) = \frac{1}{2}(100)(739 - 483) \approx 12,800. \tag{\mathrm{iii}}$$
+$$\frac{1}{2}(CD)(DE) = \frac{1}{2}(100)(739 - 483) \approx 12,800. \tag{iii}$$
 
 Expressed as a percentage of first-best surplus, deadweight loss from moral hazard is 12,800/45,400 = 28%. This is a fairly small deadweight loss considering the drastic change involved, moving from a situation in which the consumer pays everything out of pocket to one in which he or she pays nothing. A more realistic change might to increase drop the copayment from 50 percent to 25 percent, increasing deadweight loss by the area of the shaded trapezoid in the figure, less than 9 percent of the first-best surplus given by the area of $ABC$.
 
@@ -1109,9 +1109,9 @@ The experimental studies in the previous section sought to measure pure moral ha
 
 Table 18.3 reproduces some key results. The different percentages of employees taking up the gold policy at the different surcharges across the divisions in effect trace out points along the demand curve for gold insurance. The points are drawn in Figure E18.2 as filled circles, and the solid line fitting the points (weighted by number of observations) is labeled $P(Q)$. This is not an individual’s demand curve as in the previous figure but market demand (where a market in this context is one of Alcoa’s divisions). The average cost of serving consumers selecting the gold policy in each division are drawn as open circles and the dotted line fitting these points is labeled $AC(Q)$. The equations for these lines are
 
-$$P(Q) = 1,081 - 1,023Q. \tag{\mathrm{iv}}$$
+$$P(Q) = 1,081 - 1,023Q. \tag{iv}$$
 
-$$AC(Q) = 585 - 198Q. \tag{\mathrm{v}}$$
+$$AC(Q) = 585 - 198Q. \tag{v}$$
 
 **Table 18.3　Key Results from Alcoa Experiment**
 

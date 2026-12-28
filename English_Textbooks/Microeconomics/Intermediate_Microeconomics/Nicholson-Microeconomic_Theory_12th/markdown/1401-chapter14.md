@@ -795,23 +795,23 @@ In Chapter 14 we examined a simple illustration of ways in which a monopoly may 
 
 To examine issues related to price schedules in a simple context for each demander, we define the “valuation function” as
 
-$$v_i(q) = p_i(q) \cdot q + s_i, \tag{\mathrm{i}}$$
+$$v_i(q) = p_i(q) \cdot q + s_i, \tag{i}$$
 
 where $p_i(q)$ is the inverse demand function for individual $i$ and $s_i$ is consumer surplus. Hence $v_i$ represents the total value to individual $i$ of undertaking transactions of amount $q$, which includes total spending on the good plus the value of consumer surplus obtained. Here we will assume (a) there are only two demanders[E1] (or homogeneous groups of demanders) and (b) person 1 has stronger preferences for this good than person 2 in the sense that
 
-$$v_1(q) > v_2(q), \tag{\mathrm{ii}}$$
+$$v_1(q) > v_2(q), \tag{ii}$$
 
 for all values of $q$. The monopolist is assumed to have constant marginal costs (denoted by $c$) and chooses a tariff (revenue) schedule, $T(q)$, that maximizes profits given by
 
-$$\pi = T(q_1) + T(q_2) - c(q_1 + q_2), \tag{\mathrm{iii}}$$
+$$\pi = T(q_1) + T(q_2) - c(q_1 + q_2), \tag{iii}$$
 
 where $q_i$ represents the quantity chosen by person $i$. In selecting a price schedule that successfully distinguishes among consumers, the monopolist faces two constraints. To ensure that the low-demand person (2) is served, it is necessary that
 
-$$v_2(q_2) - T(q_2) \geq 0. \tag{\mathrm{iv}}$$
+$$v_2(q_2) - T(q_2) \geq 0. \tag{iv}$$
 
 That is, person 2 must derive a net benefit from her optimal choice, $q_2$. Person 1, the high-demand individual, must also obtain a net gain from his chosen consumption level ($q_1$) and must prefer this choice to the output choice made by person 2:
 
-$$v_1(q_1) - T(q_1) \geq v_1(q_2) - T(q_2). \tag{\mathrm{v}}$$
+$$v_1(q_1) - T(q_1) \geq v_1(q_2) - T(q_2). \tag{v}$$
 
 > **[Note E1]**　Generalizations to many demanders are nontrivial. For a discussion, see Wilson (1993, chaps. 2–5).
 
@@ -821,11 +821,11 @@ If the monopolist does not recognize this “incentive compatibility” constrai
 
 Permitting the monopolist to depart from a simple single-price scheme offers the possibility of adopting “Pareto superior” tariff schedules under which all parties to the transaction are made better off. For example, suppose the monopolist’s profit-maximizing price is $p_M$. At this price, person 2 consumes $q_2^M$ and receives a net value from this consumption of
 
-$$v_2(q_2^M) - p_M q_2^M. \tag{\mathrm{vi}}$$
+$$v_2(q_2^M) - p_M q_2^M. \tag{vi}$$
 
 A tariff schedule for which
 
-$$T(q) = \begin{cases} p_M q & \text{for } q \leq q_2^M,\\ a + \bar{p}q & \text{for } q > q_2^M, \end{cases} \tag{\mathrm{vii}}$$
+$$T(q) = \begin{cases} p_M q & \text{for } q \leq q_2^M,\\ a + \bar{p}q & \text{for } q > q_2^M, \end{cases} \tag{vii}$$
 
 where $a > 0$ and $c < \bar{p} < p_M$, may yield increased profits for the monopolist as well as increased welfare for person 1. Specifically, consider values of $a$ and $\bar{p}$ such that
 
@@ -833,19 +833,19 @@ $$a + \bar{p}q_1^M = p_M q_1^M$$
 
 or
 
-$$a = (p_M - \bar{p})q_1^M, \tag{\mathrm{viii}}$$
+$$a = (p_M - \bar{p})q_1^M, \tag{viii}$$
 
 where $q_1^M$ represents consumption of person 1 under a single-price policy. In this case, $a$ and $\bar{p}$ are set so that person 1 can still afford to buy $q_1^M$ under the new price schedule. Because $\bar{p} < p_M$, however, he will opt for $q_1^* > q_1^M$. Because person 1 could have bought $q_1^M$ but chose $q_1^*$ instead, he must be better off under the new schedule. The monopolist’s profits are now given by
 
-$$\pi = a + \bar{p}q_1 + p_M q_2^M - c(q_1 + q_2^M), \tag{\mathrm{ix}}$$
+$$\pi = a + \bar{p}q_1 + p_M q_2^M - c(q_1 + q_2^M), \tag{ix}$$
 
 and
 
-$$\pi - \pi_M = a + \bar{p}q_1^M + p_M q_1^M - c(q_1 - q_1^M), \tag{\mathrm{x}}$$
+$$\pi - \pi_M = a + \bar{p}q_1^M + p_M q_1^M - c(q_1 - q_1^M), \tag{x}$$
 
 where $\pi_M$ is the monopoly’s single-price profits $[= (p_M - c) \times (q_1^M + q_2^M)]$. Substitution for $a$ from Equation viii shows
 
-$$\pi - \pi_M = (\bar{p} - c)(q_1 - q_1^M) > 0. \tag{\mathrm{xi}}$$
+$$\pi - \pi_M = (\bar{p} - c)(q_1 - q_1^M) > 0. \tag{xi}$$
 
 Hence this new price schedule also provides more profits to the monopoly, some of which might be shared with person 2. The price schedule is Pareto superior to a single monopoly price. The notion that multipart schedules may be Pareto superior has been used not only in the study of price discrimination but also in the design of optimal tax schemes and auction mechanisms (see Willig, 1978).
 

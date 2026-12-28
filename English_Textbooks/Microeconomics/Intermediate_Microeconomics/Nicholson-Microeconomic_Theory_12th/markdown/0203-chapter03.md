@@ -659,7 +659,7 @@ The utility function concept is a general one that can be adapted to a large num
 
 The model of utility that we developed in this chapter implies an individual will always prefer commodity bundle A to bundle B, provided $U(A) > U(B)$. There may be events that will cause people to shift quickly from consuming bundle A to consuming B. In many cases, however, such a lightning-quick response seems unlikely. People may in fact be “set in their ways” and may require a rather large change in circumstances to change what they do. For example, individuals may not have especially strong opinions about what precise brand of toothpaste they choose and may stick with what they know despite a proliferation of new (and perhaps better) brands. Similarly, people may stick with an old favorite TV show even though it has declined in quality. One way to capture such behavior is to assume individuals make decisions as though they faced thresholds of preference. In such a situation, commodity bundle A might be chosen over B only when
 
-$$U(A) > U(B) + \varepsilon, \tag{\mathrm{i}}$$
+$$U(A) > U(B) + \varepsilon, \tag{i}$$
 
 where $\varepsilon$ is the threshold that must be overcome. With this specification, indifference curves then may be rather thick and even fuzzy, rather than the distinct contour lines shown in this chapter. Threshold models of this type are used extensively in marketing. The theory behind such models is presented in detail in Aleskerov and Monjardet (2002). There, the authors consider a number of ways of specifying the threshold so that it might depend on the characteristics of the bundles being considered or on other contextual variables.
 
@@ -671,11 +671,11 @@ Vedenov, Duffield, and Wetzstein (2006) use the threshold idea to examine the co
 
 Because many consumption items differ widely in quality, economists have an interest in incorporating such differences into models of choice. One approach is simply to regard items of different quality as totally separate goods that are relatively close substitutes. But this approach can be unwieldy because of the large number of goods involved. An alternative approach focuses on quality as a direct item of choice. Utility might in this case be reflected by
 
-$$\text{utility} = U(q, Q), \tag{\mathrm{ii}}$$
+$$\text{utility} = U(q, Q), \tag{ii}$$
 
 where *q* is the quantity consumed and *Q* is the quality of that consumption. Although this approach permits some examination of quantity–quality trade-offs, it encounters difficulty when the quantity consumed of a commodity (e.g., wine) consists of a variety of qualities. Quality might then be defined as an average (see Theil,[11] 1952), but that approach may not be appropriate when the quality of new goods is changing rapidly (e.g., as in the case of personal computers). A more general approach (originally suggested by Lancaster, 1971) focuses on a well-defined set of attributes of goods and assumes that those attributes provide utility. If a good *q* provides two such attributes, $a_1$ and $a_2$, then utility might be written as
 
-$$\text{utility} = U[q, a_1(q), a_2(q)], \tag{\mathrm{iii}}$$
+$$\text{utility} = U[q, a_1(q), a_2(q)], \tag{iii}$$
 
 > **[Note 11]**　Theil also suggests measuring quality by looking at correlations between changes in consumption and the income elasticities of various goods.
 
@@ -689,7 +689,7 @@ This is the practice followed by economists who study demand in such rapidly cha
 
 Because consumption occurs over time, there is the possibility that decisions made in one period will affect utility in later periods. Habits are formed when individuals discover they enjoy using a commodity in one period and this increases their consumption in subsequent periods. An extreme case is addiction (be it to drugs, cigarettes, or Marx Brothers movies), where past consumption significantly increases the utility of present consumption. One way to portray these ideas mathematically is to assume that utility in period *t* depends on consumption in period *t* and the total of all previous consumption of the habit-forming good (say, *x*):
 
-$$\text{utility} = U_t(x_t, y_t, s_t), \tag{\mathrm{iv}}$$
+$$\text{utility} = U_t(x_t, y_t, s_t), \tag{iv}$$
 
 where
 
@@ -697,7 +697,7 @@ $$s_t = \sum_{i=1}^{\infty} x_{t-i}.$$
 
 In empirical applications, however, data on all past levels of consumption usually do not exist. Therefore, it is common to model habits using only data on current consumption ($x_t$) and on consumption in the previous period ($x_{t-1}$). A common way to proceed is to assume that utility is given by
 
-$$\text{utility} = U_t(x_t^*, y_t), \tag{\mathrm{v}}$$
+$$\text{utility} = U_t(x_t^*, y_t), \tag{v}$$
 
 where $x_t^*$ is some simple function of $x_t$ and $x_{t-1}$, such as $x_t^* = x_t - x_{t-1}$ or $x_t^* = x_t/x_{t-1}$. Such functions imply that, ceteris paribus, the higher the value of $x_{t-1}$, the more $x_t$ will be chosen in the current period.
 
@@ -711,7 +711,7 @@ These approaches to modeling habits have been applied to a wide variety of topic
 
 Individuals clearly care about the well-being of other individuals. Phenomena such as making charitable contributions or making bequests to children cannot be understood without recognizing the interdependence that exists among people. Second-party preferences can be incorporated into the utility function of person *i*, say, by
 
-$$\text{utility} = U_i(x_i, y_i, U_j), \tag{\mathrm{vi}}$$
+$$\text{utility} = U_i(x_i, y_i, U_j), \tag{vi}$$
 
 where $U_j$ is the utility of someone else.
 
@@ -721,7 +721,7 @@ where $U_j$ is the utility of someone else.
 
 Biologists have suggested a particular form for the utility function in Equation vi, drawn from the theory of genetics. In this case
 
-$$\text{utility} = U_i(x_i, y_i) + \sum_j r_j U_j, \tag{\mathrm{vii}}$$
+$$\text{utility} = U_i(x_i, y_i) + \sum_j r_j U_j, \tag{vii}$$
 
 where $r_j$ measures closeness of the genetic relationship between person *i* and person *j*. For parents and children, for example, $r_j = 0.5$, whereas for cousins $r_j = 0.125$. Bergstrom (1996) describes a few of the conclusions about evolutionary behavior that biologists have drawn from this particular functional form.
 

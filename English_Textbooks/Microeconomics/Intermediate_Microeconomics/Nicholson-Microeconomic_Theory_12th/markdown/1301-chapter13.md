@@ -404,7 +404,7 @@ $$\mathbf{p}^{*'}\mathbf{x}^k = \mathbf{p}^{**}\mathbf{x}^k \quad k = 1 \ldots m
 
 If the new bundle were less expensive, such individuals could not have been minimizing expenditures at $\mathbf{p}^*$. Finally, to be feasible, the new allocation must obey the quantity constraints
 
-$$\sum_{i=1}^{m} '\mathbf{x}^i = \sum_{i=1}^{m} \bar{\mathbf{x}}^i. \tag{13.40}$$
+$${\sum^{\prime}}_{i=1}^{m}\mathbf{x}^i = \sum_{i=1}^{m} \bar{\mathbf{x}}^i. \tag{13.40}$$
 
 Multiplying Equation 13.40 by $\mathbf{p}^*$ yields
 
@@ -751,6 +751,19 @@ c. How should labor be allocated between $x$ and $y$ to satisfy the demand calcu
 Consider an economy with just one technique available for the production of each good.
 
 ![Factor requirements per unit of output](../images/chapter13/table13-1-factor-requirements.png)
+
+<!--
+% 原书未印表标题，caption 为转录拟写
+\caption{Factor Requirements per Unit of Output}
+\label{tab:factor-requirements}
+\begin{tabular}{lcc}
+Good & Food & Cloth \\ \hline
+Labor per unit output & 1 & 1 \\ \hline
+Land per unit output & 2 & 1
+\end{tabular}
+-->
+
+*Table 13.1　Factor Requirements per Unit of Output*
 
 a. Suppose land is unlimited but labor equals 100. Write and sketch the production possibility frontier.
 

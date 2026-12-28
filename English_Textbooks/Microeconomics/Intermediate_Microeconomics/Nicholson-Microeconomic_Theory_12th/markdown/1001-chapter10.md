@@ -925,11 +925,11 @@ The two cost functions studied in Chapter 10 (the Cobb–Douglas and the CES) ar
 
 In Example 10.2, we calculated the Cobb–Douglas cost multifunction in the two-input case as $C(v, w, q) = Bq^{1/(\alpha+\beta)}v^{\alpha/(\alpha+\beta)}w^{\beta/(\alpha+\beta)}$. If we take the natural logarithm of this we have
 
-$$\ln C(v, w, q) = \ln B + [1/(\alpha + \beta)]\ln q + [\alpha/(\alpha + \beta)]\ln v + [\beta/(\alpha + \beta)]\ln w. \tag{\mathrm{i}}$$
+$$\ln C(v, w, q) = \ln B + [1/(\alpha + \beta)]\ln q + [\alpha/(\alpha + \beta)]\ln v + [\beta/(\alpha + \beta)]\ln w. \tag{i}$$
 
 That is, the log of total costs is linear in the logs of output and the input prices. The translog function generalizes this by permitting second-order terms in input prices:
 
-$$\ln C(v, w, q) = \ln q + a_0 + a_1\ln v + a_2\ln w + a_3(\ln v)^2 + a_4(\ln w)^2 + a_5\ln v\ln w, \tag{\mathrm{ii}}$$
+$$\ln C(v, w, q) = \ln q + a_0 + a_1\ln v + a_2\ln w + a_3(\ln v)^2 + a_4(\ln w)^2 + a_5\ln v\ln w, \tag{ii}$$
 
 where this function implicitly assumes constant returns to scale (because the coefficient of $\ln q$ is 1.0)—although that need not be the case.
 
@@ -941,17 +941,17 @@ Some of the properties of this function are:
 
 - Input shares for the translog function are especially easy to compute using the result that $s_i = (\partial\ln C)/(\partial\ln w_i)$. In the two-input case, this yields
 
-$$s_k = \frac{\partial\ln C}{\partial\ln v} = a_1 + 2a_3\ln v + a_5\ln w, \qquad s_l = \frac{\partial\ln C}{\partial\ln w} = a_2 + 2a_4\ln w + a_5\ln v. \tag{\mathrm{iii}}$$
+$$s_k = \frac{\partial\ln C}{\partial\ln v} = a_1 + 2a_3\ln v + a_5\ln w, \qquad s_l = \frac{\partial\ln C}{\partial\ln w} = a_2 + 2a_4\ln w + a_5\ln v. \tag{iii}$$
 
 In the Cobb–Douglas case ($a_3 = a_4 = a_5 = 0$) these shares are constant, but with the general translog function they are not.
 
 - Calculating the elasticity of substitution in the translog case proceeds by using the result given in Problem 10.11 that $s_{kl} = e_{k^c, w} - e_{l^c, w}$. Making this calculation is straightforward (provided one keeps track of how to use logarithms):
 
-$$\begin{aligned}e_{k^c, w} &= \frac{\partial\ln C_v}{\partial\ln w} = \frac{\partial\ln(C/v\cdot\partial\ln C/\partial\ln v)}{\partial\ln w}\\ &= s_l - 0 + \frac{\partial\ln s_k}{\partial s_k}\cdot\frac{\partial^2\ln C}{\partial v\partial w} = s_l + \frac{a_5}{s_k}.\end{aligned} \tag{\mathrm{iv}}$$
+$$\begin{aligned}e_{k^c, w} &= \frac{\partial\ln C_v}{\partial\ln w} = \frac{\partial\ln(C/v\cdot\partial\ln C/\partial\ln v)}{\partial\ln w}\\ &= s_l - 0 + \frac{\partial\ln s_k}{\partial s_k}\cdot\frac{\partial^2\ln C}{\partial v\partial w} = s_l + \frac{a_5}{s_k}.\end{aligned} \tag{iv}$$
 
 Observe that, in the Cobb–Douglas case ($a_5 = 0$), the contingent price elasticity of demand for $k$ with respect to the wage has a simple form: $e_{k^c, w} = s_l$. A similar set of manipulations yields $e_{l^c, w} = -s_k + 2a_4/s_l$ and, in the Cobb–Douglas case, $e_{l^c, w} = -s_k$. Bringing these two elasticities together yields
 
-$$\begin{aligned}s_{kl} &= e_{k^c, w} - e_{l^c, w}\\ &= s_l + s_k + \frac{a_5}{s_k} - \frac{2a_4}{s_l}\\ &= 1 + \frac{s_la_5 - 2s_ka_4}{s_ks_l}.\end{aligned} \tag{\mathrm{v}}$$
+$$\begin{aligned}s_{kl} &= e_{k^c, w} - e_{l^c, w}\\ &= s_l + s_k + \frac{a_5}{s_k} - \frac{2a_4}{s_l}\\ &= 1 + \frac{s_la_5 - 2s_ka_4}{s_ks_l}.\end{aligned} \tag{v}$$
 
 Again, in the Cobb–Douglas case we have $s_{kl} = 1$, as should have been expected.
 
@@ -961,19 +961,19 @@ Again, in the Cobb–Douglas case we have $s_{kl} = 1$, as should have been expe
 
 Most empirical studies include more than two inputs. The translog cost function is especially easy to generalize to these situations. If we assume there are $n$ inputs, each with a price of $w_i$ ($i = 1, \ldots, n$) then this function is
 
-$$C(w_1, \ldots, w_n, q) = \ln q + a_0 + \sum_{i=1}^{n}a_i\ln w_i + 0.5\sum_{i=1}^{n}\sum_{j=1}^{n}a_{ij}\ln w_i\ln w_j, \tag{\mathrm{vi}}$$
+$$C(w_1, \ldots, w_n, q) = \ln q + a_0 + \sum_{i=1}^{n}a_i\ln w_i + 0.5\sum_{i=1}^{n}\sum_{j=1}^{n}a_{ij}\ln w_i\ln w_j, \tag{vi}$$
 
 where we have once again assumed constant returns to scale. This function requires $a_{ij} = a_{ji}$, so each term for which $i \neq j$ appears twice in the final double sum (which explains the presence of the 0.5 in the expression). For this function to be homogeneous of degree 1 in the input prices, it must be the case that $\sum_{i=1}^{n}a_i = 1$ and $\sum_{i=1}^{n}a_{ij} = 0$. Two useful properties of this function are:
 
 - Input shares take the linear form
 
-$$s_i = a_i + \sum_{j=1}^{n}a_{ij}\ln w_j. \tag{\mathrm{vii}}$$
+$$s_i = a_i + \sum_{j=1}^{n}a_{ij}\ln w_j. \tag{vii}$$
 
 Again, this shows why the translog is usually estimated in a share form. Sometimes a term in $\ln q$ is also added to the share equations to allow for scale effects on the shares (see Sydsæter, Strøm, and Berck, 2000).
 
 - The elasticity of substitution between any two inputs in the translog function is given by
 
-$$s_{ij} = 1 + \frac{s_ja_{ij} - s_ia_{ji}}{s_is_j}. \tag{\mathrm{viii}}$$
+$$s_{ij} = 1 + \frac{s_ja_{ij} - s_ia_{ji}}{s_is_j}. \tag{viii}$$
 
 Hence substitutability can again be judged directly from the parameters estimated for the translog function.
 

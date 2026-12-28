@@ -1158,7 +1158,7 @@ These properties, which are related to continuity, are less familiar and worth s
 
 We use $R(s)$ to denote the correspondence that underlies Nash’s existence proof. This correspondence takes any profile of players’ strategies $s = (s_1, s_2, \ldots, s_n)$ (possibly mixed) and maps it into another mixed strategy profile, the profile of best responses:
 
-$$R(s) = \left(BR_1(s_{-1}), BR_2(s_{-2}), \ldots, BR_n(s_{-n})\right). \tag{\mathrm{i}}$$
+$$R(s) = \left(BR_1(s_{-1}), BR_2(s_{-2}), \ldots, BR_n(s_{-n})\right). \tag{i}$$
 
 A fixed point of the correspondence is a strategy for which $s^* \in R(s^*)$; this is a Nash equilibrium because each player’s strategy is a best response to others’ strategies.
 

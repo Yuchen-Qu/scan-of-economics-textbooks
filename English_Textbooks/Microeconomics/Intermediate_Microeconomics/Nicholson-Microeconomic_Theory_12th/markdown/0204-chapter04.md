@@ -701,7 +701,7 @@ Table E4.1 shows some recent budget share data from the United States. Engel’s
 
 The variable income shares in Table E4.1 illustrate why the Cobb–Douglas utility function is not useful for detailed empirical studies of household behavior. When utility is given by $U(x, y) = x^{\alpha}y^{\beta}$ (where $\alpha + \beta = 1$), the implied demand equations are $x = \alpha I/p_x$ and $y = \beta I/p_y$. Therefore,
 
-$$\begin{aligned} s_x &= \frac{p_xx}{I} = \alpha \quad \text{and} \\ s_y &= \frac{p_yy}{I} = \beta, \end{aligned} \tag{\mathrm{i}}$$
+$$\begin{aligned} s_x &= \frac{p_xx}{I} = \alpha \quad \text{and} \\ s_y &= \frac{p_yy}{I} = \beta, \end{aligned} \tag{i}$$
 
 and budget shares are constant for all observed income levels and relative prices. Because of this shortcoming, economists have investigated a number of other possible forms for the utility function that permit more flexibility.
 
@@ -733,21 +733,21 @@ Other (apparel, personal care, other housing expenses, and misc.) & 18.9 & 17.3 
 
 A generalization of the Cobb–Douglas function that incorporates the idea that certain minimal amounts of each good must be bought by an individual ($x_0, y_0$) is the utility function
 
-$$U(x, y) = (x - x_0)^{\alpha}(y - y_0)^{\beta} \tag{\mathrm{ii}}$$
+$$U(x, y) = (x - x_0)^{\alpha}(y - y_0)^{\beta} \tag{ii}$$
 
 for $x \ge x_0$ and $y \ge y_0$, where again $\alpha + \beta = 1$.
 
 Demand functions can be derived from this utility function in a way analogous to the Cobb–Douglas case by introducing the concept of supernumerary income ($I^{*}$), which represents the amount of purchasing power remaining after purchasing the minimum bundle
 
-$$I^{*} = I - p_xx_0 - p_yy_0. \tag{\mathrm{iii}}$$
+$$I^{*} = I - p_xx_0 - p_yy_0. \tag{iii}$$
 
 Using this notation, the demand functions are
 
-$$\begin{aligned} x &= \frac{(p_xx_0 + \alpha I^{*})}{p_x}, \\ y &= \frac{(p_yy_0 + \beta I^{*})}{p_y}. \end{aligned} \tag{\mathrm{iv}}$$
+$$\begin{aligned} x &= \frac{(p_xx_0 + \alpha I^{*})}{p_x}, \\ y &= \frac{(p_yy_0 + \beta I^{*})}{p_y}. \end{aligned} \tag{iv}$$
 
 In this case, the individual then spends a constant fraction of supernumerary income on each good once the minimum bundle has been purchased. Manipulation of Equation iv yields the share equations
 
-$$\begin{aligned} s_x &= \alpha + \frac{(\beta p_xx_0 - \alpha p_yy_0)}{I}, \\ s_y &= \beta + \frac{(\alpha p_yy_0 - \beta p_xx_0)}{I}, \end{aligned} \tag{\mathrm{v}}$$
+$$\begin{aligned} s_x &= \alpha + \frac{(\beta p_xx_0 - \alpha p_yy_0)}{I}, \\ s_y &= \beta + \frac{(\alpha p_yy_0 - \beta p_xx_0)}{I}, \end{aligned} \tag{v}$$
 
 which show that this demand system is not homothetic. Inspection of Equation v shows the unsurprising result that the budget share of a good is positively related to the minimal amount of that good needed and negatively related to the minimal amount of the other good required. Because the notion of necessary purchases seems to accord well with real-world observation, this linear expenditure system (LES), which was first developed by Stone (1954), is widely used in empirical studies. The utility function in Equation ii is also called a Stone–Geary utility function.
 
@@ -759,11 +759,11 @@ One of the most interesting uses of the LES is to examine how its notion of nece
 
 In Chapter 3 we introduced the CES utility function
 
-$$U(x, y) = \frac{x^{\delta}}{\delta} + \frac{y^{\delta}}{\delta} \tag{\mathrm{vi}}$$
+$$U(x, y) = \frac{x^{\delta}}{\delta} + \frac{y^{\delta}}{\delta} \tag{vi}$$
 
 for $\delta \le 1, \delta \ne 0$. The primary use of this function is to illustrate alternative substitution possibilities (as reflected in the value of the parameter $\delta$). Budget shares implied by this utility function provide a number of such insights. Manipulation of the first-order conditions for a constrained utility maximum with the CES function yields the share equations
 
-$$\begin{aligned} s_x &= \frac{1}{[1 + (p_y/p_x)^{K}]}, \\ s_y &= \frac{1}{[1 + (p_x/p_y)^{K}]}, \end{aligned} \tag{\mathrm{vii}}$$
+$$\begin{aligned} s_x &= \frac{1}{[1 + (p_y/p_x)^{K}]}, \\ s_y &= \frac{1}{[1 + (p_x/p_y)^{K}]}, \end{aligned} \tag{vii}$$
 
 where $K = \delta/(\delta - 1)$.
 
@@ -779,23 +779,23 @@ CES demand functions are most often used in large-scale computer models of gener
 
 An alternative way to study budget shares is to start from a specific expenditure function. This approach is especially convenient because the envelope theorem shows that budget shares can be derived directly from expenditure functions through logarithmic differentiation (for more details, see Chapter 5):
 
-$$\begin{aligned} \frac{\partial \ln E(p_x, p_y, V)}{\partial \ln p_x} &= \frac{1}{E(p_x, p_y, V)} \cdot \frac{\partial E}{\partial p_x} \cdot \frac{\partial p_x}{\partial \ln p_x} \\ &= \frac{xp_x}{E} = s_x. \end{aligned} \tag{\mathrm{viii}}$$
+$$\begin{aligned} \frac{\partial \ln E(p_x, p_y, V)}{\partial \ln p_x} &= \frac{1}{E(p_x, p_y, V)} \cdot \frac{\partial E}{\partial p_x} \cdot \frac{\partial p_x}{\partial \ln p_x} \\ &= \frac{xp_x}{E} = s_x. \end{aligned} \tag{viii}$$
 
 Deaton and Muellbauer (1980) make extensive use of this relationship to study the characteristics of a particular class of expenditure functions that they term as an *almost ideal demand system* (AIDS). Their expenditure function takes the form
 
-$$\begin{aligned} \ln E(p_x, p_y, V) &= a_0 + a_1\ln p_x + a_2\ln p_y \\ &\quad + 0.5b_1(\ln p_x)^2 + b_2\ln p_x\ln p_y \\ &\quad + 0.5b_3(\ln p_y)^2 + Vc_0p_x^{c_1}p_y^{c_2}. \end{aligned} \tag{\mathrm{ix}}$$
+$$\begin{aligned} \ln E(p_x, p_y, V) &= a_0 + a_1\ln p_x + a_2\ln p_y \\ &\quad + 0.5b_1(\ln p_x)^2 + b_2\ln p_x\ln p_y \\ &\quad + 0.5b_3(\ln p_y)^2 + Vc_0p_x^{c_1}p_y^{c_2}. \end{aligned} \tag{ix}$$
 
 This form approximates any expenditure function. For the function to be homogeneous of degree one in the prices, the parameters of the function must obey the constraints $a_1 + a_2 = 1, b_1 + b_2 = 0, b_2 + b_3 = 0$, and $c_1 + c_2 = 0$. Using the results of Equation viii shows that, for this function,
 
-$$\begin{aligned} s_x &= a_1 + b_1\ln p_x + b_2\ln p_y + c_1Vc_0p_x^{c_1}p_y^{c_2}, \\ s_y &= a_2 + b_2\ln p_x + b_3\ln p_y + c_2Vc_0p_x^{c_1}p_y^{c_2}. \end{aligned} \tag{\mathrm{x}}$$
+$$\begin{aligned} s_x &= a_1 + b_1\ln p_x + b_2\ln p_y + c_1Vc_0p_x^{c_1}p_y^{c_2}, \\ s_y &= a_2 + b_2\ln p_x + b_3\ln p_y + c_2Vc_0p_x^{c_1}p_y^{c_2}. \end{aligned} \tag{x}$$
 
 Notice that, given the parameter restrictions, $s_x + s_y = 1$. Making use of the inverse relationship between indirect utility and expenditure functions and some additional algebraic manipulation will put these budget share equations into a simple form suitable for econometric estimation:
 
-$$\begin{aligned} s_x &= a_1 + b_1\ln p_x + b_2\ln p_y + c_1\ln(E/p), \\ s_y &= a_2 + b_2\ln p_x + b_3\ln p_y + c_2\ln(E/p). \end{aligned} \tag{\mathrm{xi}}$$
+$$\begin{aligned} s_x &= a_1 + b_1\ln p_x + b_2\ln p_y + c_1\ln(E/p), \\ s_y &= a_2 + b_2\ln p_x + b_3\ln p_y + c_2\ln(E/p). \end{aligned} \tag{xi}$$
 
 where $p$ is an index of prices defined by
 
-$$\begin{aligned} \ln p &= a_0 + a_1\ln p_x + a_2\ln p_y + 0.5b_1(\ln p_x)^2 \\ &\quad + b_2\ln p_x\ln p_y + 0.5b_3(\ln p_y)^2. \end{aligned} \tag{\mathrm{xii}}$$
+$$\begin{aligned} \ln p &= a_0 + a_1\ln p_x + a_2\ln p_y + 0.5b_1(\ln p_x)^2 \\ &\quad + b_2\ln p_x\ln p_y + 0.5b_3(\ln p_y)^2. \end{aligned} \tag{xii}$$
 
 In other words, the AIDS share equations state that budget shares are linear in the logarithms of prices and in total real expenditures. In practice, simpler price indices are often substituted for the rather complex index given by Equation xii, although there is some controversy about this practice (see the Extensions to Chapter 5).
 

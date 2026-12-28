@@ -971,7 +971,7 @@ Market basket price indices suffer from “substitution bias.” Because the ind
 
 When new goods are introduced, it takes some time for them to be integrated into the CPI. For example, Hausman (1999, 2003) states that it took more than 15 years for cell phones to appear in the index. The problem with this delay is that market basket indices will fail to reflect the welfare gains that people experience from using new goods. To measure these costs, Hausman sought to measure a “virtual” price $(p^*)$ at which the demand for, say, cell phones would be zero and then argued that the introduction of the good at its market price represented a change in consumer surplus that could be measured. Hence the author was faced with the problem of how to get from the Marshallian demand function for cell phones (which he estimated econometrically) to the expenditure function. To do so he used Roy’s identity (see Roy, 1942). Remember that the consumer’s utility-maximizing problem can be represented by the Lagrangian expression $\mathcal{L} = U(x, y) + \lambda(I - p_xx - p_yy)$. The indirect utility function arising from this maximization problem is given by $V(p_x, p_y, I)$. Applying the envelope theorem to this value function yields
 
-$$\begin{aligned} \frac{dV(p_x, p_y, I)}{dp_x} &= \frac{\partial\mathcal{L}}{\partial p_x} = -\lambda x(p_x, p_y, I), \\ \frac{dV(p_x, p_y, I)}{dI} &= \frac{\partial\mathcal{L}}{\partial I} = \lambda. \end{aligned} \tag{\mathrm{i}}$$
+$$\begin{aligned} \frac{dV(p_x, p_y, I)}{dp_x} &= \frac{\partial\mathcal{L}}{\partial p_x} = -\lambda x(p_x, p_y, I), \\ \frac{dV(p_x, p_y, I)}{dI} &= \frac{\partial\mathcal{L}}{\partial I} = \lambda. \end{aligned} \tag{i}$$
 
 ![Figure E5.2](../images/chapter5/figE5-2-substitution-bias-in-the-cpi.png)
 
@@ -981,7 +981,7 @@ Initially expenditures are given by $E_0$, and this individual buys $x_0, y_0$. 
 
 These equations allow us to extract the Marshall demand function as
 
-$$x(p_x, p_y, I) = \frac{-\partial V/\partial p_x}{\partial V/\partial I}. \tag{\mathrm{ii}}$$
+$$x(p_x, p_y, I) = \frac{-\partial V/\partial p_x}{\partial V/\partial I}. \tag{ii}$$
 
 This expression is called “Roy’s identity.”
 
@@ -995,7 +995,7 @@ Researchers have found several other faults with the CPI as currently constructe
 
 In principle, it is possible that some of the shortcomings of price indices such as the CPI might be ameliorated by more careful attention to demand theory. If the expenditure function for the representative consumer were known, for example, it would be possible to construct an “exact” index for changes in purchasing power that would take commodity substitution into account. To illustrate this, suppose there are only two goods and we wish to know how purchasing power has changed between period 1 and period 2. If the expenditure function is given by $E(p_x, p_y, U)$, then the ratio
 
-$$I_{1,2} = \frac{E(p_x^2, p_y^2, \bar{U})}{E(p_x^1, p_y^1, \bar{U})} \tag{\mathrm{iii}}$$
+$$I_{1,2} = \frac{E(p_x^2, p_y^2, \bar{U})}{E(p_x^1, p_y^1, \bar{U})} \tag{iii}$$
 
 shows how the cost of attaining the target utility level $\bar{U}$ has changed between the two periods. If, for example, $I_{1,2} = 1.04$, then we would say that the cost of attaining the utility target had increased by 4 percent. Of course, this answer is only a conceptual one. Without knowing the representative person’s utility function, we would not know the specific form of the expenditure function. But in some cases Equation iii may suggest how to proceed in index construction. Suppose, for example, that the typical person’s preferences could be represented by the Cobb–Douglas utility function $U(x, y) = x^\alpha y^{1-\alpha}$. In this case it is easy to show that the expenditure function is a generalization of the one given in Example 4.4:
 
@@ -1003,7 +1003,7 @@ $$E(p_x, p_y, U) = p_x^{\alpha}p_y^{1-\alpha}U/\alpha^{\alpha}(1 - \alpha)^{1-\a
 
 Inserting this function into Equation iii yields
 
-$$I_{1,2} = \frac{k(p_x^2)^{\alpha}(p_y^2)^{1-\alpha}\bar{U}}{k(p_x^1)^{\alpha}(p_y^1)^{1-\alpha}\bar{U}} = \frac{(p_x^2)^{\alpha}(p_y^2)^{1-\alpha}}{(p_x^1)^{\alpha}(p_y^1)^{1-\alpha}}. \tag{\mathrm{iv}}$$
+$$I_{1,2} = \frac{k(p_x^2)^{\alpha}(p_y^2)^{1-\alpha}\bar{U}}{k(p_x^1)^{\alpha}(p_y^1)^{1-\alpha}\bar{U}} = \frac{(p_x^2)^{\alpha}(p_y^2)^{1-\alpha}}{(p_x^1)^{\alpha}(p_y^1)^{1-\alpha}}. \tag{iv}$$
 
 Thus, in this case, the exact price index is a relatively simple function of the observed prices. The particularly useful feature of this example is that the utility target cancels out in the construction of the cost-of-living index (as it will anytime the expenditure function is homogeneous in utility). Notice also that the expenditure shares ($\alpha$ and $1 - \alpha$) play an important role in the index—the larger a good’s share, the more important will changes be in that good’s price in the final index.
 
@@ -1011,11 +1011,11 @@ Thus, in this case, the exact price index is a relatively simple function of the
 
 The Cobb–Douglas utility function is, of course, a simple one. Much recent research on price indices has focused on more general types of utility functions and on the discovery of the exact price indices they imply. For example, Feenstra and Reinsdorf (2000) show that the almost ideal demand system described in the Extensions to Chapter 4 implies an exact price index ($I$) that takes a “Divisia” form:
 
-$$\ln(I) = \sum_{i=1}^{n}w_i\Delta\ln p_i \tag{\mathrm{v}}$$
+$$\ln(I) = \sum_{i=1}^{n}w_i\Delta\ln p_i \tag{v}$$
 
 (here the $w_i$ are weights to be attached to the change in the logarithm of each good’s price). Often the weights in Equation v are taken to be the budget shares of the goods. Interestingly, this is precisely the price index implied by the Cobb–Douglas utility function in Equation iv because
 
-$$\begin{aligned} \ln(I_{1,2}) &= \alpha\ln p_x^2 + (1 - \alpha)\ln p_y^2 \\ &\quad - \alpha\ln p_x^1 - (1 - \alpha)\ln p_y^1 \\ &= \alpha\Delta\ln p_x + (1 - \alpha)\Delta\ln p_y. \end{aligned} \tag{\mathrm{vi}}$$
+$$\begin{aligned} \ln(I_{1,2}) &= \alpha\ln p_x^2 + (1 - \alpha)\ln p_y^2 \\ &\quad - \alpha\ln p_x^1 - (1 - \alpha)\ln p_y^1 \\ &= \alpha\Delta\ln p_x + (1 - \alpha)\Delta\ln p_y. \end{aligned} \tag{vi}$$
 
 In actual applications, the weights would change from period to period to reflect changing budget shares. Similarly, changes over several periods would be “chained” together from a number of single-period price change indices.
 

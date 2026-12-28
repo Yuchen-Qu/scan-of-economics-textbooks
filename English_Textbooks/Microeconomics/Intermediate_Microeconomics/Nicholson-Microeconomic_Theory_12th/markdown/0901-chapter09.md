@@ -797,17 +797,17 @@ Most of the production functions illustrated in Chapter 9 can be easily generali
 
 The many-input Cobb–Douglas production function is given by
 
-$$q = \prod_{i=1}^{n}x_i^{\alpha_i}. \tag{\mathrm{i}}$$
+$$q = \prod_{i=1}^{n}x_i^{\alpha_i}. \tag{i}$$
 
 a. This function exhibits constant returns to scale if
 
-$$\sum_{i=1}^{n}\alpha_i = 1. \tag{\mathrm{ii}}$$
+$$\sum_{i=1}^{n}\alpha_i = 1. \tag{ii}$$
 
 b. In the constant-returns-to-scale Cobb–Douglas function, $\alpha_i$ is the elasticity of $q$ with respect to input $x_i$. Because $0 \leq \alpha_i < 1$, each input exhibits diminishing marginal productivity.
 
 c. Any degree of increasing returns to scale can be incorporated into this function, depending on
 
-$$\varepsilon = \sum_{i=1}^{n}\alpha_i. \tag{\mathrm{iii}}$$
+$$\varepsilon = \sum_{i=1}^{n}\alpha_i. \tag{iii}$$
 
 d. The elasticity of substitution between any two inputs in this production function is 1. This can be shown by using the definition given in footnote 7 of this chapter:
 
@@ -827,15 +827,15 @@ and $\sigma_{ij} = 1$. Because this parameter is so constrained in the Cobb–Do
 
 The many-input Cobb–Douglas production function is a primary feature of many models of economic growth. For example, Solow’s (1956) pioneering model of equilibrium growth can be most easily derived using a two-input constant-returns-to-scale Cobb–Douglas function of the form
 
-$$q = Ak^\alpha l^{1-\alpha}, \tag{\mathrm{iv}}$$
+$$q = Ak^\alpha l^{1-\alpha}, \tag{iv}$$
 
 where $A$ is a technical change factor that can be represented by exponential growth of the form
 
-$$A = e^{at}. \tag{\mathrm{v}}$$
+$$A = e^{at}. \tag{v}$$
 
 Dividing both sides of Equation iv by $l$ yields
 
-$$\hat{q} = e^{at}\hat{k}^{\alpha}, \tag{\mathrm{vi}}$$
+$$\hat{q} = e^{at}\hat{k}^{\alpha}, \tag{vi}$$
 
 where $\hat{q} = q/l$ and $\hat{k} = k/l$.
 
@@ -849,7 +849,7 @@ A second shortcoming of the simple Cobb–Douglas formulation of the Solow model
 
 The many-input constant elasticity of substitution (CES) production function is given by
 
-$$q = \left[\sum\alpha_i x_i^\rho\right]^{\gamma/\rho},\quad \rho \leq 1. \tag{\mathrm{vii}}$$
+$$q = \left[\sum\alpha_i x_i^\rho\right]^{\gamma/\rho},\quad \rho \leq 1. \tag{vii}$$
 
 a. By substituting $tx_i$ for each output, it is easy to show that this function exhibits constant returns to scale for $\gamma = 1$. For $\gamma > 1$, the function exhibits increasing returns to scale.
 
@@ -857,7 +857,7 @@ b. The production function exhibits diminishing marginal productivities for each
 
 c. As in the two-input case, the elasticity of substitution here is given by
 
-$$\sigma = \frac{1}{1-\rho}, \tag{\mathrm{viii}}$$
+$$\sigma = \frac{1}{1-\rho}, \tag{viii}$$
 
 and this elasticity applies to substitution between any two of the inputs.
 
@@ -871,11 +871,11 @@ The next three examples illustrate flexible-form production functions that may a
 
 In some applications, Cobb–Douglas and CES production functions are combined into a “nested” single function. To accomplish this, the original $n$ primary inputs are categorized into, say, $m$ general classes of inputs. The specific inputs in each of these categories are then aggregated into a single composite input, and the final production function is a function of these $m$ composites. For example, assume there are three primary inputs, $x_1, x_2, x_3$. Suppose, however, that $x_1$ and $x_2$ are relatively closely related in their use by firms (e.g., capital and energy), whereas the third input (labor) is relatively distinct. Then one might want to use a CES aggregator function to construct a composite input for capital services of the form
 
-$$x_4 = [\gamma x_1^\rho + (1-\gamma)x_2^\rho]^{1/\rho}. \tag{\mathrm{ix}}$$
+$$x_4 = [\gamma x_1^\rho + (1-\gamma)x_2^\rho]^{1/\rho}. \tag{ix}$$
 
 Then the final production function might take a Cobb–Douglas form:
 
-$$q = x_3^\alpha x_4^\beta. \tag{\mathrm{x}}$$
+$$q = x_3^\alpha x_4^\beta. \tag{x}$$
 
 This structure allows the elasticity of substitution between $x_1$ and $x_2$ to take on any value $[\sigma = 1/(1-\rho)]$ but constrains the elasticity of substitution between $x_3$ and $x_4$ to be one. A variety of other options are available depending on how precisely the embedded functions are specified.
 

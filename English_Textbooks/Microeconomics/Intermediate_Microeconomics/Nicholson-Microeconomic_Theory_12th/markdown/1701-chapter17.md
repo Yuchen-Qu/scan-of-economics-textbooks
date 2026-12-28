@@ -907,6 +907,27 @@ Using this formula, it is a simple matter to translate from discrete interest ra
 
 ![Table 17A.1](../images/chapter17/table17a-1-effective-annual-interest-rates.png)
 
+<!--
+\caption{Effective Annual Interest Rates for Selected Continuously Compounded Rates}
+\label{tab:effective-annual-interest-rates}
+\begin{tabular}{cc}
+\hline
+Continuously Compounded Rate & Effective Annual Rate \\
+\hline
+3.0\% & 3.05\% \\
+4.0 & 4.08 \\
+5.0 & 5.13 \\
+5.5 & 5.65 \\
+6.0 & 6.18 \\
+6.5 & 6.72 \\
+7.0 & 7.25 \\
+8.0 & 8.33 \\
+9.0 & 9.42 \\
+10.0 & 10.52 \\
+\hline
+\end{tabular}
+-->
+
 > **[Note 18]**　To compute the figures in Table 17A.1, interest rates are used in decimal rather than percent form (that is, a 5 percent interest rate is recorded as 0.05 for use in Equation 17A.12).
 
 #### 17A.2.1 Continuous growth

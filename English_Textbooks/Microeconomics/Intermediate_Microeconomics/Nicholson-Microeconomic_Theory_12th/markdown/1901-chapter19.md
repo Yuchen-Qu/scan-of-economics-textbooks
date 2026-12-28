@@ -839,7 +839,7 @@ Samuelson, P. A. “The Pure Theory of Public Expenditures.” *Review of Econom
 
 Although our discussion of externalities focused on how Pigovian taxes can make goods’ markets operate more efficiently, similar results also apply to the study of the technology of pollution abatement. In these Extensions we briefly review this alternative approach. We assume there are only two firms, $A$ and $B$, and that their output levels ($q_A$ and $q_B$, respectively) are fixed throughout our discussion. It is an inescapable scientific principle that production of physical goods (as opposed to services) must obey the conservation of matter. Hence production of $q_A$ and $q_B$ is certain to involve some emission by-products, $e_A$ and $e_B$. The physical amounts of these emissions (or at least their harmful components) can be abated using inputs $z_A$ and $z_B$ (which cost $p$ per unit). The resulting levels of emissions are given by
 
-$$f^A(q_A, z_A) = e_A \quad \text{and} \quad f^B(q_B, z_B) = e_B, \tag{\mathrm{i}}$$
+$$f^A(q_A, z_A) = e_A \quad \text{and} \quad f^B(q_B, z_B) = e_B, \tag{i}$$
 
 where, for each firm’s abatement function, $f_1 > 0$ and $f_2 < 0$.
 
@@ -847,15 +847,15 @@ where, for each firm’s abatement function, $f_1 > 0$ and $f_2 < 0$.
 
 If a regulatory agency has decided that $e^*$ represents the maximum allowable level of emissions from these firms, then this level would be achieved at minimal cost by solving the Lagrangian expression
 
-$$\mathcal{L} = p z_A + p z_B + \lambda(f^A + f^B - e^*). \tag{\mathrm{ii}}$$
+$$\mathcal{L} = p z_A + p z_B + \lambda(f^A + f^B - e^*). \tag{ii}$$
 
 First-order conditions for a minimum are
 
-$$p + \lambda f_2^A = 0 \quad \text{and} \quad p + \lambda f_2^B = 0. \tag{\mathrm{iii}}$$
+$$p + \lambda f_2^A = 0 \quad \text{and} \quad p + \lambda f_2^B = 0. \tag{iii}$$
 
 Hence we have
 
-$$\lambda = -p/f_2^A = -p/f_2^B. \tag{\mathrm{iv}}$$
+$$\lambda = -p/f_2^A = -p/f_2^B. \tag{iv}$$
 
 This equation makes the rather obvious point that cost-minimizing abatement is achieved when the marginal cost of abatement (universally referred to as MAC in the environmental literature) is the same for each firm. A uniform standard that required equal emissions from each firm would not be likely to achieve that efficient result—considerable cost savings might be attainable under equalization of MACs as compared to such uniform regulation.
 
@@ -863,7 +863,7 @@ This equation makes the rather obvious point that cost-minimizing abatement is a
 
 The optimal solution described in Equation iv can be achieved by imposing an emission tax ($t$) equal to $\lambda$ on each firm (presumably this tax would be set at a level that reflects the marginal harm that a unit of emissions causes). With this tax, each firm seeks to minimize $p z_i + t f^i(q_i, z_i)$, which does indeed yield the efficient solution
 
-$$t = -p/f_2^A = -p/f_2^B. \tag{\mathrm{v}}$$
+$$t = -p/f_2^A = -p/f_2^B. \tag{v}$$
 
 Notice that, as in the analysis of Chapter 19, one benefit of the taxation solution is that the regulatory authority need not know the details of the firms’ abatement functions. Rather, the firms themselves make use of their own private information in determining abatement strategies. If these functions differ significantly among firms, then it would be expected that emissions reductions would also differ.
 
@@ -875,7 +875,7 @@ Hanley, Shogren, and White (1997) review a variety of emission taxation schemes 
 
 As we illustrated in Chapter 19, many of the results achievable through Pigovian taxation can also be achieved through a tradable permit system. In this case, the regulatory agency would set the number of permits ($s^*$) equal to $e^*$ and allocate these permits in some way among firms ($s_A + s_B = s^*$). Each firm may then buy or sell any number of permits desired but must also ensure that its emissions are equal to the number of permits it holds. If the market price of permits is given by $p_s$, then each firm’s problem is again to minimize
 
-$$p z_i + p_s(e_i - s_i), \tag{\mathrm{vi}}$$
+$$p z_i + p_s(e_i - s_i), \tag{vi}$$
 
 which yields an identical solution to that derived in Equations iv and v with $p_s = t = \lambda$. Hence the tradable permit solution would be expected to yield the same sort of cost savings as do taxation schemes.
 

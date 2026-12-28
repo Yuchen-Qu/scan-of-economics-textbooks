@@ -1059,15 +1059,15 @@ To make these ideas precise, suppose that firm 1's profit, $\pi^1(a_1, a_2)$, is
 
 The first-order condition for firm 1's action choice is
 
-$$\pi_1^1(a_1,a_2)=0, \tag{\mathrm{i}}$$
+$$\pi_1^1(a_1,a_2)=0, \tag{i}$$
 
 where subscripts for $\pi$ represent partial derivatives with respect to its various arguments. A unique maximum, and thus a unique best response, is guaranteed if we assume that the profit function is concave:
 
-$$\pi_{11}^1(a_1,a_2)<0. \tag{\mathrm{ii}}$$
+$$\pi_{11}^1(a_1,a_2)<0. \tag{ii}$$
 
 Given a rival's action $a_2$, the solution to Equation i for a maximum is firm 1's best-response function:
 
-$$a_1 = BR_1(a_2). \tag{\mathrm{iii}}$$
+$$a_1 = BR_1(a_2). \tag{iii}$$
 
 Since the best response is unique, $BR_1(a_2)$ is indeed a function rather than a correspondence (see Chapter 8 for more on correspondences).
 
@@ -1079,15 +1079,15 @@ We just saw that a direct route for determining whether actions are strategic su
 
 Substituting Equation iii into the first-order condition of Equation i gives
 
-$$\pi_1^1(BR_1(a_2),a_2)=0. \tag{\mathrm{iv}}$$
+$$\pi_1^1(BR_1(a_2),a_2)=0. \tag{iv}$$
 
 Totally differentiating Equation iv with respect to $a_2$ yields, after dropping the arguments of the functions for brevity,
 
-$$\pi_{11}^1 BR_1' + \pi_{12}^1 = 0. \tag{\mathrm{v}}$$
+$$\pi_{11}^1 BR_1' + \pi_{12}^1 = 0. \tag{v}$$
 
 Rearranging Equation v gives the derivative of the best-response function:
 
-$$BR_1' = -\frac{\pi_{12}^1}{\pi_{11}^1}. \tag{\mathrm{vi}}$$
+$$BR_1' = -\frac{\pi_{12}^1}{\pi_{11}^1}. \tag{vi}$$
 
 In view of the second-order condition (Equation ii), the denominator of Equation vi is negative. Thus, the sign of $BR_1'$ is the same as the sign of the numerator, $\pi_{12}^1$. That is, $\pi_{12}^1 > 0$ implies $BR_1' > 0$ and $\pi_{12}^1 < 0$ implies $BR_1' < 0$. The strategic relationship between the actions can be inferred directly from the cross-partial derivative of the profit function.
 
@@ -1095,15 +1095,15 @@ In view of the second-order condition (Equation ii), the denominator of Equation
 
 In the Cournot model, profits are given as a function of the two firms' quantities:
 
-$$\pi^1(q_1,q_2)=q_1P(q_1,q_2)-C(q_1). \tag{\mathrm{vii}}$$
+$$\pi^1(q_1,q_2)=q_1P(q_1,q_2)-C(q_1). \tag{vii}$$
 
 The first-order condition is
 
-$$\pi_1^1=q_1P'(q_1+q_2)+P(q_1+q_2)-C'(q_1), \tag{\mathrm{viii}}$$
+$$\pi_1^1=q_1P'(q_1+q_2)+P(q_1+q_2)-C'(q_1), \tag{viii}$$
 
 as we have already seen (Equation 15.2). The derivative of Equation viii with respect to $q_2$ is, after dropping functions' arguments for brevity,
 
-$$\pi_{12}^1=q_1P''+P'. \tag{\mathrm{ix}}$$
+$$\pi_{12}^1=q_1P''+P'. \tag{ix}$$
 
 Because $P' < 0$, the sign of $\pi_{12}^1$ will depend on the sign of $P''$—that is, the curvature of demand. With linear demand, $P'' = 0$ and so $\pi_{12}^1$ is clearly negative. Quantities are strategic substitutes in the Cournot model with linear demand. Figure 15.2 illustrates this general principle. This figure is drawn for an example involving linear demand, and indeed the best responses are downward sloping.
 
@@ -1113,19 +1113,19 @@ More generally, quantities are strategic substitutes in the Cournot model unless
 
 In the Bertrand model with differentiated products, demand can be written as
 
-$$q_1=D^1(p_1,p_2). \tag{\mathrm{x}}$$
+$$q_1=D^1(p_1,p_2). \tag{x}$$
 
 See Equation 15.24 for a related expression. Using this notation, profit can be written as
 
-$$\pi^1=p_1q_1-C(q_1)=p_1D^1(p_1,p_2)-C(D^1(p_1,p_2)). \tag{\mathrm{xi}}$$
+$$\pi^1=p_1q_1-C(q_1)=p_1D^1(p_1,p_2)-C(D^1(p_1,p_2)). \tag{xi}$$
 
 The first-order condition with respect to $p_1$ is
 
-$$\pi_1^1=p_1D_1^1(p_1,p_2)+D^1(p_1,p_2)-C'(D^1(p_1,p_2))D_1^1(p_1,p_2). \tag{\mathrm{xii}}$$
+$$\pi_1^1=p_1D_1^1(p_1,p_2)+D^1(p_1,p_2)-C'(D^1(p_1,p_2))D_1^1(p_1,p_2). \tag{xii}$$
 
 The cross-partial derivative is, after dropping functions' arguments for brevity,
 
-$$\pi_{12}^1=p_1D_{12}^1+D_2^1-C'D_{12}^1-C''D_2^1D_1^1. \tag{\mathrm{xiii}}$$
+$$\pi_{12}^1=p_1D_{12}^1+D_2^1-C'D_{12}^1-C''D_2^1D_1^1. \tag{xiii}$$
 
 Interpreting this mass of symbols is no easy task. In the special case of constant marginal cost ($C'' = 0$) and linear demand ($D_{12}^1 = 0$), the sign of $\pi_{12}^1$ is given by the sign of $D_2^1$ (i.e., how a firm's demand is affected by changes in the rival's price). In the usual case when the two goods are themselves substitutes, we have $D_2^1 > 0$ and so $\pi_{12}^1 > 0$. That is, prices are strategic complements. The terminology here can seem contradictory, so the result bears repeating: If the goods that the firms sell are themselves substitutes, then the variables the firms choose—prices—are strategic complements. Firms in such a duopoly would either raise or lower prices together (see Tirole, 1988). We saw an example of this in Figure 15.4. The figure was drawn for the case of linear demand and constant marginal cost, and we saw that best responses are upward sloping.
 
@@ -1133,11 +1133,11 @@ Interpreting this mass of symbols is no easy task. In the special case of consta
 
 Consider a sequential game in which firm 1 chooses $a_1$ and then firm 2 chooses $a_2$. Suppose firm 1 finds it more profitable to accommodate than to deter firm 2's entry. Because firm 2 moves after firm 1, we can substitute firm 2's best response into firm 1's profit function to obtain
 
-$$\pi^1(a_1,BR_2(a_1)). \tag{\mathrm{xiv}}$$
+$$\pi^1(a_1,BR_2(a_1)). \tag{xiv}$$
 
 Firm 1's first-order condition is
 
-$$\pi_1^1+\underbrace{\pi_2^1BR_2'}_{S}=0. \tag{\mathrm{xv}}$$
+$$\pi_1^1+\underbrace{\pi_2^1BR_2'}_{S}=0. \tag{xv}$$
 
 By contrast, the first-order condition from the simultaneous game (see Equation i) is simply $\pi_1^1 = 0$. The first-order conditions from the sequential and simultaneous games differ in the term $S$. This term captures the strategic effect of moving first—that is, whether the first mover would choose a higher or lower action in the sequential game than in the simultaneous game.
 
@@ -1147,15 +1147,15 @@ Section E15.3 showed that the sign of $BR_2'$ is the same as the sign of $\pi_{1
 
 $\pi_2^1$ and $\pi_{12}^1$ will have the same sign. For example, consider the case of Cournot competition. By Equation 15.1, firm 1's profit is
 
-$$\pi_1=P(q_1+q_2)q_1-C(q_1). \tag{\mathrm{xvi}}$$
+$$\pi_1=P(q_1+q_2)q_1-C(q_1). \tag{xvi}$$
 
 Therefore,
 
-$$\pi_2^1=P'(q_1+q_2)q_1. \tag{\mathrm{xvii}}$$
+$$\pi_2^1=P'(q_1+q_2)q_1. \tag{xvii}$$
 
 Because demand is downward sloping, it follows that $\pi_2^1 < 0$. Differentiating Equation xvii with respect to $q_1$ yields
 
-$$\pi_{12}^1=P'+q_1P''. \tag{\mathrm{xviii}}$$
+$$\pi_{12}^1=P'+q_1P''. \tag{xviii}$$
 
 This expression is also negative if demand is linear (so $P'' = 0$) or if demand is not too convex (so the last term in Equation xviii does not swamp the term $P'$).
 
@@ -1163,31 +1163,31 @@ This expression is also negative if demand is linear (so $P'' = 0$) or if demand
 
 The model from the previous section can be extended to general investments—that is, beyond a mere commitment to a quantity or price. Let $K_1$ be this general investment—(say) advertising, investment in lower-cost manufacturing, or product positioning—sunk at the outset of the game. The two firms then choose their product-market actions $a_1$ and $a_2$ (representing prices or quantities) simultaneously in the second period. Firms' profits in this extended model are,
 
-$$\pi^1(a_1,a_2,K_1)\ \text{and}\ \pi^2(a_1,a_2). \tag{\mathrm{xix}}$$
+$$\pi^1(a_1,a_2,K_1)\ \text{and}\ \pi^2(a_1,a_2). \tag{xix}$$
 
 The analysis is simplified by assuming that firm 2's profit is not directly a function of $K_1$, although firm 2's profit will indirectly depend on $K_1$. Let $a_1^*(K_1)$ and $a_2^*(K_1)$ be firms' actions in a subgame-perfect equilibrium:
 
-$$a_1^*(K_1)=BR_1(a_2^*(K_1),K_1),\quad a_2^*(K_1)=BR_2(a_1^*(K_1)). \tag{\mathrm{xx}}$$
+$$a_1^*(K_1)=BR_1(a_2^*(K_1),K_1),\quad a_2^*(K_1)=BR_2(a_1^*(K_1)). \tag{xx}$$
 
 Because firm 2's profit function does not depend directly on $K_1$ in Equation xix, neither does its best response in Equation xx.
 
 The analysis here draws on Fudenberg and Tirole (1984) and Tirole (1988). Substituting from Equation xx into Equation xix, the firms' Nash equilibrium profits in the subgame following firm 1's choice of $K_1$ are
 
-$$\pi^{1*}(K_1)=\pi^1(a_1^*(K_1),a_2^*(K_1),K_1),\quad \pi^{2*}(K_1)=\pi^2(a_1^*(K_1),a_2^*(K_1)). \tag{\mathrm{xxi}}$$
+$$\pi^{1*}(K_1)=\pi^1(a_1^*(K_1),a_2^*(K_1),K_1),\quad \pi^{2*}(K_1)=\pi^2(a_1^*(K_1),a_2^*(K_1)). \tag{xxi}$$
 
 Fold the game back to firm 1's first-period choice of $K_1$. Because firm 1 wants to accommodate entry, it chooses $K_1$ to maximize $\pi^{1*}(K_1)$. Totally differentiating $\pi^{1*}(K_1)$, the first-order condition is
 
-$$\frac{d\pi^{1*}}{dK_1}=\pi_1^1\frac{da_1^*}{dK_1}+\pi_2^1\frac{da_2^*}{dK_1}+\frac{\partial\pi^1}{\partial K_1}=\underbrace{\pi_2^1\frac{da_2^*}{dK_1}}_{S}+\frac{\partial\pi^1}{\partial K_1}. \tag{\mathrm{xxii}}$$
+$$\frac{d\pi^{1*}}{dK_1}=\pi_1^1\frac{da_1^*}{dK_1}+\pi_2^1\frac{da_2^*}{dK_1}+\frac{\partial\pi^1}{\partial K_1}=\underbrace{\pi_2^1\frac{da_2^*}{dK_1}}_{S}+\frac{\partial\pi^1}{\partial K_1}. \tag{xxii}$$
 
 The second equality in Equation xxii holds by the envelope theorem. (The envelope theorem just says that $\pi_1^1 \cdot da_1^*/dK_1$ disappears because $a_1$ is chosen optimally in the second period, so $\pi_1^1 = 0$ by the first-order condition for $a_1$.) The first of the remaining two terms in Equation xxii, $S$, is the strategic effect of an increase in $K_1$ on firm 1's profit through firm 2's action. If firm 1 cannot make an observable commitment to $K_1$, then $S$ disappears from Equation xxii and only the last term, the direct effect of $K_1$ on firm 1's profit, will be present.
 
 The sign of $S$ determines whether firm 1 strategically over- or underinvests in $K_1$ when it can make a strategic commitment. We have the following steps:
 
-$$\operatorname{sign}(S)=\operatorname{sign}\left(\pi_2^1\frac{da_2^*}{dK_1}\right)=\operatorname{sign}\left(\pi_2^1BR_2'\frac{da_1^*}{dK_1}\right)=\operatorname{sign}\left(\frac{d\pi^{2*}}{dK_1}BR_2'\right). \tag{\mathrm{xxiii}}$$
+$$\operatorname{sign}(S)=\operatorname{sign}\left(\pi_2^1\frac{da_2^*}{dK_1}\right)=\operatorname{sign}\left(\pi_2^1BR_2'\frac{da_1^*}{dK_1}\right)=\operatorname{sign}\left(\frac{d\pi^{2*}}{dK_1}BR_2'\right). \tag{xxiii}$$
 
 The first line of Equation xxiii holds if there is some symmetry to the market, so that the sign of $\pi_2^1$ equals the sign of $\pi_1^2$. The second line follows from differentiating $a_2^*(K_1)$ in Equation xx. The third line follows by totally differentiating $\pi^{2*}$ in Equation xxi:
 
-$$\frac{d\pi^{2*}}{dK_1}=\pi_1^2\frac{da_1^*}{dK_1}+\pi_2^2\frac{da_2^*}{dK_1}=\pi_1^2\frac{da_1^*}{dK_1}, \tag{\mathrm{xxiv}}$$
+$$\frac{d\pi^{2*}}{dK_1}=\pi_1^2\frac{da_1^*}{dK_1}+\pi_2^2\frac{da_2^*}{dK_1}=\pi_1^2\frac{da_1^*}{dK_1}, \tag{xxiv}$$
 
 where the second equality again follows from the envelope theorem.
 
@@ -1196,6 +1196,19 @@ By Equation xxiii, the sign of the strategic effect $S$ is determined by the sig
 **Table 15.1　Strategic Effect When Accommodating Entry**
 
 ![Table 15.1](../images/chapter15/table15-1-strategic-effect-accommodating-entry.png)
+
+<!--
+\caption{Strategic Effect When Accommodating Entry}
+\label{tab:strategic-effect-accommodating-entry}
+\begin{tabular}{l l c c}
+ & & \multicolumn{2}{c}{Firm 1's Investment} \\
+ & & “Tough” ($d\pi^{2*}/dK_1<0$) & “Soft” ($d\pi^{2*}/dK_1>0$) \\
+\hline
+Actions & Strategic Complements ($BR'>0$) & Underinvest ($-$) & Overinvest (+) \\
+\hline
+ & Strategic Substitutes ($BR'<0$) & Overinvest (+) & Underinvest ($-$)
+\end{tabular}
+-->
 
 For example, actions could be prices in a Bertrand model with differentiated products and thus would be strategic complements. Investment $K_1$ could be advertising that steals market share from firm 2. Table 15.1 indicates that, when $K_1$ is observable, firm 1 should strategically underinvest to induce less aggressive price competition from firm 2.
 

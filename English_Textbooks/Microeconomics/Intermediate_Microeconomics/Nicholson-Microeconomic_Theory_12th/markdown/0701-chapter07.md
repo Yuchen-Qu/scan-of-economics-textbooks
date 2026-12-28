@@ -945,13 +945,13 @@ One of the classic problems in the theory of behavior under uncertainty is the i
 
 To get started, assume that an investor has a certain amount of wealth, $W_0$, to invest in one of two assets. The first asset yields a certain return of $r_f$, whereas the second asset’s return is a random variable, $r$. If we let the amount invested in the risky asset be denoted by $k$, then this person’s wealth at the end of one period will be
 
-$$W = (W_0 - k)(1 + r_f) + k(1 + r) = W_0(1 + r_f) + k(r - r_f). \tag{\mathrm{i}}$$
+$$W = (W_0 - k)(1 + r_f) + k(1 + r) = W_0(1 + r_f) + k(r - r_f). \tag{i}$$
 
 Notice three things about this end-of-period wealth. First, $W$ is a random variable because its value depends on $r$. Second, $k$ can be either positive or negative here depending on whether this person buys the risky asset or sells it short. As we shall see, however, in the usual case $E(r - r_f) > 0$, and this will imply $k \geq 0$. Finally, notice also that Equation i allows for a solution in which $k > W_0$. In this case, this investor would leverage his or her investment in the risky asset by borrowing at the risk-free rate $r_f$.
 
 If we let $U(W)$ represent this investor’s utility function, then the von Neumann–Morgenstern theorem states that he or she will choose $k$ to maximize $E[U(W)]$. The first-order condition for such a maximum is
 
-$$\frac{\partial E[U(W)]}{\partial k} = \frac{\partial E[U(W_0(1 + r_f) + k(r - r_f))]}{\partial k} = E[U' \cdot (r - r_f)] = 0. \tag{\mathrm{ii}}$$
+$$\frac{\partial E[U(W)]}{\partial k} = \frac{\partial E[U(W_0(1 + r_f) + k(r - r_f))]}{\partial k} = E[U' \cdot (r - r_f)] = 0. \tag{ii}$$
 
 In calculating this first-order condition, we can differentiate through the expected value operator, $E$. See Chapter 2 for a discussion of differentiating integrals (of which an expected value operator is an example). Equation ii involves the expected value of the product of marginal utility and the term $r - r_f$. Both of these terms are random. Whether $r - r_f$ is positive or negative will depend on how well the risky assets perform over the next period. But the return on this risky asset will also affect this investor’s end-of-period wealth and thus will affect his or her marginal utility. If the investment does well, $W$ will be large and marginal utility will be relatively low (because of diminishing marginal utility). If the investment does poorly, wealth will be relatively low and marginal utility will be relatively high. Hence in the expected value calculation in Equation ii, negative outcomes for $r - r_f$ will be weighted more heavily than positive outcomes to take the utility consequences of these outcomes into account. If the expected value in Equation ii were positive, a person could increase his or her expected utility by investing more in the risky asset. If the expected value were negative, he or she could increase expected utility by reducing the amount of the risky asset held. Only when the first-order condition holds will this person have an optimal portfolio.
 
@@ -963,11 +963,11 @@ A second conclusion from Equation ii is that investors who are more risk averse 
 
 To make further progress on the portfolio problem requires that we make some specific assumptions about the investor’s utility function. Suppose it is given by the CARA form: $U(W) = -e^{-AW} = -\exp(-AW)$. Then the marginal utility function is given by $U'(W) = A\exp(-AW)$; substituting for end-of-period wealth, we have
 
-$$U'(W) = A\exp[-A(W_0(1 + r_f) + k(r - r_f))] = A\exp[-AW_0(1 + r_f)]\exp[-Ak(r - r_f)]. \tag{\mathrm{iii}}$$
+$$U'(W) = A\exp[-A(W_0(1 + r_f) + k(r - r_f))] = A\exp[-AW_0(1 + r_f)]\exp[-Ak(r - r_f)]. \tag{iii}$$
 
 That is, the marginal utility function can be separated into a random part and a nonrandom part (both initial wealth and the risk-free rate are nonrandom). Hence the optimality condition from Equation ii can be written as
 
-$$E[U' \cdot (r - r_f)] = A\exp[-AW_0(1 + r_f)]\,E[\exp(-Ak(r - r_f)) \cdot (r - r_f)] = 0. \tag{\mathrm{iv}}$$
+$$E[U' \cdot (r - r_f)] = A\exp[-AW_0(1 + r_f)]\,E[\exp(-Ak(r - r_f)) \cdot (r - r_f)] = 0. \tag{iv}$$
 
 Now we can divide by the exponential function of initial wealth, leaving an optimality condition that involves only terms in $k$, $A$, and $r - r_f$. Solving this condition for the optimal level of $k$ can in general be difficult (but see Problem 7.14). Regardless of the specific solution, however, Equation iv shows that this optimal investment amount will be a constant regardless of the level of initial wealth. Hence the CARA function implies that the fraction of wealth that an investor holds in risky assets should decrease as wealth increases—a conclusion that seems precisely contrary to empirical data, which tend to show the fraction of wealth held in risky assets increasing with wealth.
 
@@ -977,15 +977,15 @@ If we instead assumed utility took the CRRA rather than the CARA form, we could 
 
 Additional insight can be gained if the model is generalized to allow for many risky assets. Let the return on each of $n$ risky assets be the random variable $r_i$ ($i = 1, \ldots, n$). The expected values and variances of these assets’ returns are denoted by $E(r_i) = \mu_i$ and $\operatorname{Var}(r_i) = \sigma_i^2$, respectively. An investor who invests a portion of his or her wealth in a portfolio of these assets will obtain a random return $(r_p)$ given by
 
-$$r_p = \sum_{i=1}^{n} \alpha_i r_i, \tag{\mathrm{v}}$$
+$$r_p = \sum_{i=1}^{n} \alpha_i r_i, \tag{v}$$
 
 where $\alpha_i \geq 0$ is the fraction of the risky portfolio held in asset $i$ and where $\sum_{i=1}^{n}\alpha_i = 1$. In this situation, the expected return on this portfolio will be
 
-$$E(r_p) = \mu_p = \sum_{i=1}^{n} \alpha_i \mu_i. \tag{\mathrm{vi}}$$
+$$E(r_p) = \mu_p = \sum_{i=1}^{n} \alpha_i \mu_i. \tag{vi}$$
 
 If the returns of each asset are independent, then the variance of the portfolio’s return will be
 
-$$\operatorname{Var}(r_p) = \sigma_p^2 = \sum_{i=1}^{n} \alpha_i^2 \sigma_i^2. \tag{\mathrm{vii}}$$
+$$\operatorname{Var}(r_p) = \sigma_p^2 = \sum_{i=1}^{n} \alpha_i^2 \sigma_i^2. \tag{vii}$$
 
 If the returns are not independent, Equation vii would have to be modified to take covariances among the returns into account. Using this general notation, we now proceed to look at some aspects of this portfolio allocation problem.
 
@@ -997,7 +997,7 @@ To solve for the optimal portfolio of just the risky assets, one can proceed as 
 
 Now add a risk-free asset with expected return $\mu_f$ and $\sigma_f = 0$, shown as point $R$ in Figure E7.1. Optimal portfolios will now consist of mixtures of this asset with risky ones. All such portfolios will lie along the line $RP$ in the figure, because this shows the maximum return attainable for each value of $\sigma$ for various portfolio allocations. These allocations will contain only one specific set of risky assets: the set represented by point $M$. In equilibrium this will be the “market portfolio” consisting of all capital assets held in proportion to their market valuations. This market portfolio will provide an expected return of $\mu_M$ and a standard deviation of that return of $\sigma_M$. The equation for the line $RP$ that represents any mixed portfolio is given by the linear equation
 
-$$\mu_p = \mu_f + \frac{\mu_M - \mu_f}{\sigma_M}\cdot\sigma_p. \tag{\mathrm{viii}}$$
+$$\mu_p = \mu_f + \frac{\mu_M - \mu_f}{\sigma_M}\cdot\sigma_p. \tag{viii}$$
 
 This shows that the market line $RP$ permits individual investors to “purchase” returns in excess of the risk-free return $(\mu_M - \mu_f)$ by taking on proportionally more risk $(\sigma_P/\sigma_M)$. For choices on $RP$ to the left of the market point $M$, $\sigma_P/\sigma_M < 1$ and $\mu_f < \mu_P < \mu_M$. High-risk points to the right of $M$—which can be obtained by borrowing to produce a leveraged portfolio—will have $\sigma_P/\sigma_M > 1$ and will promise an expected return in excess of what is provided by the market portfolio $(\mu_P > \mu_M)$. Tobin (1958) was one of the first economists to recognize the role that risk-free assets play in identifying the market portfolio and in setting the terms on which investors can obtain returns above risk-free levels.
 
@@ -1023,33 +1023,33 @@ Although the analysis of E7.5 shows how a portfolio that mixes a risk-free asset
 
 To examine these results formally, consider a portfolio that combines a small amount $(\alpha)$ of an asset with a random return of $x$ with the market portfolio (which has a random return of $M$). The return on this portfolio $(z)$ would be given by
 
-$$z = \alpha x + (1 - \alpha)M. \tag{\mathrm{ix}}$$
+$$z = \alpha x + (1 - \alpha)M. \tag{ix}$$
 
 The expected return is
 
-$$\mu_z = \alpha\mu_x + (1 - \alpha)\mu_M \tag{\mathrm{x}}$$
+$$\mu_z = \alpha\mu_x + (1 - \alpha)\mu_M \tag{x}$$
 
 with variance
 
-$$\sigma_z^2 = \alpha^2\sigma_x^2 + (1 - \alpha)^2\sigma_M^2 + 2\alpha(1 - \alpha)\sigma_{x,M}, \tag{\mathrm{xi}}$$
+$$\sigma_z^2 = \alpha^2\sigma_x^2 + (1 - \alpha)^2\sigma_M^2 + 2\alpha(1 - \alpha)\sigma_{x,M}, \tag{xi}$$
 
 where $\sigma_{x,M}$ is the covariance between the return on $x$ and the return on the market.
 
 But our previous analysis shows
 
-$$\mu_z = \mu_f + (\mu_M - \mu_f)\cdot\frac{\sigma_z}{\sigma_M}. \tag{\mathrm{xii}}$$
+$$\mu_z = \mu_f + (\mu_M - \mu_f)\cdot\frac{\sigma_z}{\sigma_M}. \tag{xii}$$
 
 Setting Equation x equal to xii and differentiating with respect to $\alpha$ yields
 
-$$\frac{\partial\mu_z}{\partial\alpha} = \mu_x - \mu_M = \frac{\mu_M - \mu_f}{\sigma_M}\frac{\partial\sigma_z}{\partial\alpha}. \tag{\mathrm{xiii}}$$
+$$\frac{\partial\mu_z}{\partial\alpha} = \mu_x - \mu_M = \frac{\mu_M - \mu_f}{\sigma_M}\frac{\partial\sigma_z}{\partial\alpha}. \tag{xiii}$$
 
 By calculating $\partial\sigma_z/\partial\alpha$ from Equation xi and taking the limit as $\alpha$ approaches zero, we get
 
-$$\mu_x - \mu_M = \frac{\mu_M - \mu_f}{\sigma_M}\left(\frac{\sigma_{x,M} - \sigma_M^2}{\sigma_M}\right), \tag{\mathrm{xiv}}$$
+$$\mu_x - \mu_M = \frac{\mu_M - \mu_f}{\sigma_M}\left(\frac{\sigma_{x,M} - \sigma_M^2}{\sigma_M}\right), \tag{xiv}$$
 
 or, rearranging terms,
 
-$$\mu_x = \mu_f + (\mu_M - \mu_f)\cdot\frac{\sigma_{x,M}}{\sigma_M^2}. \tag{\mathrm{xv}}$$
+$$\mu_x = \mu_f + (\mu_M - \mu_f)\cdot\frac{\sigma_{x,M}}{\sigma_M^2}. \tag{xv}$$
 
 Again, risk has a reward of $\mu_M - \mu_f$ but now the quantity of risk is measured by $\sigma_{x,M}/\sigma_M^2$. This ratio of the covariance between the return $x$ and the market to the variance of the market return is referred to as the beta coefficient for the asset. Estimated beta coefficients for financial assets are reported in many publications.
 

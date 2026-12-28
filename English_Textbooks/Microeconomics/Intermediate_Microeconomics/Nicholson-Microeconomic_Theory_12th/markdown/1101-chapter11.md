@@ -826,11 +826,11 @@ To make the analysis of this alternative theory as stark as possible, suppose th
 
 Before computing the equilibrium investment levels under various ownership structures, as a benchmark we will compute the efficient investment levels. The efficient levels maximize total surplus minus investment costs,
 
-$$S(x_F, x_G) - x_F - x_G. \tag{\mathrm{i}}$$
+$$S(x_F, x_G) - x_F - x_G. \tag{i}$$
 
 The first-order conditions for maximization of this objective are
 
-$$\frac{\partial S}{\partial x_F} = \frac{\partial S}{\partial x_G} = 1. \tag{\mathrm{ii}}$$
+$$\frac{\partial S}{\partial x_F} = \frac{\partial S}{\partial x_G} = 1. \tag{ii}$$
 
 The efficient investment levels equalize the total marginal benefit with the marginal cost.
 
@@ -838,25 +838,25 @@ Next, let’s compute equilibrium investment levels under various ownership stru
 
 To solve for equilibrium investments, subtract Fisher Body’s cost of investment from its share of the bargaining gains, yielding the objective function
 
-$$\frac{1}{2}S(x_F, x_G) - x_F. \tag{\mathrm{iii}}$$
+$$\frac{1}{2}S(x_F, x_G) - x_F. \tag{iii}$$
 
 Taking the first-order condition with respect to $x_F$ and rearranging yields the condition
 
-$$\frac{1}{2}\left(\frac{\partial S}{\partial x_F}\right) = 1. \tag{\mathrm{iv}}$$
+$$\frac{1}{2}\left(\frac{\partial S}{\partial x_F}\right) = 1. \tag{iv}$$
 
 The left side of Equation (iv) is the marginal benefit to Fisher Body from additional investment: Fisher Body receives its bargaining share, half, of the surplus. The right side is the marginal cost, which is $1$ because investment $x_F$ is measured in dollar terms. As usual, the optimal choice (here investment) equalizes marginal benefit and marginal cost. A similar condition characterizes GM’s investment decision:
 
-$$\frac{1}{2}\left(\frac{\partial S}{\partial x_G}\right) = 1. \tag{\mathrm{v}}$$
+$$\frac{1}{2}\left(\frac{\partial S}{\partial x_G}\right) = 1. \tag{v}$$
 
 In sum, if Fisher Body and GM are separate firms, investments are given by Equations (iv) and (v).
 
 If instead GM acquires Fisher Body so they become one firm, the manager of the auto body subsidiary is now in a worse bargaining position. He or she can no longer extract half of the bargaining surplus by threatening not to use Fisher Body’s assets to produce bodies for GM; the assets are all under GM’s control. To make the point as clear as possible, assume that Fisher Body’s manager obtains no bargaining surplus; GM obtains all of it. Without the prospect of a return, the manager will not undertake any investment, implying $x_F = 0$. On the other hand, because GM’s manager now obtains the whole surplus $S(x_F, x_G)$, the objective function determining his or her investment is now
 
-$$\frac{1}{2}S(x_F, x_G) - x_G. \tag{\mathrm{vi}}$$
+$$\frac{1}{2}S(x_F, x_G) - x_G. \tag{vi}$$
 
 yielding first-order condition
 
-$$\frac{\partial S}{\partial x_G} = 1. \tag{\mathrm{vii}}$$
+$$\frac{\partial S}{\partial x_G} = 1. \tag{vii}$$
 
 When both parties were in separate firms, each had less than efficient investment incentives [compare the first-order conditions in the efficient outcome in Equation (ii) with Equations (iv) and (v)] because they only obtain half the bargaining surplus. Combining the two units under GM’s ownership further dilutes Fisher Body’s investment incentives, reducing its investment all the way down to $x_F = 0$, but boosts GM’s, so that GM’s first-order condition resembles the efficient one. Intuitively, asset ownership gives parties more bargaining power, and this bargaining power in turn protects the party from having the returns from their investment appropriated by the other party in bargaining.[18] Of course there is only so much bargaining power to go around. A shift of assets from one party to another will increase one’s bargaining power at the expense of the other. Therefore, a trade-off is involved in merging two units into one; the merger only makes economic sense under certain conditions. If GM’s investment is much more important for surplus, then it will be efficient to allocate ownership over all the assets to GM. If both units’ investments are roughly equally important, then maintaining both parties’ bargaining power by apportioning some of the assets to each might be a good idea. If Fisher Body’s investment is the most important, then having Fisher Body acquire GM may produce the most efficient structure. More specific recommendations would depend on functional forms, as will be illustrated in the following numerical example.
 
@@ -886,15 +886,15 @@ Let $h_F$ be a costly action undertaken by Fisher Body at the time of bargaining
 
 The efficient outcome is for investments to be set at $x_F^*$ and $x_G^*$ and for parties not to undertake any haggling actions: $h_F = h_G = 0$. Haggling does not generate any more total surplus but rather reallocates it from one party to another. If Fisher Body and GM are separate firms, they will undertake some of these actions, much like the prisoners were led to fink on each other in equilibrium of the Prisoners’ Dilemma in Chapter 8 when it would have been better for the two of them to remain silent. Fisher Body’s objective function determining its equilibrium level of haggling is
 
-$$\alpha(h_F, h_G)\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] - h_F, \tag{\mathrm{viii}}$$
+$$\alpha(h_F, h_G)\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] - h_F, \tag{viii}$$
 
 where it is assumed the parties naturally would agree on the investments maximizing their joint surplus. Fisher Body’s first-order condition is, after rearranging,
 
-$$\frac{\partial \alpha}{\partial x_F}\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] = 1. \tag{\mathrm{ix}}$$
+$$\frac{\partial \alpha}{\partial x_F}\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] = 1. \tag{ix}$$
 
 Similarly, GM will have first-order condition
 
-$$\frac{\partial \alpha}{\partial x_G}\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] = 1. \tag{\mathrm{x}}$$
+$$\frac{\partial \alpha}{\partial x_G}\left[S(x_F^*, x_G^*) - x_F^* - x_G^*\right] = 1. \tag{x}$$
 
 The main point to take away from these somewhat complicated conditions is that both parties will engage in some wasteful haggling if they remain separate.
 
@@ -902,11 +902,11 @@ If instead GM acquires Fisher Body and they become one firm, assume this enables
 
 One way to generate a trade-off is to assume that there is drawback to having one party (here GM) make a unilateral decision. One natural drawback is that GM may not choose the efficient investment levels, either because it lacks valuable information to which the manager of the auto body unit is privy or because the manager of the merged firm makes the investment for his or her own benefit rather than to maximize joint surplus. Letting $\tilde{x}_F$ and $\tilde{x}_G$ be the investment levels authorized by the manager of the merged firm, total surplus as a result of the merger is
 
-$$S(\tilde{x}_F, \tilde{x}_G) - \tilde{x}_F - \tilde{x}_G, \tag{\mathrm{xi}}$$
+$$S(\tilde{x}_F, \tilde{x}_G) - \tilde{x}_F - \tilde{x}_G, \tag{xi}$$
 
 compared with total surplus when the firms remain separate,
 
-$$S(x_F^*, x_G^*) - x_F^* - x_G^* - h_F - h_G. \tag{\mathrm{xii}}$$
+$$S(x_F^*, x_G^*) - x_F^* - x_G^* - h_F - h_G. \tag{xii}$$
 
 The trade-offs involved in different firm structures are apparent from a comparison of these equations: Giving GM the unilateral authority to make the investment decision avoids any haggling costs but may result in inefficient investment levels. Whether it is more efficient to keep the firms separate or to merge the two units together and have one manager control them depends on the significance of the investment distortion relative to the haggling costs, which in turn depends on functional forms.
 

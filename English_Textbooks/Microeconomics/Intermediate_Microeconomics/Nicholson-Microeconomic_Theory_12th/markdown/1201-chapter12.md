@@ -1137,11 +1137,11 @@ Because each individual’s demand function is homogeneous of degree 0 in all pr
 
 To see when demand might depend just on total income, suppose individual $i$’s demand for $X$ is given by
 
-$$x_i = a_i(P) + b(P)y_i, \quad i = 1, n, \tag{\mathrm{i}}$$
+$$x_i = a_i(P) + b(P)y_i, \quad i = 1, n, \tag{i}$$
 
 where $P$ is the vector of all market prices, $a_i(P)$ is a set of individual-specific price effects, and $b(P)$ is a marginal propensity-to-spend function that is the same across all individuals (although the value of this parameter may depend on market prices). In this case the market demand functions will depend on $P$ and on total income:
 
-$$y = \sum_{i=1}^n y_i. \tag{\mathrm{ii}}$$
+$$y = \sum_{i=1}^n y_i. \tag{ii}$$
 
 This shows that market demand reflects the behavior of a single “typical” consumer. Gorman (1959) shows that this is the most general form of demand function that can represent such a typical consumer.
 
@@ -1149,19 +1149,19 @@ This shows that market demand reflects the behavior of a single “typical” co
 
 Suppose a typical individual buys $k$ items and that expenditures on each are given by
 
-$$p_j x_j = \sum_{i=1}^k a_{ij} p_i + b_j y, \quad j = 1, k. \tag{\mathrm{iii}}$$
+$$p_j x_j = \sum_{i=1}^k a_{ij} p_i + b_j y, \quad j = 1, k. \tag{iii}$$
 
 If expenditures on these $k$ items exhaust total income, that is,
 
-$$\sum_{j=1}^k p_j x_j = y, \tag{\mathrm{iv}}$$
+$$\sum_{j=1}^k p_j x_j = y, \tag{iv}$$
 
 then summing over all goods shows that
 
-$$\sum_{j=1}^k a_{ij} = 0 \quad \text{for all } i \tag{\mathrm{v}}$$
+$$\sum_{j=1}^k a_{ij} = 0 \quad \text{for all } i \tag{v}$$
 
 and that
 
-$$\sum_{j=1}^k b_j = 1 \tag{\mathrm{vi}}$$
+$$\sum_{j=1}^k b_j = 1 \tag{vi}$$
 
 for each person. This implies that researchers are generally not able to estimate expenditure functions for $k$ goods independently. Rather, some account must be taken of relationships between the expenditure functions for different goods.
 
@@ -1169,7 +1169,7 @@ for each person. This implies that researchers are generally not able to estimat
 
 The degree to which these theoretical concerns are reflected in the actual practices of econometricians varies widely. At the least sophisticated level, an equation similar to Equation iii might be estimated directly using ordinary least squares (OLS) with little attention to the ways in which the assumptions might be violated. Various elasticities could be calculated directly from this equation—although, because of the linear form used, these would not be constant for changes in $p_i$ or $y$. A constant elasticity formulation of Equation iii would be
 
-$$\ln(p_j x_j) = \sum_{i=1}^k a_{ij} \ln(p_i) + b_j \ln y, \quad j = 1, k, \tag{\mathrm{vii}}$$
+$$\ln(p_j x_j) = \sum_{i=1}^k a_{ij} \ln(p_i) + b_j \ln y, \quad j = 1, k, \tag{vii}$$
 
 where price and income elasticities would be given directly by
 
@@ -1177,7 +1177,7 @@ $$e_{x_j,p_j} = a_{j,j} - 1,$$
 
 $$e_{x_j,p_i} = a_{i,j} \ (i \neq j),$$
 
-$$e_{x_j,y} = b_j. \tag{\mathrm{viii}}$$
+$$e_{x_j,y} = b_j. \tag{viii}$$
 
 Notice here, however, that no specific attention is paid to biases introduced by the use of aggregate income or by the disregard of possible cross-equation restrictions such as those in Equations v and vi. Further restrictions are also implied by the homogeneity of each of the demand functions
 

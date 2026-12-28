@@ -629,11 +629,11 @@ There are two general ways in which simplifications are made. The first uses the
 
 The issue that arises in two-stage budgeting can be stated succinctly: Does there exist a partition of goods into $m$ non-over-lapping groups (denoted by $r = 1, m$) and a separate budget $(I_r)$ devoted to each category such that the demand functions for the goods within any one category depend only on the prices of goods within the category and on the category’s budget allocation? That is, can we partition goods so that demand is given by
 
-$$x_i(p_1, \ldots, p_n, I) = x_{i\in r}(p_{i\in r}, I_r) \tag{\mathrm{i}}$$
+$$x_i(p_1, \ldots, p_n, I) = x_{i\in r}(p_{i\in r}, I_r) \tag{i}$$
 
 for $r = 1, m$? That it might be possible to do this is suggested by comparing the following two-stage maximization problem,
 
-$$V^*(p_1, \ldots, p_n, I_1, \ldots, I_m) = \max_{x_1,\ldots,x_n}\left[U(x_1, \ldots, x_n)\ \text{s.t.}\ \sum_{i\in r} p_i x_i \leq I_r,\ r = 1, m\right] \tag{\mathrm{ii}}$$
+$$V^*(p_1, \ldots, p_n, I_1, \ldots, I_m) = \max_{x_1,\ldots,x_n}\left[U(x_1, \ldots, x_n)\ \text{s.t.}\ \sum_{i\in r} p_i x_i \leq I_r,\ r = 1, m\right] \tag{ii}$$
 
 and
 
@@ -641,7 +641,7 @@ $$\max_{I_1,\ldots,I_m} V^*\ \text{s.t.}\ \sum_{r=1}^{M} I_r = I,$$
 
 to the utility-maximization problem we have been studying,
 
-$$\max_{x_i} U(x_1, \ldots, x_n)\ \text{s.t.}\ \sum_{i=1}^{n} p_i x_i \leq I. \tag{\mathrm{iii}}$$
+$$\max_{x_i} U(x_1, \ldots, x_n)\ \text{s.t.}\ \sum_{i=1}^{n} p_i x_i \leq I. \tag{iii}$$
 
 Without any further restrictions, these two maximization processes will yield the same result; that is, Equation ii is just a more complicated way of stating Equation iii. Thus, some restrictions have to be placed on the utility function to ensure that the demand functions that result from solving the two-stage process will be of the form specified in Equation i. Intuitively, it seems that such a categorization of goods should work providing that changes in the price of a good in one category do not affect the allocation of spending for goods in any category other than its own. In Problem 6.9 we showed a case where this is true for an “additively separable” utility function. Unfortunately, this proves to be a special case. The more general mathematical restrictions that must be placed on the utility function to justify two-stage budgeting have been derived (see Blackorby, Primont, and Russell, 1978), but these are not especially intuitive. Of course, economists who wish to study decentralized decisions by consumers (or, perhaps more importantly, by firms that operate many divisions) must do something to simplify matters. Now we look at a few applied examples.
 
