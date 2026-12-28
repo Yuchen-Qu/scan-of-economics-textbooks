@@ -67,7 +67,7 @@ Hence we begin the study of costs by finessing, for the moment, a discussion of 
 
 ## 10.3 COST-MINIMIZING INPUT CHOICES
 
-Mathematically, we will end up solving a constrained minimization problem. But before proceeding with a rigorous solution, it is useful to state the result to be derived with an intuitive argument. To minimize the cost of producing a given level of output, a firm should choose that point on the $q_0$ isoquant at which the rate of technical substitution ($RTS$) of $l$ for $k$ is equal to the ratio $w/v$: It should equate the rate at which $k$ can be traded for $l$ in production to the rate at which they can be traded in the marketplace. Suppose that this were not true. In particular, suppose that the firm were producing output level $q_0$ using $k = 10$, $l = 10$, and assume that the $RTS$ were 2 at this point. Assume also that $w = \$1$, $v = \$1$, and hence that $w/v = 1$ (which is not equal to 2). At this input combination, the cost of producing $q_0$ is <span>&#36;</span>20. It is easy to show this is not the minimal input cost. For example, $q_0$ can also be produced using $k = 8$ and $l = 11$; we can give up two units of $k$ and keep output constant at $q_0$ by adding one unit of $l$. But at this input combination, the cost of producing $q_0$ is <span>&#36;</span>19, and hence the initial input combination was not optimal. A contradiction similar to this one can be demonstrated whenever the $RTS$ and the ratio of the input costs differ.
+Mathematically, we will end up solving a constrained minimization problem. But before proceeding with a rigorous solution, it is useful to state the result to be derived with an intuitive argument. To minimize the cost of producing a given level of output, a firm should choose that point on the $q_0$ isoquant at which the rate of technical substitution ($RTS$) of $l$ for $k$ is equal to the ratio $w/v$: It should equate the rate at which $k$ can be traded for $l$ in production to the rate at which they can be traded in the marketplace. Suppose that this were not true. In particular, suppose that the firm were producing output level $q_0$ using $k = 10$, $l = 10$, and assume that the $RTS$ were 2 at this point. Assume also that $w$ = <span>&#36;</span>1, $v$ = <span>&#36;</span>1, and hence that $w/v = 1$ (which is not equal to 2). At this input combination, the cost of producing $q_0$ is <span>&#36;</span>20. It is easy to show this is not the minimal input cost. For example, $q_0$ can also be produced using $k = 8$ and $l = 11$; we can give up two units of $k$ and keep output constant at $q_0$ by adding one unit of $l$. But at this input combination, the cost of producing $q_0$ is <span>&#36;</span>19, and hence the initial input combination was not optimal. A contradiction similar to this one can be demonstrated whenever the $RTS$ and the ratio of the input costs differ.
 
 ### 10.3.1 Mathematical analysis
 
@@ -772,7 +772,7 @@ A firm producing hockey sticks has a production function given by
 
 $$q = 2\sqrt{kl}.$$
 
-In the short run, the firm’s amount of capital equipment is fixed at $k = 100$. The rental rate for $k$ is $v = \$1$, and the wage rate for $l$ is $w = \$4$.
+In the short run, the firm’s amount of capital equipment is fixed at $k = 100$. The rental rate for $k$ is $v$ = <span>&#36;</span>1, and the wage rate for $l$ is $w$ = <span>&#36;</span>4.
 
 a. Calculate the firm’s short-run total cost curve. Calculate the short-run average cost curve.
 
@@ -790,7 +790,7 @@ f. Given $q$, $w$, and $v$, how should the capital stock be chosen to minimize t
 
 g. Use your results from part (f) to calculate the long-run total cost of hockey stick production.
 
-h. For $w = \$4$, $v = \$1$, graph the long-run total cost curve for hockey stick production. Show that this is an envelope for the short-run curves computed in part (e) by examining values of $k_1$ of 100, 200, and 400.
+h. For $w$ = <span>&#36;</span>4, $v$ = <span>&#36;</span>1, graph the long-run total cost curve for hockey stick production. Show that this is an envelope for the short-run curves computed in part (e) by examining values of $k_1$ of 100, 200, and 400.
 
 **10.5**
 
@@ -798,7 +798,7 @@ An enterprising entrepreneur purchases two factories to produce widgets. Each fa
 
 $$q_i = \sqrt{k_i l_i}, \quad i = 1, 2.$$
 
-The factories differ, however, in the amount of capital equipment each has. In particular, factory 1 has $k_1 = 25$, whereas factory 2 has $k_2 = 100$. Rental rates for $k$ and $l$ are given by $w = v = \$1$.
+The factories differ, however, in the amount of capital equipment each has. In particular, factory 1 has $k_1 = 25$, whereas factory 2 has $k_2 = 100$. Rental rates for $k$ and $l$ are given by $w = v$ = <span>&#36;</span>1.
 
 a. If the entrepreneur wishes to minimize short-run total costs of widget production, how should output be allocated between the two factories?
 

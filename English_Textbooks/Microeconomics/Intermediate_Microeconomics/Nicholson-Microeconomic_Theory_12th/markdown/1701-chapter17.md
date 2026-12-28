@@ -793,7 +793,7 @@ The purpose of this appendix is to gather some simple results concerning the mat
 
 We assume there is a current prevailing market interest rate of $i$ per period—say, of 1 year. This interest rate is assumed to be both certain and constant over all future periods.[16] If <span>&#36;</span>1 is invested at this rate $i$ and if the interest is then compounded (i.e., future interest is paid on post interest earned), then: at the end of one period, <span>&#36;</span>1 will be
 
-$$\$1 \times (1 + i);$$
+$$1 \times (1 + i);$$
 
 > **[Note 16]**　The assumption of a constant $i$ is obviously unrealistic. Because problems introduced by considering an interest rate that varies from period to period greatly complicate the notation without adding a commensurate degree of conceptual knowledge, such an analysis is not undertaken here. In many cases the generalization to a varying interest rate is merely a trivial application of the notion that any multiperiod interest rate can be regarded as resulting from compounding several single-period rates. If we let $r_{ij}$ be the interest rate prevailing between periods $i$ and $j$ (where $i < j$), then
 >
@@ -801,29 +801,29 @@ $$\$1 \times (1 + i);$$
 
 at the end of two periods, <span>&#36;</span>1 will be
 
-$$\$1 \times (1 + i) \times (1 + i) = \$1 \times (1 + i)^2;$$
+$$1 \times (1 + i) \times (1 + i) = 1 \times (1 + i)^2;$$
 
 and at the end of $n$ periods, <span>&#36;</span>1 will be
 
-$$\$1 \times (1 + i)^n.$$
+$$1 \times (1 + i)^n.$$
 
 Similarly, <span>&#36;</span>N grows like
 
-$$\$N \times (1 + i)^n.$$
+$$N \times (1 + i)^n.$$
 
 ### 17A.1 Present Discounted Value
 
 The present value of <span>&#36;</span>1 payable one period from now is
 
-$$\frac{\$1}{1 + i}.$$
+$$\frac{1}{1 + i}.$$
 
 This is simply the amount an individual would be willing to pay now for the promise of <span>&#36;</span>1 at the end of one period. Similarly, the present value of <span>&#36;</span>1 payable $n$ periods from now is
 
-$$\frac{\$1}{(1 + i)^n},$$
+$$\frac{1}{(1 + i)^n},$$
 
 and the present value of <span>&#36;</span>N payable $n$ periods from now is
 
-$$\frac{\$N}{(1 + i)^n}.$$
+$$\frac{N}{(1 + i)^n}.$$
 
 The present discounted value of a stream of payments $N_0, N_1, N_2, \ldots, N_n$ (where the subscripts indicate the period in which the payment is to be made) is
 
@@ -853,7 +853,7 @@ by the definition of $\delta$,
 
 $$N\delta\left(\frac{1}{1 - \delta}\right) = N\left(\frac{1}{1 + i}\right)\left(\frac{1}{1 - 1/(1 + i)}\right) = N\left(\frac{1}{1 + i}\right)\left(\frac{1 + i}{i}\right) = \frac{N}{i}. \tag{17A.5}$$
 
-This case of an infinite-period annuity is sometimes called a *perpetuity* or a *consol*. The formula simply says that the amount that must be invested if one is to obtain <span>&#36;</span>N per period forever is simply <span>&#36;</span>N/i, because this amount of money would earn <span>&#36;</span>N in interest each period ($i \cdot \$N/i = \$N$).
+This case of an infinite-period annuity is sometimes called a *perpetuity* or a *consol*. The formula simply says that the amount that must be invested if one is to obtain <span>&#36;</span>N per period forever is simply <span>&#36;</span>N/i, because this amount of money would earn <span>&#36;</span>N in interest each period ($i \cdot N/i = N$).
 
 #### 17A.1.2 The special case of a bond
 
@@ -881,7 +881,7 @@ Thus far our approach has dealt with discrete time—the analysis has been divid
 
 Suppose that $i$ is given as the (nominal) interest rate per year but that half this nominal rate is compounded every 6 months. Then, at the end of 1 year, the investment of <span>&#36;</span>1 would have grown to
 
-$$\$1 \times \left(1 + \frac{i}{2}\right)^2. \tag{17A.9}$$
+$$1 \times \left(1 + \frac{i}{2}\right)^2. \tag{17A.9}$$
 
 Observe that this is superior to investing for 1 year at the simple rate $i$, because interest has been paid on interest; that is,
 
@@ -934,7 +934,7 @@ Continuously Compounded Rate & Effective Annual Rate \\
 
 One dollar invested at a continuous interest rate of $r$ will become
 
-$$V = \$1 \cdot e^{rT} \tag{17A.14}$$
+$$V = 1 \cdot e^{rT} \tag{17A.14}$$
 
 after $T$ years. This growth formula is a convenient one to work with. For example, it is easy to show that the instantaneous relative rate of change in $V$ is, as would be expected, simply given by $r$:
 
@@ -942,7 +942,7 @@ $$\text{relative rate of change} = \frac{dV/dt}{V} = \frac{re^{rt}}{e^{rt}} = r.
 
 Continuous interest rates also are convenient for calculating present discounted values. Suppose we wished to calculate the $PDV$ of <span>&#36;</span>1 to be paid $T$ years from now. This would be given by[19]
 
-$$\frac{\$1}{e^{rT}} = \$1 \times e^{-rT}. \tag{17A.16}$$
+$$\frac{1}{e^{rT}} = 1 \times e^{-rT}. \tag{17A.16}$$
 
 > **[Note 19]**　In physics this formula occurs as an example of “radioactive decay.” If 1 unit of a substance decays continuously at the rate δ then, after $T$ periods, $e^{-\delta T}$ units will remain. This amount never exactly reaches zero no matter how large $T$ is. Depreciation can be treated the same way in capital theory.
 

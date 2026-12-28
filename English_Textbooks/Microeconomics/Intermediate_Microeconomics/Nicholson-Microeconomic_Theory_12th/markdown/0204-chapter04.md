@@ -489,7 +489,7 @@ a. Mr. Odde Ball enjoys commodities $x$ and $y$ according to the utility functio
 
 $$U(x, y) = \sqrt{x^2 + y^2}.$$
 
-Maximize Mr. Ball’s utility if $p_x = \$3, p_y = \$4$, and he has <span>&#36;</span>50 to spend. *Hint:* It may be easier here to maximize $U^2$ rather than $U$. Why will this not alter your results?
+Maximize Mr. Ball’s utility if $p_x$ = <span>&#36;</span>3, $p_y$ = <span>&#36;</span>4, and he has <span>&#36;</span>50 to spend. *Hint:* It may be easier here to maximize $U^2$ rather than $U$. Why will this not alter your results?
 
 b. Graph Mr. Ball’s indifference curve and its point of tangency with his budget constraint. What does the graph say about Mr. Ball’s behavior? Have you found a true maximum?
 

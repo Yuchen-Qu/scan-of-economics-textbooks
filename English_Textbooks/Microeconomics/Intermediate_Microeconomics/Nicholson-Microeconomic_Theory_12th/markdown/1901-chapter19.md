@@ -121,7 +121,7 @@ $$y = g(l_y, x) = 2,000\sqrt{l_y} \cdot (1 + \alpha x). \tag{19.15}$$
 
 If $\alpha = 0$, then the upstream firm’s production has no effect on the downstream firm, but if $\alpha < 0$, then an increase in $x$ harms the downstream firm’s production.
 
-Assuming newsprint sells for $P = \$1$ per foot and workers earn $w = \$100$ per day, the upstream firm will maximize profits by setting this wage equal to labor’s marginal revenue product:
+Assuming newsprint sells for $P$ = <span>&#36;</span>1 per foot and workers earn $w$ = <span>&#36;</span>100 per day, the upstream firm will maximize profits by setting this wage equal to labor’s marginal revenue product:
 
 $$100 = P \cdot \frac{df}{dl_x} = 1,000 l_x^{-1/2}. \tag{19.16}$$
 
@@ -201,11 +201,11 @@ Figure 19.2 shows how Pigou’s taxation solution can be used to eliminate the d
 
 The inefficiency in Example 19.1 arises because the upstream newsprint producer produced output $x$ without taking into account the effect of its production on the downstream firm. A suitably chosen tax can cause the upstream firm to reduce output to the efficient level.
 
-**Equilibrium without a tax.** For comparison, we will first review the competitive equilibrium in the absence of a tax. An easy way to solve for this uses the marginal cost curve derived at the end of Example 19.1 for the upstream firm, $MC(x) = x/20{,}000$. A price taker in the newsprint market, the upstream firm maximizes profit by setting the market price $P = \$1$ equal to marginal cost, yielding $x_c = 20{,}000$, exactly as we showed in the previous example.
+**Equilibrium without a tax.** For comparison, we will first review the competitive equilibrium in the absence of a tax. An easy way to solve for this uses the marginal cost curve derived at the end of Example 19.1 for the upstream firm, $MC(x) = x/20{,}000$. A price taker in the newsprint market, the upstream firm maximizes profit by setting the market price $P$ = <span>&#36;</span>1 equal to marginal cost, yielding $x_c = 20{,}000$, exactly as we showed in the previous example.
 
 **Pigovian tax.** This output for the upstream firm is too high to be socially efficient. The socially efficient output is not where $P = MC(x)$ but where $P = SMC(x)$. Using the $SMC(x)$ function derived in the previous example for the particular value of the negative externality $\alpha = -1/40{,}000$, we have
 
-$$\$1 = P = SMC(x) = \frac{3x}{80{,}000} + \frac{1}{2}, \tag{19.26}$$
+$$1 = P = SMC(x) = \frac{3x}{80{,}000} + \frac{1}{2}, \tag{19.26}$$
 
 giving the solution for the socially optimal level of upstream output $x_s = 13{,}333$. The Pigovian tax that arrives at this social optimum can be found by setting $t$ equal to the wedge between market price $P$ and marginal cost $MC(x_s)$, that is,
 

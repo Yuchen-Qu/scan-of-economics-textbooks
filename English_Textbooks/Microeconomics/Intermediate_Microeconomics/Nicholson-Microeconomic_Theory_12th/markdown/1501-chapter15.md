@@ -361,7 +361,7 @@ $$q_B(p_B, p_A, b, a) = L - x = L - \frac{b + a}{2} + \frac{p_A - p_B}{2t(b - a)
 
 $$p_A^* = \frac{t}{3}(b - a)(2L + a + b), \qquad p_B^* = \frac{t}{3}(b - a)(4L - a - b). \tag{15.40}$$
 
-These prices will depend on the precise location of the two stands and will differ from each other. For example, if we assume that the beach is $L = 100$ yards long, $a = 40$ yards, $b = 70$ yards, and $t = \$0.001$ (one tenth of a penny), then $p_A^* = \$3.10$ and $p_B^* = \$2.90$. These price differences arise only from the locational aspects of this problem—the cones themselves are identical and costless to produce. Because $A$ is somewhat more favorably located than $B$, it can charge a higher price for its cones without losing too much business to $B$. Using Equation 15.38 shows that
+These prices will depend on the precise location of the two stands and will differ from each other. For example, if we assume that the beach is $L = 100$ yards long, $a = 40$ yards, $b = 70$ yards, and $t$ = <span>&#36;</span>0.001 (one tenth of a penny), then $p_A^*$ = <span>&#36;</span>3.10 and $p_B^*$ = <span>&#36;</span>2.90. These price differences arise only from the locational aspects of this problem—the cones themselves are identical and costless to produce. Because $A$ is somewhat more favorably located than $B$, it can charge a higher price for its cones without losing too much business to $B$. Using Equation 15.38 shows that
 
 $$x = \frac{110}{2} + \frac{3.10 - 2.90}{(2)(0.001)(110)} \approx 52, \tag{15.41}$$
 
@@ -371,7 +371,7 @@ Equilibrium profits are
 
 $$\pi_A^* = \frac{t}{18}(b - a)(2L + a + b)^2, \qquad \pi_B^* = \frac{t}{18}(b - a)(4L - a - b)^2. \tag{15.42}$$
 
-Somewhat surprisingly, the ice cream stands benefit from faster melting, as measured here by the transportation cost $t$. For example, if we take $L = 100$, $a = 40$, $b = 70$, and $t = \$0.001$ as in the previous paragraph, then $\pi_A^* = \$160$ and $\pi_B^* = \$140$ (rounding to the nearest dollar). If transportation costs doubled to $t = \$0.002$, then profits would double to $\pi_A^* = \$320$ and $\pi_B^* = \$280$.
+Somewhat surprisingly, the ice cream stands benefit from faster melting, as measured here by the transportation cost $t$. For example, if we take $L = 100$, $a = 40$, $b = 70$, and $t$ = <span>&#36;</span>0.001 as in the previous paragraph, then $\pi_A^*$ = <span>&#36;</span>160 and $\pi_B^*$ = <span>&#36;</span>140 (rounding to the nearest dollar). If transportation costs doubled to $t$ = <span>&#36;</span>0.002, then profits would double to $\pi_A^*$ = <span>&#36;</span>320 and $\pi_B^*$ = <span>&#36;</span>280.
 
 The transportation/melting cost is the only source of differentiation in the model. If $t = 0$, then we can see from Equation 15.40 that prices equal 0 (which is marginal cost given that production is costless) and from Equation 15.42 that profits equal 0—in other words, the Bertrand paradox results.
 
@@ -475,13 +475,13 @@ $$q_1 = 2,000 - \frac{q_2}{2}. \tag{15.53}$$
 
 Firm 1's optimal deviation when firm 2 produces 1,000 units is to increase its output from 1,000 to 1,500. Substituting these quantities into Equation 15.52 implies that firm 1 earns <span>&#36;</span>22,500 in the period in which it deviates.
 
-How much firm 1 earns in the second and later periods following a deviation depends on the trigger strategies firms use to punish deviation. Assume that firms use the grim strategy of reverting to the Nash equilibrium of the stage game—in this case, the Nash equilibrium of the Cournot game—every period from then on. In the Nash equilibrium of the Cournot game, each firm best responds to the other in accordance with the best-response function in Equation 15.53 (switching subscripts in the case of firm 2). Solving these best-response equations simultaneously implies that the Nash equilibrium outputs are $q_1^* = q_2^* = 4,000/3$ and that profits are $\pi_1^* = \pi_2^* = \$17,778$. Firm 1's present discounted value of the stream of profits from deviation is
+How much firm 1 earns in the second and later periods following a deviation depends on the trigger strategies firms use to punish deviation. Assume that firms use the grim strategy of reverting to the Nash equilibrium of the stage game—in this case, the Nash equilibrium of the Cournot game—every period from then on. In the Nash equilibrium of the Cournot game, each firm best responds to the other in accordance with the best-response function in Equation 15.53 (switching subscripts in the case of firm 2). Solving these best-response equations simultaneously implies that the Nash equilibrium outputs are $q_1^* = q_2^* = 4,000/3$ and that profits are $\pi_1^* = \pi_2^*$ = <span>&#36;</span>17,778. Firm 1's present discounted value of the stream of profits from deviation is
 
-$$\begin{aligned} V^{\text{deviate}} &= 22,500 + 17,778\cdot\delta + 17,778\cdot\delta^2 + 17,778\cdot\delta^3 + \cdots \\ &= 22,500 + (17,778\cdot\delta)(1 + \delta + \delta^2 + \cdots) \\ &= \$22,500 + \$17,778\left(\frac{\delta}{1-\delta}\right). \end{aligned} \tag{15.54}$$
+$$\begin{aligned} V^{\text{deviate}} &= 22,500 + 17,778\cdot\delta + 17,778\cdot\delta^2 + 17,778\cdot\delta^3 + \cdots \\ &= 22,500 + (17,778\cdot\delta)(1 + \delta + \delta^2 + \cdots) \\ &= 22,500 + 17,778\left(\frac{\delta}{1-\delta}\right). \end{aligned} \tag{15.54}$$
 
 We have $V^{\text{collude}} \geq V^{\text{deviate}}$ if
 
-$$\$20,000\left(\frac{1}{1-\delta}\right) \geq \$22,500 + \$17,778\left(\frac{\delta}{1-\delta}\right) \tag{15.55}$$
+$$20,000\left(\frac{1}{1-\delta}\right) \geq 22,500 + 17,778\left(\frac{\delta}{1-\delta}\right) \tag{15.55}$$
 
 or, after some algebra, if $\delta \geq 0.53$.
 
@@ -549,7 +549,7 @@ $$\frac{\partial\pi_1}{\partial q_1} = \frac{1}{2}(a - 2q_1 - c) = 0, \tag{15.60
 
 and solving gives $q_1^* = (a - c)/2$. Substituting $q_1^*$ back into firm 2's best-response function gives $q_2^* = (a - c)/4$. Profits are $\pi_1^* = (1/8)(a - c)^2$ and $\pi_2^* = (1/16)(a - c)^2$.
 
-To provide a numerical example, suppose $a = 120$ and $c = 0$. Then $q_1^* = 60$, $q_2^* = 30$, $\pi_1^* = \$1,800$, and $\pi_2^* = \$900$. Firm 1 produces twice as much and earns twice as much as firm 2. Recall from the simultaneous Cournot game in Example 15.1 that, for these numerical values, total market output was 80 and total industry profit was 3,200, implying that each of the two firms produced 80/2 = 40 units and earned <span>&#36;</span>3,200/2 = <span>&#36;</span>1,600. Therefore, when firm 1 is the first mover in a sequential game, it produces $(60 - 40)/40 = 50\%$ more and earns $(1,800 - 1,600)/1,600 = 12.5\%$ more than in the simultaneous game.
+To provide a numerical example, suppose $a = 120$ and $c = 0$. Then $q_1^* = 60$, $q_2^* = 30$, $\pi_1^*$ = <span>&#36;</span>1,800, and $\pi_2^*$ = <span>&#36;</span>900. Firm 1 produces twice as much and earns twice as much as firm 2. Recall from the simultaneous Cournot game in Example 15.1 that, for these numerical values, total market output was 80 and total industry profit was 3,200, implying that each of the two firms produced 80/2 = 40 units and earned <span>&#36;</span>3,200/2 = <span>&#36;</span>1,600. Therefore, when firm 1 is the first mover in a sequential game, it produces $(60 - 40)/40 = 50\%$ more and earns $(1,800 - 1,600)/1,600 = 12.5\%$ more than in the simultaneous game.
 
 **Graphing the Stackelberg outcome.** Figure 15.6 illustrates the Stackelberg equilibrium on a best-response function diagram. The leader realizes that the follower will always best respond, so the resulting outcome will always be on the follower's best-response function. The leader effectively picks the point on the follower's best-response function that maximizes the leader's profit. The highest isoprofit (highest in terms of profit level, but recall from Figure 15.2 that higher profit levels are reached as one moves down toward the horizontal axis) is reached at the point $S$ of tangency between firm 1's isoprofit and firm 2's best-response function. This is the Stackelberg equilibrium. Compared with the Cournot equilibrium at point $C$, the Stackelberg equilibrium involves higher output and profit for firm 1. Firm 1's profit is higher because, by committing to the high output level, firm 2 is forced to respond by reducing its output.
 

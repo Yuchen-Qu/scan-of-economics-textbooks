@@ -370,7 +370,7 @@ As we predicted earlier, the 10 percent increase in real income made car prices 
 
 $$S(P) = 6,400P(30)^{-0.5} = 1,168P; \tag{12.39}$$
 
-returning to our original demand function (with $I = \$20,000$) then yields
+returning to our original demand function (with $I$ = <span>&#36;</span>20,000) then yields
 
 $$P^{2.2} = (8 \times 10^{11})/1,168 = 6.85 \times 10^8 \tag{12.40}$$
 
@@ -444,7 +444,7 @@ or
 
 $$2q^2 - 20q = \frac{8{,}000}{q}$$
 
-which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of <span>&#36;</span>500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P = \$500$, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
+which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of <span>&#36;</span>500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P$ = <span>&#36;</span>500, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
 
 If demand in this problem were to increase to
 

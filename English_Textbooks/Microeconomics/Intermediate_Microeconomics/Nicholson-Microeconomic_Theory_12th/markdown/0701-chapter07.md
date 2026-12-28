@@ -29,11 +29,11 @@ As we shall see, all these concepts will come into play when we begin looking at
 
 A “fair” gamble is a specified set of prizes and associated probabilities that has an expected value of zero. For example, if you flip a coin with a friend for a dollar, the expected value of this gamble is zero because
 
-$$E(x) = 0.5(+\$1) + 0.5(-\$1) = 0, \tag{7.1}$$
+$$E(x) = 0.5(+1) + 0.5(-1) = 0, \tag{7.1}$$
 
 where wins are recorded with a plus sign and losses with a minus sign. Similarly, a game that promised to pay you <span>&#36;</span>10 if a coin came up heads but would cost you only <span>&#36;</span>1 if it came up tails would be “unfair” because
 
-$$E(x) = 0.5(+\$10) + 0.5(-\$1) = \$4.50. \tag{7.2}$$
+$$E(x) = 0.5(+10) + 0.5(-1) = 4.50. \tag{7.2}$$
 
 This game can easily be converted into a fair game, however, simply by charging you an entry fee of <span>&#36;</span>4.50 for the right to play.
 
@@ -45,9 +45,9 @@ It has long been recognized that most people would prefer not to take fair gambl
 
 ### 7.2.1 St. Petersburg paradox
 
-In the St. Petersburg paradox, the following gamble is proposed: A coin is flipped until a head appears. If a head first appears on the $n$th flip, the player is paid $\$2^n$. This gamble has an infinite number of outcomes (a coin might be flipped from now until doomsday and never come up a head, although the likelihood of this is small), but the first few can easily be written down. If $x_i$ represents the prize awarded when the first head appears on the $i$th trial, then
+In the St. Petersburg paradox, the following gamble is proposed: A coin is flipped until a head appears. If a head first appears on the $n$th flip, the player is paid <span>&#36;</span>$2^n$. This gamble has an infinite number of outcomes (a coin might be flipped from now until doomsday and never come up a head, although the likelihood of this is small), but the first few can easily be written down. If $x_i$ represents the prize awarded when the first head appears on the $i$th trial, then
 
-$$x_1 = \$2,\ x_2 = \$4,\ x_3 = \$8,\ \ldots,\ x_n = \$2^n. \tag{7.3}$$
+$$x_1 = 2,\ x_2 = 4,\ x_3 = 8,\ \ldots,\ x_n = 2^n. \tag{7.3}$$
 
 The probability of getting a head for the first time on the $i$th trial is $(1/2)^i$; it is the probability of getting $(i - 1)$ tails and then a head. Hence the probabilities of the prizes given in Equation 7.3 are
 
@@ -81,7 +81,7 @@ Some manipulation of this expression yields[4] the result that the expected util
 
 $$U(x_i) = \ln(e^{2^i}) = 2^i \tag{7.8}$$
 
-and the expected utility from the gamble would again be infinite. Of course, the prizes in this redefined gamble are large. For example, if a head first appears on the fifth flip, a person would win $e^{2^5} = \$79$ trillion, although the probability of winning this would be only $1/2^5 = 0.031$. The idea that people would pay a great deal (say, trillions of dollars) to play games with small probabilities of such large prizes seems, to many observers, to be unlikely. Hence in many respects the St. Petersburg game remains a paradox.
+and the expected utility from the gamble would again be infinite. Of course, the prizes in this redefined gamble are large. For example, if a head first appears on the fifth flip, a person would win $e^{2^5} = 79$ trillion, although the probability of winning this would be only $1/2^5 = 0.031$. The idea that people would pay a great deal (say, trillions of dollars) to play games with small probabilities of such large prizes seems, to many observers, to be unlikely. Hence in many respects the St. Petersburg game remains a paradox.
 
 **QUERY:** Here are two alternative solutions to the St. Petersburg paradox. For each, calculate the expected value of the original game.
 
@@ -324,7 +324,7 @@ $$\mu - \frac{A}{2}\sigma^2 = CE. \tag{7.40}$$
 
 We have labeled this expression CE because it is the certainty equivalent of risky wealth. The person would be indifferent between his or her risky wealth (Normally distributed with mean $\mu$ and variance $\sigma^2$) and certain wealth with mean CE and no variance. We can evaluate the person's preferences over different distributions of wealth with different combinations of mean and variance simply by determining which provides the higher CE. Equation 7.40 shows that CE is a linear function of mean and variance, with the individual's risk-aversion parameter ($A$) determining how detrimental variance is to the person.
 
-For example, suppose a person has invested so that wealth has a mean of <span>&#36;</span>100,000 and a standard deviation ($\sigma$) of <span>&#36;</span>10,000. To get a rough idea what these numbers mean, with the Normal distribution, he or she has about a 5 percent chance of having less wealth than <span>&#36;</span>83,500 and about the same chance of more wealth than <span>&#36;</span>116,500. With these parameters, the certainty equivalent is given by $CE = 100{,}000 - A \cdot 10{,}000^2/2$. If $A = 1/10{,}000$, then $CE = \$95{,}000$. In that case, this person would be indifferent between his or her risky wealth and certain wealth of <span>&#36;</span>95,000. A more risk-averse person might have $A = 3/10{,}000$; in this case, the certainty equivalent of his or her wealth would be <span>&#36;</span>85,000.
+For example, suppose a person has invested so that wealth has a mean of <span>&#36;</span>100,000 and a standard deviation ($\sigma$) of <span>&#36;</span>10,000. To get a rough idea what these numbers mean, with the Normal distribution, he or she has about a 5 percent chance of having less wealth than <span>&#36;</span>83,500 and about the same chance of more wealth than <span>&#36;</span>116,500. With these parameters, the certainty equivalent is given by $CE = 100{,}000 - A \cdot 10{,}000^2/2$. If $A = 1/10{,}000$, then $CE$ = <span>&#36;</span>95{,}000. In that case, this person would be indifferent between his or her risky wealth and certain wealth of <span>&#36;</span>95,000. A more risk-averse person might have $A = 3/10{,}000$; in this case, the certainty equivalent of his or her wealth would be <span>&#36;</span>85,000.
 
 **QUERY:** Suppose this person had two ways to invest his or her wealth: allocation 1, with $\mu_1 = 107{,}000$ and $\sigma_1 = 10{,}000$, or allocation 2, with $\mu_2 = 102{,}000$ and $\sigma_2 = 2{,}000$. How would this person's attitude toward risk affect his or her choice between these allocations?[16]
 

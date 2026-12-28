@@ -299,7 +299,7 @@ Solving for $p$ yields
 
 $$98,250 - p = e^{11.46113}, \tag{18.32}$$
 
-implying that $p = 3,298$. (Note that the $e$ in Equation 18.32 is the number 2.7818 . . . , not the individual’s precaution.) The company’s profit equals the premium minus the expected payout: $3,298 - (0.15 \times 20,000) = \$298$.
+implying that $p = 3,298$. (Note that the $e$ in Equation 18.32 is the number 2.7818 . . . , not the individual’s precaution.) The company’s profit equals the premium minus the expected payout: $3,298 - (0.15 \times 20,000) = 298$.
 
 **Second best.** If the company cannot monitor whether the individual has installed an alarm, then it has two choices. It can induce him to install the alarm by offering only partial insurance, or it can disregard the alarm and provide him with full insurance.
 
@@ -307,7 +307,7 @@ If the company offers full insurance, then the individual will certainly save th
 
 $$\ln(100,000 - p) = 11.46113, \tag{18.33}$$
 
-implying that $p = 5,048$. The company’s profit is then $5,048 - (0.25 \times 20,000) = \$48$.
+implying that $p = 5,048$. The company’s profit is then $5,048 - (0.25 \times 20,000) = 48$.
 
 On the other hand, the company can induce the individual to install the alarm if it reduces the payment after theft from the full <span>&#36;</span>20,000 down to <span>&#36;</span>3,374 and lowers the premium to <span>&#36;</span>602. (These second-best contractual terms were computed by the authors using numerical methods; we will forgo the complicated computations and just take these terms as given.) Let’s check that the individual would indeed want to install the alarm. His expected utility if he accepts the contract and installs the alarm is
 
@@ -317,7 +317,7 @@ the same as if he accepts the contract and does not install the alarm:
 
 $$\begin{aligned} &0.75\ln(100,000 - 602) \\ &\quad + 0.25\ln(100,000 - 602 - 20,000 + 3,374) = 11.46113, \end{aligned} \tag{18.35}$$
 
-also the same as he obtains if he goes without insurance. So he weakly prefers to accept the contract and install the alarm. The insurance company’s profit is $602 - (0.15 \times 3,374) = \$96$. Thus, partial insurance is more profitable than full insurance when the company cannot observe precaution.
+also the same as he obtains if he goes without insurance. So he weakly prefers to accept the contract and install the alarm. The insurance company’s profit is $602 - (0.15 \times 3,374) = 96$. Thus, partial insurance is more profitable than full insurance when the company cannot observe precaution.
 
 **QUERY:** What is the most that the insurance company would be willing to spend in order to monitor whether the individual has installed an alarm?
 
@@ -631,7 +631,7 @@ Second-best insurance policies are represented by the circled points: $C$ for th
 
 The analysis of automobile insurance in Example 18.2 (which is based on Example 7.2) can be recast as an adverse selection problem. Suppose that the probability of theft depends not on the act of installing an antitheft device but rather on the color of the car. Because thieves prefer red to gray cars, the probability of theft is higher for red cars ($\pi_H = 0.25$) than for gray cars ($\pi_L = 0.15$).
 
-**First best.** The monopoly insurer can observe the car color and offer different policies for different colors. Both colors are fully insured for the <span>&#36;</span>20,000 loss of the car. The premium is the maximum amount that each type would be willing to pay in lieu of going without insurance; as computed in Example 7.2, this amount is <span>&#36;</span>5,426 for the high type (red cars). Similar calculations show that a gray-car owner’s expected utility if he is not insured is 11.4795, and the maximum premium he would be willing to pay for full insurance is <span>&#36;</span>3,287. Although the insurer pays more claims for red cars, the higher associated premium more than compensates, and thus the expected profit from a policy sold for a red car is $5,426 - 0.25 \cdot 20,000 = \$426$ versus $3,287 - 0.15 \cdot 20,000 = \$287$ for a gray car.
+**First best.** The monopoly insurer can observe the car color and offer different policies for different colors. Both colors are fully insured for the <span>&#36;</span>20,000 loss of the car. The premium is the maximum amount that each type would be willing to pay in lieu of going without insurance; as computed in Example 7.2, this amount is <span>&#36;</span>5,426 for the high type (red cars). Similar calculations show that a gray-car owner’s expected utility if he is not insured is 11.4795, and the maximum premium he would be willing to pay for full insurance is <span>&#36;</span>3,287. Although the insurer pays more claims for red cars, the higher associated premium more than compensates, and thus the expected profit from a policy sold for a red car is $5,426 - 0.25 \cdot 20,000 = 426$ versus $3,287 - 0.15 \cdot 20,000 = 287$ for a gray car.
 
 **Second best.** Suppose the insurer does not observe the color of the customer’s car and knows only that 10 percent of all cars are red and the rest are gray. The second-best menu of insurance policies—consisting of a premium/insurance coverage bundle $(p_H, x_H)$ targeted for high-risk, red cars and $(p_L, x_L)$ for low-risk, gray cars—is indicated by the circled points in Figure 18.8. Red cars are fully insured: $x_H = 20,000$. To solve for the rest of the contractual parameters, observe that $x_L$, $p_H$, and $p_L$ can be found as the solution to the maximization of expected insurer profit
 
@@ -1127,7 +1127,7 @@ How does adverse selection show up in this figure? The presence of adverse selec
 
 Assuming insurance is competitively supplied, equilibrium will be determined by the breakeven point, where $P(Q) = AC(Q)$. Call the associated equilibrium quantity $Q_c$, which one can see from the graph is $Q_c = 60\%$. This is not the efficient quantity. The first best is achieved at the point at which $P(Q) = MC(Q)$, generating social welfare equal to the area of triangle $ACE$ in the figure. Call the socially efficient quantity $Q_s$, which one can see from the graph is $Q_s = 80\%$. Because $MC(Q) < AC(Q)$ when $AC(Q)$ is downward sloping, $P(Q)$ intersects $MC(Q)$ at a greater quantity than where it intersects $AC(Q)$, i.e., $Q_s > Q_c$.[E4] Welfare is lost when consumers between $Q_c$ and $Q_s$ are not served because they value the insurance more than the marginal cost of serving them. However, to induce them to buy would require such a steep price drop that average cost could no longer be covered, preventing competitive firms from breaking even. The deadweight loss from undersupply of insurance due to adverse selection equals the area of the shaded triangle:
 
-$$\frac{1}{2}[AC(Q_c) - MC(Q_c)](Q_s - Q_c) = \frac{1}{2}(\$466 - \$347)(80\% - 60\%) \approx \$12.$$
+$$\frac{1}{2}[AC(Q_c) - MC(Q_c)](Q_s - Q_c) = \frac{1}{2}(466 - 347)(80\% - 60\%) \approx 12.$$
 
 As we have scaled quantity as percentage of eligible consumers taking up the gold policy, this <span>&#36;</span>12 figure represents the deadweight loss per consumer due to adverse selection in this market, a very small number, only 6 percent of first-best welfare given by the area of triangle $ACE$.
 
