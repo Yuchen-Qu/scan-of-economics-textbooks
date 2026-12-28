@@ -244,6 +244,17 @@ It seems likely that the types of changes described in Table 12.1 are constantly
 
 ![Table 12.1](../images/chapter12/table12-1-reasons-shifts-demand-supply.png)
 
+<!--
+\caption{Reasons for Shifts in Demand or Supply Curves}
+\label{tab:reasons-shifts-demand-supply}
+\begin{tabular}{ll}
+Demand Curves Shift Because & Supply Curves Shift Because \\ \hline
+Incomes change & Input prices change \\ \hline
+Prices of substitutes or complements change & Technology changes \\ \hline
+Preferences change & Number of producers changes
+\end{tabular}
+-->
+
 *Table 12.1　Reasons for Shifts in Demand or Supply Curves*
 
 ### 12.5.1 Shifts in supply curves: Importance of the shape of the demand curve
@@ -491,6 +502,26 @@ $$e_{LS,P} = \frac{\text{percentage change in } Q}{\text{percentage change in } 
 Elasticities of demand and supply, exactly the same sort of analysis can be conducted in the long run as well. For example, the hypothetical auto market model in Example 12.3 might serve well for long-run analysis, although some differences in interpretation might be required. Indeed, in applied models of supply and demand it is often not clear whether the author intends his or her results to reflect the short run or the long run, and some care must be taken to understand how the issue of entry is being handled.
 
 ![Table 12.2](../images/chapter12/table12-2-long-run-supply-elasticities.png)
+
+<!--
+\caption{Selected Estimates of Long-Run Supply Elasticities}
+\label{tab:long-run-supply-elasticities}
+% 原书无列名表头行，横幅下直接为分组行
+\begin{tabular}{lc}
+Agricultural acreage & \\ \hline
+\quad Corn & 0.18 \\ \hline
+\quad Cotton & 0.67 \\ \hline
+\quad Wheat & 0.93 \\ \hline
+Aluminum & Nearly infinite \\ \hline
+Chromium & 0--3.0 \\ \hline
+Coal (eastern reserves) & 15.0--30.0 \\ \hline
+Natural gas (U.S. reserves) & 0.20 \\ \hline
+Oil (U.S. reserves) & 0.76 \\ \hline
+Urban housing & \\ \hline
+\quad Density & 5.3 \\ \hline
+\quad Quality & 3.8
+\end{tabular}
+-->
 
 *Table 12.2　Selected Estimates of Long-Run Supply Elasticities*
 
@@ -1161,6 +1192,30 @@ More sophisticated studies of aggregated demand equations seek to remedy these p
 Table 12.3 reports a number of economic estimates of representative price and income elasticities drawn from a variety of sources. The original sources for these estimates should be consulted to determine the extent to which the authors have been attentive to the theoretical restrictions outlined previously. Overall, these estimates accord fairly well with intuition—the demand for transatlantic air travel is more price elastic than is the demand for medical care, for example. Perhaps somewhat surprising are the high price and income elasticities for owner-occupied housing because “shelter” is often regarded in everyday discussion as a necessity. The high estimated income elasticity of demand for automobiles probably conflates the measurement of both quantity and quality demanded. But it does suggest why the automobile industry is so sensitive to the business cycle.
 
 ![Table 12.3](../images/chapter12/table12-3-price-income-elasticities.png)
+
+<!--
+\caption{Representative Price and Income Elasticities of Demand}
+\label{tab:price-income-elasticities}
+\begin{tabular}{lcc}
+ & Price Elasticity & Income Elasticity \\ \hline
+Food & $-0.21$ & $+0.28$ \\ \hline
+Medical services & $-0.18$ & $+0.22$ \\ \hline
+Housing & & \\ \hline
+\quad Rental & $-0.18$ & $+1.00$ \\ \hline
+\quad Owner occupied & $-1.20$ & $+1.20$ \\ \hline
+Electricity & $-1.14$ & $+0.61$ \\ \hline
+Automobiles & $-1.20$ & $+3.00$ \\ \hline
+Gasoline & $-0.55$ & $+1.60$ \\ \hline
+Beer & $-0.26$ & $+0.38$ \\ \hline
+Wine & $-0.88$ & $+0.97$ \\ \hline
+Marijuana & $-1.50$ & $0.00$ \\ \hline
+Cigarettes & $-0.35$ & $+0.50$ \\ \hline
+Abortions & $-0.81$ & $+0.79$ \\ \hline
+Transatlantic air travel & $-1.30$ & $+1.40$ \\ \hline
+Imports & $-0.58$ & $+2.73$ \\ \hline
+Money & $-0.40$ & $+1.00$
+\end{tabular}
+-->
 
 *Table 12.3　Representative Price and Income Elasticities of Demand*
 
