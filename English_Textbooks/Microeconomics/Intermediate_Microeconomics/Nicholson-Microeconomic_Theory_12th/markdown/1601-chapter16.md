@@ -379,7 +379,7 @@ also the $ME_l$ curve associated with the labor supply curve ($S$) is constructe
 
 **Example 16.4　Monopsonistic Hiring**
 
-To illustrate these concepts in a simple context, suppose a coal mine’s workers can dig two tons of coal per hour and coal sells for \$10 per ton. Therefore, the marginal revenue product of a coal miner is \$20 per hour. If the coal mine is the only hirer of miners in a local area and faces a labor supply curve of the form
+To illustrate these concepts in a simple context, suppose a coal mine’s workers can dig two tons of coal per hour and coal sells for <span>&#36;</span>10 per ton. Therefore, the marginal revenue product of a coal miner is <span>&#36;</span>20 per hour. If the coal mine is the only hirer of miners in a local area and faces a labor supply curve of the form
 
 $$l = 50w, \tag{16.45}$$
 
@@ -391,9 +391,9 @@ permits the mine operator (perhaps only implicitly) to calculate the marginal ex
 
 $$ME_l = \frac{\partial wl}{\partial l} = \frac{l}{25}. \tag{16.47}$$
 
-Equating this to miners’ marginal revenue product of \$20 implies that the mine operator should hire 500 workers per hour. At this level of employment the wage will be \$10 per hour—only half the value of the workers’ marginal revenue product. If the mine operator had been forced by market competition to pay \$20 per hour regardless of the number of miners hired, then market equilibrium would have been established with $l = 1{,}000$ rather than the 500 hired under monopsonistic conditions.
+Equating this to miners’ marginal revenue product of <span>&#36;</span>20 implies that the mine operator should hire 500 workers per hour. At this level of employment the wage will be <span>&#36;</span>10 per hour—only half the value of the workers’ marginal revenue product. If the mine operator had been forced by market competition to pay <span>&#36;</span>20 per hour regardless of the number of miners hired, then market equilibrium would have been established with $l = 1{,}000$ rather than the 500 hired under monopsonistic conditions.
 
-**QUERY:** Suppose the price of coal increases to \$15 per ton. How would this affect the monopsonist’s hiring and the wages of coal miners? Would the miners benefit fully from the increase in their $MRP$?
+**QUERY:** Suppose the price of coal increases to <span>&#36;</span>15 per ton. How would this affect the monopsonist’s hiring and the wages of coal miners? Would the miners benefit fully from the increase in their $MRP$?
 
 ## 16.7 LABOR UNIONS
 
@@ -427,7 +427,7 @@ To study the possibilities for unionization to combat this monopsonist, assume (
 
 $$MRP = 70 - 0.1l. \tag{16.49}$$
 
-By setting $MRP = ME_l$ it is easy to show, that in the absence of an effective union, a monopsonist would opt for the same wage-hiring combination as in Example 16.4: 500 workers would be hired at a wage of \$10.
+By setting $MRP = ME_l$ it is easy to show, that in the absence of an effective union, a monopsonist would opt for the same wage-hiring combination as in Example 16.4: 500 workers would be hired at a wage of <span>&#36;</span>10.
 
 If the union can establish control over the entire supply of labor to this employer, it can try to achieve the various results shown in Figure 16.5. For example, the union could press for the competitive solution ($E_3$). By solving Equations 16.48 and 16.49 together (and assuming that $MRP = w$) this supply–demand equilibrium would result in a labor contract in which $l^* = 583, w^* = 11.7$. This union could opt for the other solutions shown in Figure 16.5 by calculating the “marginal revenue” curve associated with this firm’s demand curve for labor. Since total wages along this demand curve are given by $MRP \cdot l = 70l - 0.1l^2$, this relationship is given by $\partial(MRP \cdot l)/\partial l = 70 - 0.2l$. The total wage bill is maximized when
 
@@ -497,13 +497,13 @@ In this chapter we examined some models that focus on pricing in the labor marke
 
 **16.1**
 
-Suppose there are 8,000 hours in a year (actually there are 8,760) and that an individual has a potential market wage of \$5 per hour.
+Suppose there are 8,000 hours in a year (actually there are 8,760) and that an individual has a potential market wage of <span>&#36;</span>5 per hour.
 
 a. What is the individual’s full income? If he or she chooses to devote 75 percent of this income to leisure, how many hours will be worked?
 
-b. Suppose a rich uncle dies and leaves the individual an annual income of \$4,000 per year. If he or she continues to devote 75 percent of full income to leisure, how many hours will be worked?
+b. Suppose a rich uncle dies and leaves the individual an annual income of <span>&#36;</span>4,000 per year. If he or she continues to devote 75 percent of full income to leisure, how many hours will be worked?
 
-c. How would your answer to part (b) change if the market wage were \$10 per hour instead of \$5 per hour?
+c. How would your answer to part (b) change if the market wage were <span>&#36;</span>10 per hour instead of <span>&#36;</span>5 per hour?
 
 d. Graph the individual’s supply of labor curve implied by parts (b) and (c).
 
@@ -523,13 +523,13 @@ d. Compare the compensated labor supply function from part (c) to the uncompensa
 
 **16.3**
 
-A welfare program for low-income people offers a family a basic grant of \$6,000 per year. This grant is reduced by \$0.75 for each \$1 of other income the family has.
+A welfare program for low-income people offers a family a basic grant of <span>&#36;</span>6,000 per year. This grant is reduced by <span>&#36;</span>0.75 for each <span>&#36;</span>1 of other income the family has.
 
-a. How much in welfare benefits does the family receive if it has no other income? If the head of the family earns \$2,000 per year? How about \$4,000 per year?
+a. How much in welfare benefits does the family receive if it has no other income? If the head of the family earns <span>&#36;</span>2,000 per year? How about <span>&#36;</span>4,000 per year?
 
 b. At what level of earnings does the welfare grant become 0?
 
-c. Assume the head of this family can earn \$4 per hour and that the family has no other income. What is the annual budget constraint for this family if it does not participate in the welfare program? That is, how are consumption ($c$) and hours of leisure ($h$) related?
+c. Assume the head of this family can earn <span>&#36;</span>4 per hour and that the family has no other income. What is the annual budget constraint for this family if it does not participate in the welfare program? That is, how are consumption ($c$) and hours of leisure ($h$) related?
 
 d. What is the budget constraint if the family opts to participate in the welfare program? (Remember, the welfare grant can only be positive.)
 
@@ -553,9 +553,9 @@ where $l$ represents the number of people employed and $w$ is the real wage rate
 
 a. What will be the equilibrium levels for $w$ and $l$ in this market?
 
-b. Suppose the government wishes to increase the equilibrium wage to \$4 per hour by offering a subsidy to employers for each person hired. How much will this subsidy have to be? What will the new equilibrium level of employment be? How much total subsidy will be paid?
+b. Suppose the government wishes to increase the equilibrium wage to <span>&#36;</span>4 per hour by offering a subsidy to employers for each person hired. How much will this subsidy have to be? What will the new equilibrium level of employment be? How much total subsidy will be paid?
 
-c. Suppose instead that the government declared a minimum wage of \$4 per hour. How much labor would be demanded at this price? How much unemployment would there be?
+c. Suppose instead that the government declared a minimum wage of <span>&#36;</span>4 per hour. How much labor would be demanded at this price? How much unemployment would there be?
 
 d. Graph your results.
 
@@ -571,7 +571,7 @@ $$l = 400 - 40MRP_l.$$
 
 a. How many workers will Carl hire to maximize his profits, and what wage will he pay?
 
-b. Assume now that the government implements a minimum wage law covering all garment workers. How many workers will Carl now hire, and how much unemployment will there be if the minimum wage is set at \$4 per hour?
+b. Assume now that the government implements a minimum wage law covering all garment workers. How many workers will Carl now hire, and how much unemployment will there be if the minimum wage is set at <span>&#36;</span>4 per hour?
 
 c. Graph your results.
 
@@ -587,15 +587,15 @@ and for men by
 
 $$l_m = 9w_m^2,$$
 
-where $w_f$ and $w_m$ are the hourly wage rates paid to female and male workers, respectively. Assume that Ajax sells its coal in a perfectly competitive market at \$5 per ton and that each worker hired (both men and women) can mine 2 tons per hour. If the firm wishes to maximize profits, how many female and male workers should be hired, and what will the wage rates be for these two groups? How much will Ajax earn in profits per hour on its mine machinery? How will that result compare to one in which Ajax was constrained (say, by market forces) to pay all workers the same wage based on the value of their marginal products?
+where $w_f$ and $w_m$ are the hourly wage rates paid to female and male workers, respectively. Assume that Ajax sells its coal in a perfectly competitive market at <span>&#36;</span>5 per ton and that each worker hired (both men and women) can mine 2 tons per hour. If the firm wishes to maximize profits, how many female and male workers should be hired, and what will the wage rates be for these two groups? How much will Ajax earn in profits per hour on its mine machinery? How will that result compare to one in which Ajax was constrained (say, by market forces) to pay all workers the same wage based on the value of their marginal products?
 
 **16.7**
 
-Universal Fur is located in Clyde, Baffin Island, and sells high-quality fur bow ties throughout the world at a price of \$5 each. The production function for fur bow ties ($q$) is given by
+Universal Fur is located in Clyde, Baffin Island, and sells high-quality fur bow ties throughout the world at a price of <span>&#36;</span>5 each. The production function for fur bow ties ($q$) is given by
 
 $$q = 240x - 2x^2,$$
 
-where $x$ is the quantity of pelts used each week. Pelts are supplied only by Dan’s Trading Post, which obtains them by hiring Eskimo trappers at a rate of \$10 per day. Dan’s weekly production function for pelts is given by
+where $x$ is the quantity of pelts used each week. Pelts are supplied only by Dan’s Trading Post, which obtains them by hiring Eskimo trappers at a rate of <span>&#36;</span>10 per day. Dan’s weekly production function for pelts is given by
 
 $$x = \sqrt{l},$$
 
@@ -633,7 +633,7 @@ An individual receives utility from daily income ($y$), given by
 
 $$U(y) = 100y - \frac{1}{2}y^2.$$
 
-The only source of income is earnings. Hence $y = wl$, where $w$ is the hourly wage and $l$ is hours worked per day. The individual knows of a job that pays \$5 per hour for a certain 8-hour day. What wage must be offered for a construction job where hours of work are random—with a mean of 8 hours and a standard deviation of 6 hours—to get the individual to accept this more “risky” job? Hint: This problem makes use of the statistical identity
+The only source of income is earnings. Hence $y = wl$, where $w$ is the hourly wage and $l$ is hours worked per day. The individual knows of a job that pays <span>&#36;</span>5 per hour for a certain 8-hour day. What wage must be offered for a construction job where hours of work are random—with a mean of 8 hours and a standard deviation of 6 hours—to get the individual to accept this more “risky” job? Hint: This problem makes use of the statistical identity
 
 $$E(x^2) = \operatorname{Var} x + E(x^2).$$
 

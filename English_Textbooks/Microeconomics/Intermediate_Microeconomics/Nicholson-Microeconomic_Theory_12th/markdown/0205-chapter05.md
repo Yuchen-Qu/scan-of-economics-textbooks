@@ -173,7 +173,7 @@ and
 
 $$y = \frac{0.7I}{p_y}.$$
 
-If preferences do not change and if this individual’s income is \$100, these functions become
+If preferences do not change and if this individual’s income is <span>&#36;</span>100, these functions become
 
 $$\begin{aligned} x &= \frac{30}{p_x}, \\ y &= \frac{70}{p_y}, \end{aligned} \tag{5.10}$$
 
@@ -363,7 +363,7 @@ $$\text{income effect} = -x\frac{\partial x}{\partial I} = -\left[\frac{0.5I}{p_
 
 A comparison of Equation 5.30 with Equations 5.32 and 5.33 shows that we have indeed decomposed the price derivative of this demand function into substitution and income components. Interestingly, the substitution and income effects are of precisely the same size. This, as we will see in later examples, is one of the reasons that the Cobb–Douglas is a special case.
 
-The well-worn numerical example we have been using also demonstrates this decomposition. When the price of $x$ increases from \$1 to \$4, the (uncompensated) demand for $x$ decreases from $x = 4$ to $x = 1$, but the compensated demand for $x$ decreases only from $x = 4$ to $x = 2$. That decline of 50 percent is the substitution effect. The further 50 percent decrease from $x = 2$ to $x = 1$ represents reactions to the decline in purchasing power incorporated in the Marshallian demand function. This income effect does not occur when the compensated demand notion is used.
+The well-worn numerical example we have been using also demonstrates this decomposition. When the price of $x$ increases from <span>&#36;</span>1 to <span>&#36;</span>4, the (uncompensated) demand for $x$ decreases from $x = 4$ to $x = 1$, but the compensated demand for $x$ decreases only from $x = 4$ to $x = 2$. That decline of 50 percent is the substitution effect. The further 50 percent decrease from $x = 2$ to $x = 1$ represents reactions to the decline in purchasing power incorporated in the Marshallian demand function. This income effect does not occur when the compensated demand notion is used.
 
 **QUERY:** In this example, the individual spends half of his or her income on good $x$ and half on good $y$. How would the relative sizes of the substitution and income effects be altered if the exponents of the Cobb–Douglas utility function were not equal?
 
@@ -623,7 +623,7 @@ We should point out that some economists use either CV or EV to compute the welf
 
 **Example 5.6　Welfare Loss from a Price Increase**
 
-These ideas can be illustrated numerically by returning to our old hamburger/soft drink example. Let’s look at the welfare consequences of an unconscionable price increase for soft drinks (good $x$) from \$1 to \$4. In Example 5.3, we found that the compensated demand for good $x$ was given by
+These ideas can be illustrated numerically by returning to our old hamburger/soft drink example. Let’s look at the welfare consequences of an unconscionable price increase for soft drinks (good $x$) from <span>&#36;</span>1 to <span>&#36;</span>4. In Example 5.3, we found that the compensated demand for good $x$ was given by
 
 $$x^c(p_x, p_y, V) = \frac{Vp_y^{0.5}}{p_x^{0.5}}. \tag{5.60}$$
 
@@ -733,11 +733,11 @@ e. What would the compensated demand curve for $x$ look like in this situation?
 
 **5.2**
 
-David gets \$3 per week as an allowance to spend any way he pleases. Because he likes only peanut butter and jelly sandwiches, he spends the entire amount on peanut butter (at \$0.05 per ounce) and jelly (at \$0.10 per ounce). Bread is provided free of charge by a concerned neighbor. David is a particular eater and makes his sandwiches with exactly 1 ounce of jelly and 2 ounces of peanut butter. He is set in his ways and will never change these proportions.
+David gets <span>&#36;</span>3 per week as an allowance to spend any way he pleases. Because he likes only peanut butter and jelly sandwiches, he spends the entire amount on peanut butter (at <span>&#36;</span>0.05 per ounce) and jelly (at <span>&#36;</span>0.10 per ounce). Bread is provided free of charge by a concerned neighbor. David is a particular eater and makes his sandwiches with exactly 1 ounce of jelly and 2 ounces of peanut butter. He is set in his ways and will never change these proportions.
 
-a. How much peanut butter and jelly will David buy with his \$3 allowance in a week?
+a. How much peanut butter and jelly will David buy with his <span>&#36;</span>3 allowance in a week?
 
-b. Suppose the price of jelly were to increase to \$0.15 an ounce. How much of each commodity would be bought?
+b. Suppose the price of jelly were to increase to <span>&#36;</span>0.15 an ounce. How much of each commodity would be bought?
 
 c. By how much should David’s allowance be increased to compensate for the increase in the price of jelly in part (b)?
 
@@ -985,7 +985,7 @@ $$x(p_x, p_y, I) = \frac{-\partial V/\partial p_x}{\partial V/\partial I}. \tag{
 
 This expression is called “Roy’s identity.”
 
-Using his estimates of the Marshallian demand function, Hausman integrated Equation ii to obtain the implied indirect utility function and then calculated its inverse, the expenditure function (check Figure E5.1 to see the logic of the process). Although this certainly is a roundabout scheme, it did yield large estimates for the gain in consumer welfare from cell phones—a present value in 1999 of more than \$100 billion. Delays in the inclusion of such goods into the CPI can therefore result in a misleading measure of consumer welfare.
+Using his estimates of the Marshallian demand function, Hausman integrated Equation ii to obtain the implied indirect utility function and then calculated its inverse, the expenditure function (check Figure E5.1 to see the logic of the process). Although this certainly is a roundabout scheme, it did yield large estimates for the gain in consumer welfare from cell phones—a present value in 1999 of more than <span>&#36;</span>100 billion. Delays in the inclusion of such goods into the CPI can therefore result in a misleading measure of consumer welfare.
 
 ### E5.3 Other complaints about the CPI
 

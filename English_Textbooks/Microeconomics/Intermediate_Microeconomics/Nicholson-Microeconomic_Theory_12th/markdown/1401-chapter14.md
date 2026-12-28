@@ -177,7 +177,7 @@ The restriction in output from $Q_c$ to $Q_m$ involves a total loss in consumer 
 
 > **[Note 4]**　More precisely, region $CEF$ represents lost producer surplus (equivalently, lost profit) if output were reduced holding prices constant at $P_c$. To understand how to measure producer surplus on a graph, review the section on producer surplus in Chapter 11, especially Figure 11.4.
 
-To illustrate the nature of this deadweight loss, consider Example 14.1, in which we calculated an equilibrium price of \$75 and a marginal cost of \$50. This gap between price and marginal cost is an indication of the efficiency-improving trades that are forgone through monopolization. Undoubtedly, there is a would-be buyer who is willing to pay, say, \$60 for an Olympic Frisbee but not \$75. A price of \$60 would more than cover all the resource costs involved in Frisbee production, but the presence of the monopoly prevents such a mutually beneficial transaction between Frisbee users and the providers of Frisbee-making resources. For this reason, the monopoly equilibrium is not Pareto optimal—an alternative allocation of resources would make all parties better off.
+To illustrate the nature of this deadweight loss, consider Example 14.1, in which we calculated an equilibrium price of <span>&#36;</span>75 and a marginal cost of <span>&#36;</span>50. This gap between price and marginal cost is an indication of the efficiency-improving trades that are forgone through monopolization. Undoubtedly, there is a would-be buyer who is willing to pay, say, <span>&#36;</span>60 for an Olympic Frisbee but not <span>&#36;</span>75. A price of <span>&#36;</span>60 would more than cover all the resource costs involved in Frisbee production, but the presence of the monopoly prevents such a mutually beneficial transaction between Frisbee users and the providers of Frisbee-making resources. For this reason, the monopoly equilibrium is not Pareto optimal—an alternative allocation of resources would make all parties better off.
 
 Economists have made many attempts to estimate deadweight loss in actual industries. The estimates have varied wildly, depending on sometimes heroic assumptions needed to fill in for variables that cannot be directly measured.[5]
 
@@ -625,11 +625,11 @@ b. Now let the firm also choose its optimal level of advertising expenditure. In
 
 **14.6**
 
-Suppose a monopoly can produce any level of output it wishes at a constant marginal (and average) cost of \$5 per unit. Assume the monopoly sells its goods in two different markets separated by some distance. The demand curve in the first market is given by $Q_1 = 55 - P_1$, and the demand curve in the second market is given by $Q_2 = 70 - 2P_2$.
+Suppose a monopoly can produce any level of output it wishes at a constant marginal (and average) cost of <span>&#36;</span>5 per unit. Assume the monopoly sells its goods in two different markets separated by some distance. The demand curve in the first market is given by $Q_1 = 55 - P_1$, and the demand curve in the second market is given by $Q_2 = 70 - 2P_2$.
 
 a. If the monopolist can maintain the separation between the two markets, what level of output should be produced in each market, and what price will prevail in each market? What are total profits in this situation?
 
-b. How would your answer change if it costs demanders only \$4 to transport goods between the two markets? What would be the monopolist’s new profit level in this situation?
+b. How would your answer change if it costs demanders only <span>&#36;</span>4 to transport goods between the two markets? What would be the monopolist’s new profit level in this situation?
 
 c. How would your answer change if transportation costs were zero and then the firm was forced to follow a single-price policy?
 
@@ -637,7 +637,7 @@ d. Now assume the two different markets 1 and 2 are just two individual consumer
 
 **14.7**
 
-Suppose a perfectly competitive industry can produce widgets at a constant marginal cost of \$10 per unit. Monopolized marginal costs increase to \$12 per unit because \$2 per unit must be paid to lobbyists to retain the widget producers’ favored position. Suppose the market demand for widgets is given by $Q_D = 1{,}000 - 50P$.
+Suppose a perfectly competitive industry can produce widgets at a constant marginal cost of <span>&#36;</span>10 per unit. Monopolized marginal costs increase to <span>&#36;</span>12 per unit because <span>&#36;</span>2 per unit must be paid to lobbyists to retain the widget producers’ favored position. Suppose the market demand for widgets is given by $Q_D = 1{,}000 - 50P$.
 
 a. Calculate the perfectly competitive and monopoly outputs and prices.
 
@@ -745,9 +745,9 @@ The analysis is similar when production involves a positive marginal cost $c$ ra
 
 **14.13 Shrouded prices**
 
-Some firms employ the marketing strategy of posting a low price for the good, but then tack on hidden fees or high prices for add-ons that can add up to an “all-in” price that is exorbitant compared to the posted price. A television ad may blare that a perpetually sharp knife sells for \$20, leaving the additional \$10 handling charge—or worse, that the \$20 is just one of three installments—for the small print. A laser printer printing photo-quality color prints may seem like a bargain at \$300 if one doesn’t consider that the five toner cartridges must be replaced each year at \$100 each. If consumers understand and account for these additional expenses, we are firmly in a neoclassical model, which can be analyzed using standard methods. Behavioral economists worry about the possibility that unsophisticated consumers may underestimate or even ignore these shrouded prices and firms do their best to keep it that way. This question introduces a model of shrouded prices and analyzes their efficiency consequences.
+Some firms employ the marketing strategy of posting a low price for the good, but then tack on hidden fees or high prices for add-ons that can add up to an “all-in” price that is exorbitant compared to the posted price. A television ad may blare that a perpetually sharp knife sells for <span>&#36;</span>20, leaving the additional <span>&#36;</span>10 handling charge—or worse, that the <span>&#36;</span>20 is just one of three installments—for the small print. A laser printer printing photo-quality color prints may seem like a bargain at <span>&#36;</span>300 if one doesn’t consider that the five toner cartridges must be replaced each year at <span>&#36;</span>100 each. If consumers understand and account for these additional expenses, we are firmly in a neoclassical model, which can be analyzed using standard methods. Behavioral economists worry about the possibility that unsophisticated consumers may underestimate or even ignore these shrouded prices and firms do their best to keep it that way. This question introduces a model of shrouded prices and analyzes their efficiency consequences.
 
-a. Consumers’ demand for a good whose price they perceive to be $P$ is given by $Q = 10 - P$. A monopolist produces the good at constant average and marginal cost equal to \$6. Compute the monopoly price, quantity, profit, consumer surplus, and welfare (the sum of consumer surplus and profit) assuming the perceived price is the same as the actual price, so there is no shrouding.
+a. Consumers’ demand for a good whose price they perceive to be $P$ is given by $Q = 10 - P$. A monopolist produces the good at constant average and marginal cost equal to <span>&#36;</span>6. Compute the monopoly price, quantity, profit, consumer surplus, and welfare (the sum of consumer surplus and profit) assuming the perceived price is the same as the actual price, so there is no shrouding.
 
 b. Now assume that while the perceived price is still $P$, the actual price charged by the monopolist is $P + s$, where $s$ is the shrouded part, which goes unrecognized by consumers. Compute the monopoly price, quantity, and profit assuming the same demand and cost as in part (a). What amount of shrouding does the firm prefer?
 
@@ -851,7 +851,7 @@ Hence this new price schedule also provides more profits to the monopoly, some o
 
 *Pricing a farmland reserve*
 
-The potential Pareto superiority of complex tariff schedules is used by R. B. W. Smith (1995) to estimate a least-cost method for the U.S. government to finance a conservation reserve program for farmland. The specific plan the author studies would maintain a 34-million-acre reserve out of production in any given year. He calculates that use of carefully constructed (nonlinear) tariff schedules for such a program might cost only \$1 billion annually.
+The potential Pareto superiority of complex tariff schedules is used by R. B. W. Smith (1995) to estimate a least-cost method for the U.S. government to finance a conservation reserve program for farmland. The specific plan the author studies would maintain a 34-million-acre reserve out of production in any given year. He calculates that use of carefully constructed (nonlinear) tariff schedules for such a program might cost only <span>&#36;</span>1 billion annually.
 
 ### E14.3 Tied sales
 

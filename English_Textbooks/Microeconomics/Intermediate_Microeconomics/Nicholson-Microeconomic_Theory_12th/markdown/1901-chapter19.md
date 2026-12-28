@@ -635,9 +635,9 @@ In this chapter we have examined market failures that arise from externality (or
 
 A firm in a perfectly competitive industry has patented a new process for making widgets. The new process lowers the firm’s average cost, meaning that this firm alone (although still a price taker) can earn real economic profits in the long run.
 
-a. If the market price is \$20 per widget and the firm’s marginal cost is given by $MC = 0.4q$, where $q$ is the daily widget production for the firm, how many widgets will the firm produce?
+a. If the market price is <span>&#36;</span>20 per widget and the firm’s marginal cost is given by $MC = 0.4q$, where $q$ is the daily widget production for the firm, how many widgets will the firm produce?
 
-b. Suppose a government study has found that the firm’s new process is polluting the air and estimates the social marginal cost of widget production by this firm to be $SMC = 0.5q$. If the market price is still \$20, what is the socially optimal level of production for the firm? What should be the rate of a government-imposed excise tax to bring about this optimal level of production?
+b. Suppose a government study has found that the firm’s new process is polluting the air and estimates the social marginal cost of widget production by this firm to be $SMC = 0.5q$. If the market price is still <span>&#36;</span>20, what is the socially optimal level of production for the firm? What should be the rate of a government-imposed excise tax to bring about this optimal level of production?
 
 c. Graph your results.
 
@@ -661,7 +661,7 @@ d. Explain how this example sheds light on the connection between property right
 
 **19.3**
 
-Suppose the oil industry in Utopia is perfectly competitive and that all firms draw oil from a single (and practically inexhaustible) pool. Assume that each competitor believes that it can sell all the oil it can produce at a stable world price of \$10 per barrel and that the cost of operating a well for 1 year is \$1,000.
+Suppose the oil industry in Utopia is perfectly competitive and that all firms draw oil from a single (and practically inexhaustible) pool. Assume that each competitor believes that it can sell all the oil it can produce at a stable world price of <span>&#36;</span>10 per barrel and that the cost of operating a well for 1 year is <span>&#36;</span>1,000.
 
 Total output per year ($Q$) of the oil field is a function of the number of wells ($n$) operating in the field. In particular,
 
@@ -697,7 +697,7 @@ for person $B$, the demand curve for mosquito control is given by
 
 $$q_b = 200 - p.$$
 
-a. Suppose mosquito control is a pure public good; that is, once it is produced, everyone benefits from it. What would be the optimal level of this activity if it could be produced at a constant marginal cost of \$120 per unit?
+a. Suppose mosquito control is a pure public good; that is, once it is produced, everyone benefits from it. What would be the optimal level of this activity if it could be produced at a constant marginal cost of <span>&#36;</span>120 per unit?
 
 b. If mosquito control were left to the private market, how much might be produced? Does your answer depend on what each person assumes the other will do?
 
@@ -881,7 +881,7 @@ which yields an identical solution to that derived in Equations iv and v with $p
 
 **SO$_2$ trading**
 
-The U.S. Clean Air Act of 1990 established the first large-scale program of tradable emission permits. These focused on sulfur dioxide emissions with the goal of reducing acid rain arising from power-plant burning of coal. Schmalensee et al. (1998) review early experiences under this program. They conclude that it is indeed possible to establish large and well-functioning markets in emission permits. More than 5 million (one-ton) emission permits changed hands in the most recent year examined—at prices that averaged about \$150 per permit. The authors also show that firms using the permit system employed a wide variety of compliance strategies. This suggests that the flexibility inherent in the permit system led to considerable cost savings. One interesting aspect of this review of SO$_2$ permit trading is the authors’ speculations about why the permit prices were only about half what had been expected. They attribute a large part of the explanation to an initial “overinvestment” in emission cleaning technology by power companies in the mistaken belief that permit prices, once the system was implemented, would be in the \$300–\$400 range. With such large fixed-cost investments, the marginal cost of removing a ton of SO$_2$ may have been as low as \$65/ton, thereby exerting a significant downward force on permit prices.
+The U.S. Clean Air Act of 1990 established the first large-scale program of tradable emission permits. These focused on sulfur dioxide emissions with the goal of reducing acid rain arising from power-plant burning of coal. Schmalensee et al. (1998) review early experiences under this program. They conclude that it is indeed possible to establish large and well-functioning markets in emission permits. More than 5 million (one-ton) emission permits changed hands in the most recent year examined—at prices that averaged about <span>&#36;</span>150 per permit. The authors also show that firms using the permit system employed a wide variety of compliance strategies. This suggests that the flexibility inherent in the permit system led to considerable cost savings. One interesting aspect of this review of SO$_2$ permit trading is the authors’ speculations about why the permit prices were only about half what had been expected. They attribute a large part of the explanation to an initial “overinvestment” in emission cleaning technology by power companies in the mistaken belief that permit prices, once the system was implemented, would be in the <span>&#36;</span>300–<span>&#36;</span>400 range. With such large fixed-cost investments, the marginal cost of removing a ton of SO$_2$ may have been as low as <span>&#36;</span>65/ton, thereby exerting a significant downward force on permit prices.
 
 ### E19.4 Innovation
 

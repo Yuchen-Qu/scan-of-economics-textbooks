@@ -483,13 +483,13 @@ a. What form does PP’s utility function for these four goods have?
 
 b. How might we simplify matters by considering PP’s utility to be a function of only one good? What is that good?
 
-c. Suppose foot-long hot dogs cost \$1.00 each, buns cost \$0.50 each, mustard costs \$0.05 per ounce, and pickle relish costs \$0.15 per ounce. How much does the good defined in part (b) cost?
+c. Suppose foot-long hot dogs cost <span>&#36;</span>1.00 each, buns cost <span>&#36;</span>0.50 each, mustard costs <span>&#36;</span>0.05 per ounce, and pickle relish costs <span>&#36;</span>0.15 per ounce. How much does the good defined in part (b) cost?
 
-d. If the price of foot-long hot dogs increases by 50 percent (to \$1.50 each), what is the percentage increase in the price of the good?
+d. If the price of foot-long hot dogs increases by 50 percent (to <span>&#36;</span>1.50 each), what is the percentage increase in the price of the good?
 
 e. How would a 50 percent increase in the price of a bun affect the price of the good? Why is your answer different from part (d)?
 
-f. If the government wanted to raise \$1.00 by taxing the goods that PP buys, how should it spread this tax over the four goods so as to minimize the utility cost to PP?
+f. If the government wanted to raise <span>&#36;</span>1.00 by taxing the goods that PP buys, how should it spread this tax over the four goods so as to minimize the utility cost to PP?
 
 **3.6**
 
@@ -683,7 +683,7 @@ and utility improvements might arise either because this individual chooses a la
 
 **Personal computers**
 
-This is the practice followed by economists who study demand in such rapidly changing industries as personal computers. In this case it would clearly be incorrect to focus only on the quantity of personal computers purchased each year because new machines are much better than old ones (and, presumably, provide more utility). For example, Berndt, Griliches, and Rappaport (1995) find that personal computer quality has been increasing about 30 percent per year over a relatively long period, primarily because of improved attributes such as faster processors or better hard drives. A person who spends, say, \$2,000 for a personal computer today buys much more utility than did a similar consumer 5 years ago.
+This is the practice followed by economists who study demand in such rapidly changing industries as personal computers. In this case it would clearly be incorrect to focus only on the quantity of personal computers purchased each year because new machines are much better than old ones (and, presumably, provide more utility). For example, Berndt, Griliches, and Rappaport (1995) find that personal computer quality has been increasing about 30 percent per year over a relatively long period, primarily because of improved attributes such as faster processors or better hard drives. A person who spends, say, <span>&#36;</span>2,000 for a personal computer today buys much more utility than did a similar consumer 5 years ago.
 
 ### E3.3 Habits and addiction
 

@@ -338,7 +338,7 @@ here price ($P$) is measured in dollars, as is real family income ($I$). The sup
 
 $$S(P, w) = 6,400Pw^{-0.5}, \tag{12.33}$$
 
-where $w$ is the hourly wage of automobile workers. Notice that the elasticities assumed here are those used previously in the text ($e_{D,P} = -1.2, e_{D,I} = 3.0$, and $e_{S,P} = 1$). If the values for the “exogenous” variables $I$ and $w$ are \$20,000 and \$25, respectively, then demand–supply equilibrium requires
+where $w$ is the hourly wage of automobile workers. Notice that the elasticities assumed here are those used previously in the text ($e_{D,P} = -1.2, e_{D,I} = 3.0$, and $e_{S,P} = 1$). If the values for the “exogenous” variables $I$ and $w$ are <span>&#36;</span>20,000 and <span>&#36;</span>25, respectively, then demand–supply equilibrium requires
 
 $$D(P, I) = 0.1P^{-1.2}I^3 = (8 \times 10^{11})P^{-1.2} = S(P, w) = 6,400Pw^{-0.5} = 1,280P \tag{12.34}$$
 
@@ -350,7 +350,7 @@ or
 
 $$P^* = 9,957, \qquad Q^* = 1,280 \cdot P^* = 12,745,000. \tag{12.35}$$
 
-Hence the initial equilibrium in the automobile market has a price of nearly \$10,000 with approximately 13 million cars being sold.
+Hence the initial equilibrium in the automobile market has a price of nearly <span>&#36;</span>10,000 with approximately 13 million cars being sold.
 
 **A shift in demand.** A 10 percent increase in real family income, all other factors remaining constant, would shift the demand function to
 
@@ -366,7 +366,7 @@ $$P^* = 11,339, \qquad Q^* = 14,514,000. \tag{12.38}$$
 
 As we predicted earlier, the 10 percent increase in real income made car prices increase by nearly 14 percent. In the process, quantity sold increased by approximately 1.77 million automobiles (again about a 14 percent increase).
 
-**A shift in supply.** An exogenous shift in automobile supply as a result, say, of changing auto workers’ wages would also affect market equilibrium. If wages were to increase from \$25 to \$30 per hour, the supply function would shift to
+**A shift in supply.** An exogenous shift in automobile supply as a result, say, of changing auto workers’ wages would also affect market equilibrium. If wages were to increase from <span>&#36;</span>25 to <span>&#36;</span>30 per hour, the supply function would shift to
 
 $$S(P) = 6,400P(30)^{-0.5} = 1,168P; \tag{12.39}$$
 
@@ -444,13 +444,13 @@ or
 
 $$2q^2 - 20q = \frac{8{,}000}{q}$$
 
-which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of \$500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P = \$500$, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
+which has a convenient solution of $q = 20$. With a monthly output of 20 frames, each producer has a long-run average and marginal cost of <span>&#36;</span>500. This is the long-run equilibrium price of bicycle frames (handmade frames cost a bundle, as any cyclist can attest). With $P = \$500$, Equation 12.43 shows $Q_D = 1{,}000$. Therefore, the equilibrium number of firms is 50. When each of these 50 firms produces 20 frames per month, supply will precisely balance what is demanded at a price of $500$.
 
 If demand in this problem were to increase to
 
 $$Q_D = D(P) = 3{,}000 - 3P, \tag{12.47}$$
 
-then we would expect long-run output and the number of frames to increase. Assuming entry into the frame market is free and that such entry does not alter costs for the typical bicycle maker, the long-run equilibrium price will remain at \$500 and a total of 1,500 frames per month will be demanded. That will require 75 frame makers, so 25 new firms will enter the market in response to the increase in demand.
+then we would expect long-run output and the number of frames to increase. Assuming entry into the frame market is free and that such entry does not alter costs for the typical bicycle maker, the long-run equilibrium price will remain at <span>&#36;</span>500 and a total of 1,500 frames per month will be demanded. That will require 75 frame makers, so 25 new firms will enter the market in response to the increase in demand.
 
 **QUERY:** Presumably, the entry of frame makers in the long run is motivated by the short-run profitability of the industry in response to the increase in demand. Suppose each firm’s short-run costs were given by $SC = 50q^2 - 1{,}500q + 20{,}000$. Show that short-run profits are zero when the industry is in long-term equilibrium. What are the industry’s short-run profits as a result of the increase in demand when the number of firms stays at 50?
 
@@ -676,7 +676,7 @@ and supply by
 
 $$Q_S = S(P) = P - 2, \tag{12.62}$$
 
-then market equilibrium occurs at the point $P^* = 6$, $Q^* = 4$. Restriction of output to $\bar{Q} = 3$ would create a gap between what demanders are willing to pay ($P_D = 10 - \bar{Q} = 7$) and what suppliers require ($P_S = 2 + \bar{Q} = 5$). The welfare loss from restricting transactions is given by a triangle with a base of 2 ($= P_D - P_S = 7 - 5$) and a height of 1 (the difference between $Q^*$ and $\bar{Q}$). Hence the welfare loss is \$1 if $P$ is measured in dollars per unit and $Q$ is measured in units. More generally, the loss will be measured in the units in which $P \cdot Q$ is measured.
+then market equilibrium occurs at the point $P^* = 6$, $Q^* = 4$. Restriction of output to $\bar{Q} = 3$ would create a gap between what demanders are willing to pay ($P_D = 10 - \bar{Q} = 7$) and what suppliers require ($P_S = 2 + \bar{Q} = 5$). The welfare loss from restricting transactions is given by a triangle with a base of 2 ($= P_D - P_S = 7 - 5$) and a height of 1 (the difference between $Q^*$ and $\bar{Q}$). Hence the welfare loss is <span>&#36;</span>1 if $P$ is measured in dollars per unit and $Q$ is measured in units. More generally, the loss will be measured in the units in which $P \cdot Q$ is measured.
 
 **Computations with constant elasticity curves.** More realistic results can usually be obtained by using constant elasticity demand and supply curves based on econometric studies. In Example 12.3 we examined such a model of the U.S. automobile market. We can simplify that example a bit by assuming that $P$ is measured in thousands of dollars and $Q$ in millions of automobiles and that demand is given by
 
@@ -688,7 +688,7 @@ $$Q_S = S(P) = 1.3P. \tag{12.64}$$
 
 Equilibrium in the market is given by $P^* = 9.87$, $Q^* = 12.8$. Suppose now that government policy restricts automobile sales to 11 (million) to control emissions of pollutants. An approximation to the direct welfare loss from such a policy can be found by the triangular method used earlier.
 
-With $\bar{Q} = 11$, we have $P_D = (11/200)^{-0.83} = 11.1$ and $P_S = 11/1.3 = 8.46$. Hence the welfare loss “triangle” is given by $0.5(P_D - P_S)(Q^* - \bar{Q}) = 0.5(11.1 - 8.46) \cdot (12.8 - 11) = 2.38$. Here the units are those of $P$ times $Q$: billions of dollars. Therefore, the approximate[14] value of the welfare loss is \$2.4 billion, which might be weighed against the expected gain from emissions control.
+With $\bar{Q} = 11$, we have $P_D = (11/200)^{-0.83} = 11.1$ and $P_S = 11/1.3 = 8.46$. Hence the welfare loss “triangle” is given by $0.5(P_D - P_S)(Q^* - \bar{Q}) = 0.5(11.1 - 8.46) \cdot (12.8 - 11) = 2.38$. Here the units are those of $P$ times $Q$: billions of dollars. Therefore, the approximate[14] value of the welfare loss is <span>&#36;</span>2.4 billion, which might be weighed against the expected gain from emissions control.
 
 > **[Note 14]**　A more precise estimate of the loss can be obtained by integrating $P_D - P_S$ over the range $Q = 11$ to $Q = 12.8$. With exponential demand and supply curves, this integration is often easy. In the present case, the technique yields an estimated welfare loss of 2.28, showing that the triangular approximation is not too bad even for relatively large price changes. Hence we will primarily use such approximations in later analysis.
 
@@ -778,13 +778,13 @@ Although we have developed this discussion in terms of tax incidence theory, mod
 
 **Example 12.7　The Excess Burden of a Tax**
 
-In Example 12.6 we examined the loss of consumer and producer surplus that would occur if automobile sales were cut from their equilibrium level of 12.8 (million) to 11 (million). An auto tax of \$2,640 (i.e., 2.64 thousand dollars) would accomplish this reduction because it would introduce exactly the wedge between demand and supply price that was calculated previously. Because we have assumed $e_{D,P} = -1.2$ and $e_{S,P} = 1.0$ in Example 12.6 and because initial spending on automobiles is approximately \$126 (billion), Equation 12.73 predicts that the excess burden from the auto tax would be
+In Example 12.6 we examined the loss of consumer and producer surplus that would occur if automobile sales were cut from their equilibrium level of 12.8 (million) to 11 (million). An auto tax of <span>&#36;</span>2,640 (i.e., 2.64 thousand dollars) would accomplish this reduction because it would introduce exactly the wedge between demand and supply price that was calculated previously. Because we have assumed $e_{D,P} = -1.2$ and $e_{S,P} = 1.0$ in Example 12.6 and because initial spending on automobiles is approximately <span>&#36;</span>126 (billion), Equation 12.73 predicts that the excess burden from the auto tax would be
 
 $$DW = 0.5\left(\frac{2.64}{9.87}\right)^2 \left(\frac{1.2}{2.2}\right)126 = 2.46. \tag{12.74}$$
 
-This loss of 2.46 billion dollars is approximately the same as the loss from emissions control calculated in Example 12.6. It might be contrasted to total tax collections, which in this case amount to \$29 billion (\$2,640 per automobile times 11 million automobiles in the post-tax equilibrium). Here, the deadweight loss equals approximately 8 percent of total tax revenues collected.
+This loss of 2.46 billion dollars is approximately the same as the loss from emissions control calculated in Example 12.6. It might be contrasted to total tax collections, which in this case amount to <span>&#36;</span>29 billion (<span>&#36;</span>2,640 per automobile times 11 million automobiles in the post-tax equilibrium). Here, the deadweight loss equals approximately 8 percent of total tax revenues collected.
 
-**Marginal burden.** An incremental increase in the auto tax would be relatively more costly in terms of excess burden. Suppose the government decided to round the auto tax upward to a flat \$3,000 per car. In this case, car sales would drop to approximately 10.7 (million). Tax collections would amount to \$32.1 billion, an increase of \$3.1 billion over what was computed previously. Equation 12.73 can be used to show that deadweight losses now amount to \$3.17 billion—an increase of \$0.71 billion above the losses experienced with the lower tax. At the margin, additional deadweight losses amount to approximately 23 percent (0.72/3.1) of additional revenues collected. Hence marginal and average excess burden computations may differ significantly.
+**Marginal burden.** An incremental increase in the auto tax would be relatively more costly in terms of excess burden. Suppose the government decided to round the auto tax upward to a flat <span>&#36;</span>3,000 per car. In this case, car sales would drop to approximately 10.7 (million). Tax collections would amount to <span>&#36;</span>32.1 billion, an increase of <span>&#36;</span>3.1 billion over what was computed previously. Equation 12.73 can be used to show that deadweight losses now amount to <span>&#36;</span>3.17 billion—an increase of <span>&#36;</span>0.71 billion above the losses experienced with the lower tax. At the margin, additional deadweight losses amount to approximately 23 percent (0.72/3.1) of additional revenues collected. Hence marginal and average excess burden computations may differ significantly.
 
 **QUERY:** Can you explain intuitively why the marginal burden of a tax exceeds its average burden? Under what conditions would the marginal excess burden of a tax exceed additional tax revenues collected?
 
@@ -860,7 +860,7 @@ d. Specify some assumed values for the various parameters of this problem and de
 
 **12.4**
 
-A perfectly competitive industry has a large number of potential entrants. Each firm has an identical cost structure such that long-run average cost is minimized at an output of 20 units $(q_i = 20)$. The minimum average cost is \$10 per unit. Total market demand is given by
+A perfectly competitive industry has a large number of potential entrants. Each firm has an identical cost structure such that long-run average cost is minimized at an output of 20 units $(q_i = 20)$. The minimum average cost is <span>&#36;</span>10 per unit. Total market demand is given by
 
 $$Q = D(P) = 1{,}500 - 50P.$$
 
@@ -936,7 +936,7 @@ c. Graph the market equilibrium and compute total short-run producer surplus in 
 
 d. Show that the total producer surplus you calculated in part (c) is equal to total industry profits plus industry short-run fixed costs.
 
-e. Suppose the government imposed a \$3 tax on snuffboxes. How would this tax change the market equilibrium?
+e. Suppose the government imposed a <span>&#36;</span>3 tax on snuffboxes. How would this tax change the market equilibrium?
 
 f. How would the burden of this tax be shared between snuffbox buyers and sellers?
 
@@ -944,7 +944,7 @@ g. Calculate the total loss of producer surplus as a result of the taxation of s
 
 **12.7**
 
-The perfectly competitive videotape-copying industry is composed of many firms that can copy five tapes per day at an average cost of \$10 per tape. Each firm must also pay a royalty to film studios, and the per-film royalty rate $(r)$ is an increasing function of total industry output $(Q)$:
+The perfectly competitive videotape-copying industry is composed of many firms that can copy five tapes per day at an average cost of <span>&#36;</span>10 per tape. Each firm must also pay a royalty to film studios, and the per-film royalty rate $(r)$ is an increasing function of total industry output $(Q)$:
 
 $$r = 0.002Q.$$
 
@@ -964,7 +964,7 @@ c. Graph these long-run equilibria in the tape market and calculate the increase
 
 d. Show that the increase in producer surplus is precisely equal to the increase in royalties paid as $Q$ expands incrementally from its level in part (b) to its level in part (c).
 
-e. Suppose that the government institutes a \$5.50 per-film tax on the film-copying industry. Assuming that the demand for copied films is that given in part (a), how will this tax affect the market equilibrium?
+e. Suppose that the government institutes a <span>&#36;</span>5.50 per-film tax on the film-copying industry. Assuming that the demand for copied films is that given in part (a), how will this tax affect the market equilibrium?
 
 f. How will the burden of this tax be allocated between consumers and producers? What will be the loss of consumer and producer surplus?
 
@@ -982,9 +982,9 @@ $$Q = S(P) = 150P.$$
 
 a. What is the domestic equilibrium in the portable radio market?
 
-b. Suppose portable radios can be imported at a world price of \$10 per radio. If trade were unencumbered, what would the new market equilibrium be? How many portable radios would be imported?
+b. Suppose portable radios can be imported at a world price of <span>&#36;</span>10 per radio. If trade were unencumbered, what would the new market equilibrium be? How many portable radios would be imported?
 
-c. If domestic portable radio producers succeeded in having a \$5 tariff implemented, how would this change the market equilibrium? How much would be collected in tariff revenues? How much consumer surplus would be transferred to domestic producers? What would the deadweight loss from the tariff be?
+c. If domestic portable radio producers succeeded in having a <span>&#36;</span>5 tariff implemented, how would this change the market equilibrium? How much would be collected in tariff revenues? How much consumer surplus would be transferred to domestic producers? What would the deadweight loss from the tariff be?
 
 d. How would your results from part (c) be changed if the government reached an agreement with foreign suppliers to “voluntarily” limit the portable radios they export to 1,250,000 per year? Explain how this differs from the case of a tariff.
 

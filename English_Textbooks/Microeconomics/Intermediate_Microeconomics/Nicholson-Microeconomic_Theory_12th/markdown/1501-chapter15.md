@@ -219,7 +219,7 @@ Moving from price competition in the Bertrand model to quantity competition in t
 
 An advantage of the Cournot model is its realistic implication that the industry grows more competitive as the number $n$ of firms entering the market increases from monopoly to perfect competition. In the Bertrand model there is a discontinuous jump from monopoly to perfect competition if just two firms enter, and additional entry beyond two has no additional effect on the market outcome.
 
-An apparent disadvantage of the Cournot model is that firms in real-world markets tend to set prices rather than quantities, contrary to the Cournot assumption that firms choose quantities. For example, grocers advertise prices for orange juice, say, \$3.00 a container, in newspaper circulars rather than the number of containers it stocks. As we will see in the next section, the Cournot model applies even to the orange juice market if we reinterpret quantity to be the firm's *capacity*, defined as the most the firm can sell given the capital it has in place and other available inputs in the short run.
+An apparent disadvantage of the Cournot model is that firms in real-world markets tend to set prices rather than quantities, contrary to the Cournot assumption that firms choose quantities. For example, grocers advertise prices for orange juice, say, <span>&#36;</span>3.00 a container, in newspaper circulars rather than the number of containers it stocks. As we will see in the next section, the Cournot model applies even to the orange juice market if we reinterpret quantity to be the firm's *capacity*, defined as the most the firm can sell given the capital it has in place and other available inputs in the short run.
 
 ## 15.4 CAPACITY CONSTRAINTS
 
@@ -365,7 +365,7 @@ These prices will depend on the precise location of the two stands and will diff
 
 $$x = \frac{110}{2} + \frac{3.10 - 2.90}{(2)(0.001)(110)} \approx 52, \tag{15.41}$$
 
-so stand $A$ sells 52 cones, whereas $B$ sells only 48 despite its lower price. At point $x$, the consumer is indifferent between walking the 12 yards to $A$ and paying \$3.10 or walking 18 yards to $B$ and paying \$2.90. The equilibrium is inefficient in that a consumer slightly to the right of $x$ would incur a shorter walk by patronizing $A$ but still chooses $B$ because of $A$'s power to set higher prices.
+so stand $A$ sells 52 cones, whereas $B$ sells only 48 despite its lower price. At point $x$, the consumer is indifferent between walking the 12 yards to $A$ and paying <span>&#36;</span>3.10 or walking 18 yards to $B$ and paying <span>&#36;</span>2.90. The equilibrium is inefficient in that a consumer slightly to the right of $x$ would incur a shorter walk by patronizing $A$ but still chooses $B$ because of $A$'s power to set higher prices.
 
 Equilibrium profits are
 
@@ -419,11 +419,11 @@ Rearranging Equation 15.44, the condition reduces to $\delta \geq 1/2$. To preve
 
 **Example 15.6　Tacit Collusion in a Bertrand Model**
 
-**Bertrand duopoly.** Suppose only two firms produce a certain medical device used in surgery. The medical device is produced at constant average and marginal cost of \$10, and the demand for the device is given by
+**Bertrand duopoly.** Suppose only two firms produce a certain medical device used in surgery. The medical device is produced at constant average and marginal cost of <span>&#36;</span>10, and the demand for the device is given by
 
 $$Q = 5,000 - 100P. \tag{15.45}$$
 
-If the Bertrand game is played in a single period, then each firm will charge \$10 and a total of 4,000 devices will be sold. Because the monopoly price in this market is \$30, firms have a clear incentive to consider collusive strategies. At the monopoly price, total profits each period are \$40,000, and each firm's share of total profits is \$20,000. According to Equation 15.44, collusion at the monopoly price is sustainable if
+If the Bertrand game is played in a single period, then each firm will charge <span>&#36;</span>10 and a total of 4,000 devices will be sold. Because the monopoly price in this market is <span>&#36;</span>30, firms have a clear incentive to consider collusive strategies. At the monopoly price, total profits each period are <span>&#36;</span>40,000, and each firm's share of total profits is <span>&#36;</span>20,000. According to Equation 15.44, collusion at the monopoly price is sustainable if
 
 $$20,000\left(\frac{1}{1-\delta}\right) \geq 40,000. \tag{15.46}$$
 
@@ -433,7 +433,7 @@ Is the condition $\delta \geq 1/2$ likely to be met in this market? That depends
 
 If the period length is one year, then it might be reasonable to assume an annual interest rate of $r = 10\%$. As shown in the Appendix to Chapter 17, $\delta = 1/(1 + r)$; therefore, if $r = 10\%$, then $\delta = 0.91$. This value of $\delta$ clearly exceeds the threshold of 1/2 needed to sustain collusion. For $\delta$ to be less than the 1/2 threshold for collusion, we must incorporate uncertainty into the discount factor. There must be a significant chance that the market will not continue into the next period—perhaps because a new surgical procedure is developed that renders the medical device obsolete.
 
-We focused on the best possible collusive outcome: the monopoly price of \$30. Would collusion be easier to sustain at a lower price, say \$20? No. At a price of \$20, total profits each period are \$30,000, and each firm's share is \$15,000. Substituting into Equation 15.44, collusion can be sustained if
+We focused on the best possible collusive outcome: the monopoly price of <span>&#36;</span>30. Would collusion be easier to sustain at a lower price, say <span>&#36;</span>20? No. At a price of <span>&#36;</span>20, total profits each period are <span>&#36;</span>30,000, and each firm's share is <span>&#36;</span>15,000. Substituting into Equation 15.44, collusion can be sustained if
 
 $$15,000\left(\frac{1}{1-\delta}\right) \geq 30,000, \tag{15.47}$$
 
@@ -441,7 +441,7 @@ again implying $\delta \geq 1/2$. Whatever collusive profit the firms try to sus
 
 > **[Note 10]**　The discrete jump in firms' ability to collude is a feature of the Bertrand model; the ability to collude increases continuously with $\delta$ in the Cournot model of Example 15.7.
 
-**Bertrand oligopoly.** Now suppose $n$ firms produce the medical device. The monopoly profit continues to be \$40,000, but each firm's share is now only \$40,000/$n$. By undercutting the monopoly price slightly, a firm can still obtain the whole monopoly profit for itself regardless of how many other firms there are. Replacing the collusive profit of \$20,000 in Equation 15.46 with \$40,000/$n$, we have that the $n$ firms can successfully collude on the monopoly price if
+**Bertrand oligopoly.** Now suppose $n$ firms produce the medical device. The monopoly profit continues to be <span>&#36;</span>40,000, but each firm's share is now only <span>&#36;</span>40,000/$n$. By undercutting the monopoly price slightly, a firm can still obtain the whole monopoly profit for itself regardless of how many other firms there are. Replacing the collusive profit of <span>&#36;</span>20,000 in Equation 15.46 with <span>&#36;</span>40,000/$n$, we have that the $n$ firms can successfully collude on the monopoly price if
 
 $$\frac{40,000}{n}\left(\frac{1}{1-\delta}\right) \geq 40,000, \tag{15.48}$$
 
@@ -457,7 +457,7 @@ Equation 15.49 shows that tacit collusion is easier the more patient are firms (
 
 **Example 15.7　Tacit Collusion in a Cournot Model**
 
-Suppose that there are again two firms producing medical devices but that each period they now engage in quantity (Cournot) rather than price (Bertrand) competition. We will again investigate the conditions under which firms can collude on the monopoly outcome. To generate the monopoly outcome in a period, firms need to produce 1,000 each; this leads to a price of \$30, total profits of \$40,000, and firm profits of \$20,000. The present discounted value of the stream of these collusive profits is
+Suppose that there are again two firms producing medical devices but that each period they now engage in quantity (Cournot) rather than price (Bertrand) competition. We will again investigate the conditions under which firms can collude on the monopoly outcome. To generate the monopoly outcome in a period, firms need to produce 1,000 each; this leads to a price of <span>&#36;</span>30, total profits of <span>&#36;</span>40,000, and firm profits of <span>&#36;</span>20,000. The present discounted value of the stream of these collusive profits is
 
 $$V^{\text{collude}} = 20,000\left(\frac{1}{1-\delta}\right). \tag{15.50}$$
 
@@ -473,7 +473,7 @@ Taking the first-order condition with respect to $q_1$ and solving for $q_1$ yie
 
 $$q_1 = 2,000 - \frac{q_2}{2}. \tag{15.53}$$
 
-Firm 1's optimal deviation when firm 2 produces 1,000 units is to increase its output from 1,000 to 1,500. Substituting these quantities into Equation 15.52 implies that firm 1 earns \$22,500 in the period in which it deviates.
+Firm 1's optimal deviation when firm 2 produces 1,000 units is to increase its output from 1,000 to 1,500. Substituting these quantities into Equation 15.52 implies that firm 1 earns <span>&#36;</span>22,500 in the period in which it deviates.
 
 How much firm 1 earns in the second and later periods following a deviation depends on the trigger strategies firms use to punish deviation. Assume that firms use the grim strategy of reverting to the Nash equilibrium of the stage game—in this case, the Nash equilibrium of the Cournot game—every period from then on. In the Nash equilibrium of the Cournot game, each firm best responds to the other in accordance with the best-response function in Equation 15.53 (switching subscripts in the case of firm 2). Solving these best-response equations simultaneously implies that the Nash equilibrium outputs are $q_1^* = q_2^* = 4,000/3$ and that profits are $\pi_1^* = \pi_2^* = \$17,778$. Firm 1's present discounted value of the stream of profits from deviation is
 
@@ -549,7 +549,7 @@ $$\frac{\partial\pi_1}{\partial q_1} = \frac{1}{2}(a - 2q_1 - c) = 0, \tag{15.60
 
 and solving gives $q_1^* = (a - c)/2$. Substituting $q_1^*$ back into firm 2's best-response function gives $q_2^* = (a - c)/4$. Profits are $\pi_1^* = (1/8)(a - c)^2$ and $\pi_2^* = (1/16)(a - c)^2$.
 
-To provide a numerical example, suppose $a = 120$ and $c = 0$. Then $q_1^* = 60$, $q_2^* = 30$, $\pi_1^* = \$1,800$, and $\pi_2^* = \$900$. Firm 1 produces twice as much and earns twice as much as firm 2. Recall from the simultaneous Cournot game in Example 15.1 that, for these numerical values, total market output was 80 and total industry profit was 3,200, implying that each of the two firms produced 80/2 = 40 units and earned \$3,200/2 = \$1,600. Therefore, when firm 1 is the first mover in a sequential game, it produces $(60 - 40)/40 = 50\%$ more and earns $(1,800 - 1,600)/1,600 = 12.5\%$ more than in the simultaneous game.
+To provide a numerical example, suppose $a = 120$ and $c = 0$. Then $q_1^* = 60$, $q_2^* = 30$, $\pi_1^* = \$1,800$, and $\pi_2^* = \$900$. Firm 1 produces twice as much and earns twice as much as firm 2. Recall from the simultaneous Cournot game in Example 15.1 that, for these numerical values, total market output was 80 and total industry profit was 3,200, implying that each of the two firms produced 80/2 = 40 units and earned <span>&#36;</span>3,200/2 = <span>&#36;</span>1,600. Therefore, when firm 1 is the first mover in a sequential game, it produces $(60 - 40)/40 = 50\%$ more and earns $(1,800 - 1,600)/1,600 = 12.5\%$ more than in the simultaneous game.
 
 **Graphing the Stackelberg outcome.** Figure 15.6 illustrates the Stackelberg equilibrium on a best-response function diagram. The leader realizes that the follower will always best respond, so the resulting outcome will always be on the follower's best-response function. The leader effectively picks the point on the follower's best-response function that maximizes the leader's profit. The highest isoprofit (highest in terms of profit level, but recall from Figure 15.2 that higher profit levels are reached as one moves down toward the horizontal axis) is reached at the point $S$ of tangency between firm 1's isoprofit and firm 2's best-response function. This is the Stackelberg equilibrium. Compared with the Cournot equilibrium at point $C$, the Stackelberg equilibrium involves higher output and profit for firm 1. Firm 1's profit is higher because, by committing to the high output level, firm 2 is forced to respond by reducing its output.
 

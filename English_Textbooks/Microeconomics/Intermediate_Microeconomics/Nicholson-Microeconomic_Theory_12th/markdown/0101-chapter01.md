@@ -159,7 +159,7 @@ Although graphical presentations are adequate for some purposes, economists ofte
 
 $$\text{quantity demanded} = q_D = 1{,}000 - 100p.\tag{1.6}$$
 
-Because this equation for $q_D$ contains only the single independent variable $p$, we are implicitly holding constant all other factors that might affect the demand for peanuts. Equation 1.6 indicates that, if other things do not change, at a price of \$5 per bushel people will demand 500 bushels of peanuts, whereas at a price of \$4 per bushel they will demand 600 bushels. The negative coefficient for $p$ in Equation 1.6 reflects the marginalist principle that a lower price will cause people to buy more peanuts.
+Because this equation for $q_D$ contains only the single independent variable $p$, we are implicitly holding constant all other factors that might affect the demand for peanuts. Equation 1.6 indicates that, if other things do not change, at a price of <span>&#36;</span>5 per bushel people will demand 500 bushels of peanuts, whereas at a price of <span>&#36;</span>4 per bushel they will demand 600 bushels. The negative coefficient for $p$ in Equation 1.6 reflects the marginalist principle that a lower price will cause people to buy more peanuts.
 
 To complete this simple model of pricing, suppose that the quantity of peanuts supplied also depends on price:
 
@@ -183,7 +183,7 @@ Thus,
 
 $$p^* = 5.\tag{1.11}$$
 
-At a price of \$5 per bushel, this market is in equilibrium. At this price people want to purchase 500 bushels, and that is exactly what peanut producers are willing to supply. This equilibrium is pictured graphically as the intersection of $D$ and $S$ in Figure 1.3.
+At a price of <span>&#36;</span>5 per bushel, this market is in equilibrium. At this price people want to purchase 500 bushels, and that is exactly what peanut producers are willing to supply. This equilibrium is pictured graphically as the intersection of $D$ and $S$ in Figure 1.3.
 
 **A more general model.** To illustrate how this supply–demand model might be used, let’s adopt a more general notation. Suppose now that the demand and supply functions are given by
 

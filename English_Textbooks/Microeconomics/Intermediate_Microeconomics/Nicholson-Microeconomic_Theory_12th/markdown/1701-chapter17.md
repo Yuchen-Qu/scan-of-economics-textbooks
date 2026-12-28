@@ -321,7 +321,7 @@ If we assume that the machine rental market is perfectly competitive, then no lo
 
 $$v = p(r + d). \tag{17.39}$$
 
-The competitive rental rate is the sum of forgone interest and depreciation costs the machine’s owner must pay. For example, suppose the real interest rate is 5 percent (i.e., 0.05) and the physical depreciation rate is 15 percent (0.15). Suppose also that the current market price of the machine is \$10,000. Then, in this simple model, the machine would have an annual rental rate of \$2,000 [= \$10,000 × (0.05 + 0.15)] per year; \$500 of this would represent the opportunity cost of the funds invested in the machine, and the remaining \$1,500 would reflect the physical costs of deterioration.
+The competitive rental rate is the sum of forgone interest and depreciation costs the machine’s owner must pay. For example, suppose the real interest rate is 5 percent (i.e., 0.05) and the physical depreciation rate is 15 percent (0.15). Suppose also that the current market price of the machine is <span>&#36;</span>10,000. Then, in this simple model, the machine would have an annual rental rate of <span>&#36;</span>2,000 [= <span>&#36;</span>10,000 × (0.05 + 0.15)] per year; <span>&#36;</span>500 of this would represent the opportunity cost of the funds invested in the machine, and the remaining <span>&#36;</span>1,500 would reflect the physical costs of deterioration.
 
 ### 17.4.2 Nondepreciating machines
 
@@ -639,13 +639,13 @@ d. Under the conditions of part (c), how might a decrease in the corporate profi
 
 **17.6**
 
-A high-pressure life insurance salesman was heard to make the following argument: “At your age a \$100,000 whole life policy is a much better buy than a similar term policy. Under a whole life policy you’ll have to pay \$2,000 per year for the first 4 years but nothing more for the rest of your life. A term policy will cost you \$400 per year, essentially forever. If you live 35 years, you’ll pay only \$8,000 for the whole life policy, but \$14,000 (= \$400 · 35) for the term policy. Surely, the whole life is a better deal.”
+A high-pressure life insurance salesman was heard to make the following argument: “At your age a <span>&#36;</span>100,000 whole life policy is a much better buy than a similar term policy. Under a whole life policy you’ll have to pay <span>&#36;</span>2,000 per year for the first 4 years but nothing more for the rest of your life. A term policy will cost you <span>&#36;</span>400 per year, essentially forever. If you live 35 years, you’ll pay only <span>&#36;</span>8,000 for the whole life policy, but <span>&#36;</span>14,000 (= <span>&#36;</span>400 · 35) for the term policy. Surely, the whole life is a better deal.”
 
 Assuming the salesman’s life expectancy assumption is correct, how would you evaluate this argument? Specifically, calculate the present discounted value of the premium costs of the two policies assuming the interest rate is 10 percent.
 
 **17.7**
 
-Suppose that a perfect substitute for crude oil will be discovered in 15 years and that the price of this substitute will be the equivalent of an oil price of \$125 per barrel. Suppose the current marginal extraction cost for oil is \$7 per barrel. Assume also that the real interest rate is 5 percent and that real extraction costs decrease at a rate of 2 percent annually. If crude oil prices follow the path described in Equation 17.71, what should the current price of crude oil be? Does your answer shed any light on actual pricing in the crude oil market?
+Suppose that a perfect substitute for crude oil will be discovered in 15 years and that the price of this substitute will be the equivalent of an oil price of <span>&#36;</span>125 per barrel. Suppose the current marginal extraction cost for oil is <span>&#36;</span>7 per barrel. Assume also that the real interest rate is 5 percent and that real extraction costs decrease at a rate of 2 percent annually. If crude oil prices follow the path described in Equation 17.71, what should the current price of crude oil be? Does your answer shed any light on actual pricing in the crude oil market?
 
 ## Analytical Problems
 
@@ -791,7 +791,7 @@ Sydsaeter, K., A. Strom, and P. Berck. *Economists’ Mathematical Manual*, 3rd 
 
 The purpose of this appendix is to gather some simple results concerning the mathematics of compound interest. These results have applications in a wide variety of economic problems that range from macroeconomic policy to the optimal way of raising Christmas trees.
 
-We assume there is a current prevailing market interest rate of $i$ per period—say, of 1 year. This interest rate is assumed to be both certain and constant over all future periods.[16] If \$1 is invested at this rate $i$ and if the interest is then compounded (i.e., future interest is paid on post interest earned), then: at the end of one period, \$1 will be
+We assume there is a current prevailing market interest rate of $i$ per period—say, of 1 year. This interest rate is assumed to be both certain and constant over all future periods.[16] If <span>&#36;</span>1 is invested at this rate $i$ and if the interest is then compounded (i.e., future interest is paid on post interest earned), then: at the end of one period, <span>&#36;</span>1 will be
 
 $$\$1 \times (1 + i);$$
 
@@ -799,29 +799,29 @@ $$\$1 \times (1 + i);$$
 >
 > $$1 + r_{ij} = (1 + r_{i,i+1}) \times (1 + r_{i+1,i+2}) \times \cdots \times (1 + r_{j-1,j}).$$
 
-at the end of two periods, \$1 will be
+at the end of two periods, <span>&#36;</span>1 will be
 
 $$\$1 \times (1 + i) \times (1 + i) = \$1 \times (1 + i)^2;$$
 
-and at the end of $n$ periods, \$1 will be
+and at the end of $n$ periods, <span>&#36;</span>1 will be
 
 $$\$1 \times (1 + i)^n.$$
 
-Similarly, \$N grows like
+Similarly, <span>&#36;</span>N grows like
 
 $$\$N \times (1 + i)^n.$$
 
 ### 17A.1 Present Discounted Value
 
-The present value of \$1 payable one period from now is
+The present value of <span>&#36;</span>1 payable one period from now is
 
 $$\frac{\$1}{1 + i}.$$
 
-This is simply the amount an individual would be willing to pay now for the promise of \$1 at the end of one period. Similarly, the present value of \$1 payable $n$ periods from now is
+This is simply the amount an individual would be willing to pay now for the promise of <span>&#36;</span>1 at the end of one period. Similarly, the present value of <span>&#36;</span>1 payable $n$ periods from now is
 
 $$\frac{\$1}{(1 + i)^n},$$
 
-and the present value of \$N payable $n$ periods from now is
+and the present value of <span>&#36;</span>N payable $n$ periods from now is
 
 $$\frac{\$N}{(1 + i)^n}.$$
 
@@ -833,7 +833,7 @@ The $PDV$ is the amount an individual would be willing to pay in return for a pr
 
 #### 17A.1.1 Annuities and perpetuities
 
-An *annuity* is a promise to pay \$N in each period for $n$ periods, starting next period. The $PDV$ of such a contract is
+An *annuity* is a promise to pay <span>&#36;</span>N in each period for $n$ periods, starting next period. The $PDV$ of such a contract is
 
 $$PDV = \frac{N}{1 + i} + \frac{N}{(1 + i)^2} + \cdots + \frac{N}{(1 + i)^n}. \tag{17A.2}$$
 
@@ -853,11 +853,11 @@ by the definition of $\delta$,
 
 $$N\delta\left(\frac{1}{1 - \delta}\right) = N\left(\frac{1}{1 + i}\right)\left(\frac{1}{1 - 1/(1 + i)}\right) = N\left(\frac{1}{1 + i}\right)\left(\frac{1 + i}{i}\right) = \frac{N}{i}. \tag{17A.5}$$
 
-This case of an infinite-period annuity is sometimes called a *perpetuity* or a *consol*. The formula simply says that the amount that must be invested if one is to obtain \$N per period forever is simply \$N/i, because this amount of money would earn \$N in interest each period ($i \cdot \$N/i = \$N$).
+This case of an infinite-period annuity is sometimes called a *perpetuity* or a *consol*. The formula simply says that the amount that must be invested if one is to obtain <span>&#36;</span>N per period forever is simply <span>&#36;</span>N/i, because this amount of money would earn <span>&#36;</span>N in interest each period ($i \cdot \$N/i = \$N$).
 
 #### 17A.1.2 The special case of a bond
 
-An $n$-period *bond* is a promise to pay \$N each period, starting next period, for $n$ periods. It also promises to return the principal (face) value of the bond at the end of $n$ periods. If the principal value of the bond is \$P (usually \$1,000 in the U.S. bond market), then the present discounted value of such a promise is
+An $n$-period *bond* is a promise to pay <span>&#36;</span>N each period, starting next period, for $n$ periods. It also promises to return the principal (face) value of the bond at the end of $n$ periods. If the principal value of the bond is <span>&#36;</span>P (usually <span>&#36;</span>1,000 in the U.S. bond market), then the present discounted value of such a promise is
 
 $$PDV = \frac{N}{1 + i} + \frac{N}{(1 + i)^2} + \cdots + \frac{N}{(1 + i)^n} + \frac{P}{(1 + i)^n}. \tag{17A.6}$$
 
@@ -879,7 +879,7 @@ Notice that, as $i$ increases, $PDV$ decreases. This is a precise way of formula
 
 Thus far our approach has dealt with discrete time—the analysis has been divided into periods. Often it is more convenient to deal with continuous time. In such a case the interest on an investment is compounded “instantaneously” and growth over time is “smooth.” This facilitates the analysis of maximization problems because exponential functions are more easily differentiated. Many financial intermediaries (for example, savings banks) have adopted (nearly) continuous interest formulas in recent years.
 
-Suppose that $i$ is given as the (nominal) interest rate per year but that half this nominal rate is compounded every 6 months. Then, at the end of 1 year, the investment of \$1 would have grown to
+Suppose that $i$ is given as the (nominal) interest rate per year but that half this nominal rate is compounded every 6 months. Then, at the end of 1 year, the investment of <span>&#36;</span>1 would have grown to
 
 $$\$1 \times \left(1 + \frac{i}{2}\right)^2. \tag{17A.9}$$
 
@@ -940,7 +940,7 @@ after $T$ years. This growth formula is a convenient one to work with. For examp
 
 $$\text{relative rate of change} = \frac{dV/dt}{V} = \frac{re^{rt}}{e^{rt}} = r. \tag{17A.15}$$
 
-Continuous interest rates also are convenient for calculating present discounted values. Suppose we wished to calculate the $PDV$ of \$1 to be paid $T$ years from now. This would be given by[19]
+Continuous interest rates also are convenient for calculating present discounted values. Suppose we wished to calculate the $PDV$ of <span>&#36;</span>1 to be paid $T$ years from now. This would be given by[19]
 
 $$\frac{\$1}{e^{rT}} = \$1 \times e^{-rT}. \tag{17A.16}$$
 
@@ -950,7 +950,7 @@ $$\frac{\$1}{e^{rT}} = \$1 \times e^{-rT}. \tag{17A.16}$$
 
 The logic of this calculation is exactly the same as that used in the discrete time analysis of this appendix: Future dollars are worth less than present dollars.
 
-One interesting application of continuous discounting occurs in calculating the $PDV$ of \$1 per period paid in small installments at each instant of time from today (time 0) until time $T$. Because there would be an infinite number of payments, the mathematical tool of integration must be used to compute this result:
+One interesting application of continuous discounting occurs in calculating the $PDV$ of <span>&#36;</span>1 per period paid in small installments at each instant of time from today (time 0) until time $T$. Because there would be an infinite number of payments, the mathematical tool of integration must be used to compute this result:
 
 $$PDV = \int_0^T e^{-rt}dt. \tag{17A.17}$$
 

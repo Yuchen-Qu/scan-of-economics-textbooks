@@ -133,7 +133,7 @@ At $q = 100$, Equation 2.7 shows that profits are 50,000—the largest value pos
 
 That $q = 100$ is a “global” maximum can be shown by noting that the second derivative of the profit function is $-10$ (see Equation 2.8). Hence the rate of increase in profits is always decreasing—up to $q = 100$ this rate of increase is still positive, but beyond that point it becomes negative. In this example, $q = 100$ is the only local maximum value for the function $\pi$. With more complex functions, however, there may be several such maxima.
 
-**QUERY:** Suppose that a firm’s output ($q$) is determined by the amount of labor ($l$) it hires according to the function $q = 2\sqrt{l}$. Suppose also that the firm can hire all the labor it wants at \$10 per unit and sells its output at \$50 per unit. Therefore, profits are a function of $l$ given by $\pi(l) = 100\sqrt{l} - 10l$. How much labor should this firm hire to maximize profits, and what will those profits be?
+**QUERY:** Suppose that a firm’s output ($q$) is determined by the amount of labor ($l$) it hires according to the function $q = 2\sqrt{l}$. Suppose also that the firm can hire all the labor it wants at <span>&#36;</span>10 per unit and sells its output at <span>&#36;</span>50 per unit. Therefore, profits are a function of $l$ given by $\pi(l) = 100\sqrt{l} - 10l$. How much labor should this firm hire to maximize profits, and what will those profits be?
 
 ## 2.2 FUNCTIONS OF SEVERAL VARIABLES
 
@@ -305,7 +305,7 @@ In words, changes in $a$ affect each of the $x$’s, and then these changes in t
 
 **Example 2.3　Using the Chain Rule**
 
-As a simple (and probably unappetizing) example, suppose that each week a pizza fanatic consumes three kinds of pizza, denoted by $x_1$, $x_2$, and $x_3$. Type 1 pizza is a simple cheese pizza costing $p$ per pie. Type 2 pizza adds two toppings and costs $2p$. Type 3 pizza is the house special, which includes five toppings and costs $3p$. To ensure a (modestly) diversified menu, this fanatic decides to allocate \$30 each week to each type of pizza. Here we wish to examine how the total number of pizzas purchased is affected by the underlying price $p$. Notice that this problem includes a single exogenous variable, $p$, which is set by the pizza shop. The quantities of each pizza purchased (and total purchases) are the endogenous variables in the model.
+As a simple (and probably unappetizing) example, suppose that each week a pizza fanatic consumes three kinds of pizza, denoted by $x_1$, $x_2$, and $x_3$. Type 1 pizza is a simple cheese pizza costing $p$ per pie. Type 2 pizza adds two toppings and costs $2p$. Type 3 pizza is the house special, which includes five toppings and costs $3p$. To ensure a (modestly) diversified menu, this fanatic decides to allocate <span>&#36;</span>30 each week to each type of pizza. Here we wish to examine how the total number of pizzas purchased is affected by the underlying price $p$. Notice that this problem includes a single exogenous variable, $p$, which is set by the pizza shop. The quantities of each pizza purchased (and total purchases) are the endogenous variables in the model.
 
 Because of the way this fanatic budgets his pizza purchases, the quantity purchased of each type depends only on the price $p$. Specifically, $x_1 = 30/p$, $x_2 = 30/2p$, $x_3 = 30/3p$. Now total pizza purchases ($y$) are given by
 

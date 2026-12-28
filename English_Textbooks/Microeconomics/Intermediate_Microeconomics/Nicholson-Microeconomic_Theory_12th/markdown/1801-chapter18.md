@@ -283,7 +283,7 @@ The solution for the optimal second-best contract is quite complicated, given th
 
 **Example 18.2　Insurance and Precaution against Car Theft**
 
-In Example 7.2 we examined the decision by a driver endowed with \$100,000 of wealth to purchase insurance against the theft of a \$20,000 car. Here we reexamine the market for theft insurance when he can also take the precaution of installing a car alarm that costs \$1,750 and that reduces the probability of theft from 0.25 to 0.15.
+In Example 7.2 we examined the decision by a driver endowed with <span>&#36;</span>100,000 of wealth to purchase insurance against the theft of a <span>&#36;</span>20,000 car. Here we reexamine the market for theft insurance when he can also take the precaution of installing a car alarm that costs <span>&#36;</span>1,750 and that reduces the probability of theft from 0.25 to 0.15.
 
 **No insurance.** In the absence of insurance, the individual can decide either not to install the alarm, in which case (as we saw from Example 7.2) his expected utility is 11.45714, or to install the alarm, in which case his expected utility is
 
@@ -291,7 +291,7 @@ $$0.85\ln(100,000 - 1,750) + 0.15\ln(100,000 - 1,750 - 20,000) = 11.46113. \tag{
 
 He prefers to install the device.
 
-**First best.** The first-best contract maximizes the insurance company’s profit given that it requires the individual to install an alarm and can costlessly verify whether the individual has complied. The first-best contract provides full insurance, paying the full \$20,000 if the car is stolen. The highest premium $p$ that the company can charge leaves the individual indifferent between accepting the full-insurance contract and going without insurance:
+**First best.** The first-best contract maximizes the insurance company’s profit given that it requires the individual to install an alarm and can costlessly verify whether the individual has complied. The first-best contract provides full insurance, paying the full <span>&#36;</span>20,000 if the car is stolen. The highest premium $p$ that the company can charge leaves the individual indifferent between accepting the full-insurance contract and going without insurance:
 
 $$\ln(100,000 - 1,750 - p) = 11.46113. \tag{18.31}$$
 
@@ -303,13 +303,13 @@ implying that $p = 3,298$. (Note that the $e$ in Equation 18.32 is the number 2.
 
 **Second best.** If the company cannot monitor whether the individual has installed an alarm, then it has two choices. It can induce him to install the alarm by offering only partial insurance, or it can disregard the alarm and provide him with full insurance.
 
-If the company offers full insurance, then the individual will certainly save the \$1,750 by not installing the alarm. The highest premium that the company can charge him solves
+If the company offers full insurance, then the individual will certainly save the <span>&#36;</span>1,750 by not installing the alarm. The highest premium that the company can charge him solves
 
 $$\ln(100,000 - p) = 11.46113, \tag{18.33}$$
 
 implying that $p = 5,048$. The company’s profit is then $5,048 - (0.25 \times 20,000) = \$48$.
 
-On the other hand, the company can induce the individual to install the alarm if it reduces the payment after theft from the full \$20,000 down to \$3,374 and lowers the premium to \$602. (These second-best contractual terms were computed by the authors using numerical methods; we will forgo the complicated computations and just take these terms as given.) Let’s check that the individual would indeed want to install the alarm. His expected utility if he accepts the contract and installs the alarm is
+On the other hand, the company can induce the individual to install the alarm if it reduces the payment after theft from the full <span>&#36;</span>20,000 down to <span>&#36;</span>3,374 and lowers the premium to <span>&#36;</span>602. (These second-best contractual terms were computed by the authors using numerical methods; we will forgo the complicated computations and just take these terms as given.) Let’s check that the individual would indeed want to install the alarm. His expected utility if he accepts the contract and installs the alarm is
 
 $$\begin{aligned} &0.85\ln(100,000 - 1,750 - 602) \\ &\quad + 0.15\ln(100,000 - 1,750 - 602 - 20,000 + 3,374) = 11.46113, \end{aligned} \tag{18.34}$$
 
@@ -335,7 +335,7 @@ Return to Example 18.2, but now assume that car theft insurance is sold by perfe
 
 **First best.** If companies can costlessly verify whether or not the individual has installed an alarm, then the first-best contract requires him to install the alarm and fully insures him for a premium of 3,000. This is a fair insurance premium because it equals the expected payout for a loss: $3,000 = 0.15 \times 20,000$. Firms earn zero profit at this fair premium. The individual’s expected utility increases to 11.46426 from the 11.46113 of Example 18.2.
 
-**Second best.** Suppose now that insurance companies cannot observe whether the individual has installed an alarm. The second-best contract is similar to that computed in Example 18.2 except that the \$96 earned by the monopoly insurer is effectively transferred back to the customer in the form of a reduced premium charged by competing insurers. The equilibrium premium is $p = 506$ and the payment for loss is $x = 3,374$.
+**Second best.** Suppose now that insurance companies cannot observe whether the individual has installed an alarm. The second-best contract is similar to that computed in Example 18.2 except that the <span>&#36;</span>96 earned by the monopoly insurer is effectively transferred back to the customer in the form of a reduced premium charged by competing insurers. The equilibrium premium is $p = 506$ and the payment for loss is $x = 3,374$.
 
 **QUERY:** Which case—monopoly or perfect competition—best describes the typical insurance market? Which types of insurance (car, health, life, disability) and which countries do you think have more competitive markets?
 
@@ -363,7 +363,7 @@ Our approach builds on the analysis of second-degree price discrimination in Cha
 
 The graph shows the shape of three different pricing schedules. Thicker curves are more complicated pricing schedules and so represent more sophisticated forms of second-degree price discrimination.
 
-Examples of nonlinear pricing schedules include a coffee shop selling three different sizes—say, a small (8-ounce) cup for \$1.50, a medium (12-ounce) cup for \$1.80, and a large (16-ounce) cup for \$2.00. Although larger cups cost more in total, they cost less per ounce (18.75 cents per ounce for the small, 15 for the medium, and 12.5 for the large). The consumer does not have the choice of buying as much coffee as he wants at a given per-ounce price; instead he must pick one of these three menu options, each specifying a particular bundled quantity. In other examples, the “$q$” that is bundled in a menu item is the *quality* of a single unit of the product rather than the *quantity* or number of units. For example, an airline ticket involves a single unit (i.e., a single flight) whose quality varies depending on the class of the ticket, which ranges from first class, with fancy drinks and meals and plush seats offering plenty of leg room, to coach class, with peanuts for meals and small seats having little leg room.
+Examples of nonlinear pricing schedules include a coffee shop selling three different sizes—say, a small (8-ounce) cup for <span>&#36;</span>1.50, a medium (12-ounce) cup for <span>&#36;</span>1.80, and a large (16-ounce) cup for <span>&#36;</span>2.00. Although larger cups cost more in total, they cost less per ounce (18.75 cents per ounce for the small, 15 for the medium, and 12.5 for the large). The consumer does not have the choice of buying as much coffee as he wants at a given per-ounce price; instead he must pick one of these three menu options, each specifying a particular bundled quantity. In other examples, the “$q$” that is bundled in a menu item is the *quality* of a single unit of the product rather than the *quantity* or number of units. For example, an airline ticket involves a single unit (i.e., a single flight) whose quality varies depending on the class of the ticket, which ranges from first class, with fancy drinks and meals and plush seats offering plenty of leg room, to coach class, with peanuts for meals and small seats having little leg room.
 
 ### 18.7.1 Mathematical model
 
@@ -491,9 +491,9 @@ The college has a single coffee shop whose marginal cost is 5 cents per ounce of
 
 $$\frac{1}{2}(T_H^* - cq_H^*) + \frac{1}{2}(T_L^* - cq_L^*) = 62.5 \tag{18.53}$$
 
-cents per customer. The first best can be implemented by having the owner sell a 9-ounce cup for 90 cents to the low type and a 16-ounce cup for \$1.60 to the high type. (Somehow the barista can discern the customer’s type just by looking at him as he walks in the door.)
+cents per customer. The first best can be implemented by having the owner sell a 9-ounce cup for 90 cents to the low type and a 16-ounce cup for <span>&#36;</span>1.60 to the high type. (Somehow the barista can discern the customer’s type just by looking at him as he walks in the door.)
 
-**Incentive compatibility when types are hidden.** The first best is not incentive compatible if the barista cannot observe the customer’s type. The high type obtains no surplus from the 16-ounce cup sold at \$1.60. If he instead paid 90 cents for the 9-ounce cup, he would obtain a surplus of $\theta_H v(9) - 90 = 30$ cents. Keeping the same cup sizes as in the first best, the price for the large cup would have to be reduced by 30 cents (to \$1.30) in order to keep the high type from buying the small cup. The shop’s expected profit from this incentive compatible menu is
+**Incentive compatibility when types are hidden.** The first best is not incentive compatible if the barista cannot observe the customer’s type. The high type obtains no surplus from the 16-ounce cup sold at <span>&#36;</span>1.60. If he instead paid 90 cents for the 9-ounce cup, he would obtain a surplus of $\theta_H v(9) - 90 = 30$ cents. Keeping the same cup sizes as in the first best, the price for the large cup would have to be reduced by 30 cents (to <span>&#36;</span>1.30) in order to keep the high type from buying the small cup. The shop’s expected profit from this incentive compatible menu is
 
 $$\frac{1}{2}(130 - 5 \cdot 16) + \frac{1}{2}(90 - 5 \cdot 9) = 47.5. \tag{18.54}$$
 
@@ -509,7 +509,7 @@ The highest price that can be charged without losing the low-type customers is
 
 $$T_L^{**} = \theta_L v(q_L^{**}) = (15)(2\sqrt{4}) = 60. \tag{18.57}$$
 
-The large cup is the same size as in the first best: 16 ounces. It can be sold for no more than \$1.40 or else the coffee hound would buy the 4-ounce cup instead. Although the total tariff for the large cup is higher at \$1.40 than for the small cup at 60 cents, the unit price is lower (8.75 cents versus 15 cents per ounce). Hence the large cup sells at a quantity discount.
+The large cup is the same size as in the first best: 16 ounces. It can be sold for no more than <span>&#36;</span>1.40 or else the coffee hound would buy the 4-ounce cup instead. Although the total tariff for the large cup is higher at <span>&#36;</span>1.40 than for the small cup at 60 cents, the unit price is lower (8.75 cents versus 15 cents per ounce). Hence the large cup sells at a quantity discount.
 
 The shop’s expected profit is
 
@@ -631,7 +631,7 @@ Second-best insurance policies are represented by the circled points: $C$ for th
 
 The analysis of automobile insurance in Example 18.2 (which is based on Example 7.2) can be recast as an adverse selection problem. Suppose that the probability of theft depends not on the act of installing an antitheft device but rather on the color of the car. Because thieves prefer red to gray cars, the probability of theft is higher for red cars ($\pi_H = 0.25$) than for gray cars ($\pi_L = 0.15$).
 
-**First best.** The monopoly insurer can observe the car color and offer different policies for different colors. Both colors are fully insured for the \$20,000 loss of the car. The premium is the maximum amount that each type would be willing to pay in lieu of going without insurance; as computed in Example 7.2, this amount is \$5,426 for the high type (red cars). Similar calculations show that a gray-car owner’s expected utility if he is not insured is 11.4795, and the maximum premium he would be willing to pay for full insurance is \$3,287. Although the insurer pays more claims for red cars, the higher associated premium more than compensates, and thus the expected profit from a policy sold for a red car is $5,426 - 0.25 \cdot 20,000 = \$426$ versus $3,287 - 0.15 \cdot 20,000 = \$287$ for a gray car.
+**First best.** The monopoly insurer can observe the car color and offer different policies for different colors. Both colors are fully insured for the <span>&#36;</span>20,000 loss of the car. The premium is the maximum amount that each type would be willing to pay in lieu of going without insurance; as computed in Example 7.2, this amount is <span>&#36;</span>5,426 for the high type (red cars). Similar calculations show that a gray-car owner’s expected utility if he is not insured is 11.4795, and the maximum premium he would be willing to pay for full insurance is <span>&#36;</span>3,287. Although the insurer pays more claims for red cars, the higher associated premium more than compensates, and thus the expected profit from a policy sold for a red car is $5,426 - 0.25 \cdot 20,000 = \$426$ versus $3,287 - 0.15 \cdot 20,000 = \$287$ for a gray car.
 
 **Second best.** Suppose the insurer does not observe the color of the customer’s car and knows only that 10 percent of all cars are red and the rest are gray. The second-best menu of insurance policies—consisting of a premium/insurance coverage bundle $(p_H, x_H)$ targeted for high-risk, red cars and $(p_L, x_L)$ for low-risk, gray cars—is indicated by the circled points in Figure 18.8. Red cars are fully insured: $x_H = 20,000$. To solve for the rest of the contractual parameters, observe that $x_L$, $p_H$, and $p_L$ can be found as the solution to the maximization of expected insurer profit
 
@@ -671,7 +671,7 @@ Assume now that insurance is provided not by a monopoly but rather by a perfectl
 >
 > $$W_2 = W_0 - p - l + x = W_0 - l + (1 - \pi)x.$$
 >
-> Hence a \$1 increase in the insurance payment ($x$) reduces $W_1$ by $\pi$ and increases $W_2$ by $1 - \pi$.
+> Hence a <span>&#36;</span>1 increase in the insurance payment ($x$) reduces $W_1$ by $\pi$ and increases $W_2$ by $1 - \pi$.
 
 ![Figure 18.10](../images/chapter18/fig18-10-competitive-equilibrium-perfect-info.png)
 
@@ -703,7 +703,7 @@ Assuming that no barriers prevent insurers from offering new contracts, policies
 
 **Example 18.6　Competitive Insurance for the Little Red Corvette**
 
-Recall the automobile insurance analysis in Example 18.5, but now assume that insurance is provided by a competitive market rather than a monopolist. Under full information, the competitive equilibrium involves full insurance for both types at a fair premium of (0.25) (20,000) = \$5,000 for high-risk, red cars and (0.15) (20,000) = \$3,000 for low-risk, gray cars.
+Recall the automobile insurance analysis in Example 18.5, but now assume that insurance is provided by a competitive market rather than a monopolist. Under full information, the competitive equilibrium involves full insurance for both types at a fair premium of (0.25) (20,000) = <span>&#36;</span>5,000 for high-risk, red cars and (0.15) (20,000) = <span>&#36;</span>3,000 for low-risk, gray cars.
 
 If insurers cannot observe car colors, then in equilibrium the coverage for the two types will still be separated into two policies. The policy targeted for red cars is the same as under full information. The policy targeted for gray cars involves a fair premium
 
@@ -729,7 +729,7 @@ It is important that there be some trustworthy auditor or other way to verify th
 
 **Example 18.7　Certifying Car Color**
 
-Return to the competitive market for automobile insurance from Example 18.6. Let $R$ be the most that the owner of a gray car would be willing to pay to have his car color (and thus his type) certified and reported to the market. He would then be fully insured at a fair premium of \$3,000, earning surplus $\ln(100,000 - 3,000 - R)$. In the absence of such a certified report, his expected surplus is
+Return to the competitive market for automobile insurance from Example 18.6. Let $R$ be the most that the owner of a gray car would be willing to pay to have his car color (and thus his type) certified and reported to the market. He would then be fully insured at a fair premium of <span>&#36;</span>3,000, earning surplus $\ln(100,000 - 3,000 - R)$. In the absence of such a certified report, his expected surplus is
 
 $$0.85\ln(100,000 - 453) + 0.15\ln(100,000 - 453 - 20,000 + 3,020) = 11.4803. \tag{18.74}$$
 
@@ -737,9 +737,9 @@ Solving for $R$ in the equation
 
 $$\ln(100,000 - 453 - R) = 11.4803 \tag{18.75}$$
 
-yields $R = 207$. Thus the low-risk type would be willing to pay up to \$207 to have a credible report of his type issued to the market.
+yields $R = 207$. Thus the low-risk type would be willing to pay up to <span>&#36;</span>207 to have a credible report of his type issued to the market.
 
-The owner of the red car would pay a bribe as high as \$2,000—the difference between his fair premium with full information (\$5,000) and the fair premium charged to an individual known to be of low risk (\$3,000). Therefore, the authenticity of the report is a matter of great importance.
+The owner of the red car would pay a bribe as high as <span>&#36;</span>2,000—the difference between his fair premium with full information (<span>&#36;</span>5,000) and the fair premium charged to an individual known to be of low risk (<span>&#36;</span>3,000). Therefore, the authenticity of the report is a matter of great importance.
 
 **QUERY:** How would the equilibrium change if reports are not entirely credible (i.e., if there is some chance the high-risk individual can successfully send a false report about his type)? What incentives would an auditor have to maintain his or her reputation for making honest reports?
 
@@ -861,15 +861,15 @@ Clare manages a piano store. Her utility function is given by
 
 $$\text{Utility} = w - 100,$$
 
-where $w$ is the total of all monetary payments to her and 100 represents the monetary equivalent of the disutility of exerting effort to run the store. Her next best alternative to managing the store gives her zero utility. The store’s revenue depends on random factors, with an equal chance of being \$1,000 or \$400.
+where $w$ is the total of all monetary payments to her and 100 represents the monetary equivalent of the disutility of exerting effort to run the store. Her next best alternative to managing the store gives her zero utility. The store’s revenue depends on random factors, with an equal chance of being <span>&#36;</span>1,000 or <span>&#36;</span>400.
 
 a. If shareholders offered to share half of the store’s revenue with her, what would her expected utility be? Would she accept such a contract? What if she were only given a quarter share? What is the lowest share she would accept to manage the firm?
 
 b. What is the most she would pay to buy out the store if shareholders decided to sell it to her?
 
-c. Suppose instead that shareholders decided to offer her a \$100 bonus if the store earns \$1,000. What fixed salary would she need to be paid in addition to get her to accept the contract?
+c. Suppose instead that shareholders decided to offer her a <span>&#36;</span>100 bonus if the store earns <span>&#36;</span>1,000. What fixed salary would she need to be paid in addition to get her to accept the contract?
 
-d. Suppose Clare can still choose to exert effort, as above, but now can also choose not to exert effort, in which case she saves on the disutility cost of effort and the shop’s revenue is \$400 for certain.
+d. Suppose Clare can still choose to exert effort, as above, but now can also choose not to exert effort, in which case she saves on the disutility cost of effort and the shop’s revenue is <span>&#36;</span>400 for certain.
 
 i. If shareholders decide to offer her a revenue-sharing contract as in part (a), what is the lowest share that would induce her to exert effort?
 
@@ -897,17 +897,17 @@ Return to the nonlinear pricing problem facing the monopoly coffee shop in Examp
 
 **18.5**
 
-Suppose there is a 50–50 chance that an individual with logarithmic utility from wealth and with a current wealth of \$20,000 will suffer a loss of \$10,000 from a car accident. Insurance is competitively provided at actuarially fair rates.
+Suppose there is a 50–50 chance that an individual with logarithmic utility from wealth and with a current wealth of <span>&#36;</span>20,000 will suffer a loss of <span>&#36;</span>10,000 from a car accident. Insurance is competitively provided at actuarially fair rates.
 
 a. Compute the outcome if the individual buys full insurance.
 
 b. Compute the outcome if the individual buys only partial insurance covering half the loss. Show that the outcome in part (a) is preferred.
 
-c. Now suppose that individuals who buy the partial rather than the full insurance policy take more care when driving, reducing the damage from loss from \$10,000 to \$7,000. What would be the actuarially fair price of the partial policy? Does the individual now prefer the full or the partial policy?
+c. Now suppose that individuals who buy the partial rather than the full insurance policy take more care when driving, reducing the damage from loss from <span>&#36;</span>10,000 to <span>&#36;</span>7,000. What would be the actuarially fair price of the partial policy? Does the individual now prefer the full or the partial policy?
 
 **18.6**
 
-Suppose that left-handed people are more prone to accidents than right-handed. Lefties have a certain chance of suffering an injury equivalent to a \$500 loss; righties only have a 50 percent chance. The population contains 10 lefties and 100 righties. All individuals have logarithmic utility-of-wealth functions and \$1,000 of initial wealth.
+Suppose that left-handed people are more prone to accidents than right-handed. Lefties have a certain chance of suffering an injury equivalent to a <span>&#36;</span>500 loss; righties only have a 50 percent chance. The population contains 10 lefties and 100 righties. All individuals have logarithmic utility-of-wealth functions and <span>&#36;</span>1,000 of initial wealth.
 
 a. Solve for the full-information outcome (i.e., supposing it can observe the individual’s dominant hand) for a monopoly insurer. How much per-consumer profit does it earn from each contract?
 
@@ -919,11 +919,11 @@ d. Show if consumers have private information about their types, any separating 
 
 **18.7**
 
-Suppose 100 cars will be offered on the used-car market. Let 50 of them be good cars, each worth \$10,000 to a buyer, and let 50 be lemons, each worth only \$2,000.
+Suppose 100 cars will be offered on the used-car market. Let 50 of them be good cars, each worth <span>&#36;</span>10,000 to a buyer, and let 50 be lemons, each worth only <span>&#36;</span>2,000.
 
 a. Compute a buyer’s maximum willingness to pay for a car if he or she cannot observe the car’s quality.
 
-b. Suppose that there are enough buyers relative to sellers that competition among them leads cars to be sold at their maximum willingness to pay. What would be the market equilibrium be if sellers value good cars at \$8,000? At \$6,000?
+b. Suppose that there are enough buyers relative to sellers that competition among them leads cars to be sold at their maximum willingness to pay. What would be the market equilibrium be if sellers value good cars at <span>&#36;</span>8,000? At <span>&#36;</span>6,000?
 
 **18.8**
 
@@ -975,7 +975,7 @@ The best-selling book Nudge suggests that rather than restricting consumer choic
 
 > **[Note 18]**　“Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts,” *American Economic Review* 103 (December 2013).
 
-To illustrate this point, we will return to Example 18.6 in the text, in which competitive firms offer automobile insurance to drivers with logarithmic utilities and initial wealth \$100,000, whose types (car colors) are private information. Owners of red cars have a 0.25 chance that their \$20,000 car is stolen; owners of gray cars have a 0.15 chance. Red cars make up 10 percent of the population and the remaining 90 percent are gray. The example showed that the equilibrium separating contracts involved full insurance for the \$20,000 loss at a \$5,000 premium, which is purchased by red-car owners, and partial insurance repaying \$3,021 (rounded off) in case of a loss at a \$453 premium, which is purchased by gray-car owners.
+To illustrate this point, we will return to Example 18.6 in the text, in which competitive firms offer automobile insurance to drivers with logarithmic utilities and initial wealth <span>&#36;</span>100,000, whose types (car colors) are private information. Owners of red cars have a 0.25 chance that their <span>&#36;</span>20,000 car is stolen; owners of gray cars have a 0.15 chance. Red cars make up 10 percent of the population and the remaining 90 percent are gray. The example showed that the equilibrium separating contracts involved full insurance for the <span>&#36;</span>20,000 loss at a <span>&#36;</span>5,000 premium, which is purchased by red-car owners, and partial insurance repaying <span>&#36;</span>3,021 (rounded off) in case of a loss at a <span>&#36;</span>453 premium, which is purchased by gray-car owners.
 
 a. Following previous studies of insurance, to obtain a metric that combines welfare across consumers in the presence of uncertainty, Handel suggests computing the certainty equivalent for each consumer (the certain wealth that would give the consumer the same expected utility as in equilibrium—see the definition in Chapter 7) and then taking the average (weighted by the proportion of each type) of these certainty equivalents across consumers in the population. Compute the average certainty equivalent in the competitive equilibrium from Example 18.6.
 
@@ -983,7 +983,7 @@ b. Suppose that either because of inertia, misinformation, or other behavioral b
 
 c. Instead of fixing the contract terms, now suppose contract terms adjust to account for the actual cost of insurance provision given consumers’ behavioral biases. Find the competitive equilibrium. Compute the average certainty equivalent across consumers in this equilibrium. Compare your result to that from part (a) to prove that a nudge to convert behavioral consumers into the rational ones of part (a) reduces welfare.
 
-Handel’s article does more than make this theoretical point. According to his estimates of demand for insurance (health, not auto, insurance in his study) at a large firm that makes up his sample, the average employee has \$2,000 of inertia, that is, he or she would not change insurance plans for less than \$2,000 of savings. This inertia keeps some high-risk consumers from switching into adequate insurance, a welfare loss. The offsetting welfare gain is that inertia keeps low-risk types in the pool for the fuller insurance contract, reducing the average cost of providing insurance, thus reducing competitive premiums. On balance, Handel estimates that the beneficial effects of inertia outweigh the harmful effects, implying that a nudge eliminating this inertia would reduce welfare, as in part (c).
+Handel’s article does more than make this theoretical point. According to his estimates of demand for insurance (health, not auto, insurance in his study) at a large firm that makes up his sample, the average employee has <span>&#36;</span>2,000 of inertia, that is, he or she would not change insurance plans for less than <span>&#36;</span>2,000 of savings. This inertia keeps some high-risk consumers from switching into adequate insurance, a welfare loss. The offsetting welfare gain is that inertia keeps low-risk types in the pool for the fuller insurance contract, reducing the average cost of providing insurance, thus reducing competitive premiums. On balance, Handel estimates that the beneficial effects of inertia outweigh the harmful effects, implying that a nudge eliminating this inertia would reduce welfare, as in part (c).
 
 ## SUGGESTIONS FOR FURTHER READING
 
@@ -1037,7 +1037,7 @@ Before diving into the empirical articles, we will extend the theory from the ch
 
 Second, we will expand on the point made in the introduction that policies addressing one form of asymmetric-information problem can exacerbate the other form. We will show that a government mandate that all consumers obtain full insurance can eliminate adverse selection but can reduce welfare if moral hazard is the main information problem.
 
-So as not to unduly delay our study of the empirical articles, we will make these theoretical points within the context of a familiar example of adverse selection involving insurance provided to risky drivers of red cars, with a 0.25 chance of theft of the \$20,000 car, and safe drives of gray cars, with a 0.15 chance of accident. Consumers have \$100,000 in initial wealth and logarithmic utility. In Example 18.6 in the text, we showed that the equilibrium with competitive insurers who cannot condition the policies on the car type involves two policies: full insurance ($x_H = 20,000, p_H = 5,000$) purchased by high-risk drivers and partial insurance ($x_L = 3,021, p_L = 453$) purchased by low-risk drivers. The certainty equivalent for high-risk types, $CE_H$, is easy to compute because they are fully insured, so have certain wealth of $CE_H = 100,000 - p_H = 95,000$. The certainty equivalent for low-risk drivers, $CE_L$, satisfies
+So as not to unduly delay our study of the empirical articles, we will make these theoretical points within the context of a familiar example of adverse selection involving insurance provided to risky drivers of red cars, with a 0.25 chance of theft of the <span>&#36;</span>20,000 car, and safe drives of gray cars, with a 0.15 chance of accident. Consumers have <span>&#36;</span>100,000 in initial wealth and logarithmic utility. In Example 18.6 in the text, we showed that the equilibrium with competitive insurers who cannot condition the policies on the car type involves two policies: full insurance ($x_H = 20,000, p_H = 5,000$) purchased by high-risk drivers and partial insurance ($x_L = 3,021, p_L = 453$) purchased by low-risk drivers. The certainty equivalent for high-risk types, $CE_H$, is easy to compute because they are fully insured, so have certain wealth of $CE_H = 100,000 - p_H = 95,000$. The certainty equivalent for low-risk drivers, $CE_L$, satisfies
 
 $$\ln(CE_L) = 0.15\ln(100,000 - 20,000 - p_L + x_L) + 0.85\ln(100,000 - p_L),$$
 
@@ -1047,19 +1047,19 @@ $$(0.1)(95,000) + (0.9)(96,793) = 96,614.$$
 
 This is our measure of welfare in the competitive equilibrium under adverse selection.
 
-The government could consider various market interventions to address the adverse-selection problem. One possibility is a mandate that all consumers obtain full insurance, issuing a large fine to anyone who remains uninsured.[E1] A sufficiently high fine would induce all consumers to buy full insurance whatever the cost. With all consumers seeking full insurance, the competitive market ends up offering just the one full-insurance policy. The fair premium for this full insurance reflects the pooling of high- and low-risk consumers together, implying the average risk of accident is $(0.1)(0.25) + (0.9)(0.15) = 0.16$. The equilibrium premium under the mandate is $p = (0.16)(20,000) = 3,200$. All consumers end up with the same final wealth under this full-insurance policy, $100,000 - p = 96,800$. This is the per-consumer certainty equivalent associated with the mandate and in fact equals the certainty equivalent in the first best, \$186 per consumer greater than in the competitive equilibrium without a mandate. This exercise illustrates the role of a government-imposed mandate in addressing adverse selection.
+The government could consider various market interventions to address the adverse-selection problem. One possibility is a mandate that all consumers obtain full insurance, issuing a large fine to anyone who remains uninsured.[E1] A sufficiently high fine would induce all consumers to buy full insurance whatever the cost. With all consumers seeking full insurance, the competitive market ends up offering just the one full-insurance policy. The fair premium for this full insurance reflects the pooling of high- and low-risk consumers together, implying the average risk of accident is $(0.1)(0.25) + (0.9)(0.15) = 0.16$. The equilibrium premium under the mandate is $p = (0.16)(20,000) = 3,200$. All consumers end up with the same final wealth under this full-insurance policy, $100,000 - p = 96,800$. This is the per-consumer certainty equivalent associated with the mandate and in fact equals the certainty equivalent in the first best, <span>&#36;</span>186 per consumer greater than in the competitive equilibrium without a mandate. This exercise illustrates the role of a government-imposed mandate in addressing adverse selection.
 
-Now suppose instead of adverse selection from Example 18.6, insurers confront the moral-hazard problem described in Example 18.3. That example has only one consumer type who has the option of installing a car alarm that costs \$1,750 that lowers the probability of theft from 0.25 to 0.15. The example showed that the competitive-equilibrium contract involved partial insurance with a payout in case of theft of $x = 3,374$ sold at a premium of $p = 506$. The partial insurance exposes the car owner to just enough risk to induce him or her to install the alarm. The certainty equivalent associated with this policy solves
+Now suppose instead of adverse selection from Example 18.6, insurers confront the moral-hazard problem described in Example 18.3. That example has only one consumer type who has the option of installing a car alarm that costs <span>&#36;</span>1,750 that lowers the probability of theft from 0.25 to 0.15. The example showed that the competitive-equilibrium contract involved partial insurance with a payout in case of theft of $x = 3,374$ sold at a premium of $p = 506$. The partial insurance exposes the car owner to just enough risk to induce him or her to install the alarm. The certainty equivalent associated with this policy solves
 
 $$\ln(CE) = 0.15\ln(100,000 - 20,000 - 1,750 - p + x) + 0.85\ln(100,000 - 1,750 - p),$$
 
 subtracting the cost of the alarm from wealth in all states. Substituting the computed values of $x$ and $p$ and exponentiating yields $CE = 95,048$.
 
-If the government mandates full insurance, the insured consumer has no incentive to install an alarm. The fair premium if the competitively supplied, full-insurance policy is thus $p = (0.25)(20,000) = 5,000$. The certainty equivalent associated with this policy is 95,000. In this case the mandate results in a \$48 per consumer reduction in the certainty equivalent and thus per welfare because the mandate precludes partial insurance and thus any incentives to take precaution.
+If the government mandates full insurance, the insured consumer has no incentive to install an alarm. The fair premium if the competitively supplied, full-insurance policy is thus $p = (0.25)(20,000) = 5,000$. The certainty equivalent associated with this policy is 95,000. In this case the mandate results in a <span>&#36;</span>48 per consumer reduction in the certainty equivalent and thus per welfare because the mandate precludes partial insurance and thus any incentives to take precaution.
 
 This exercise illustrates the potential drawback of a government mandate and illustrates the value of policymakers knowing whether moral hazard or adverse selection is the major problem. The reasoning is not restricted to mandates; premium subsidies can have similar pros and cons. Armed with this theoretical understanding, we now turn to the articles using experiments to separately identify the level of each of these asymmetric-information problems.
 
-> **[Note E1]**　The Affordable Care Act, popularly known as ObamaCare after the U.S. President who proposed it, involves an individual mandate enforced with a substantial fine. In 2015, the fine could amount to more than \$12,000 for a family with three children.
+> **[Note E1]**　The Affordable Care Act, popularly known as ObamaCare after the U.S. President who proposed it, involves an individual mandate enforced with a substantial fine. In 2015, the fine could amount to more than <span>&#36;</span>12,000 for a family with three children.
 
 ### E18.3 Moral Hazard in health insurance
 
@@ -1097,7 +1097,7 @@ The reason for the relatively small deadweight loss is that the estimated demand
 
 It is worth emphasizing how rare the Rand experiment is in economics. It is hard to think of even a handful of cases in which the government or any funder agreed to the tens or hundreds of millions of dollars necessary to fund a large-scale field experiment designed by researchers for study purposes.
 
-The Oregon health insurance experiment studied by Finkelstein, et al. (2012) is also large scale but is a natural rather than field experiment. Wanting to expand its Medicaid program (subsidized medical insurance for the poor) but with facing a tight budget constraint, in 2008 Oregon decided to use a lottery to allocate the insurance to eligible citizens. The authors of the study realized that, although it was not Oregon’s intention, the lottery provides exactly the random allocation that eliminates adverse selection, allowing them to measure the pure effect of moral hazard. The scale was enormous, with 90,000 individuals signing up to be part of the lottery. Because this was a natural not a field experiment, the design did not allow for clean estimation of a price elasticity of health-care demand. Instead, it allows the researchers to measure how much poor people increase their health-care utilization when they have access to formal insurance rather than having to rely on paying out of pocket, borrowing money, or skipping bill paying outright. The authors found that access to Medicaid increased health-care expenditures by \$778, about a 25 percent increase. The expenditures appeared to have beneficial effects, reducing self reports of financial strain by over 30 percent and increasing self reports of being in good health by 25 percent. While health economists have focused on the problem that full insurance may cause overconsumption of medical services, this study hints at the contrasting possibility that a lack of insurance may cause underconsumption.
+The Oregon health insurance experiment studied by Finkelstein, et al. (2012) is also large scale but is a natural rather than field experiment. Wanting to expand its Medicaid program (subsidized medical insurance for the poor) but with facing a tight budget constraint, in 2008 Oregon decided to use a lottery to allocate the insurance to eligible citizens. The authors of the study realized that, although it was not Oregon’s intention, the lottery provides exactly the random allocation that eliminates adverse selection, allowing them to measure the pure effect of moral hazard. The scale was enormous, with 90,000 individuals signing up to be part of the lottery. Because this was a natural not a field experiment, the design did not allow for clean estimation of a price elasticity of health-care demand. Instead, it allows the researchers to measure how much poor people increase their health-care utilization when they have access to formal insurance rather than having to rely on paying out of pocket, borrowing money, or skipping bill paying outright. The authors found that access to Medicaid increased health-care expenditures by <span>&#36;</span>778, about a 25 percent increase. The expenditures appeared to have beneficial effects, reducing self reports of financial strain by over 30 percent and increasing self reports of being in good health by 25 percent. While health economists have focused on the problem that full insurance may cause overconsumption of medical services, this study hints at the contrasting possibility that a lack of insurance may cause underconsumption.
 
 > **[Note E2]**　The idea of estimating demand by fitting a regression line to group means and using this demand curve to calculate welfare and deadweight loss was introduced by Einav, Finkelstein, and Cullen (2010), studied in the next section. They apply the methodology to compute the deadweight loss due to adverse selection. We mirror their methods here to compute the deadweight loss due to moral hazard.
 
@@ -1129,7 +1129,7 @@ Assuming insurance is competitively supplied, equilibrium will be determined by 
 
 $$\frac{1}{2}[AC(Q_c) - MC(Q_c)](Q_s - Q_c) = \frac{1}{2}(\$466 - \$347)(80\% - 60\%) \approx \$12.$$
 
-As we have scaled quantity as percentage of eligible consumers taking up the gold policy, this \$12 figure represents the deadweight loss per consumer due to adverse selection in this market, a very small number, only 6 percent of first-best welfare given by the area of triangle $ACE$.
+As we have scaled quantity as percentage of eligible consumers taking up the gold policy, this <span>&#36;</span>12 figure represents the deadweight loss per consumer due to adverse selection in this market, a very small number, only 6 percent of first-best welfare given by the area of triangle $ACE$.
 
 Having worked so hard on the calculations, it is worth circling back to reconsider what made the Alcoa divisions an ideal natural experiment for these purposes. The calculations required an estimate of the demand curve for insurance. If managers had chosen the surcharge for the gold plan strategically, say to economize on benefit expenses, maximize employee well-being, or achieve some other goal, and they shared the same goal, then the only reason prices would have differed across the divisions is that the underlying populations were systematically different. Instead of having six points on the same demand curve, the observations from the different divisions would be individual points on six different demand curves. But one point does not determine a line, so there would be no way to estimate the required demand curve. What made the Alcoa experiment unique is that managers set the surcharges in a seemingly random way, resulting in price variation even though the population of employees was fairly similar across divisions (as the authors argue).
 

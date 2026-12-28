@@ -31,13 +31,13 @@ A “fair” gamble is a specified set of prizes and associated probabilities th
 
 $$E(x) = 0.5(+\$1) + 0.5(-\$1) = 0, \tag{7.1}$$
 
-where wins are recorded with a plus sign and losses with a minus sign. Similarly, a game that promised to pay you \$10 if a coin came up heads but would cost you only \$1 if it came up tails would be “unfair” because
+where wins are recorded with a plus sign and losses with a minus sign. Similarly, a game that promised to pay you <span>&#36;</span>10 if a coin came up heads but would cost you only <span>&#36;</span>1 if it came up tails would be “unfair” because
 
 $$E(x) = 0.5(+\$10) + 0.5(-\$1) = \$4.50. \tag{7.2}$$
 
-This game can easily be converted into a fair game, however, simply by charging you an entry fee of \$4.50 for the right to play.
+This game can easily be converted into a fair game, however, simply by charging you an entry fee of <span>&#36;</span>4.50 for the right to play.
 
-It has long been recognized that most people would prefer not to take fair gambles.[2] Although people may wager a few dollars on a coin flip for entertainment purposes, they would generally balk at playing a similar game whose outcome was +\$1 million or −\$1 million. One of the first mathematicians to study the reasons for this unwillingness to engage in fair bets was Daniel Bernoulli in the eighteenth century.[3] His examination of the famous St. Petersburg paradox provided the starting point for virtually all studies of the behavior of individuals in uncertain situations.
+It has long been recognized that most people would prefer not to take fair gambles.[2] Although people may wager a few dollars on a coin flip for entertainment purposes, they would generally balk at playing a similar game whose outcome was +<span>&#36;</span>1 million or −<span>&#36;</span>1 million. One of the first mathematicians to study the reasons for this unwillingness to engage in fair bets was Daniel Bernoulli in the eighteenth century.[3] His examination of the famous St. Petersburg paradox provided the starting point for virtually all studies of the behavior of individuals in uncertain situations.
 
 > **[Note 2]**　The gambles discussed here are assumed to yield no utility in their play other than the prizes; hence the observation that many individuals gamble at “unfair” odds is not necessarily a refutation of this statement. Rather, such individuals can reasonably be assumed to be deriving some utility from the circumstances associated with the play of the game. Therefore, it is possible to differentiate the consumption aspect of gambling from the pure risk aspect.
 >
@@ -57,7 +57,7 @@ Therefore, the expected value of the gamble is infinite:
 
 $$E(x) = \sum_{i=1}^{\infty} \pi_i x_i = \sum_{i=1}^{\infty} (1/2^i)2^i = 1 + 1 + 1 + \cdots + 1 + \cdots = \infty. \tag{7.5}$$
 
-Some introspection, however, should convince anyone that no player would pay very much (much less than infinity) to take this bet. If we charged \$1 billion to play the game, we would surely have no takers, despite the fact that \$1 billion is still considerably less than the expected value of the game. This then is the paradox: Bernoulli's gamble is in some sense not worth its (infinite) expected dollar value.
+Some introspection, however, should convince anyone that no player would pay very much (much less than infinity) to take this bet. If we charged <span>&#36;</span>1 billion to play the game, we would surely have no takers, despite the fact that <span>&#36;</span>1 billion is still considerably less than the expected value of the game. This then is the paradox: Bernoulli's gamble is in some sense not worth its (infinite) expected dollar value.
 
 ## 7.3 EXPECTED UTILITY
 
@@ -73,7 +73,7 @@ This logarithmic utility function exhibits diminishing marginal utility (i.e., $
 
 $$\text{expected utility} = \sum_{i=1}^{\infty} \pi_i U(x_i) = \sum_{i=1}^{\infty} \frac{1}{2^i}\ln(2^i). \tag{7.7}$$
 
-Some manipulation of this expression yields[4] the result that the expected utility from this gamble is 1.39. Therefore, an individual with this type of utility function might be willing to invest resources that otherwise yield up to 1.39 units of utility (a certain wealth of approximately \$4 provides this utility) in purchasing the right to play this game. Thus, assuming that the large prizes promised by the St. Petersburg paradox encounter diminishing marginal utility permitted Bernoulli to offer a solution to the paradox.
+Some manipulation of this expression yields[4] the result that the expected utility from this gamble is 1.39. Therefore, an individual with this type of utility function might be willing to invest resources that otherwise yield up to 1.39 units of utility (a certain wealth of approximately <span>&#36;</span>4 provides this utility) in purchasing the right to play this game. Thus, assuming that the large prizes promised by the St. Petersburg paradox encounter diminishing marginal utility permitted Bernoulli to offer a solution to the paradox.
 
 > **[Note 4]**　Proof: expected utility $= \sum_{i=1}^{\infty} \frac{i}{2^i} \cdot \ln 2 = \ln 2 \sum_{i=1}^{\infty} \frac{i}{2^i}$. But the value of this final infinite series can be shown to equal 2. Hence expected utility $= 2 \ln 2 \approx 1.39$.
 
@@ -142,13 +142,13 @@ But this is precisely what we wanted to show in Equation 7.14. Consequently, we 
 
 ## 7.5 RISK AVERSION
 
-Economists have found that people tend to avoid risky situations, even if the situation amounts to a fair gamble. For example, few people would choose to take a \$10,000 bet on the outcome of a coin flip, even though the average payoff is 0. The reason is that the gamble's money prizes do not completely reflect the utility provided by the prizes. The utility that people obtain from an increase in prize money may increase less rapidly than the dollar value of these prizes. A gamble that is fair in money terms may be unfair in utility terms and thus would be rejected.
+Economists have found that people tend to avoid risky situations, even if the situation amounts to a fair gamble. For example, few people would choose to take a <span>&#36;</span>10,000 bet on the outcome of a coin flip, even though the average payoff is 0. The reason is that the gamble's money prizes do not completely reflect the utility provided by the prizes. The utility that people obtain from an increase in prize money may increase less rapidly than the dollar value of these prizes. A gamble that is fair in money terms may be unfair in utility terms and thus would be rejected.
 
-In more technical terms, extra money may provide people with decreasing marginal utility. A simple example can help explain why. An increase in income from, say, \$40,000 to \$50,000 may substantially increase a person's well-being, ensuring he or she does not have to go without essentials such as food and housing. A further increase from \$50,000 to \$60,000 allows for an even more comfortable lifestyle, perhaps providing tastier food and a bigger house, but the improvement will likely not be as great as the initial one.
+In more technical terms, extra money may provide people with decreasing marginal utility. A simple example can help explain why. An increase in income from, say, <span>&#36;</span>40,000 to <span>&#36;</span>50,000 may substantially increase a person's well-being, ensuring he or she does not have to go without essentials such as food and housing. A further increase from <span>&#36;</span>50,000 to <span>&#36;</span>60,000 allows for an even more comfortable lifestyle, perhaps providing tastier food and a bigger house, but the improvement will likely not be as great as the initial one.
 
-Starting from a wealth of \$50,000, the individual would be reluctant to take a \$10,000 bet on a coin flip. The 50 percent chance of the increased comforts that he or she could have with \$60,000 does not compensate for the 50 percent chance that he or she will end up with \$40,000 and perhaps have to forgo some essentials.
+Starting from a wealth of <span>&#36;</span>50,000, the individual would be reluctant to take a <span>&#36;</span>10,000 bet on a coin flip. The 50 percent chance of the increased comforts that he or she could have with <span>&#36;</span>60,000 does not compensate for the 50 percent chance that he or she will end up with <span>&#36;</span>40,000 and perhaps have to forgo some essentials.
 
-These effects are only magnified with riskier gambles, that is, gambles having even more variable outcomes.[8] The person with initial wealth of \$50,000 would likely be even more reluctant to take a \$20,000 bet on a coin flip because he or she would face the prospect of ending up with only \$30,000 if the flip turned out badly, severely cutting into life's essentials. The equal chance of ending up with \$70,000 is not adequate compensation. On the other hand, a bet of only \$1 on a coin flip is relatively inconsequential. Although the person may still decline the bet, he or she would not try to do so because his or her ultimate wealth hardly varies with the outcome of the coin toss.
+These effects are only magnified with riskier gambles, that is, gambles having even more variable outcomes.[8] The person with initial wealth of <span>&#36;</span>50,000 would likely be even more reluctant to take a <span>&#36;</span>20,000 bet on a coin flip because he or she would face the prospect of ending up with only <span>&#36;</span>30,000 if the flip turned out badly, severely cutting into life's essentials. The equal chance of ending up with <span>&#36;</span>70,000 is not adequate compensation. On the other hand, a bet of only <span>&#36;</span>1 on a coin flip is relatively inconsequential. Although the person may still decline the bet, he or she would not try to do so because his or her ultimate wealth hardly varies with the outcome of the coin toss.
 
 > **[Note 8]**　Often the statistical concepts of variance and standard deviation are used to measure. We will do so at several places later in this chapter.
 
@@ -200,13 +200,13 @@ In fact, the person in Figure 7.2 would pay even more to avoid taking the larger
 
 **Example 7.2　Willingness to Pay for Insurance**
 
-To illustrate the connection between risk aversion and insurance, consider a person with a current wealth of \$100,000 who faces the prospect of a 25 percent chance of losing his or her \$20,000 automobile through theft during the next year. Suppose also that this person's von Neumann–Morgenstern utility function is logarithmic; that is, $U(W) = \ln(W)$.
+To illustrate the connection between risk aversion and insurance, consider a person with a current wealth of <span>&#36;</span>100,000 who faces the prospect of a 25 percent chance of losing his or her <span>&#36;</span>20,000 automobile through theft during the next year. Suppose also that this person's von Neumann–Morgenstern utility function is logarithmic; that is, $U(W) = \ln(W)$.
 
 If this person faces next year without insurance, expected utility will be
 
 $$\begin{aligned} E_{\text{no}}[U(W)] &= 0.75U(100,000) + 0.25U(80,000) \\ &= 0.75\ln 100,000 + 0.25\ln 80,000 \\ &= 11.45714. \end{aligned} \tag{7.19}$$
 
-In this situation, a fair insurance premium would be \$5,000 (25 percent of \$20,000, assuming that the insurance company has only claim costs and that administrative costs are \$0). Consequently, if this person completely insures the car, his or her wealth will be \$95,000 regardless of whether the car is stolen. In this case then, the expected utility of fair insurance is
+In this situation, a fair insurance premium would be <span>&#36;</span>5,000 (25 percent of <span>&#36;</span>20,000, assuming that the insurance company has only claim costs and that administrative costs are <span>&#36;</span>0). Consequently, if this person completely insures the car, his or her wealth will be <span>&#36;</span>95,000 regardless of whether the car is stolen. In this case then, the expected utility of fair insurance is
 
 $$\begin{aligned} E_{\text{fair}}[U(W)] &= U(95,000) \\ &= \ln(95,000) \\ &= 11.46163. \end{aligned} \tag{7.20}$$
 
@@ -222,7 +222,7 @@ or
 
 $$x = 5,426. \tag{7.23}$$
 
-This person would be willing to pay up to \$426 in administrative costs to an insurance company (in addition to the \$5,000 premium to cover the expected value of the loss). Even when these costs are paid, this person is as well off as he or she would be when facing the world uninsured.
+This person would be willing to pay up to <span>&#36;</span>426 in administrative costs to an insurance company (in addition to the <span>&#36;</span>5,000 premium to cover the expected value of the loss). Even when these costs are paid, this person is as well off as he or she would be when facing the world uninsured.
 
 **QUERY:** Suppose utility had been linear in wealth. Would this person be willing to pay anything more than the actuarially fair amount for insurance? How about the case where utility is a convex function of wealth?
 
@@ -302,7 +302,7 @@ This feature of the exponential utility function[14] can be used to provide some
 
 **Example 7.3　Constant Risk Aversion**
 
-Suppose an individual whose initial wealth is $W_0$ and whose utility function exhibits constant absolute risk aversion is facing a 50–50 chance of winning or losing \$1,000. How much ($f$) would he or she pay to avoid the risk? To find this value, we set the utility of $W_0 - f$ equal to the expected utility from the gamble:
+Suppose an individual whose initial wealth is $W_0$ and whose utility function exhibits constant absolute risk aversion is facing a 50–50 chance of winning or losing <span>&#36;</span>1,000. How much ($f$) would he or she pay to avoid the risk? To find this value, we set the utility of $W_0 - f$ equal to the expected utility from the gamble:
 
 $$-e^{-A(W_0-f)} = -\frac{1}{2}e^{-A(W_0+1{,}000)} - \frac{1}{2}e^{-A(W_0-1{,}000)}. \tag{7.37}$$
 
@@ -310,7 +310,7 @@ Because the factor $-\exp(-AW_0)$ is contained in all the terms in Equation 7.37
 
 $$e^{Af} = \frac{1}{2}e^{-1{,}000A} + \frac{1}{2}e^{1{,}000A} \tag{7.38}$$
 
-can now be used to solve for $f$ for various values of $A$. If $A = 0.0001$, then $f = 49.9$; a person with this degree of risk aversion would pay approximately \$50 to avoid a fair bet of \$1,000. Alternatively, if $A = 0.0003$, this more risk-averse person would pay $f = 147.8$ to avoid the gamble. Because intuition suggests that these values are not unreasonable, values of the risk aversion parameter $A$ in these ranges are sometimes used for empirical investigations.
+can now be used to solve for $f$ for various values of $A$. If $A = 0.0001$, then $f = 49.9$; a person with this degree of risk aversion would pay approximately <span>&#36;</span>50 to avoid a fair bet of <span>&#36;</span>1,000. Alternatively, if $A = 0.0003$, this more risk-averse person would pay $f = 147.8$ to avoid the gamble. Because intuition suggests that these values are not unreasonable, values of the risk aversion parameter $A$ in these ranges are sometimes used for empirical investigations.
 
 **Normally distributed risk.** The constant risk aversion utility function can be combined with the assumption that random shocks to a person's wealth follow a Normal distribution to arrive at a particularly simple result. Before doing so, we need to generalize the notion of a Normal distribution introduced in Chapter 2. There, we provided the formula for the probability density function in the special case, called a standard Normal, in which the mean is 0 and variance is 1. More generally, if wealth $W$ is a Normal random variable with mean $\mu$ and variance $\sigma^2$, its probability density function is $f(W) = (1/\sqrt{2\pi\sigma^2})e^{-(W-\mu)^2/2\sigma^2}$. If this person's utility for wealth is $U(W) = -e^{-AW}$, then his or her expected utility over risky wealth is
 
@@ -324,7 +324,7 @@ $$\mu - \frac{A}{2}\sigma^2 = CE. \tag{7.40}$$
 
 We have labeled this expression CE because it is the certainty equivalent of risky wealth. The person would be indifferent between his or her risky wealth (Normally distributed with mean $\mu$ and variance $\sigma^2$) and certain wealth with mean CE and no variance. We can evaluate the person's preferences over different distributions of wealth with different combinations of mean and variance simply by determining which provides the higher CE. Equation 7.40 shows that CE is a linear function of mean and variance, with the individual's risk-aversion parameter ($A$) determining how detrimental variance is to the person.
 
-For example, suppose a person has invested so that wealth has a mean of \$100,000 and a standard deviation ($\sigma$) of \$10,000. To get a rough idea what these numbers mean, with the Normal distribution, he or she has about a 5 percent chance of having less wealth than \$83,500 and about the same chance of more wealth than \$116,500. With these parameters, the certainty equivalent is given by $CE = 100{,}000 - A \cdot 10{,}000^2/2$. If $A = 1/10{,}000$, then $CE = \$95{,}000$. In that case, this person would be indifferent between his or her risky wealth and certain wealth of \$95,000. A more risk-averse person might have $A = 3/10{,}000$; in this case, the certainty equivalent of his or her wealth would be \$85,000.
+For example, suppose a person has invested so that wealth has a mean of <span>&#36;</span>100,000 and a standard deviation ($\sigma$) of <span>&#36;</span>10,000. To get a rough idea what these numbers mean, with the Normal distribution, he or she has about a 5 percent chance of having less wealth than <span>&#36;</span>83,500 and about the same chance of more wealth than <span>&#36;</span>116,500. With these parameters, the certainty equivalent is given by $CE = 100{,}000 - A \cdot 10{,}000^2/2$. If $A = 1/10{,}000$, then $CE = \$95{,}000$. In that case, this person would be indifferent between his or her risky wealth and certain wealth of <span>&#36;</span>95,000. A more risk-averse person might have $A = 3/10{,}000$; in this case, the certainty equivalent of his or her wealth would be <span>&#36;</span>85,000.
 
 **QUERY:** Suppose this person had two ways to invest his or her wealth: allocation 1, with $\mu_1 = 107{,}000$ and $\sigma_1 = 10{,}000$, or allocation 2, with $\mu_2 = 102{,}000$ and $\sigma_2 = 2{,}000$. How would this person's attitude toward risk affect his or her choice between these allocations?[16]
 
@@ -432,7 +432,7 @@ The ability of “flexible-fuel” cars to be able to burn any mix of petroleum-
 
 The flexible-fuel car can be viewed as an ordinary car combined with an additional real option to burn biofuels if those become more important in the future.
 
-Financial option contracts come in a variety of forms, some of which can be complex. There are also many different types of real options, and they arise in many different settings, sometimes making it difficult to determine exactly what sort of option is embedded in the situation. Still, all options share three fundamental attributes. First, they specify the underlying transaction, whether it is a stock to be traded or a car or fuel to be purchased. Second, they specify a period over which the option may be exercised. A stock option may specify a period of 1 year, for example. The option embedded in a flexible-fuel car preserves the owner's option during the operating life of the car. The longer the period over which the option extends, the more valuable it is because the more uncertainty that can be resolved during this period. Third, the option contract specifies a price. A stock option might sell for a price of \$70. If this option is later traded on an exchange, its price might vary from moment to moment as the markets move. Real options do not tend to have explicit prices, but sometimes implicit prices can be calculated. For example, if a flexible-fuel car costs \$5,000 more than an otherwise equivalent car that burns one type of fuel, then this \$5,000 could be viewed as the option price.
+Financial option contracts come in a variety of forms, some of which can be complex. There are also many different types of real options, and they arise in many different settings, sometimes making it difficult to determine exactly what sort of option is embedded in the situation. Still, all options share three fundamental attributes. First, they specify the underlying transaction, whether it is a stock to be traded or a car or fuel to be purchased. Second, they specify a period over which the option may be exercised. A stock option may specify a period of 1 year, for example. The option embedded in a flexible-fuel car preserves the owner's option during the operating life of the car. The longer the period over which the option extends, the more valuable it is because the more uncertainty that can be resolved during this period. Third, the option contract specifies a price. A stock option might sell for a price of <span>&#36;</span>70. If this option is later traded on an exchange, its price might vary from moment to moment as the markets move. Real options do not tend to have explicit prices, but sometimes implicit prices can be calculated. For example, if a flexible-fuel car costs <span>&#36;</span>5,000 more than an otherwise equivalent car that burns one type of fuel, then this <span>&#36;</span>5,000 could be viewed as the option price.
 
 ### 7.10.2 Model of real options
 
@@ -490,7 +490,7 @@ Now suppose that a flexible-fuel car is available, which allows the buyer to obt
 
 $$\begin{aligned} E[\max(O_1, O_2)] &= \int_0^1 \max(1 - x, x)f(x)\,dx = \int_0^{1/2}(1 - x)\,dx + \int_{1/2}^1 x\,dx \\ &= 2\int_{1/2}^1 x\,dx = x^2\big|_{x=1/2}^{x=1} = \frac{3}{4}. \end{aligned} \tag{7.54}$$
 
-The second line in Equation 7.54 follows from the fact that the two integrals in the preceding expression are symmetric. Because the buyer's utility exactly equals the payoffs, we can compute the option value of the flexible-fuel car directly by taking the difference between the expected payoffs in Equations 7.53 and 7.54, which equals $1/4$. This is the maximum premium the person would pay for the flexible-fuel car over a single-fuel car. Scaling payoffs to more realistic levels by multiplying by, say, \$10,000, the price premium (and the option value) of the flexible-fuel car would be \$2,500.
+The second line in Equation 7.54 follows from the fact that the two integrals in the preceding expression are symmetric. Because the buyer's utility exactly equals the payoffs, we can compute the option value of the flexible-fuel car directly by taking the difference between the expected payoffs in Equations 7.53 and 7.54, which equals $1/4$. This is the maximum premium the person would pay for the flexible-fuel car over a single-fuel car. Scaling payoffs to more realistic levels by multiplying by, say, <span>&#36;</span>10,000, the price premium (and the option value) of the flexible-fuel car would be <span>&#36;</span>2,500.
 
 This calculation demonstrates the general insight that options are a way of dealing with uncertainty that have value even for risk-neutral individuals. The next part of the example investigates whether risk aversion makes options more or less valuable.
 
@@ -512,7 +512,7 @@ To find the maximum premium $F$ that the risk-averse buyer would be willing to p
 
 The calculations involved in Equation 7.56 are somewhat involved and thus require some discussion. The second line relies on the symmetry of the two integrals appearing there, which allows us to collapse them into two times the value of one of them, and we chose the simpler of the two for these purposes. The third line uses the change of variables $u = x - F$ to simplify the integral. (See Equation 2.121 in Chapter 2 for another example of the change-of-variables trick and further discussion.)
 
-To find the maximum premium the buyer would pay for a flexible-fuel car, we can set Equations 7.55 and 7.56 equal and solve for $F$. Unfortunately the resulting equation is too complicated to be solved analytically. One simple approach is to graph the last line of Equation 7.56 for a range of values of $F$ and eyeball where the graph hits the required value of $2/3$ from Equation 7.55. This is done in Figure 7.5, where we see that this value of $F$ is slightly less than 0.3 (0.294 to be more precise). Therefore, the risk-averse buyer is willing to pay a premium of 0.294 for the flexible-fuel car, which is also the option value of this type of car. Scaling up by \$10,000 for more realistic monetary values, the price premium would be \$2,940. This is \$440 more than the risk-neutral buyer was willing to pay. Thus, the option value is greater in this case for the risk-averse buyer.
+To find the maximum premium the buyer would pay for a flexible-fuel car, we can set Equations 7.55 and 7.56 equal and solve for $F$. Unfortunately the resulting equation is too complicated to be solved analytically. One simple approach is to graph the last line of Equation 7.56 for a range of values of $F$ and eyeball where the graph hits the required value of $2/3$ from Equation 7.55. This is done in Figure 7.5, where we see that this value of $F$ is slightly less than 0.3 (0.294 to be more precise). Therefore, the risk-averse buyer is willing to pay a premium of 0.294 for the flexible-fuel car, which is also the option value of this type of car. Scaling up by <span>&#36;</span>10,000 for more realistic monetary values, the price premium would be <span>&#36;</span>2,940. This is <span>&#36;</span>440 more than the risk-neutral buyer was willing to pay. Thus, the option value is greater in this case for the risk-averse buyer.
 
 **QUERY:** Does risk aversion always increase option value? If so, explain why. If not, modify the example with different shapes to the payoff functions to provide an example where the risk-neutral buyer would pay more.
 
@@ -558,7 +558,7 @@ Although our analysis in this chapter has offered insights on a number of issues
 
 We start by pushing a bit further on an idea already mentioned, thinking about an uncertain future in term of *states of the world*. We cannot predict exactly what will happen, say, tomorrow, but we assume that it is possible to categorize all the possible things that might happen into a fixed number of well-defined states. For example, we might make the crude approximation of saying that the world will be in only one of two possible states tomorrow: It will be either “good times” or “bad times.” One could make a much finer gradation of states of the world (involving even millions of possible states), but most of the essentials of the theory can be developed using only two states.
 
-A conceptual idea that can be developed concurrently with the notion of states of the world is that of *contingent commodities*. These are goods delivered only if a particular state of the world occurs. As an example, “\$1 in good times” is a contingent commodity that promises the individual \$1 in good times but nothing should tomorrow turn out to be bad times. It is even possible, by stretching one's intuitive ability somewhat, to conceive of being able to purchase this commodity: I might be able to buy from someone the promise of \$1 if tomorrow turns out to be good times. Because tomorrow could be bad, this good will probably sell for less than \$1. If someone were also willing to sell me the contingent commodity “\$1 in bad times,” then I could assure myself of having \$1 tomorrow by buying the two contingent commodities “\$1 in good times” and “\$1 in bad times.”
+A conceptual idea that can be developed concurrently with the notion of states of the world is that of *contingent commodities*. These are goods delivered only if a particular state of the world occurs. As an example, “<span>&#36;</span>1 in good times” is a contingent commodity that promises the individual <span>&#36;</span>1 in good times but nothing should tomorrow turn out to be bad times. It is even possible, by stretching one's intuitive ability somewhat, to conceive of being able to purchase this commodity: I might be able to buy from someone the promise of <span>&#36;</span>1 if tomorrow turns out to be good times. Because tomorrow could be bad, this good will probably sell for less than <span>&#36;</span>1. If someone were also willing to sell me the contingent commodity “<span>&#36;</span>1 in bad times,” then I could assure myself of having <span>&#36;</span>1 tomorrow by buying the two contingent commodities “<span>&#36;</span>1 in good times” and “<span>&#36;</span>1 in bad times.”
 
 ### 7.12.2 Utility analysis
 
@@ -572,11 +572,11 @@ This is the magnitude this individual seeks to maximize given his or her initial
 
 ### 7.12.3 Prices of contingent commodities
 
-Assuming that this person can purchase \$1 of wealth in good times for $p_g$ and \$1 of wealth in bad times for $p_b$, his or her budget constraint is then
+Assuming that this person can purchase <span>&#36;</span>1 of wealth in good times for $p_g$ and <span>&#36;</span>1 of wealth in bad times for $p_b$, his or her budget constraint is then
 
 $$W_0 = p_g W_g + p_b W_b. \tag{7.58}$$
 
-The price ratio $p_g/p_b$ shows how this person can trade dollars of wealth in good times for dollars in bad times. If, for example, $p_g = 0.80$ and $p_b = 0.20$, the sacrifice of \$1 of wealth in good times would permit this person to buy contingent claims yielding \$4 of wealth should times turn out to be bad. Whether such a trade would improve utility will, of course, depend on the specifics of the situation. But looking at problems involving uncertainty as situations in which various contingent claims are traded is the key insight offered by the state-preference model.
+The price ratio $p_g/p_b$ shows how this person can trade dollars of wealth in good times for dollars in bad times. If, for example, $p_g = 0.80$ and $p_b = 0.20$, the sacrifice of <span>&#36;</span>1 of wealth in good times would permit this person to buy contingent claims yielding <span>&#36;</span>4 of wealth should times turn out to be bad. Whether such a trade would improve utility will, of course, depend on the specifics of the situation. But looking at problems involving uncertainty as situations in which various contingent claims are traded is the key insight offered by the state-preference model.
 
 ### 7.12.4 Fair markets for contingent goods
 
@@ -640,17 +640,17 @@ Assuming that these prices equal the probabilities of the two states $(p_g = 0.7
 
 $$0.75(100{,}000) + 0.25(80{,}000) = 95{,}000 = 0.75W_g + 0.25W_b; \tag{7.66}$$
 
-that is, the expected value of wealth is \$95,000, and this person can allocate this amount between $W_g$ and $W_b$. Now maximization of utility with respect to this budget constraint yields $W_g = W_b = 95{,}000$. Consequently, the individual will move to the certainty line and receive an expected utility of
+that is, the expected value of wealth is <span>&#36;</span>95,000, and this person can allocate this amount between $W_g$ and $W_b$. Now maximization of utility with respect to this budget constraint yields $W_g = W_b = 95{,}000$. Consequently, the individual will move to the certainty line and receive an expected utility of
 
 $$E_A[U(W)] = \ln 95{,}000 = 11.46163, \tag{7.67}$$
 
-a clear improvement over doing nothing. To obtain this improvement, this person must be able to transfer \$5,000 of wealth in good times (no theft) into \$15,000 of extra wealth in bad times (theft). A fair insurance contract, call it contract A, would allow this because it would cost \$5,000 but return \$20,000 should a theft occur (but nothing should no theft occur). Notice here that the wealth changes promised by insurance—$dW_b/dW_g = 15{,}000/-5{,}000 = -3$—exactly equal the negative of the odds ratio $-(1 - \pi)/\pi = -0.75/0.25 = -3$.
+a clear improvement over doing nothing. To obtain this improvement, this person must be able to transfer <span>&#36;</span>5,000 of wealth in good times (no theft) into <span>&#36;</span>15,000 of extra wealth in bad times (theft). A fair insurance contract, call it contract A, would allow this because it would cost <span>&#36;</span>5,000 but return <span>&#36;</span>20,000 should a theft occur (but nothing should no theft occur). Notice here that the wealth changes promised by insurance—$dW_b/dW_g = 15{,}000/-5{,}000 = -3$—exactly equal the negative of the odds ratio $-(1 - \pi)/\pi = -0.75/0.25 = -3$.
 
-**A policy with a deductible provision.** A number of other insurance contracts might be utility improving in this situation, although not all of them would lead to choices that lie on the certainty line. For example, a policy B that cost \$5,200 and returned \$20,000 in case of a theft would permit this person to reach the certainty line with $W_g = W_b = 94{,}800$ and expected utility
+**A policy with a deductible provision.** A number of other insurance contracts might be utility improving in this situation, although not all of them would lead to choices that lie on the certainty line. For example, a policy B that cost <span>&#36;</span>5,200 and returned <span>&#36;</span>20,000 in case of a theft would permit this person to reach the certainty line with $W_g = W_b = 94{,}800$ and expected utility
 
 $$E_B[U(W)] = \ln 94{,}800 = 11.45953, \tag{7.68}$$
 
-which also exceeds the utility obtainable from the initial endowment. A policy that costs \$4,900 and requires the individual to incur the first \$1,000 of a loss from theft would yield
+which also exceeds the utility obtainable from the initial endowment. A policy that costs <span>&#36;</span>4,900 and requires the individual to incur the first <span>&#36;</span>1,000 of a loss from theft would yield
 
 $$W_g = 100{,}000 - 4{,}900 = 95{,}100,\quad W_b = 80{,}000 - 4{,}900 + 19{,}000 = 94{,}100; \tag{7.69}$$
 
@@ -660,7 +660,7 @@ $$E_C[U(W)] = 0.75\ln 95{,}100 + 0.25\ln 94{,}100 = 11.46004. \tag{7.70}$$
 
 Although this policy does not permit this person to reach the certainty line, it is utility improving. Insurance need not be complete to offer the promise of higher utility.
 
-**QUERY:** What is the maximum amount an individual would be willing to pay for an insurance policy under which he or she had to absorb the first \$1,000 of loss?
+**QUERY:** What is the maximum amount an individual would be willing to pay for an insurance policy under which he or she had to absorb the first <span>&#36;</span>1,000 of loss?
 
 ### 7.12.7 Risk aversion and risk premiums
 
@@ -710,7 +710,7 @@ The goal of this chapter was to provide some basic material for the study of ind
 
 **7.1**
 
-George is seen to place an even-money \$100,000 bet on the Bulls to win the NBA Finals. If George has a logarithmic utility-of-wealth function and if his current wealth is \$1,000,000, what must he believe is the minimum probability that the Bulls will win?
+George is seen to place an even-money <span>&#36;</span>100,000 bet on the Bulls to win the NBA Finals. If George has a logarithmic utility-of-wealth function and if his current wealth is <span>&#36;</span>1,000,000, what must he believe is the minimum probability that the Bulls will win?
 
 **7.2**
 
@@ -728,7 +728,7 @@ c. Could utility be improved further by taking more than two trips? How would th
 
 **7.4**
 
-Suppose there is a 50–50 chance that a risk-averse individual with a current wealth of \$20,000 will contract a debilitating disease and suffer a loss of \$10,000.
+Suppose there is a 50–50 chance that a risk-averse individual with a current wealth of <span>&#36;</span>20,000 will contract a debilitating disease and suffer a loss of <span>&#36;</span>10,000.
 
 a. Calculate the cost of actuarially fair insurance in this situation and use a utility-of-wealth graph (such as shown in Figure 7.1) to show that the individual will prefer fair insurance against this loss to accepting the gamble uninsured.
 
@@ -736,15 +736,15 @@ b. Suppose two types of insurance policies were available: (1) a fair policy cov
 
 **7.5**
 
-Ms. Fogg is planning an around-the-world trip on which she plans to spend \$10,000. The utility from the trip is a function of how much she actually spends on it $(Y)$, given by
+Ms. Fogg is planning an around-the-world trip on which she plans to spend <span>&#36;</span>10,000. The utility from the trip is a function of how much she actually spends on it $(Y)$, given by
 
 $$U(Y) = \ln Y.$$
 
-a. If there is a 25 percent probability that Ms. Fogg will lose \$1,000 of her cash on the trip, what is the trip’s expected utility?
+a. If there is a 25 percent probability that Ms. Fogg will lose <span>&#36;</span>1,000 of her cash on the trip, what is the trip’s expected utility?
 
-b. Suppose that Ms. Fogg can buy insurance against losing the \$1,000 (say, by purchasing traveler’s checks) at an “actuarially fair” premium of \$250. Show that her expected utility is higher if she purchases this insurance than if she faces the chance of losing the \$1,000 without insurance.
+b. Suppose that Ms. Fogg can buy insurance against losing the <span>&#36;</span>1,000 (say, by purchasing traveler’s checks) at an “actuarially fair” premium of <span>&#36;</span>250. Show that her expected utility is higher if she purchases this insurance than if she faces the chance of losing the <span>&#36;</span>1,000 without insurance.
 
-c. What is the maximum amount that Ms. Fogg would be willing to pay to insure her \$1,000?
+c. What is the maximum amount that Ms. Fogg would be willing to pay to insure her <span>&#36;</span>1,000?
 
 **7.6**
 
@@ -756,7 +756,7 @@ Will a proportional increase in the probability of being caught or a proportiona
 
 In Equation 7.30 we showed that the amount an individual is willing to pay to avoid a fair gamble $(h)$ is given by $p = 0.5E(h^2)r(W)$, where $r(W)$ is the measure of absolute risk aversion at this person’s initial level of wealth. In this problem we look at the size of this payment as a function of the size of the risk faced and this person’s level of wealth.
 
-a. Consider a fair gamble $(v)$ of winning or losing \$1. For this gamble, what is $E(v^2)$?
+a. Consider a fair gamble $(v)$ of winning or losing <span>&#36;</span>1. For this gamble, what is $E(v^2)$?
 
 b. Now consider varying the gamble in part (a) by multiplying each prize by a positive constant $k$. Let $h = kv$. What is the value of $E(h^2)$?
 
@@ -782,11 +782,11 @@ b. Suppose the farmer can plant half his field with each crop. Would he choose t
 
 c. What mix of wheat and corn would provide maximum expected utility to this farmer?
 
-d. Would wheat crop insurance—which is available to farmers who grow only wheat and which costs \$4,000 and pays off \$8,000 in the event of a rainy growing season—cause this farmer to change what he plants?
+d. Would wheat crop insurance—which is available to farmers who grow only wheat and which costs <span>&#36;</span>4,000 and pays off <span>&#36;</span>8,000 in the event of a rainy growing season—cause this farmer to change what he plants?
 
 **7.9**
 
-Maria has \$1 she can invest in two assets, $A$ and $B$. A dollar invested in $A$ has a 50–50 chance of returning 16 or nothing and in $B$ has a 50–50 chance of returning 9 or nothing. Maria’s utility over wealth is given by the function $U(W) = \sqrt{W}$.
+Maria has <span>&#36;</span>1 she can invest in two assets, $A$ and $B$. A dollar invested in $A$ has a 50–50 chance of returning 16 or nothing and in $B$ has a 50–50 chance of returning 9 or nothing. Maria’s utility over wealth is given by the function $U(W) = \sqrt{W}$.
 
 a. Suppose the assets’ returns are independent.
 
@@ -876,9 +876,9 @@ In Example 7.3 we showed that a person with a CARA utility function who faces a 
 
 Two pioneers of the field of behavioral economics, Daniel Kahneman (winner of the Nobel Prize in economics and author of bestselling book *Thinking Fast and Slow*) and Amos Tversky (deceased before the prize was awarded), conducted an experiment in which they presented different groups of subjects with one of the following two scenarios:
 
-- Scenario 1: In addition to \$1,000 up front, the subject must choose between two gambles. Gamble $A$ offers an even chance of winning \$1,000 or nothing. Gamble $B$ provides \$500 with certainty.
+- Scenario 1: In addition to <span>&#36;</span>1,000 up front, the subject must choose between two gambles. Gamble $A$ offers an even chance of winning <span>&#36;</span>1,000 or nothing. Gamble $B$ provides <span>&#36;</span>500 with certainty.
 
-- Scenario 2: In addition to \$2,000 given up front, the subject must choose between two gambles. Gamble $C$ offers an even chance of losing \$1,000 or nothing. Gamble $D$ results in the loss of \$500 with certainty.
+- Scenario 2: In addition to <span>&#36;</span>2,000 given up front, the subject must choose between two gambles. Gamble $C$ offers an even chance of losing <span>&#36;</span>1,000 or nothing. Gamble $D$ results in the loss of <span>&#36;</span>500 with certainty.
 
 a. Suppose Standard Stan makes choices under uncertainty according to expected utility theory. If Stan is risk neutral, what choice would he make in each scenario?
 

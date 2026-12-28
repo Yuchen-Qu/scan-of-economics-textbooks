@@ -33,7 +33,7 @@ That spending all one’s income is required for utility maximization is obvious
 
 ### 4.1.1 A numerical illustration
 
-To see the intuitive reasoning behind this result, assume that it were not true that an individual had equated the *MRS* to the ratio of the prices of goods. Specifically, suppose that the individual’s *MRS* is equal to 1 and that he or she is willing to trade 1 unit of $x$ for 1 unit of $y$ and remain equally well off. Assume also that the price of $x$ is \$2 per unit and of $y$ is \$1 per unit. It is easy to show that this person can be made better off. Suppose this person reduces $x$ consumption by 1 unit and trades it in the market for 2 units of $y$. Only 1 extra unit of $y$ was needed to keep this person as happy as before the trade—the second unit of $y$ is a net addition to well-being. Therefore, the individual’s spending could not have been allocated optimally in the first place. A similar method of reasoning can be used whenever the *MRS* and the price ratio $p_x/p_y$ differ. The condition for maximum utility must be the equality of these two magnitudes.
+To see the intuitive reasoning behind this result, assume that it were not true that an individual had equated the *MRS* to the ratio of the prices of goods. Specifically, suppose that the individual’s *MRS* is equal to 1 and that he or she is willing to trade 1 unit of $x$ for 1 unit of $y$ and remain equally well off. Assume also that the price of $x$ is <span>&#36;</span>2 per unit and of $y$ is <span>&#36;</span>1 per unit. It is easy to show that this person can be made better off. Suppose this person reduces $x$ consumption by 1 unit and trades it in the market for 2 units of $y$. Only 1 extra unit of $y$ was needed to keep this person as happy as before the trade—the second unit of $y$ is a net addition to well-being. Therefore, the individual’s spending could not have been allocated optimally in the first place. A similar method of reasoning can be used whenever the *MRS* and the price ratio $p_x/p_y$ differ. The condition for maximum utility must be the equality of these two magnitudes.
 
 ## 4.2 THE TWO-GOOD CASE: A GRAPHICAL ANALYSIS
 
@@ -213,7 +213,7 @@ $$y^* = \frac{\beta I}{p_y}. \tag{4.24}$$
 
 These results show that an individual whose utility function is given by Equation 4.17 will always choose to allocate a proportion of his or her income to buying good $x$ (i.e., $p_xx/I = \alpha$) and $\beta$ proportion to buying good $y$ ($p_yy/I = \beta$). Although this feature of the Cobb–Douglas function often makes it easy to work out simple problems, it does suggest that the function has limits in its ability to explain actual consumption behavior. Because the share of income devoted to particular goods often changes significantly in response to changing economic conditions, a more general functional form may provide insights not provided by the Cobb–Douglas function. We illustrate a few possibilities in Example 4.2, and the general topic of budget shares is taken up in more detail in the Extensions to this chapter.
 
-**Numerical example.** First, however, let’s look at a specific numerical example for the Cobb–Douglas case. Suppose that $x$ sells for \$1 and $y$ sells for \$4 and that total income is \$8. Succinctly then, assume that $p_x = 1, p_y = 4, I = 8$. Suppose also that $\alpha = \beta = 0.5$, so that this individual splits his or her income equally between these two goods. Now the demand Equations 4.23 and 4.24 imply
+**Numerical example.** First, however, let’s look at a specific numerical example for the Cobb–Douglas case. Suppose that $x$ sells for <span>&#36;</span>1 and $y$ sells for <span>&#36;</span>4 and that total income is <span>&#36;</span>8. Succinctly then, assume that $p_x = 1, p_y = 4, I = 8$. Suppose also that $\alpha = \beta = 0.5$, so that this individual splits his or her income equally between these two goods. Now the demand Equations 4.23 and 4.24 imply
 
 $$\begin{aligned} x^* = \frac{\alpha I}{p_x} &= \frac{0.5I}{p_x} = \frac{0.5(8)}{1} = 4, \\ y^* = \frac{\beta I}{p_y} &= \frac{0.5I}{p_y} = \frac{0.5(8)}{4} = 1, \end{aligned} \tag{4.25}$$
 
@@ -225,7 +225,7 @@ We can compute the value for the Lagrange multiplier associated with this income
 
 $$\lambda = \frac{\alpha x^{\alpha-1}y^{\beta}}{p_x} = \frac{0.5(4)^{-0.5}(1)^{0.5}}{1} = 0.25. \tag{4.27}$$
 
-This value implies that each small change in income will increase utility by approximately one fourth of that amount. Suppose, for example, that this person had 1 percent more income (\$8.08). In this case he or she would choose $x = 4.04$ and $y = 1.01$, and utility would be $4.04^{0.5} \cdot 1.01^{0.5} = 2.02$. Hence a \$0.08 increase in income increased utility by 0.02, as predicted by the fact that $\lambda = 0.25$.
+This value implies that each small change in income will increase utility by approximately one fourth of that amount. Suppose, for example, that this person had 1 percent more income (<span>&#36;</span>8.08). In this case he or she would choose $x = 4.04$ and $y = 1.01$, and utility would be $4.04^{0.5} \cdot 1.01^{0.5} = 2.02$. Hence a <span>&#36;</span>0.08 increase in income increased utility by 0.02, as predicted by the fact that $\lambda = 0.25$.
 
 **QUERY:** Would a change in $p_y$ affect the quantity of $x$ demanded in Equation 4.23? Explain your answer mathematically. Also develop an intuitive explanation based on the notion that the share of income devoted to good $y$ is given by the parameter of the utility function, $\beta$.
 
@@ -349,11 +349,11 @@ $$\begin{aligned} V(p_x, p_y, I) &= \min (x^*, 4y^*) = x^* = \frac{I}{p_x + 0.25
 
 with $p_x = 1, p_y = 4$, and $I = 8$, indirect utility is given by $V = 4$, which is what we calculated before.
 
-**The lump sum principle.** Consider first using the Cobb–Douglas case to illustrate the lump sum principle. Suppose that a tax of \$1 were imposed on good $x$. Equation 4.45 shows that indirect utility in this case would fall from 2 to 1.41 [$= 8/(2 \cdot 2^{0.5} \cdot 2)$]. Because this person chooses $x^* = 2$ with the tax, total tax collections will be \$2. Therefore, an equal-revenue income tax would reduce net income to \$6, and indirect utility would be 1.5 [$= 6/(2 \cdot 1 \cdot 2)$]. Thus, the income tax is a clear improvement in utility over the case where $x$ alone is taxed. The tax on good $x$ reduces utility for two reasons: It reduces a person’s purchasing power, and it biases his or her choices away from good $x$. With income taxation, only the first effect is felt and so the tax is more efficient.[9]
+**The lump sum principle.** Consider first using the Cobb–Douglas case to illustrate the lump sum principle. Suppose that a tax of <span>&#36;</span>1 were imposed on good $x$. Equation 4.45 shows that indirect utility in this case would fall from 2 to 1.41 [$= 8/(2 \cdot 2^{0.5} \cdot 2)$]. Because this person chooses $x^* = 2$ with the tax, total tax collections will be <span>&#36;</span>2. Therefore, an equal-revenue income tax would reduce net income to <span>&#36;</span>6, and indirect utility would be 1.5 [$= 6/(2 \cdot 1 \cdot 2)$]. Thus, the income tax is a clear improvement in utility over the case where $x$ alone is taxed. The tax on good $x$ reduces utility for two reasons: It reduces a person’s purchasing power, and it biases his or her choices away from good $x$. With income taxation, only the first effect is felt and so the tax is more efficient.[9]
 
 > **[Note 9]**　This discussion assumes that there are no incentive effects of income taxation—probably not a good assumption.
 
-　　The fixed-proportions case supports this intuition. In that case, a \$1 tax on good $x$ would reduce indirect utility from 4 to 8/3 [$= 8/(2 + 1)$]. In this case $x^* = 8/3$ and tax collections would be \$8/3. An income tax that collected \$8/3 would leave this consumer with \$16/3 in net income, and that income would yield an indirect utility of $V = 8/3$ [$= (16/3)/(1 + 1)$]. Hence after-tax utility is the same under both the excise and income taxes. The reason the lump sum principle does not hold in this case is that with fixed-proportions utility, the excise tax does not distort choices because this person’s preferences require the goods to be consumed in fixed proportions and the tax will not bias choices away from this outcome.
+　　The fixed-proportions case supports this intuition. In that case, a <span>&#36;</span>1 tax on good $x$ would reduce indirect utility from 4 to 8/3 [$= 8/(2 + 1)$]. In this case $x^* = 8/3$ and tax collections would be <span>&#36;</span>8/3. An income tax that collected <span>&#36;</span>8/3 would leave this consumer with <span>&#36;</span>16/3 in net income, and that income would yield an indirect utility of $V = 8/3$ [$= (16/3)/(1 + 1)$]. Hence after-tax utility is the same under both the excise and income taxes. The reason the lump sum principle does not hold in this case is that with fixed-proportions utility, the excise tax does not distort choices because this person’s preferences require the goods to be consumed in fixed proportions and the tax will not bias choices away from this outcome.
 
 **QUERY:** Both indirect utility functions illustrated here show that a doubling of income and all prices would leave indirect utility unchanged. Explain why you would expect this to be a property of all indirect utility functions. That is, explain why the indirect utility function is homogeneous of degree zero in all prices and income.
 
@@ -397,7 +397,7 @@ If we now interchange the role of utility (which we will now treat as the utilit
 
 $$E(p_x, p_y, U) = 2p_x^{0.5}p_y^{0.5}U. \tag{4.52}$$
 
-Checking this against our former results, now we use a utility target of $U = 2$ with, again, $p_x = 1$ and $p_y = 4$. With these parameters, Equation 4.52 shows that the required minimal expenditures are \$8 ($= 2 \cdot 1^{0.5} \cdot 4^{0.5} \cdot 2$). Not surprisingly, both the primal utility-maximization problem and the dual expenditure-minimization problem are formally identical.
+Checking this against our former results, now we use a utility target of $U = 2$ with, again, $p_x = 1$ and $p_y = 4$. With these parameters, Equation 4.52 shows that the required minimal expenditures are <span>&#36;</span>8 ($= 2 \cdot 1^{0.5} \cdot 4^{0.5} \cdot 2$). Not surprisingly, both the primal utility-maximization problem and the dual expenditure-minimization problem are formally identical.
 
 **Case 2: Fixed proportions.** For the fixed-proportions case, Equation 4.47 gave the indirect utility function as
 
@@ -407,13 +407,13 @@ If we again switch the role of utility and expenditures, we quickly derive the e
 
 $$E(p_x, p_y, U) = (p_x + 0.25p_y)U. \tag{4.54}$$
 
-A check of the hypothetical values used in Example 4.3 ($p_x = 1, p_y = 4, U = 4$) again shows that it would cost \$8 [$= (1 + 0.25 \cdot 4) \cdot 4$] to reach the utility target of 4.
+A check of the hypothetical values used in Example 4.3 ($p_x = 1, p_y = 4, U = 4$) again shows that it would cost <span>&#36;</span>8 [$= (1 + 0.25 \cdot 4) \cdot 4$] to reach the utility target of 4.
 
-**Compensating for a price change.** These expenditure functions allow us to investigate how a person might be compensated for a price change. Specifically, suppose that the price of good $y$ were to increase from \$4 to \$5. This would clearly reduce a person’s utility, so we might ask what amount of monetary compensation would mitigate the harm. Because the expenditure function requires utility to be held constant, it provides a direct estimate of this amount. Specifically, in the Cobb–Douglas case, expenditures would have to be increased from \$8 to \$8.94 ($= 2 \cdot 1^{0.5} \cdot 5^{0.5} \cdot 2$) to provide enough extra purchasing power to precisely compensate for this price increase. With fixed proportions, expenditures would have to be increased from \$8 to \$9 to compensate for the price increase. Hence the compensations are about the same in these simple cases.
+**Compensating for a price change.** These expenditure functions allow us to investigate how a person might be compensated for a price change. Specifically, suppose that the price of good $y$ were to increase from <span>&#36;</span>4 to <span>&#36;</span>5. This would clearly reduce a person’s utility, so we might ask what amount of monetary compensation would mitigate the harm. Because the expenditure function requires utility to be held constant, it provides a direct estimate of this amount. Specifically, in the Cobb–Douglas case, expenditures would have to be increased from <span>&#36;</span>8 to <span>&#36;</span>8.94 ($= 2 \cdot 1^{0.5} \cdot 5^{0.5} \cdot 2$) to provide enough extra purchasing power to precisely compensate for this price increase. With fixed proportions, expenditures would have to be increased from <span>&#36;</span>8 to <span>&#36;</span>9 to compensate for the price increase. Hence the compensations are about the same in these simple cases.
 
-　　There is one important difference between the two examples, however. In the fixed-proportions case, the \$1 of extra compensation simply permits this person to return to his or her previous consumption bundle ($x = 4, y = 1$). That is the only way to restore utility to $U = 4$ for this rigid person. In the Cobb–Douglas case, however, this person will not use the extra compensation to revert to his or her previous consumption bundle. Instead, utility maximization will require that the \$8.94 be allocated so that $x = 4.47$ and $y = 0.894$. This will still provide a utility level of $U = 2$, but this person will economize on the now more expensive good $y$. In the next chapter we will pursue this analysis of the welfare effects of price changes in much greater detail.
+　　There is one important difference between the two examples, however. In the fixed-proportions case, the <span>&#36;</span>1 of extra compensation simply permits this person to return to his or her previous consumption bundle ($x = 4, y = 1$). That is the only way to restore utility to $U = 4$ for this rigid person. In the Cobb–Douglas case, however, this person will not use the extra compensation to revert to his or her previous consumption bundle. Instead, utility maximization will require that the <span>&#36;</span>8.94 be allocated so that $x = 4.47$ and $y = 0.894$. This will still provide a utility level of $U = 2$, but this person will economize on the now more expensive good $y$. In the next chapter we will pursue this analysis of the welfare effects of price changes in much greater detail.
 
-**QUERY:** How should a person be compensated for a price decrease? What sort of compensation would be required if the price of good $y$ fell from \$4 to \$3?
+**QUERY:** How should a person be compensated for a price decrease? What sort of compensation would be required if the price of good $y$ fell from <span>&#36;</span>4 to <span>&#36;</span>3?
 
 ## 4.7 PROPERTIES OF EXPENDITURE FUNCTIONS
 
@@ -457,19 +457,19 @@ Each day Paul, who is in third grade, eats lunch at school. He likes only Twinki
 
 $$\text{utility} = U(t, s) = \sqrt{ts}.$$
 
-a. If Twinkies cost \$0.10 each and soda costs \$0.25 per cup, how should Paul spend the \$1 his mother gives him to maximize his utility?
+a. If Twinkies cost <span>&#36;</span>0.10 each and soda costs <span>&#36;</span>0.25 per cup, how should Paul spend the <span>&#36;</span>1 his mother gives him to maximize his utility?
 
-b. If the school tries to discourage Twinkie consumption by increasing the price to \$0.40, by how much will Paul’s mother have to increase his lunch allowance to provide him with the same level of utility he received in part (a)?
+b. If the school tries to discourage Twinkie consumption by increasing the price to <span>&#36;</span>0.40, by how much will Paul’s mother have to increase his lunch allowance to provide him with the same level of utility he received in part (a)?
 
 **4.2**
 
-a. A young connoisseur has \$600 to spend to build a small wine cellar. She enjoys two vintages in particular: a 2001 French Bordeaux ($w_F$) at \$40 per bottle and a less expensive 2005 California varietal wine ($w_C$) priced at \$8. If her utility is
+a. A young connoisseur has <span>&#36;</span>600 to spend to build a small wine cellar. She enjoys two vintages in particular: a 2001 French Bordeaux ($w_F$) at <span>&#36;</span>40 per bottle and a less expensive 2005 California varietal wine ($w_C$) priced at <span>&#36;</span>8. If her utility is
 
 $$U(w_F, w_C) = w_F^{2/3}w_C^{1/3},$$
 
 then how much of each wine should she purchase?
 
-b. When she arrived at the wine store, this young oenologist discovered that the price of the French Bordeaux had fallen to \$20 a bottle because of a decrease in the value of the euro. If the price of the California wine remains stable at \$8 per bottle, how much of each wine should our friend purchase to maximize utility under these altered conditions?
+b. When she arrived at the wine store, this young oenologist discovered that the price of the French Bordeaux had fallen to <span>&#36;</span>20 a bottle because of a decrease in the value of the euro. If the price of the California wine remains stable at <span>&#36;</span>8 per bottle, how much of each wine should our friend purchase to maximize utility under these altered conditions?
 
 c. Explain why this wine fancier is better off in part (b) than in part (a). How would you put a monetary value on this utility increase?
 
@@ -489,7 +489,7 @@ a. Mr. Odde Ball enjoys commodities $x$ and $y$ according to the utility functio
 
 $$U(x, y) = \sqrt{x^2 + y^2}.$$
 
-Maximize Mr. Ball’s utility if $p_x = \$3, p_y = \$4$, and he has \$50 to spend. *Hint:* It may be easier here to maximize $U^2$ rather than $U$. Why will this not alter your results?
+Maximize Mr. Ball’s utility if $p_x = \$3, p_y = \$4$, and he has <span>&#36;</span>50 to spend. *Hint:* It may be easier here to maximize $U^2$ rather than $U$. Why will this not alter your results?
 
 b. Graph Mr. Ball’s indifference curve and its point of tangency with his budget constraint. What does the graph say about Mr. Ball’s behavior? Have you found a true maximum?
 
@@ -636,7 +636,7 @@ Michele, who has a relatively high income $I$, has altruistic feelings toward So
 
 $$U_1(c_1, c_2) = c_1^{1-a}c_2^{a},$$
 
-where $c_1$ and $c_2$ are Michele and Sofia’s consumption levels, appearing as goods in a standard Cobb–Douglas utility function. Assume that Michele can spend her income either on her own or Sofia’s consumption (through charitable donations) and that \$1 buys a unit of consumption for either (thus, the “prices” of consumption are $p_1 = p_2 = 1$).
+where $c_1$ and $c_2$ are Michele and Sofia’s consumption levels, appearing as goods in a standard Cobb–Douglas utility function. Assume that Michele can spend her income either on her own or Sofia’s consumption (through charitable donations) and that <span>&#36;</span>1 buys a unit of consumption for either (thus, the “prices” of consumption are $p_1 = p_2 = 1$).
 
 a. Argue that the exponent $a$ can be taken as a measure of the degree of Michele’s altruism by providing an interpretation of extremes values $a = 0$ and $a = 1$. What value would make her a perfect altruist (regarding others the same as oneself)?
 
