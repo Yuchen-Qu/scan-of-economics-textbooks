@@ -16,13 +16,14 @@ In this chapter we explore some of the basic elements of the theory of individua
 Many of the formal tools for modeling uncertainty in economic situations were originally developed in the field of mathematical statistics. Some of these tools were reviewed in Chapter 2, and in this chapter we will make a great deal of use of the concepts introduced there. Specifically, four statistical ideas will recur throughout this chapter.
 
 - **Random variable:** A random variable is a variable that records, in numerical form, the possible outcomes from some random event.[1]
+
+> **[Note 1]**　When it is necessary to distinguish between random variables and nonrandom variables, we will use the notation $\tilde{x}$ to denote the fact that the variable $x$ is random in that it takes on a number of potential randomly determined outcomes. Often, however, it will not be necessary to make the distinction because randomness will be clear from the context of the problem.
+
 - **Probability density function (PDF):** A function $f(x)$ that shows the probabilities associated with the possible outcomes from a random variable.
 - **Expected value of a random variable:** The outcome of a random variable that will occur “on average.” The expected value is denoted by $E(x)$. If $x$ is a discrete random variable with $n$ outcomes, then $E(x) = \sum_{i=1}^n x_i f(x_i)$. If $x$ is a continuous random variable, then $E(x) = \int_{-\infty}^{+\infty} x f(x)\,dx$.
 - **Variance and standard deviation of a random variable:** These concepts measure the dispersion of a random variable about its expected value. In the discrete case, $\operatorname{Var}(x) = \sigma_x^2 = \sum_{i=1}^n [x_i - E(x)]^2 f(x_i)$; in the continuous case, $\operatorname{Var}(x) = \sigma_x^2 = \int_{-\infty}^{+\infty} [x - E(x)]^2 f(x)\,dx$. The standard deviation is the square root of the variance.
 
 As we shall see, all these concepts will come into play when we begin looking at the decision-making process of a person faced with a number of uncertain outcomes that can be conceptually represented by a random variable.
-
-> **[Note 1]**　When it is necessary to distinguish between random variables and nonrandom variables, we will use the notation $\tilde{x}$ to denote the fact that the variable $x$ is random in that it takes on a number of potential randomly determined outcomes. Often, however, it will not be necessary to make the distinction because randomness will be clear from the context of the problem.
 
 ## 7.2 FAIR GAMBLES AND THE EXPECTED UTILITY HYPOTHESIS
 
@@ -96,8 +97,6 @@ Among many contributions relevant to Part 3 of our text, in their book *The Theo
 > **[Note 5]**　J. von Neumann and O. Morgenstern, *The Theory of Games and Economic Behavior* (Princeton, NJ: Princeton University Press, 1944). The axioms of rationality in uncertain situations are discussed in the book's appendix.
 >
 > **[Note 6]**　For a discussion of some of the issues raised in the debate over the von Neumann–Morgenstern axioms, especially the assumption of independence, see C. Gollier, *The Economics of Risk and Time* (Cambridge, MA: MIT Press, 2001), chap. 1.
->
-> **[Note 7]**　Technically, a von Neumann–Morgenstern utility index is unique only up to a choice of scale and origin—that is, only up to a “linear transformation.” This requirement is more stringent than the requirement that a utility function be unique up to a monotonic transformation.
 
 ### 7.4.1 The von Neumann–Morgenstern utility index
 
@@ -108,6 +107,8 @@ $$U(x_1) = 0,\qquad U(x_n) = 1, \tag{7.9}$$
 but any other pair of numbers would do equally well.[7] Using these two values of utility, the point of the von Neumann–Morgenstern theorem is to show that a reasonable way exists to assign specific utility numbers to the other prizes available. Suppose that we choose any other prize, say, $x_i$. Consider the following experiment. Ask the individual to state the probability, say, $\pi_i$, at which he or she would be indifferent between $x_i$ with certainty, and a gamble offering prizes of $x_n$ with probability $\pi_i$ and $x_1$ with probability $1 - \pi_i$. It seems reasonable (although this is the most problematic assumption in the von Neumann–Morgenstern approach) that such a probability will exist: The individual will always be indifferent between a gamble and a sure thing, provided that a high enough probability of winning the best prize is offered. It also seems likely that $\pi_i$ will be higher the more desirable $x_i$ is; the better $x_i$ is, the better the chance of winning $x_n$ must be to get the individual to gamble. Therefore, the probability $\pi_i$ measures how desirable the prize $x_i$ is. In fact, the von Neumann–Morgenstern technique defines the utility of $x_i$ as the expected utility of the gamble that the individual considers equally desirable to $x_i$:
 
 $$U(x_i) = \pi_i U(x_n) + (1 - \pi_i)U(x_1). \tag{7.10}$$
+
+> **[Note 7]**　Technically, a von Neumann–Morgenstern utility index is unique only up to a choice of scale and origin—that is, only up to a “linear transformation.” This requirement is more stringent than the requirement that a utility function be unique up to a monotonic transformation.
 
 Because of our choice of scale in Equation 7.9, we have
 
@@ -231,9 +232,9 @@ In the study of economic choices in risky situations, it is sometimes convenient
 
 $$r(W) = -\frac{U''(W)}{U'(W)}. \tag{7.24}$$
 
-Because the distinguishing feature of risk-averse individuals is a diminishing marginal utility of wealth [$U''(W) < 0$], Pratt's measure is positive in such cases. The measure is invariant with respect to linear transformations of the utility function, and therefore not affected by which particular von Neumann–Morgenstern ordering is used.
-
 > **[Note 11]**　J. W. Pratt, “Risk Aversion in the Small and in the Large,” *Econometrica* (January/April 1964): 122–36.
+
+Because the distinguishing feature of risk-averse individuals is a diminishing marginal utility of wealth [$U''(W) < 0$], Pratt's measure is positive in such cases. The measure is invariant with respect to linear transformations of the utility function, and therefore not affected by which particular von Neumann–Morgenstern ordering is used.
 
 ### 7.6.1 Risk aversion and insurance premiums
 
@@ -565,9 +566,9 @@ Examining utility-maximizing choices among contingent commodities proceeds forma
 
 $$E[U(W)] = (1 - \pi)U(W_g) + \pi U(W_b). \tag{7.57}$$
 
-This is the magnitude this individual seeks to maximize given his or her initial wealth, $W_0$.
-
 > **[Note 22]**　This assumption is untenable in circumstances where utility of wealth depends on the state of the world. For example, the utility provided by a given level of wealth may differ depending on whether an individual is “sick” or “healthy.” We will not pursue such complications here, however. For most of our analysis, utility is assumed to be concave in wealth: $U'(W) > 0$, $U''(W) < 0$.
+
+This is the magnitude this individual seeks to maximize given his or her initial wealth, $W_0$.
 
 ### 7.12.3 Prices of contingent commodities
 
@@ -605,9 +606,9 @@ or[23]
 
 $$W_g = W_b. \tag{7.62}$$
 
-Hence this individual, when faced with fair markets in contingent claims on wealth, will be risk averse and will choose to ensure that he or she has the same level of wealth regardless of which state occurs.
-
 > **[Note 23]**　This step requires that utility be state independent and that $U'(W) > 0$.
+
+Hence this individual, when faced with fair markets in contingent claims on wealth, will be risk averse and will choose to ensure that he or she has the same level of wealth regardless of which state occurs.
 
 ### 7.12.6 A graphic analysis
 

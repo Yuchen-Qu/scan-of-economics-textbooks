@@ -15,6 +15,8 @@ In Chapter 13 we looked briefly at a few problems that may interfere with the al
 
 Externalities occur because economic actors have effects on third parties that are not reflected in market transactions. Chemical makers spewing toxic fumes on their neighbors, jet planes waking up people, and motorists littering the highway are, from an economic point of view, all engaging in the same sort of activity: They are having a direct effect on the well-being of others that is outside market channels. Such activities might be contrasted to the direct effects of markets. When I choose to purchase a loaf of bread, for example, I (perhaps imperceptibly) increase the price of bread generally, and that may affect the well-being of other bread buyers. But such effects, because they are reflected in market prices, are not externalities and do not affect the market’s ability to allocate resources efficiently.[1] Rather, the increase in the price of bread that results from my increased purchase is an accurate reflection of societal preferences, and the price increase helps ensure that the right mix of products is produced. That is not the case for toxic chemical discharges, jet noise, or litter. In these cases, market prices (of chemicals, air travel, or disposable containers) may not accurately reflect actual social costs because they may take no account of the damage being done to third parties. Information being conveyed by market prices is fundamentally inaccurate, leading to a misallocation of resources.
 
+> **[Note 1]**　Sometimes effects of one economic agent on another that take place through the market system are termed *pecuniary* externalities to differentiate such effects from the *technological* externalities we are discussing. Here the use of the term externalities will refer only to the latter type, because these are the only type with consequences for the efficiency of resource allocation by competitive markets.
+
 As a summary, then, we have developed the following definition.
 
 **DEFINITION　Externality.** An *externality* occurs whenever the activities of one economic actor affect the activities of another in ways that are not reflected in market transactions.
@@ -29,9 +31,13 @@ $$y = f(k, l; x), \tag{19.1}$$
 
 where $x$ appears to the right of the semicolon to show that it is an effect on production over which the $y$-entrepreneur has no control.[2] As an example, suppose the two firms are located on a river, with firm $y$ being downstream from $x$. Suppose firm $x$ pollutes the river in its productive process. Then the output of firm $y$ may depend not only on the level of inputs it uses itself but also on the amount of pollutants flowing past its factory. The level of pollutants, in turn, is determined by the output of firm $x$. In the production function shown by Equation 19.1, the output of firm $x$ would have a negative marginal physical productivity $\partial y/\partial x < 0$. Increases in $x$ output would cause less $y$ to be produced. In the next section we return to analyze this case more fully, since it is representative of most simple types of externalities.
 
+> **[Note 2]**　We will find it necessary to redefine the assumption of “no control” considerably as the analysis of this chapter proceeds.
+
 ### 19.1.2 Beneficial externalities
 
 The relationship between two firms may be beneficial. Most examples of such positive externalities are rather bucolic in nature. Perhaps the most famous, proposed by J. Meade, involves two firms, one producing honey (raising bees) and the other producing apples.[3] Because the bees feed on apple blossoms, an increase in apple production will improve productivity in the honey industry. The beneficial effects of having well-fed bees are a positive externality to the beekeeper. In the notation of Equation 19.1, $\partial y/\partial x$ would now be positive. In the usual perfectly competitive case, the productive activities of one firm have no direct effect on those of other firms: $\partial y/\partial x = 0$.
+
+> **[Note 3]**　J. Meade, “External Economies and Diseconomies in a Competitive Situation,” *Economic Journal* 62 (March 1952): 54–67.
 
 ### 19.1.3 Externalities in consumption
 
@@ -175,12 +181,6 @@ Suppose that increases in $Q$ cause harm to third parties, a negative externalit
 
 Panel (b) illustrates the case of a positive externality. The positive externality may arise when the good’s production enhances the production of other goods, as with the example of a honey producer’s bees pollinating nearby orchard’s trees. The positive externality may arise when the consumption of a good directly benefits other people, such as a fresh coat of paint on a house contributing to the overall beauty of a neighborhood, enjoyed by all the homeowners in that location. However the positive externality is generated, the resulting social marginal benefit from output of the good, shown as the $SMB(Q)$ curve, will exceed $P(Q)$. In this context, it is useful to think of $P(Q)$ as the benefit of the consumer making the marginal buying decision, in other words the marginal private benefit function. The competitive price $P_c$ reflecting the marginal private benefit at output $Q_c$ lies below the full social marginal benefit at $Q_c$. Therefore, the competitive output is less than the socially optimal output $Q_s$ in the panel (b) case of a positive externality.
 
-> **[Note 1]**　Sometimes effects of one economic agent on another that take place through the market system are termed *pecuniary* externalities to differentiate such effects from the *technological* externalities we are discussing. Here the use of the term externalities will refer only to the latter type, because these are the only type with consequences for the efficiency of resource allocation by competitive markets.
-
-> **[Note 2]**　We will find it necessary to redefine the assumption of “no control” considerably as the analysis of this chapter proceeds.
-
-> **[Note 3]**　J. Meade, “External Economies and Diseconomies in a Competitive Situation,” *Economic Journal* 62 (March 1952): 54–67.
-
 ## 19.4 SOLUTIONS TO NEGATIVE EXTERNALITY PROBLEMS
 
 Incentive-based solutions to the harm from negative externalities start from the basic observation that output of the externality-producing activity is too high under a market-determined equilibrium. Perhaps the first economist to provide a complete analysis of this distortion was A. C. Pigou, who in the 1920s suggested that the most direct solution would simply be to tax the externality-creating entity.[4] All incentive-based solutions to the externality problem stem from this basic insight.[5] For concreteness, this section takes the case of a negative externality. Analogous arguments apply to the case of a positive externality. The overproduction problem becomes an underproduction problem, the tax solution becomes a subsidy, and so forth, but the economic logic remains the same.
@@ -247,6 +247,8 @@ Equation 19.31 makes clear that the equilibrium solution to pricing in the pollu
 
 In a famous 1960 paper, Ronald Coase showed that the key feature of the pollution rights equilibrium is that these rights be well defined and tradable with zero transaction costs.[6] The initial assignment of rights is irrelevant because subsequent trading will always yield the same efficient equilibrium. In our example we initially assigned the rights to firm $y$, allowing that firm to trade them away to firm $x$ for a per-unit fee $r$. If the rights had been assigned to firm $x$ instead, that firm still would have to impute some cost to using these rights themselves rather than selling them to firm $y$. This calculation, in combination with firm $y$’s decision about how many such rights to buy, will again yield an efficient result.
 
+> **[Note 6]**　R. Coase, “The Problem of Social Cost,” *Journal of Law and Economics* 3 (October 1960): 1–44.
+
 To illustrate the Coase result, assume that firm $x$ is given $x^T$ rights to produce (and to pollute). It can choose to use some of these to support its own production ($x$), or it may sell some to firm $y$ (an amount given by $x^T - x$). Gross profits for $x$ are given by
 
 $$\pi_x = p_x x + r(x^T - x) = (p_x - r)x + rx^T \tag{19.32}$$
@@ -258,8 +260,6 @@ $$\pi_y = p_y g(l_y, x) - r(x^T - x). \tag{19.33}$$
 Clearly, profit maximization in this situation will lead to precisely the same solution as in the case where firm $y$ was assigned the rights. Because the overall total number of rights ($x^T$) is a constant, the first-order conditions for a maximum will be exactly the same in the two cases. This independence of initial rights assignment is usually referred to as the Coase theorem.
 
 Although the results of the Coase theorem may seem counterintuitive (how can the level of pollution be independent of who initially owns the rights?), it is in reality nothing more than the assertion that, in the absence of impediments to making bargains, all mutually beneficial transactions will be completed. When transaction costs are high or when information is asymmetric, initial rights assignments *will* matter because the sorts of trading implied by the Coase theorem may not occur. Therefore, it is the limitations of the Coase theorem that provide the most interesting opportunities for further analysis. This analysis has been especially far reaching in the field of law and economics,[7] where the theorem has been applied to such topics as tort liability laws, contract law, and product safety legislation (see Problem 19.4).
-
-> **[Note 6]**　R. Coase, “The Problem of Social Cost,” *Journal of Law and Economics* 3 (October 1960): 1–44.
 
 > **[Note 7]**　The classic text is R. A. Posner, *Economic Analysis of Law*, 4th ed. (Boston: Little, Brown, 1992). A more mathematical approach is T. J. Miceli, *Economics of the Law* (New York: Oxford University Press, 1997).
 
@@ -285,13 +285,13 @@ A second property that characterizes public goods is nonrivalry. A nonrival good
 
 The concepts of nonexclusion and nonrivalry are in some ways related. Many nonexclusive goods are also nonrival. National defense and mosquito control are two examples of goods for which exclusion is not possible and additional consumption takes place at zero marginal cost. Many other instances might be suggested. The concepts, however, are not identical: Some goods may possess one property but not the other. For example, it is impossible (or at least very costly) to exclude some fishing boats from ocean fisheries, yet the arrival of another boat clearly imposes social costs in the form of a reduced catch for all concerned. Similarly, use of a bridge during off-peak hours may be nonrival, but it is possible to exclude potential users by erecting toll booths. Table 19.1 presents a cross-classification of goods by their possibilities for exclusion and their rivalry. Several examples of goods that fit into each of the categories are provided. Many of the examples, other than those in the upper left corner of the table (exclusive and rival private goods), are often produced by governments. That is especially the case for nonexclusive goods because, as we shall see, it is difficult to develop ways of paying for such goods other than through compulsory taxation. Nonrival goods often are privately produced (there are, after all, private bridges, swimming pools, and highways that consumers must pay to use) as long as nonpayers can be excluded from consuming them.[8] Still, we will use the following stringent definition, which requires both conditions.
 
+> **[Note 8]**　Nonrival goods that permit imposition of an exclusion mechanism are sometimes referred to as club goods, because provision of such goods might be organized along the lines of private clubs. Such clubs might then charge a “membership” fee and permit unlimited use by members. The optimal size of a club is determined by the economies of scale present in the production process for the club good. For an analysis, see R. Cornes and T. Sandler, *The Theory of Externalities, Public Goods, and Club Goods* (Cambridge: Cambridge University Press, 1986).
+
 **DEFINITION　Public good.** A good is a (pure) *public good* if, once produced, no one can be excluded from benefiting from its availability and if the good is nonrival—the marginal cost of an additional consumer is zero.
 
 ![Table 19.1](../images/chapter19/table19-1-typology-public-private-goods.png)
 
 *Table 19.1　Examples Showing the Typology of Public and Private Goods*
-
-> **[Note 8]**　Nonrival goods that permit imposition of an exclusion mechanism are sometimes referred to as club goods, because provision of such goods might be organized along the lines of private clubs. Such clubs might then charge a “membership” fee and permit unlimited use by members. The optimal size of a club is determined by the economies of scale present in the production process for the club good. For an analysis, see R. Cornes and T. Sandler, *The Theory of Externalities, Public Goods, and Club Goods* (Cambridge: Cambridge University Press, 1986).
 
 ## 19.6 PUBLIC GOODS AND RESOURCE ALLOCATION
 
@@ -403,6 +403,8 @@ An important conceptual solution to the public goods problem was first suggested
 
 $$U^A(x, g(\bar{l}_A - \alpha_A f^{-1}(x))). \tag{19.50}$$
 
+> **[Note 10]** Excerpts from Lindahl’s writings are contained in R. A. Musgrave and A. T. Peacock, Eds., *Classics in the Theory of Public Finance* (London: MacMillan, 1958).
+
 The first-order condition for this utility-maximizing choice of $x$ is given by
 
 $$U_x^A - \alpha_A U_y^A g'\left(\frac{1}{f'}\right) = 0 \tag{19.51}$$
@@ -418,8 +420,6 @@ $$MRS^B = \alpha_B RPT. \tag{19.53}$$
 An equilibrium would then occur where $\alpha_A + \alpha_B = 1$, where the level of public goods expenditure favored by the two individuals precisely generates enough in tax contributions to pay for it. For in that case,
 
 $$MRS^A + MRS^B = (\alpha_A + \alpha_B)RPT = RPT, \tag{19.54}$$
-
-> **[Note 10]** Excerpts from Lindahl’s writings are contained in R. A. Musgrave and A. T. Peacock, Eds., *Classics in the Theory of Public Finance* (London: MacMillan, 1958).
 
 and this equilibrium would be efficient (see Equation 19.40). Hence, at least on a conceptual level, the Lindahl approach solves the public good problem. Presenting each person with the equilibrium tax share “price” will lead him or her to opt for the efficient level of public goods production.
 
@@ -479,9 +479,9 @@ Consider a vote between options A and B. Here option A would win, because it is 
 
 Condorcet’s voting paradox arises because there is a degree of irreconcilability in the preferences of voters. Therefore, one might ask whether restrictions on the types of preferences allowed could yield situations where equilibrium voting outcomes are more likely. A fundamental result about this probability was discovered by Duncan Black in 1948.[12] Black showed that equilibrium voting outcomes always occur in cases where the issue being voted upon is one-dimensional (such as how much to spend on a public good) and where voters’ preferences are “single peaked.” To understand what the notion of single peaked means, consider again Condorcet’s paradox. In Figure 19.4 we illustrate the preferences that gave rise to the paradox by assigning hypothetical utility levels to options A, B, and C that are consistent with the preferences recorded in Table 19.2. For Smith and Jones, preferences are single peaked: As levels of public goods expenditures increase, there is only one local utility-maximizing choice (A for Smith, B for Jones). Fudd’s preferences, on the other hand, have two local maxima (A and C). It is these preferences that produced the cyclical voting pattern. If instead Fudd had the preferences represented by the dashed line in Figure 19.4 (where now C is the only local utility maximum), then there would be no paradox. In this case, option B would be chosen because that option would defeat both A and C by votes of 2 to 1. Here B is the preferred choice of the “median” voter (Jones), whose preferences are “between” the preferences of Smith and the revised preferences of Fudd.
 
-Black’s result is quite general and applies to any number of voters. If choices are unidimensional[13] and if preferences are single peaked, then majority rule will result in the selection of the project that is most favored by the median voter. Hence, that voter’s preferences
-
 > **[Note 12]** D. Black, “On the Rationale of Group Decision Making,” *Journal of Political Economy* (February 1948): 23–34.
+
+Black’s result is quite general and applies to any number of voters. If choices are unidimensional[13] and if preferences are single peaked, then majority rule will result in the selection of the project that is most favored by the median voter. Hence, that voter’s preferences
 
 > **[Note 13]** The result can be generalized a bit to deal with multidimensional policies if individuals can be characterized in their support for such policies along a single dimension.
 
@@ -533,6 +533,8 @@ Although the median voter theorem permits a number of interesting positive predi
 
 $$SW = \sum_{i=1}^{n} U_i = \sum_{i=1}^{n}\left[\left(y^A - \frac{g}{n}\right)\frac{y_i}{y^A} + f(g)\right] = n y^A - g + n f(g). \tag{19.62}$$
 
+> **[Note 14]** Although they might if the benefits of $g$ were also proportional to income.
+
 The optimal choice for $g$ is then found by differentiation:
 
 $$\frac{dSW}{dg} = -1 + n f_g = 0,$$
@@ -542,8 +544,6 @@ or
 $$g^* = f_g^{-1}\left(\frac{1}{n}\right) = f_g^{-1}\left[\left(\frac{1}{n}\right)\left(\frac{y^A}{y^A}\right)\right], \tag{19.63}$$
 
 which shows that a utilitarian choice would opt for the level of $g$ favored by the voter with average income. That output of $g$ would be smaller than that favored by the median voter because $y^m < y^A$. In Example 19.6 we take this analysis a bit further by showing how it might apply to governmental transfer policy.
-
-> **[Note 14]** Although they might if the benefits of $g$ were also proportional to income.
 
 **Example 19.6　Voting for Redistributive Taxation**
 
@@ -561,9 +561,13 @@ To capture such incentive effects, assume[15] that each person’s income has tw
 
 $$U_i = (1 - t)[y_i(t) + z_i] + b. \tag{19.66}$$
 
+> **[Note 15]** What follows represents a much simplified version of a model first developed by T. Romer in “Individual Welfare, Majority Voting, and the Properties of a Linear Income Tax,” *Journal of Public Economics* (December 1978): 163–68.
+
 Assuming that each person first optimizes over those variables (such as labor supply) that affect $y_i(t)$, the first-order condition[16] for a maximum in his or her political decisions about $t$ and $b$ then becomes (using the government budget constraint in Equation 19.65)
 
 $$\frac{dU_i}{dt} = -z_i + t \frac{d y^A}{dt} = 0. \tag{19.67}$$
+
+> **[Note 16]** Equation 19.67 can be derived from 19.66 through differentiation and by recognizing that $dy_i/dt = 0$ because of the assumption of individual optimization.
 
 Hence for voter $i$ the optimal redistributive tax rate is given by
 
@@ -577,10 +581,6 @@ Because both $z_m$ and $dy^A/dt$ are negative, this rate of taxation will be pos
 
 **QUERY:** Would progressive taxation be more likely to raise or lower $t^*$ in this model?
 
-> **[Note 15]** What follows represents a much simplified version of a model first developed by T. Romer in “Individual Welfare, Majority Voting, and the Properties of a Linear Income Tax,” *Journal of Public Economics* (December 1978): 163–68.
-
-> **[Note 16]** Equation 19.67 can be derived from 19.66 through differentiation and by recognizing that $dy_i/dt = 0$ because of the assumption of individual optimization.
-
 ## 19.10 VOTING MECHANISMS
 
 The problems involved in majority rule voting arise in part because such voting is simply not informative enough to provide accurate appraisals of how people value public goods. This situation is in some ways similar to some of the models of asymmetric information examined in the previous chapter. Here voters are more informed than is the government about the value they place on various tax-spending packages. Resource allocation would be improved if mechanisms could be developed that encourage people to be more accurate in what they reveal about these values. In this section we examine two such mechanisms. Both are based on the basic insight from Vickrey second-price auctions (see Chapter 18) that incorporating information about other bidders’ valuations into decision-makers’ calculations can yield a greater likelihood of revealing truthful valuations.
@@ -591,6 +591,8 @@ In a 1973 paper, T. Groves proposed a way to incorporate the Vickrey insight int
 
 $$t_i = \sum_{j \neq i}\tilde v_j. \tag{19.70}$$
 
+> **[Note 17]**　T. Groves, “Incentives in Teams,” *Econometrica* (July 1973): 617–31.
+
 where $\tilde v_j$ represents the valuation reported by person $j$ and the summation is taken over all individuals other than person $i$. If the project is not undertaken, then no transfers are made.
 
 Given this setup, the problem for voter $i$ is to choose his or her reported net valuation so as to maximize utility, which is given by
@@ -598,8 +600,6 @@ Given this setup, the problem for voter $i$ is to choose his or her reported net
 $$utility = v_i + t_i = v_i + \sum_{j \neq i}\tilde v_j. \tag{19.71}$$
 
 Since the project will be undertaken only if $\sum_{i=1}^{n}\tilde v_i \ge 0$, and since each person will wish the project to be undertaken only if it increases utility (i.e., $v_i + \sum_{j \neq i}\tilde v_j > 0$), it follows that a utility-maximizing strategy is to set $\tilde v_i = v_i$. Hence, the Groves mechanism encourages each person to be truthful in his or her reporting of valuations for the project.
-
-> **[Note 17]**　T. Groves, “Incentives in Teams,” *Econometrica* (July 1973): 617–31.
 
 ### 19.10.2 The Clarke mechanism
 

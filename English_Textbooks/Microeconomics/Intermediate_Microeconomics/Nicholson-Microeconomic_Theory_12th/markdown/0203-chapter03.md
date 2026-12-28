@@ -35,17 +35,17 @@ One way to begin an analysis of individuals’ choices is to state a basic set o
 
 Given the assumptions of completeness, transitivity, and continuity, it is possible to show formally that people are able to rank all possible situations from the least desirable to the most desirable ones.[1] Following the terminology introduced by the nineteenth-century political theorist Jeremy Bentham, economists call this ranking *utility*.[2] We also will follow Bentham by saying that more desirable situations offer more utility than do less desirable ones. That is, if a person prefers situation A to situation B, we would say that the utility assigned to option A, denoted by $U(A)$, exceeds the utility assigned to B, $U(B)$.
 
+> **[Note 1]**　These properties and their connection to representation of preferences by a utility function are discussed in detail in Andreu Mas-Colell, Michael D. Whinston, and Jerry R. Green, *Microeconomic Theory* (New York: Oxford University Press, 1995).
+>
+> **[Note 2]**　J. Bentham, *Introduction to the Principles of Morals and Legislation* (London: Hafner, 1848).
+
 ### 3.2.1 Nonuniqueness of utility measures
 
 We might even attach numbers to these utility rankings; however, these numbers will not be unique. Any set of numbers we arbitrarily assign that accurately reflects the original preference ordering will imply the same set of choices. It makes no difference whether we say that $U(A) = 5$ and $U(B) = 4$ or that $U(A) = 1{,}000{,}000$ and $U(B) = 0.5$. In both cases the numbers imply that A is preferred to B. In technical terms, our notion of utility is defined only up to an order-preserving (“monotonic”) transformation.[3] Any set of numbers that accurately reflects a person’s preference ordering will do. Consequently, it makes no sense to ask “how much more is A preferred than B?” because that question has no unique answer. Surveys that ask people to rank their “happiness” on a scale of 1 to 10 could just as well use a scale of 7 to 1,000,000. We can only hope that a person who reports he or she is a “6” on the scale one day and a “7” on the next day is indeed happier on the second day. Therefore, utility rankings are like the ordinal rankings of restaurants or movies using one, two, three, or four stars. They simply record the relative desirability of commodity bundles.
 
-　　This lack of uniqueness in the assignment of utility numbers also implies that it is not possible to compare utilities of different people. If one person reports that a steak dinner provides a utility of “5” and another person reports that the same dinner offers a utility of “100,” we cannot say which individual values the dinner more because they could be using different scales. Similarly, we have no way of measuring whether a move from situation A to situation B provides more utility to one person or another. Nonetheless, as we will see, economists can say quite a bit about utility rankings by examining what people voluntarily choose to do.
-
-> **[Note 1]**　These properties and their connection to representation of preferences by a utility function are discussed in detail in Andreu Mas-Colell, Michael D. Whinston, and Jerry R. Green, *Microeconomic Theory* (New York: Oxford University Press, 1995).
->
-> **[Note 2]**　J. Bentham, *Introduction to the Principles of Morals and Legislation* (London: Hafner, 1848).
->
 > **[Note 3]**　We can denote this idea mathematically by saying that any numerical utility ranking ($U$) can be transformed into another set of numbers by the function $F$ providing that $F(U)$ is order preserving. This can be ensured if $F'(U) > 0$. For example, the transformation $F(U) = U^2$ is order preserving as is the transformation $F(U) = \ln\, U$. At some places in the text and problems we will find it convenient to make such transformations to make a particular utility ranking easier to analyze.
+
+　　This lack of uniqueness in the assignment of utility numbers also implies that it is not possible to compare utilities of different people. If one person reports that a steak dinner provides a utility of “5” and another person reports that the same dinner offers a utility of “100,” we cannot say which individual values the dinner more because they could be using different scales. Similarly, we have no way of measuring whether a move from situation A to situation B provides more utility to one person or another. Nonetheless, as we will see, economists can say quite a bit about utility rankings by examining what people voluntarily choose to do.
 
 ### 3.2.2 The ceteris paribus assumption
 
@@ -161,6 +161,8 @@ Combinations A and D lie on the same indifference curve and therefore are equall
 
 An alternative way of stating the principle of a diminishing marginal rate of substitution uses the mathematical notion of a convex set. A set of points is said to be *convex* if any two points within the set can be joined by a straight line that is contained completely within the set. The assumption of a diminishing *MRS* is equivalent to the assumption that all combinations of $x$ and $y$ that are preferred or indifferent to a particular combination $x^*$, $y^*$ form a convex set.[4] This is illustrated in Figure 3.5a, where all combinations preferred or indifferent to $x^*$, $y^*$ are in the shaded area. Any two of these combinations—say, $x_1$, $y_1$ and $x_2$, $y_2$—can be joined by a straight line also contained in the shaded area. In Figure 3.5b this is not true. A line joining $x_1$, $y_1$ and $x_2$, $y_2$ passes outside the shaded area. Therefore, the indifference curve through $x^*$, $y^*$ in Figure 3.5b does not obey the assumption of a diminishing *MRS* because the set of points preferred or indifferent to $x^*$, $y^*$ is not convex.
 
+> **[Note 4]**　This definition is equivalent to assuming that the utility function is quasi-concave. Such functions were discussed in Chapter 2, and we shall return to examine them in the next section. Sometimes the term *strict quasi-concavity* is used to rule out the possibility of indifference curves having linear segments. We generally will assume strict quasi-concavity, but in a few places we will illustrate the complications posed by linear portions of indifference curves.
+
 ![Figure 3.5](../images/chapter3/fig3-5-convexity-as-diminishing-mrs.png)
 
 *Figure 3.5　The Notion of Convexity as an Alternative Definition of a Diminishing MRS*
@@ -171,15 +173,13 @@ In (a) the indifference curve is *convex* (any line joining two points above $U_
 
 By using the notion of convexity, we can show that individuals prefer some balance in their consumption. Suppose that an individual is indifferent between the combinations $x_1$, $y_1$ and $x_2$, $y_2$. If the indifference curve is strictly convex, then the combination $(x_1 + x_2)/2$, $(y_1 + y_2)/2$ will be preferred to either of the initial combinations.[5] Intuitively, “well-balanced” bundles of commodities are preferred to bundles that are heavily weighted toward one commodity. This is illustrated in Figure 3.6. Because the indifference curve is assumed to be convex, all points on the straight line joining $(x_1, y_1)$ and $(x_2, y_2)$ are preferred to these initial points. Therefore, this will be true of the point $(x_1 + x_2)/2$, $(y_1 + y_2)/2$, which lies at the midpoint of such a line. Indeed, any proportional combination of the two indifferent bundles of goods will be preferred to the initial bundles because it will represent a more balanced combination. Thus, strict convexity is equivalent to the assumption of a diminishing *MRS*. Both assumptions rule out the possibility of an indifference curve being straight over any portion of its length.
 
+> **[Note 5]**　In the case in which the indifference curve has a linear segment, the individual will be indifferent among all three combinations.
+
 ![Figure 3.6](../images/chapter3/fig3-6-balanced-bundles-preferred.png)
 
 *Figure 3.6　Balanced Bundles of Goods Are Preferred to Extreme Bundles*
 
 If indifference curves are convex (if they obey the assumption of a diminishing *MRS*), then the line joining any two points that are indifferent will contain points preferred to either of the initial combinations. Intuitively, balanced bundles are preferred to unbalanced ones.
-
-> **[Note 4]**　This definition is equivalent to assuming that the utility function is quasi-concave. Such functions were discussed in Chapter 2, and we shall return to examine them in the next section. Sometimes the term *strict quasi-concavity* is used to rule out the possibility of indifference curves having linear segments. We generally will assume strict quasi-concavity, but in a few places we will illustrate the complications posed by linear portions of indifference curves.
->
-> **[Note 5]**　In the case in which the indifference curve has a linear segment, the individual will be indifferent among all three combinations.
 
 **Example 3.1　Utility and the _MRS_**
 
@@ -245,14 +245,14 @@ $$MRS = -\frac{dy}{dx} = \frac{U_x}{U_y} = \frac{6 \text{ utils per unit } x}{2 
 
 Notice that the utility measure used here (utils) drops out in making this computation and what remains is purely in terms of the units of the two goods. This shows that the *MRS* at a particular combination of goods will be unchanged no matter what specific utility ranking is used.[6]
 
+> **[Note 6]**　More formally, let $F[U(x, y)]$ be any monotonic transformation of the utility function with $F'(U) > 0$. With this new utility ranking the *MRS* is given by $MRS = \dfrac{\partial F/\partial x}{\partial F/\partial y} = \dfrac{F'(U)\,U_x}{F'(U)\,U_y} = \dfrac{U_x}{U_y}$, which is the same as the *MRS* for the original utility function.
+
 ### 3.4.2 Convexity of Indifference Curves
 
 In Chapter 1 we described how economists were able to resolve the water–diamond paradox by proposing that the price of water is low because one more gallon provides relatively little in terms of increased utility. Water is (for the most part) plentiful; therefore, its marginal utility is low. Of course, in a desert, water would be scarce and its marginal utility (and price) could be high. Thus, one might conclude that the marginal utility associated with water consumption decreases as more water is consumed—in formal terms, the second (partial) derivative of the utility function (i.e., $U_{xx} = \partial^2 U/\partial x^2$) should be negative.
 
 　　Intuitively it seems that this commonsense idea should also explain why indifference curves are convex. The fact that people are increasingly less willing to part with good $y$ to get more $x$ (while holding utility constant) seems to refer to the same phenomenon—that people do not want too much of any one good. Unfortunately, the precise connection between diminishing marginal utility and a diminishing *MRS* is complex, even in the two-good case. As we showed in Chapter 2, a function will (by definition) have convex indifference curves, providing it is quasi-concave. But the conditions required for quasi-concavity are messy, and the assumption of diminishing marginal utility (i.e., negative second-order partial derivatives) will not ensure that they hold.[7] Still, as we shall see, there are good reasons for assuming that utility functions (and many other functions used in microeconomics) are quasi-concave; thus, we will not be too concerned with situations in which they are not.
 
-> **[Note 6]**　More formally, let $F[U(x, y)]$ be any monotonic transformation of the utility function with $F'(U) > 0$. With this new utility ranking the *MRS* is given by $MRS = \dfrac{\partial F/\partial x}{\partial F/\partial y} = \dfrac{F'(U)\,U_x}{F'(U)\,U_y} = \dfrac{U_x}{U_y}$, which is the same as the *MRS* for the original utility function.
->
 > **[Note 7]**　Specifically, for the function $U(x, y)$ to be quasi-concave the following condition must hold (see Equation 2.114): $U_{xx}U_y^2 - 2U_{xy}U_xU_y + U_{yy}U_x^2 < 0$. The assumptions that $U_{xx}, U_{yy} < 0$ will not ensure this. One must also be concerned with the sign of the cross partial derivative $U_{xy}$.
 
 **Example 3.2　Showing Convexity of Indifference Curves**
@@ -270,6 +270,8 @@ $$U^*(x, y) = \ln\,[U(x, y)] = 0.5 \ln\, x + 0.5 \ln\, y. \tag{3.19}$$
 $$MRS = \frac{\partial U^*/\partial x}{\partial U^*/\partial y} = \frac{0.5/x}{0.5/y} = \frac{y}{x}, \tag{3.20}$$
 
 which seems to be a much simpler approach than we used previously.[8] Clearly this *MRS* is diminishing as $x$ increases and $y$ decreases. Therefore, the indifference curves are convex.
+
+> **[Note 8]**　In Example 3.1 we looked at the $U = 10$ indifference curve. Thus, for that curve, $y = 100/x$, and the *MRS* in Equation 3.20 would be $MRS = 100/x^2$ as calculated before.
 
 **2.**　$U(x, y) = x + xy + y$.
 
@@ -292,8 +294,6 @@ $$MRS = \frac{\partial U^*/\partial x}{\partial U^*/\partial y} = \frac{2x}{2y} 
 　　For this function, it is clear that, as $x$ increases and $y$ decreases, the *MRS* increases! Hence the indifference curves are concave, not convex, and this is clearly not a quasi-concave function.
 
 **QUERY:** Does a doubling of $x$ and $y$ change the *MRS* in each of these three examples? That is, does the *MRS* depend only on the ratio of $x$ to $y$, not on the absolute scale of purchases? (See also Example 3.3.)
-
-> **[Note 8]**　In Example 3.1 we looked at the $U = 10$ indifference curve. Thus, for that curve, $y = 100/x$, and the *MRS* in Equation 3.20 would be $MRS = 100/x^2$ as calculated before.
 
 ## 3.5 UTILITY FUNCTIONS FOR SPECIFIC PREFERENCES
 
@@ -361,6 +361,8 @@ This form can be generalized a bit by providing differing weights for each of th
 
 　　The use of the term *elasticity of substitution* for this function derives from the notion that the possibilities illustrated in Figure 3.8 correspond to various values for the substitution parameter, $\sigma$, which for this function is given by $\sigma = 1/(1 - \delta)$. For perfect substitutes, then $\sigma = \infty$, and the fixed proportions case has $\sigma = 0$.[9] Because the CES function allows us to explore all these cases, and many intermediate cases (such as the Cobb–Douglas, for which $\sigma = 1$), it will prove useful for illustrating the degree of substitutability present in various economic relationships.
 
+> **[Note 9]**　The elasticity of substitution concept is discussed in more detail in connection with production functions in Chapter 9.
+
 　　The specific shape of the CES function illustrated in Figure 3.8a is for the case $\delta = -1$. That is,
 
 $$U(x, y) = -x^{-1} - y^{-1} = -\frac{1}{x} - \frac{1}{y} \tag{3.32}$$
@@ -378,8 +380,6 @@ which clearly depends only on the ratio $y/x$. Showing that the CES function is 
 　　The importance of homothetic functions is that one indifference curve is much like another. Slopes of the curves depend only on the ratio $y/x$, not on how far the curve is from the origin. Indifference curves for higher utility are simple copies of those for lower utility. Hence we can study the behavior of an individual who has homothetic preferences by looking only at one indifference curve or at a few nearby curves without fearing that our results would change dramatically at different levels of utility.
 
 **QUERY:** How might you define homothetic functions geometrically? What would the locus of all points with a particular *MRS* look like on an individual’s indifference curve map?
-
-> **[Note 9]**　The elasticity of substitution concept is discussed in more detail in connection with production functions in Chapter 9.
 
 **Example 3.4　Nonhomothetic Preferences**
 

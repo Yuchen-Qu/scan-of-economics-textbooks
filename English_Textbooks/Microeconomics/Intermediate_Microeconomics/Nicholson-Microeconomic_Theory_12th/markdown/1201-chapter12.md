@@ -33,6 +33,8 @@ A market demand curve is the “horizontal sum” of each individual’s demand 
 
 Equation 12.2 makes clear that the total quantity of a good demanded depends not only on its own price but also on the prices of other goods and on the income of each person. To construct the market demand curve for good $X$, we allow $p_x$ to vary while holding $p_y$ and the income of each person constant. Figure 12.1 shows this construction for the case where there are only two consumers in the market. For each potential price of $x$, the point on the market demand curve for $X$ is found by adding up the quantities demanded by each person. For example, at a price of $p_x^*$, person 1 demands $x_1^*$ and person 2 demands $x_2^*$. The total quantity demanded in this two-person market is the sum of these two amounts ($X^* = x_1^* + x_2^*$). Therefore, the point $p_x^*, X^*$ is one point on the market demand curve for $X$. Other points on the curve are derived in a similar way. Thus, the market demand curve is a “horizontal sum” of each individual’s demand curve.[1]
 
+> **[Note 1]**　Compensated market demand curves can be constructed in exactly the same way by summing each individual’s compensated demand. Such a compensated market demand curve would hold each person’s utility constant.
+
 ### 12.1.2 Shifts in the market demand curve
 
 The market demand curve summarizes the ceteris paribus relationship between $X$ and $p_x$. It is important to keep in mind that the curve is in reality a two-dimensional representation of a many-variable function. Changes in $p_x$ result in movements along this curve, but changes in any of the other determinants of the demand for $X$ cause the curve to shift to a new position. A general increase in incomes would, for example, cause the demand curve to shift outward (assuming $X$ is a normal good) because each individual would choose to buy more $X$ at every price. Similarly, an increase in $p_y$ would shift the demand curve to $X$ outward if individuals regarded $X$ and $Y$ as substitutes, but it would shift the demand curve for $X$ inward if the goods were regarded as complements. Accounting for all such shifts may sometimes require returning to examine the individual demand functions that constitute the market relationship, especially when examining situations in which the distribution of income changes and thereby raises some incomes while reducing others. To keep matters straight, economists usually reserve the term *change in quantity demanded* for a movement along a fixed demand curve in response to a change in $p_x$. Alternatively, any shift in the position of the demand curve is referred to as a *change in demand*.
@@ -42,6 +44,8 @@ The market demand curve summarizes the ceteris paribus relationship between $X$ 
 These ideas can be illustrated with a simple set of linear demand functions. Suppose individual 1’s demand for oranges ($x$, measured in dozens per year) is given by[2]
 
 $$x_1 = 10 - 2p_x + 0.1I_1 + 0.5p_y, \tag{12.3}$$
+
+> **[Note 2]**　This linear form is used to illustrate some issues in aggregation. It is difficult to defend this form theoretically, however. For example, it is not homogeneous of degree 0 in all prices and income.
 
 where
 
@@ -105,6 +109,8 @@ $$\begin{aligned}\text{Price Elasticity of Market Demand} &= e_{D,P} = \frac{\pa
 
 The most important of these concepts is the “own” price elasticity of demand $(e_{D,P})$, which, as we shall see, plays a large role in the comparative statics of supply and demand models. As in Chapter 5, we also characterize market demand as being elastic $(e_{D,P} < -1)$, inelastic $(0 \geq e_{D,P} > -1)$, or unit elastic $e_{D,P} = -1$. Many of the relationships among elasticities discussed in Chapter 5 also apply to these market-wide concepts.[3]
 
+> **[Note 3]**　In many applications market demand is modeled in *per capita* terms and the demand relationship is said to apply to the “typical” person. Whether such aggregation across individuals can be justified on theoretical grounds is discussed briefly in the Extensions to this chapter.
+
 ## 12.2 TIMING OF THE SUPPLY RESPONSE
 
 In the analysis of competitive pricing, it is important to decide the length of time to be allowed for a *supply response* to changing demand conditions. The establishment of equilibrium prices will be different if we are talking about a short period during which most inputs are fixed than if we are envisioning a long-run process in which it is possible for new firms to enter an industry. For this reason, it has been traditional in economics to discuss pricing in three different time periods: (1) very short run, (2) short run, and (3) long run. Although it is not possible to give these terms an exact chronological definition, the essential distinction being made concerns the nature of the supply response that is assumed to be possible. In the *very short run*, there is no supply response: The quantity supplied is fixed and does not respond to changes in demand. In the *short run*, existing firms may change the quantity they are supplying, but no new firms can enter the industry. In the *long run*, new firms may enter an industry, thereby producing a flexible supply response. In this chapter we will discuss each of these possibilities.
@@ -156,6 +162,8 @@ More generally, if we let $q_i(P, v, w)$ represent the short-run supply function
 $$Q_S(P, v, w) = S(P, v, w) = \sum_{i=1}^{n} q_i(P, v, w). \tag{12.12}$$
 
 Notice that the firms in the industry are assumed to face the same market price and the same prices for inputs.[4] The short-run market supply curve shows the two-dimensional relationship between $Q$ and $P$, holding $v$ and $w$ (and each firm’s underlying technology) constant. The notation makes clear that if $v$, $w$, or technology were to change, the supply curve would shift to a new location.
+
+> **[Note 4]**　Several assumptions that are implicit in writing Equation 12.12 should be highlighted. First, the only one output price $(P)$ enters the supply function—implicitly firms are assumed to produce only a single output. The supply function for multiproduct firms would also depend on the prices of the other goods these firms might produce. Second, the notation implies that input prices $(v$ and $w)$ can be held constant in examining firms’ reactions to changes in the price of their output. That is, firms are assumed to be price-takers for inputs—their hiring decisions do not affect these input prices. Finally, the notation implicitly assumes the absence of externalities—the production activities of any one firm do not affect the production possibilities for other firms. Models that relax these assumptions will be examined at many places later in this book.
 
 ### 12.4.3 Short-run supply elasticity
 
@@ -226,15 +234,6 @@ The implications of the equilibrium price $(P_1)$ for a typical firm and a typic
 The three panels in Figure 12.4 can be used to show two important facts about short-run market equilibrium: the individual’s “impotence” in the market and the nature of short-run supply response. First, suppose that a single individual’s demand curve were to shift outward to $d'$, as shown in Figure 12.4c. Because the competitive model assumes there are many demanders, this shift will have practically no effect on the market demand curve. Consequently, market price will be unaffected by the shift to $d'$, that is, price will remain at $P_1$. Of course, at this price, the person for whom the demand curve has shifted will consume slightly more $(\bar{q}_1')$, as shown in Figure 12.4c. But this amount is a tiny part of the market.
 
 If many individuals experience outward shifts in their demand curves, the entire market demand curve may shift. Figure 12.4b shows the new demand curve $D'$. The new equilibrium point will be at $P_2, Q_2$; at this point, supply–demand balance is re-established. Price has increased from $P_1$ to $P_2$ in response to the demand shift. Notice also that the quantity traded in the market has increased from $Q_1$ to $Q_2$. The increase in price has served two functions. First, as in our previous analysis of the very short run, it has acted to ration demand. Whereas at $P_1$ a typical individual demanded $\bar{q}_1$, at $P_2$ only $\bar{q}_2$ is demanded. The increase in price has also acted as a signal to the typical firm to increase production. In Figure 12.4a, the firm’s profit-maximizing output level has increased from $q_1$ to $q_2$ in response to the price increase. That is what we mean by a *short-run supply response*: An increase in market price acts as an inducement to increase production. Firms are willing to increase production (and to incur higher marginal costs) because the price has increased. If market price had not been permitted to increase (suppose that government price controls were in effect), then firms would not have increased their outputs. At $P_1$ there would now be an excess (unfilled) demand for the good in question. If market price is allowed to increase, a supply–demand equilibrium can be re-established so that what firms produce is again equal to what individuals demand at the prevailing market price. Notice also that, at the new price $P_2$, the typical firm has increased its profits. This increasing profitability in the short run will be important to our discussion of long-run pricing later in this chapter.
-
-> **[Note 1]**　Compensated market demand curves can be constructed in exactly the same way by summing each individual’s compensated demand. Such a compensated market demand curve would hold each person’s utility constant.
-
-> **[Note 2]**　This linear form is used to illustrate some issues in aggregation. It is difficult to defend this form theoretically, however. For example, it is not homogeneous of degree 0 in all prices and income.
-
-> **[Note 3]**　In many applications market demand is modeled in *per capita* terms and the demand relationship is said to apply to the “typical” person. Whether such aggregation across individuals can be justified on theoretical grounds is discussed briefly in the Extensions to this chapter.
-
-> **[Note 4]**　Several assumptions that are implicit in writing Equation 12.12 should be highlighted. First, the only one output price $(P)$ enters the supply function—implicitly firms are assumed to produce only a single output. The supply function for multiproduct firms would also depend on the prices of the other goods these firms might produce. Second, the notation implies that input prices $(v$ and $w)$ can be held constant in examining firms’ reactions to changes in the price of their output. That is, firms are assumed to be price-takers for inputs—their hiring decisions do not affect these input prices. Finally, the notation implicitly assumes the absence of externalities—the production activities of any one firm do not affect the production possibilities for other firms. Models that relax these assumptions will be examined at many places later in this book.
-
 
 ## 12.5 SHIFTS IN SUPPLY AND DEMAND CURVES: A GRAPHICAL ANALYSIS
 
@@ -599,7 +598,6 @@ These 895 frames will, in equilibrium, be produced by about 60 firms ($895 \div 
 
 **QUERY:** How do the total, marginal, and average functions derived from Equation 12.55 differ from those in Example 12.4? Are costs always greater (for all levels of $q$) for the former cost curve? Why is long-run equilibrium price higher with the former curves? (See footnote 10 for a formal discussion.)
 
-
 ## 12.12 PRODUCER SURPLUS IN THE LONG RUN
 
 In Chapter 11 we described the concept of short-run producer surplus, which represents the return to a firm’s owners in excess of what would be earned if output were zero. We showed that this consisted of the sum of short-run profits plus short-run fixed costs. In long-run equilibrium, profits are zero and there are no fixed costs; therefore, all such short-run surplus is eliminated. Owners of firms are indifferent about whether they are in a particular market because they could earn identical returns on their investments elsewhere. Suppliers of firms’ inputs may not be indifferent about the level of production in a particular industry, however. In the constant cost case, of course, input prices are assumed to be independent of the level of production on the presumption that inputs can earn the same amount in alternative occupations. But in the increasing cost case, entry will bid up some input prices and suppliers of these inputs will be made better off. Consideration of these price effects leads to the following alternative notion of producer surplus.
@@ -692,11 +690,11 @@ Equilibrium in the market is given by $P^* = 9.87$, $Q^* = 12.8$. Suppose now th
 
 With $\bar{Q} = 11$, we have $P_D = (11/200)^{-0.83} = 11.1$ and $P_S = 11/1.3 = 8.46$. Hence the welfare loss “triangle” is given by $0.5(P_D - P_S)(Q^* - \bar{Q}) = 0.5(11.1 - 8.46) \cdot (12.8 - 11) = 2.38$. Here the units are those of $P$ times $Q$: billions of dollars. Therefore, the approximate[14] value of the welfare loss is \$2.4 billion, which might be weighed against the expected gain from emissions control.
 
+> **[Note 14]**　A more precise estimate of the loss can be obtained by integrating $P_D - P_S$ over the range $Q = 11$ to $Q = 12.8$. With exponential demand and supply curves, this integration is often easy. In the present case, the technique yields an estimated welfare loss of 2.28, showing that the triangular approximation is not too bad even for relatively large price changes. Hence we will primarily use such approximations in later analysis.
+
 **Distribution of loss.** In the automobile case, the welfare loss is shared about equally by consumers and producers. An approximation for consumers’ losses is given by $0.5(P_D - P^*) \cdot (Q^* - \bar{Q}) = 0.5(11.1 - 9.87)(12.8 - 11) = 1.11$ and for producers by $0.5(9.87 - 8.46) \cdot (12.8 - 11) = 1.27$. Because the price elasticity of demand is somewhat greater (in absolute value) than the price elasticity of supply, consumers incur less than half the loss and producers somewhat more than half. With a more price elastic demand curve, consumers would incur a smaller share of the loss.
 
 **QUERY:** How does the size of the total welfare loss from a quantity restriction depend on the elasticities of supply and demand? What determines how the loss will be shared?
-
-> **[Note 14]**　A more precise estimate of the loss can be obtained by integrating $P_D - P_S$ over the range $Q = 11$ to $Q = 12.8$. With exponential demand and supply curves, this integration is often easy. In the present case, the technique yields an estimated welfare loss of 2.28, showing that the triangular approximation is not too bad even for relatively large price changes. Hence we will primarily use such approximations in later analysis.
 
 ## 12.14 PRICE CONTROLS AND SHORTAGES
 
@@ -1024,15 +1022,15 @@ c. Compare these results to those derived in this chapter for a per-unit tax. Ca
 
 The development of optimal tax policy has been a major topic in public finance for centuries.[17] Probably the most famous result in the theory of optimal taxation is due to the English economist Frank Ramsey, who conceptualized the problem as how to structure a tax system that would collect a given amount of revenues with the minimal deadweight loss.[18] Specifically, suppose there are $n$ goods $(x_i$ with prices $p_i)$ to be taxed with a sequence of ad valorem taxes (see Problem 12.10) whose rates are given by $t_i$ ($i = 1, n$). Therefore, total tax revenue is given by $T = \sum_{i=1}^n t_i p_i x_i$. Ramsey’s problem is for a fixed $T$ to choose tax rates that will minimize total deadweight loss $DW = \sum_{i=1}^n DW(t_i)$.
 
+> **[Note 17]**　The seventeenth-century French finance minister Jean-Baptiste Colbert captured the essence of the problem with his memorable statement that “the art of taxation consists in so plucking the goose as to obtain the largest possible amount of feathers with the smallest amount of hissing.”
+
+> **[Note 18]**　See F. Ramsey, “A Contribution to the Theory of Taxation,” *Economic Journal* (March 1927): 47–61.
+
 a. Use the Lagrange multiplier method to show that the solution to Ramsey’s problem requires $t_i = \lambda(1/e_S - 1/e_D)$, where $\lambda$ is the Lagrange multiplier for the tax constraint.
 
 b. Interpret the Ramsey result intuitively.
 
 c. Describe some shortcomings of the Ramsey approach to optimal taxation.
-
-> **[Note 17]**　The seventeenth-century French finance minister Jean-Baptiste Colbert captured the essence of the problem with his memorable statement that “the art of taxation consists in so plucking the goose as to obtain the largest possible amount of feathers with the smallest amount of hissing.”
-
-> **[Note 18]**　See F. Ramsey, “A Contribution to the Theory of Taxation,” *Economic Journal* (March 1927): 47–61.
 
 **12.12 Cobweb models**
 

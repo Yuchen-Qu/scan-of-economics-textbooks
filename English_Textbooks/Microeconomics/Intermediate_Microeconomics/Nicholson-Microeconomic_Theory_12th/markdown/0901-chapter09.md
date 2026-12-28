@@ -216,6 +216,10 @@ $f(tk,tl) > tf(k,l) = tq$ & Increasing
 
 In intuitive terms, if a proportionate increase in inputs increases output by the same proportion, the production function exhibits constant returns to scale. If output increases less than proportionately, the function exhibits diminishing returns to scale. And if output increases more than proportionately, there are increasing returns to scale. As we shall see, it is theoretically possible for a function to exhibit constant returns to scale for some levels of input usage and increasing or decreasing returns for other levels.[5] Often, however, economists refer to returns to scale of a production function with the implicit understanding that only a fairly narrow range of variation in input usage and the related level of output is being considered.
 
+> **[Note 5]**　A local measure of returns to scale is provided by the scale elasticity, defined as
+> $$e_{q,\,t} = \frac{\partial f(tk, tl)}{\partial t}\cdot \frac{t}{f(tk, tl)},$$
+> where this expression is to be evaluated at $t = 1$. This parameter can, in principle, take on different values depending on the level of input usage. For some examples using this concept, see Problem 9.9.
+
 ### 9.3.1 Constant returns to scale
 
 There are economic reasons why a firm's production function might exhibit constant returns to scale. If the firm operates many identical plants, it may increase or decrease production simply by varying the number of them in current operation. That is, the firm can double output by doubling the number of plants it operates, and that will require it to employ precisely twice as many inputs. Empirical studies of production functions often find that returns to scale are roughly constant for the firms studied (at least around outputs close to the firms' established operating levels—the firms may exhibit increasing returns to scale as they expand to their established size). For all these reasons, the constant returns-to-scale case seems worth examining in somewhat more detail.
@@ -233,10 +237,6 @@ for any $t > 0$. In particular, we can let $t = 1/l$ in Equations 9.25 and get
 $$\begin{aligned}MP_k &= \frac{\partial f(k/l, 1)}{\partial k},\\ MP_l &= \frac{\partial f(k/l, 1)}{\partial l}.\end{aligned}\tag{9.26}$$
 
 That is, the marginal productivity of any input depends only on the ratio of capital to labor input, not on the absolute levels of these inputs. This fact is especially important, for example, in explaining differences in productivity among industries or across countries.
-
-> **[Note 5]**　A local measure of returns to scale is provided by the scale elasticity, defined as
-> $$e_{q,\,t} = \frac{\partial f(tk, tl)}{\partial t}\cdot \frac{t}{f(tk, tl)},$$
-> where this expression is to be evaluated at $t = 1$. This parameter can, in principle, take on different values depending on the level of input usage. For some examples using this concept, see Problem 9.9.
 
 ### 9.3.2 Homothetic production functions
 
@@ -292,15 +292,15 @@ $$\sigma = \frac{\text{percent }\Delta(k/l)}{\text{percent }\Delta RTS} = \frac{
 
 Because along an isoquant $k/l$ and $RTS$ move in the same direction, the value of $\sigma$ is always positive. Graphically, this concept is illustrated in Figure 9.3 as a movement from point $A$ to point $B$ on an isoquant. In this movement, both the $RTS$ and the ratio $k/l$ will change; we are interested in the relative magnitude of these changes. If $\sigma$ is high, then the $RTS$ will not change much relative to $k/l$ and the isoquant will be close to linear. On the other hand, a low value of $\sigma$ implies a rather sharply curved isoquant; the $RTS$ will change by a substantial amount as $k/l$ changes. In general, it is possible that the elasticity of substitution will vary as one moves along an isoquant and as the scale of production changes. Often, however, it is convenient to assume that $\sigma$ is constant along an isoquant. If the production function is also homothetic, then—because all the isoquants are merely radial blowups—$\sigma$ will be the same along all isoquants. We will encounter such functions later in this chapter and in many of the end of chapter problems.[6]
 
+> **[Note 6]**　The elasticity of substitution can be phrased directly in terms of the production function and its derivatives in the constant returns-to-scale case as
+> $$\sigma = \frac{f_k\cdot f_l}{f\cdot f_{kl}}.$$
+> But this form is cumbersome. Hence usually the logarithmic definition in Equation 9.33 is easiest to apply. For a concise summary, see P. Berck and K. Sydsaeter, *Economist's Mathematical Manual* (Berlin, Germany: Springer-Verlag, 1999), chap. 5.
+
 ![Figure 9.3](../images/chapter9/fig9-3-elasticity-substitution.png)
 
 *Figure 9.3　Graphic Description of the Elasticity of Substitution*
 
 *In moving from point $A$ to point $B$ on the $q_0$ isoquant, both the capital–labor ratio $(k/l)$ and the $RTS$ will change. The elasticity of substitution $(\sigma)$ is defined to be the ratio of these proportional changes; it is a measure of how curved the isoquant is.*
-
-> **[Note 6]**　The elasticity of substitution can be phrased directly in terms of the production function and its derivatives in the constant returns-to-scale case as
-> $$\sigma = \frac{f_k\cdot f_l}{f\cdot f_{kl}}.$$
-> But this form is cumbersome. Hence usually the logarithmic definition in Equation 9.33 is easiest to apply. For a concise summary, see P. Berck and K. Sydsaeter, *Economist's Mathematical Manual* (Berlin, Germany: Springer-Verlag, 1999), chap. 5.
 
 ### 9.4.1 The $n$-input case
 
@@ -338,13 +338,13 @@ Production functions characterized by $\sigma = 0$ have L-shaped isoquants as de
 
 As drawn in Figure 9.4, the corners of the isoquants all lie along the same ray from the origin. This illustrates the important special case of a *fixed-proportions production function*. Because the firm always operates at the corner of some isoquant, and all isoquants line up along the same ray, it must be the case that the firm uses inputs in the fixed proportions given by the slope of this ray regardless of how much it produces.[8] The inputs are perfect complements in that, starting from the fixed proportion, an increase in one input is useless unless the other is increased as well.
 
+> **[Note 8]**　Production functions with $\sigma = 0$ need not be fixed proportions. The other possibility is that the corners of the isoquants lie along a nonlinear curve from the origin rather than lining up along a ray.
+
 The mathematical form of the fixed-proportions production function is given by
 
 $$q = \min(\alpha k, \beta l),\quad \alpha, \beta > 0, \tag{9.36}$$
 
 where the operator “min” means that $q$ is given by the smaller of the two values in parentheses. For example, suppose that $\alpha k < \beta l$; then $q = \alpha k$, and we would say that capital is the binding constraint in this production process. The employment of more labor would not increase output, and hence the marginal product of labor is zero; additional labor is superfluous in this case. Similarly, if $\alpha k > \beta l$, then labor is the binding constraint on output, and additional capital is superfluous. When $\alpha k = \beta l$, both inputs are fully utilized. When this happens, $k/l = \beta/\alpha$, and production takes place at a vertex on the isoquant map. If both inputs are costly, this is the only cost-minimizing place to operate. The locus of all such vertices is a straight line through the origin with a slope given by $\beta/\alpha$.[9]
-
-> **[Note 8]**　Production functions with $\sigma = 0$ need not be fixed proportions. The other possibility is that the corners of the isoquants lie along a nonlinear curve from the origin rather than lining up along a ray.
 
 > **[Note 9]**　With the form reflected by Equation 9.36, the fixed-proportions production function exhibits constant returns to scale because
 > $$f(tk, tl) = \min(\alpha tk, \beta tl) = t\cdot \min(\alpha k, \beta l) = tf(k, l)$$
@@ -352,11 +352,15 @@ where the operator “min” means that $q$ is given by the smaller of the two v
 
 The fixed-proportions production function has a wide range of applications. Many machines, for example, require a certain number of people to run them, but any excess labor is superfluous. Consider combining capital (a lawn mower) and labor to mow a lawn. It will always take one person to run the mower, and either input without the other is not able to produce any output at all. It may be that many machines are of this type and require a fixed complement of workers per machine.[10]
 
+> **[Note 10]**　The lawn mower example points up another possibility, however. Presumably there is some leeway in choosing what size of lawn mower to buy. Hence before the actual purchase, the capital–labor ratio in lawn mowing can be considered variable: Any device, from a pair of clippers to a gang mower, might be chosen. Once the mower is purchased, however, the capital–labor ratio becomes fixed.
+
 ### 9.5.3 Case 3: Cobb–Douglas $(\sigma = 1)$
 
 The production function for which $\sigma = 1$, called a *Cobb–Douglas production function*,[11] provides a middle ground between the two polar cases previously discussed. Isoquants for the Cobb–Douglas case have the “normal” convex shape and are shown in Figure 9.4c. The mathematical form of the Cobb–Douglas production function is given by
 
 $$q = f(k, l) = Ak^{\alpha}l^{\beta}, \tag{9.37}$$
+
+> **[Note 11]**　Named after C. W. Cobb and P. H. Douglas. See P. H. Douglas, *The Theory of Wages* (New York: Macmillan Co., 1934), pp. 132–35.
 
 where $A$, $\alpha$, and $\beta$ are all positive constants.
 
@@ -366,22 +370,18 @@ $$\begin{aligned}f(tk, tl) &= A(tk)^{\alpha}(tl)^{\beta} = At^{\alpha+\beta}k^{\
 
 Hence if $\alpha + \beta = 1$, the Cobb–Douglas function exhibits constant returns to scale because output also increases by a factor of $t$. If $\alpha + \beta > 1$, then the function exhibits increasing returns to scale, whereas $\alpha + \beta < 1$ corresponds to the decreasing returns-to-scale case. It is a simple matter to show that the elasticity of substitution is 1 for the Cobb–Douglas function.[12] This fact has led researchers to use the constant returns-to-scale version of the function for a general description of aggregate production relationships in many countries.
 
-The Cobb–Douglas function has also proved to be useful in many applications because it is linear in logarithms:
-
-$$\ln q = \ln A + \alpha \ln k + \beta \ln l. \tag{9.39}$$
-
-The constant $\alpha$ is then the elasticity of output with respect to capital input, and $\beta$ is the elasticity of output with respect to labor input.[13] These constants can sometimes be estimated from actual data, and such estimates may be used to measure returns to scale (by examining the sum $\alpha + \beta$) and for other purposes.
-
-> **[Note 10]**　The lawn mower example points up another possibility, however. Presumably there is some leeway in choosing what size of lawn mower to buy. Hence before the actual purchase, the capital–labor ratio in lawn mowing can be considered variable: Any device, from a pair of clippers to a gang mower, might be chosen. Once the mower is purchased, however, the capital–labor ratio becomes fixed.
-
-> **[Note 11]**　Named after C. W. Cobb and P. H. Douglas. See P. H. Douglas, *The Theory of Wages* (New York: Macmillan Co., 1934), pp. 132–35.
-
 > **[Note 12]**　For the Cobb–Douglas function,
 > $$RTS = \frac{f_l}{f_k} = \frac{\beta Ak^{\alpha}l^{\beta-1}}{\alpha Ak^{\alpha-1}l^{\beta}} = \frac{\beta}{\alpha}\frac{k}{l}$$
 > or
 > $$\ln RTS = \ln\left(\frac{\beta}{\alpha}\right) + \ln\left(\frac{k}{l}\right).$$
 > Hence
 > $$\sigma = \frac{\partial \ln (k/l)}{\partial \ln RTS} = 1.$$
+
+The Cobb–Douglas function has also proved to be useful in many applications because it is linear in logarithms:
+
+$$\ln q = \ln A + \alpha \ln k + \beta \ln l. \tag{9.39}$$
+
+The constant $\alpha$ is then the elasticity of output with respect to capital input, and $\beta$ is the elasticity of output with respect to labor input.[13] These constants can sometimes be estimated from actual data, and such estimates may be used to measure returns to scale (by examining the sum $\alpha + \beta$) and for other purposes.
 
 > **[Note 13]**　See Problem 9.5.
 
@@ -391,11 +391,19 @@ A functional form that incorporates all three previous cases and allows $\sigma$
 
 $$q = f(k, l) = (k^{\rho} + l^{\rho})^{\gamma/\rho} \tag{9.40}$$
 
+> **[Note 14]**　K. J. Arrow, H. B. Chenery, B. S. Minhas, and R. M. Solow, “Capital–Labor Substitution and Economic Efficiency,” *Review of Economics and Statistics* (August 1961): 225–50.
+
 for $\rho \le 1$, $\rho \neq 0$, and $\gamma > 0$. This function closely resembles the CES utility function discussed in Chapter 3, although now we have added the exponent $\gamma/\rho$ to permit explicit introduction of returns-to-scale factors. For $\gamma > 1$ the function exhibits increasing returns to scale, whereas for $\gamma < 1$ it exhibits decreasing returns.
 
 Direct application of the definition of $\sigma$ to this function[15] gives the important result that
 
 $$\sigma = \frac{1}{1 - \rho}. \tag{9.41}$$
+
+> **[Note 15]**　For the CES function we have
+> $$RTS = \frac{f_l}{f_k} = \frac{(\gamma/\rho)\cdot q^{(\gamma-\rho)/\gamma}\cdot \rho l^{\rho-1}}{(\gamma/\rho)\cdot q^{(\gamma-\rho)/\gamma}\cdot \rho k^{\rho-1}} = \left(\frac{l}{k}\right)^{\rho-1} = \left(\frac{k}{l}\right)^{1-\rho}.$$
+> Applying the definition of the elasticity of substitution then yields
+> $$\sigma = \frac{\partial \ln (k/l)}{\partial \ln RTS} = \frac{1}{1-\rho}.$$
+> Notice in this computation that the factor $\rho$ cancels out of the marginal productivity functions, thereby ensuring that these marginal productivities are positive even when $\rho$ is negative (as it is in many cases). This explains why $\rho$ appears in two different places in the definition of the CES function.
 
 Hence the linear, fixed-proportions, and Cobb–Douglas cases correspond to $\rho = 1$, $\rho = -\infty$, and $\rho = -0$, respectively. Proof of this result for the fixed-proportions and Cobb–Douglas cases requires a limit argument.
 
@@ -407,14 +415,6 @@ With constant returns to scale and $\rho = 0$, this function converges to the Co
 
 $$q = f(k, l) = k^{\alpha}l^{1-\alpha}. \tag{9.43}$$
 
-> **[Note 14]**　K. J. Arrow, H. B. Chenery, B. S. Minhas, and R. M. Solow, “Capital–Labor Substitution and Economic Efficiency,” *Review of Economics and Statistics* (August 1961): 225–50.
-
-> **[Note 15]**　For the CES function we have
-> $$RTS = \frac{f_l}{f_k} = \frac{(\gamma/\rho)\cdot q^{(\gamma-\rho)/\gamma}\cdot \rho l^{\rho-1}}{(\gamma/\rho)\cdot q^{(\gamma-\rho)/\gamma}\cdot \rho k^{\rho-1}} = \left(\frac{l}{k}\right)^{\rho-1} = \left(\frac{k}{l}\right)^{1-\rho}.$$
-> Applying the definition of the elasticity of substitution then yields
-> $$\sigma = \frac{\partial \ln (k/l)}{\partial \ln RTS} = \frac{1}{1-\rho}.$$
-> Notice in this computation that the factor $\rho$ cancels out of the marginal productivity functions, thereby ensuring that these marginal productivities are positive even when $\rho$ is negative (as it is in many cases). This explains why $\rho$ appears in two different places in the definition of the CES function.
-
 **Example 9.3　A Generalized Leontief Production Function**
 
 Suppose that the production function for a good is given by
@@ -424,6 +424,8 @@ $$q = f(k, l) = k + l + 2\sqrt{kl}. \tag{9.44}$$
 This function is a special case of a class of functions named for the Russian-American economist Wassily Leontief.[16] The function clearly exhibits constant returns to scale because
 
 $$f(tk, tl) = tk + tl + 2t\sqrt{kl} = tf(k, l). \tag{9.45}$$
+
+> **[Note 16]**　Leontief was a pioneer in the development of input–output analysis. In input–output analysis, production is assumed to take place with a fixed-proportions technology. The Leontief production function generalizes the fixed-proportions case. For more details see the discussion of Leontief production functions in the Extensions to this chapter.
 
 Marginal productivities for the Leontief function are
 
@@ -448,8 +450,6 @@ $$\begin{aligned}\sigma = \frac{f_k f_l}{f\cdot f_{kl}} &= \frac{[1 + (k/l)^{0.5
 Notice that in this calculation the input ratio $(k/l)$ drops out, leaving a simple result. In other applications, one might doubt that such a fortuitous result would occur and hence doubt that the elasticity of substitution is constant along an isoquant (see Problem 9.7). But here the result that $\sigma = 2$ is intuitively reasonable because that value represents a compromise between the elasticity of substitution for this production function's linear part $(q = k + l,\ \sigma = \infty)$ and its Cobb–Douglas part $(q = 2k^{0.5}l^{0.5},\ \sigma = 1)$.
 
 **QUERY:** What can you learn about this production function by graphing the $q = 4$ isoquant? Why does this function generalize the fixed-proportions case?
-
-> **[Note 16]**　Leontief was a pioneer in the development of input–output analysis. In input–output analysis, production is assumed to take place with a fixed-proportions technology. The Leontief production function generalizes the fixed-proportions case. For more details see the discussion of Leontief production functions in the Extensions to this chapter.
 
 ## 9.6 TECHNICAL PROGRESS
 

@@ -85,11 +85,11 @@ Because (by assumption) no entry is possible into a monopoly market, the monopol
 
 Although a monopoly may earn positive profits in the long run,[2] the size of such profits will depend on the relationship between the monopolist's average costs and the demand for its product. Figure 14.2 illustrates two situations in which the demand, marginal revenue, and marginal cost curves are rather similar. As Equation 14.1 suggests, the price–marginal cost markup is about the same in these two cases. But average costs in Figure 14.2a are considerably lower than in Figure 14.2b. Although the profit-maximizing decisions are similar in the two cases, the level of profits ends up being different. In Figure 14.2a the monopolist's price ($P_m$) exceeds the average cost of producing $Q_m$ (labeled $AC_m$) by a large extent, and significant profits are obtained. In Figure 14.2b, however, $P_m = AC_m$ and the monopoly earns zero economic profits, the largest amount possible in this case. Hence large profits from a monopoly are not inevitable, and the actual extent of economic profits may not always be a good guide to the significance of monopolistic influences in a market.
 
+> **[Note 2]**　As in the competitive case, the profit-maximizing monopolist would be willing to produce at a loss in the short run as long as market price exceeds average variable cost.
+
 ![Figure 14.2](../images/chapter14/fig14-2-monopoly-profits-demand-ac-curves.png)
 
 *Figure 14.2　Monopoly Profits Depend on the Relationship between the Demand and Average Cost Curves*
-
-> **[Note 2]**　As in the competitive case, the profit-maximizing monopolist would be willing to produce at a loss in the short run as long as market price exceeds average variable cost.
 
 ### 14.2.3 There is no monopoly supply curve
 
@@ -147,6 +147,8 @@ $$P_m = a - bQ_m = a - \frac{a - c}{2} = \frac{a + c}{2}. \tag{14.14}$$
 
 An interesting implication is that, in this linear case, $\partial P_m/\partial c = 1/2$. That is, only half of the amount of any increase in marginal cost will show up in the market price of the monopoly product.[3]
 
+> **[Note 3]**　Notice that when $c = 0$, we have $P_m = a/2$. That is, price should be halfway between zero and the price intercept of the demand curve.
+
 **Constant elasticity demand.** If the demand curve facing the monopoly takes the constant elasticity form $Q = aP^e$ (implying $e$ is the price elasticity of demand), then we know $MR = P(1 + 1/e)$, and thus profit maximization requires
 
 $$P_m\left(1 + \frac{1}{e}\right) = c \quad \text{or} \quad P_m = c\left(\frac{e}{1 + e}\right). \tag{14.15}$$
@@ -154,8 +156,6 @@ $$P_m\left(1 + \frac{1}{e}\right) = c \quad \text{or} \quad P_m = c\left(\frac{e
 Because it must be the case that $e < -1$ for profit maximization, price will clearly exceed marginal cost, and this gap will be larger the closer $e$ is to $-1$. Notice also that $\partial P_m/\partial c = e/(1 + e)$ and so any given increase in marginal cost will increase price by more than this amount. Of course, as we have already pointed out, the proportional increase in marginal cost and price will be the same. That is, $e_{P_m,c} = (\partial P_m/\partial c)\cdot(c/P_m) = 1$.
 
 **QUERY:** The demand function in both cases is shifted by the parameter $a$. Discuss the effects of such a shift for both linear and constant elasticity demand. Explain your results intuitively.
-
-> **[Note 3]**　Notice that when $c = 0$, we have $P_m = a/2$. That is, price should be halfway between zero and the price intercept of the demand curve.
 
 ## 14.3 MISALLOCATED RESOURCES UNDER MONOPOLY
 
@@ -175,11 +175,11 @@ Figure 14.3 provides a graphical analysis of the welfare effects of monopoly. If
 
 The restriction in output from $Q_c$ to $Q_m$ involves a total loss in consumer surplus of $P_m BEP_c$. Part of this loss, $P_m BCP_c$, is transferred to the monopoly as increased profit. Another part of the consumers' loss, $BEC$, is not transferred to anyone but is a pure deadweight loss in the market. A second source of deadweight loss is given by area $CEF$. This is an area of lost producer surplus that does not get transferred to another source.[4] The total deadweight loss from both sources is area $BEF$, sometimes called the *deadweight loss triangle* because of its roughly triangular shape. The gain $P_m BCP_c$ in monopoly profit from an increased price more than compensates for its loss of producer surplus $CEF$ from the output reduction so that, overall, the monopolist finds reducing output from $Q_c$ to $Q_m$ to be profitable.
 
+> **[Note 4]**　More precisely, region $CEF$ represents lost producer surplus (equivalently, lost profit) if output were reduced holding prices constant at $P_c$. To understand how to measure producer surplus on a graph, review the section on producer surplus in Chapter 11, especially Figure 11.4.
+
 To illustrate the nature of this deadweight loss, consider Example 14.1, in which we calculated an equilibrium price of \$75 and a marginal cost of \$50. This gap between price and marginal cost is an indication of the efficiency-improving trades that are forgone through monopolization. Undoubtedly, there is a would-be buyer who is willing to pay, say, \$60 for an Olympic Frisbee but not \$75. A price of \$60 would more than cover all the resource costs involved in Frisbee production, but the presence of the monopoly prevents such a mutually beneficial transaction between Frisbee users and the providers of Frisbee-making resources. For this reason, the monopoly equilibrium is not Pareto optimal—an alternative allocation of resources would make all parties better off.
 
 Economists have made many attempts to estimate deadweight loss in actual industries. The estimates have varied wildly, depending on sometimes heroic assumptions needed to fill in for variables that cannot be directly measured.[5]
-
-> **[Note 4]**　More precisely, region $CEF$ represents lost producer surplus (equivalently, lost profit) if output were reduced holding prices constant at $P_c$. To understand how to measure producer surplus on a graph, review the section on producer surplus in Chapter 11, especially Figure 11.4.
 
 > **[Note 5]**　The classic study is A. Harberger, "Monopoly and Resource Allocation," *American Economic Review* (May 1954): 77–87. Using data from fairly broadly defined industries, Harberger estimates that deadweight losses constitute a tiny fraction, about 0.1 percent, of gross national product (GNP). Using more detailed firm-level data, Cowling and Mueller estimate much larger deadweight losses, ranging from 4 to 13 percent of GNP. See K. Cowling and D. C. Mueller, "The Social Cost of Monopoly Power," *Economic Journal* (December 1978): 727–48.
 
@@ -279,19 +279,19 @@ The monopolist's choice of quality in Equation 14.29 targets the marginal consum
 
 Much of the research on the effect of monopolization on quality has focused on durable goods. These are goods such as automobiles, houses, or refrigerators that provide services to their owners over several periods rather than being completely consumed soon after they are bought. The element of time that enters into the theory of durable goods leads to many interesting problems and paradoxes. Initial interest in the topic started with the question of whether monopolies would produce goods that lasted as long as similar goods produced under perfect competition. The intuitive notion that monopolies would "under-produce" durability (just as they choose an output below the competitive level) was soon shown to be incorrect by the Australian economist Peter Swan in the early 1970s.[6]
 
+> **[Note 6]**　P. L. Swan, "Durability of Consumption Goods," *American Economic Review* (December 1970): 884–94.
+
 Swan's insight was to view the demand for durable goods as the demand for a flow of services (i.e., automobile transportation) over several periods. He argued that both a monopoly and a competitive market would seek to minimize the cost of providing this flow to consumers. The monopoly would, of course, choose an output level that restricted the flow of services to maximize profits, but—assuming constant returns to scale in production—there is no reason that durability per se would be affected by market structure. This result is sometimes referred to as Swan's independence assumption. Output decisions can be treated independently from decisions about product durability.
 
 Subsequent research on the Swan result has focused on showing how it can be undermined by different assumptions about the nature of a particular durable good or by relaxing the implicit assumption that all demanders are the same. For example, the result depends critically on how durable goods deteriorate. The simplest type of deterioration is illustrated by a durable good, such as a lightbulb, that provides a constant stream of services until it becomes worthless. With this type of good, Equations 14.29 and 14.31 are identical, so Swan's independence result holds. Even when goods deteriorate smoothly, the independence result continues to hold if a constant flow of services can be maintained by simply replacing what has been used—this requires that new goods and old goods be perfect substitutes and infinitely divisible. Outdoor house paint may, more or less, meet this requirement. On the other hand, most goods clearly do not. It is just not possible to replace a run-down refrigerator with, say, half of a new one. Once such more complex forms of deterioration are considered, Swan's result may not hold because we can no longer fall back on the notion of providing a given flow of services at minimal cost over time. In these more complex cases, however, it is not always the case that a monopoly will produce less durability than will a competitive market—it all depends on the nature of the demand for durability.
-
-> **[Note 6]**　P. L. Swan, "Durability of Consumption Goods," *American Economic Review* (December 1970): 884–94.
 
 ## 14.6 PRICE DISCRIMINATION
 
 In some circumstances a monopoly may be able to increase profits by departing from a single-price policy for its output. The possibility of selling identical goods at different prices is called price discrimination.[7]
 
-**DEFINITION　Price discrimination.** A monopoly engages in price discrimination if it is able to sell otherwise identical units of output at different prices.
-
 > **[Note 7]**　A monopoly may also be able to sell differentiated products at differential price-cost margins. Here, however, we treat price discrimination only for a monopoly that produces a single homogeneous product. Price discrimination is an issue in other imperfectly competitive markets besides monopoly but is easiest to study in the simple case of a single firm.
+
+**DEFINITION　Price discrimination.** A monopoly engages in price discrimination if it is able to sell otherwise identical units of output at different prices.
 
 Examples of price discrimination include senior citizen discounts for restaurant meals (which could instead be viewed as a price premium for younger customers), coffee sold at a lower price per ounce when bought in larger cup sizes, and different (net) tuition charged to different college students after subtracting their more or less generous financial aid awards. A "nonexample" of price discrimination might be higher auto insurance premiums charged to younger drivers. It might be clearer to think of the insurance policies sold to younger and older drivers as being different products to the extent that younger drivers are riskier and result in many more claims having to be paid.
 
@@ -367,9 +367,9 @@ Taking these potentially offsetting effects together, what can we conclude about
 
 The fundamental ambiguity of the welfare and consumer-surplus effects of price discrimination was highlighted by an important recent article.[8] Rather than taking two segmented markets as in Example 14.5 and asking what happens to welfare when the markets are combined and a single price charged, the article takes the opposite perspective, starting with a single market and examining different ways to divide those consumers into market segments across which the monopolist can then price discriminate. The results on perfect price discrimination should already suggest how extreme segmentations can generate large swings in surplus. Imagine segmenting each consumer value into its own market. The monopolist could then approximate perfect price discrimination by charging the suitable price to each of these numerous, tiny markets. Compared to a single price charged to the combined market, price discrimination across this segmentation increases welfare, approximating the efficient level under perfect competition, while eliminating all consumer surplus. The article demonstrates many other possibilities. For any initial demand curve, there is a segmentation that, as perfect price discrimination, eliminates all consumer surplus; however, instead of shifting to the monopolist, the consumer surplus is destroyed so the monopolist earns no more than it did under a single price. (No segmentation can reduce its profit below the single-price level because the monopolist can always recover that profit by charging the optimal single price on all segmented markets.) Another segmentation maintains the same profit as under a single price but increases social welfare all the way up to the perfectly competitive (efficient) level, so that consumers receive all the surplus gains. For every surplus allocation between these extremes, there is a segmentation that can support it as an outcome. Problem 14.12 guides you through the construction of some of these segmentations.
 
-In real markets, a monopolist is not free to segment consumers any way it likes; segmentation is determined by the nature of geography or other identifiable characteristics. However, this discussion shows that there is nothing about a given set of consumer values in a market that precludes price discrimination from having a wide range of effects on the level of welfare and its distribution between producer and consumers.
-
 > **[Note 8]**　D. Bergemann, B. Brooks, and S. Morris, "The Limits of Price Discrimination," *American Economic Review* (March 2015): 921–57.
+
+In real markets, a monopolist is not free to segment consumers any way it likes; segmentation is determined by the nature of geography or other identifiable characteristics. However, this discussion shows that there is nothing about a given set of consumer values in a market that precludes price discrimination from having a wide range of effects on the level of welfare and its distribution between producer and consumers.
 
 **Example 14.5　Price Discrimination across Segmented Markets**
 
@@ -407,6 +407,8 @@ One form of pricing schedule that has been extensively studied is a two-part tar
 
 $$T(q)=a+pq, \tag{14.43}$$
 
+> **[Note 9]**　W. Y. Oi, “A Disneyland Dilemma: Two-Part Tariffs for a Mickey Mouse Monopoly,” *Quarterly Journal of Economics* (February 1971): 77–90. Interestingly, the Disney empire once used a two-part tariff but abandoned it because the costs of administering the payment schemes for individual rides became too high. Like other amusement parks, Disney moved to a single-admissions price policy (which still provided them with ample opportunities for price discrimination, especially with the multiple parks at Disney World).
+
 where a is the fixed fee and p is the marginal price to be paid. The monopolist’s goal then is to choose a and p to maximize profits, given the demand for this product. Because the average price paid by any demander is given by
 
 $$\bar p=\frac{T}{q}=\frac{a}{q}+p, \tag{14.44}$$
@@ -416,8 +418,6 @@ this tariff is feasible only when those who pay low average prices (those for wh
 One approach described by Oi for establishing the parameters of this linear tariff would be for the firm to set the marginal price, p, equal to MC and then set a to extract the maximum consumer surplus from a given set of buyers. One might imagine buyers being arrayed according to willingness to pay. The choice of p = MC would then maximize consumer surplus for this group, and a could be set equal to the surplus enjoyed by the least eager buyer. He or she would then be indifferent about buying the good, but all other buyers would experience net gains from the purchase.
 
 This feasible tariff might not be the most profitable, however. Consider the effects on profits of a small increase in p above MC. This would result in no net change in the profits earned from the least willing buyer. Quantity demanded would drop slightly at the margin where p = MC, and some of what had previously been consumer surplus (and therefore part of the fixed fee, a) would be converted into variable profits because now p > MC. For all other demanders, profits would be increased by the price increase. Although each will pay a bit less in fixed charges, profits per unit bought will increase to a greater extent.[10] In some cases it is possible to make an explicit calculation of the optimal two-part tariff. Example 14.6 provides an illustration. More generally, however, optimal schedules will depend on a variety of contingencies. Some of the possibilities are examined in the Extensions to this chapter.
-
-> **[Note 9]**　W. Y. Oi, “A Disneyland Dilemma: Two-Part Tariffs for a Mickey Mouse Monopoly,” *Quarterly Journal of Economics* (February 1971): 77–90. Interestingly, the Disney empire once used a two-part tariff but abandoned it because the costs of administering the payment schemes for individual rides became too high. Like other amusement parks, Disney moved to a single-admissions price policy (which still provided them with ample opportunities for price discrimination, especially with the multiple parks at Disney World).
 
 > **[Note 10]**　This follows because $q_i(MC) > q_1(MC)$, where $q_i(MC)$ is the quantity demanded when $p = MC$ for all except the least willing buyer (person 1). Hence the gain in profits from an increase in price above $MC$, $\Delta p q_i(MC)$, exceeds the loss in profits from a smaller fixed fee, $\Delta p q_1(MC)$.
 
@@ -693,6 +693,8 @@ $$P(Q) = a_0 + a_1Q^{-s}$$
 
 $$AC(Q) = c_0 + c_1Q^{-s},$$
 
+> **[Note 18]**　M. Fabinger and E. G. Weyl, “A Tractable Approach to Pass-Through Patterns,” (March 2015) SSRN working paper no. 2194855.
+
 where $a_0, a_1, c_0, c_1$, and $s$ are non-negative constants.
 
 a. Solve for the monopoly equilibrium quantity and price given these functional forms. What substitution $x = f(Q)$ do you need to make the first-order condition linear in $x$?
@@ -710,8 +712,6 @@ Solve for the monopoly equilibrium quantity and price. What substitution $x = f(
 d. While slightly complicated, the functional forms in part (c) have the advantage of being flexible enough to allow for U-shaped average cost curves such as drawn in Figure 14.2 in addition to constant, increasing, and decreasing. Demonstrate this by graphing this average cost curve for well-chosen values of $c_0, c_1, c_2$ to illustrate the various cases.
 
 The flexible functional forms in part (c) also allow for realistic demand shapes, for example, one that closely fits the U.S. income distribution (which implicitly takes income to proxy for consumers’ willingness to pay). These realistic demand shapes can be used in calibrations to address important policy questions. For example, the text mentioned that, in theory, the welfare effects of monopoly price discrimination can go either way, either being higher or lower than under uniform pricing. Calibrations involving the demand curves from part (c) invariably show that welfare is higher under price discrimination.
-
-> **[Note 18]**　M. Fabinger and E. G. Weyl, “A Tractable Approach to Pass-Through Patterns,” (March 2015) SSRN working paper no. 2194855.
 
 **14.12 Welfare possibilities with different market segmentations**
 

@@ -69,6 +69,8 @@ $$\frac{\Delta c_0}{\Delta c_1} = \frac{1}{1 + r}. \tag{17.5}$$
 
 The term on the left of Equation 17.5 records how much $c_0$ must be forgone if $c_1$ is to be increased by 1 unit; that is, the expression represents the relative “price” of 1 unit of $c_1$ in terms of $c_0$. Thus we have defined the price of future goods.[1]
 
+> **[Note 1]**　This price is identical to the discount factor introduced in connection with repeated games in Chapter 8.
+
 **DEFINITION　Price of future goods.** The relative *price of future goods* ($p_1$) is the quantity of present goods that must be forgone to increase future consumption by 1 unit. That is,
 
 $$p_1 = \frac{\Delta c_0}{\Delta c_1} = \frac{1}{1 + r}. \tag{17.6}$$
@@ -81,7 +83,11 @@ The theory of the demand for future goods is one further application of the util
 
 $$W = c_0 + p_1 c_1. \tag{17.7}$$
 
+> **[Note 2]**　For an analysis of the case where the individual has income in both periods, see Problem 17.1.
+
 This constraint is illustrated in Figure 17.2. If the individual chooses to spend all of his or her wealth on $c_0$, then total current consumption will be $W$ with no consumption occurring in period 2. Alternatively, if $c_0 = 0$, then $c_1$ will be given by $W/p_1 = W(1 + r)$. That is, if all wealth is invested at the rate of return $r$, current wealth will grow to $W(1 + r)$ in period 2.[3]
+
+> **[Note 3]**　This observation yields an alternative interpretation of the intertemporal budget constraint, which can be written in terms of the rate of return as
 
 ![Figure 17.2](../images/chapter17/fig17-2-intertemporal-utility-maximization.png)
 
@@ -125,6 +131,8 @@ Dividing the first and second of these and rearranging terms gives[4]
 
 $$U'(c_0) = \frac{1 + r}{1 + \delta}U'(c_1). \tag{17.15}$$
 
+> **[Note 4]**　Equation 17.15 is sometimes called the “Euler equation” for intertemporal utility maximization. As we show, once a specific utility function is defined, the equation indicates how consumption changes over time.
+
 Because the utility function for consumption is assumed to be the same in two periods, we can conclude that $c_0 = c_1$ if $r = \delta$, that $c_0 > c_1$ if $\delta > r$ [to obtain $U'(c_0) < U'(c_1)$ requires $c_0 > c_1$], and that $c_0 < c_1$ for $r > \delta$. Therefore, whether this individual’s consumption increases or decreases from period 0 to period 1 will depend on exactly how impatient he or she is. Although a consumer may have a preference for present goods ($\delta > 0$), he or she may still consume more in the future than in the present if the rate of return received on savings is high enough.
 
 **Consumption smoothing.** Because utility functions generally exhibit a diminishing marginal utility from consumption, individuals will seek to equalize utility across periods. The extent of such smoothing will depend on individuals’ willingness to substitute consumption over time that is illustrated by the curvature of the utility function’s indifference curves. For example, if the utility function takes the CES form:
@@ -167,9 +175,13 @@ In one sense the analysis of the supply of future goods is quite simple. We can 
 
 Unfortunately, by delving deeper into the nature of capital accumulation, one runs into complications that have occupied economists for hundreds of years.[5] Basically, all of these derive from problems in developing a tractable model of the capital accumulation process. For our model of individual behavior this problem did not arise, because we could assume that the “market” quoted a rate of return to individuals so they could adapt their behavior to it. We shall also follow this route when describing firms’ investment decisions later in the chapter. But to develop an adequate model of capital accumulation by firms, we must describe precisely how $c_0$ is “turned into” $c_1$, and doing so would take us too far afield into the intricacies of capital theory. Instead, we will be content to draw the supply curve in Figure 17.3 with a positive slope on the presumption that such a shape is intuitively reasonable. Much of the subsequent analysis in this chapter may serve to convince you that this is indeed the case.
 
+> **[Note 5]**　For a discussion of some of this debate, see M. Blaug, *Economic Theory in Retrospect*, rev. ed. (Homewood, IL: Richard D. Irwin, 1978), chap. 12.
+
 ### 17.2.6 Equilibrium price of future goods
 
 Equilibrium in the market shown in Figure 17.3 is at $p_1^*, c_1^*$. At that point, individuals’ supply and demand for future goods are in balance, and the required amount of current goods will be put into capital accumulation to produce $c_1^*$ in the future.[6]
+
+> **[Note 6]**　This is a much simplified form of an analysis originally presented by I. Fisher, *The Rate of Interest* (New York: Macmillan, 1907).
 
 There are a number of reasons to expect that $p_1$ will be less than 1; that is, it will cost less than the sacrifice of one current good to “buy” one good in the future. As we showed in Example 17.1, it might be argued that individuals require some reward for waiting. Everyday adages (“a bird in the hand is worth two in the bush,” “live for today”) and more substantial realities (the uncertainty of the future and the finiteness of life) suggest that individuals are generally impatient in their consumption decisions. Hence, capital accumulation such as that shown in Figure 17.3 will take place only if the current sacrifice is in some way worthwhile.
 
@@ -237,21 +249,9 @@ $$g = \frac{(r - \delta)}{\gamma} \quad \text{or} \quad r = \delta + \gamma g \t
 
 **QUERY:** How should the results of this example be augmented to allow for the possibility that $g$ maybe subject to random fluctuations? (See also Problem 17.9.)
 
-> **[Note 1]**　This price is identical to the discount factor introduced in connection with repeated games in Chapter 8.
-
-> **[Note 2]**　For an analysis of the case where the individual has income in both periods, see Problem 17.1.
-
-> **[Note 3]**　This observation yields an alternative interpretation of the intertemporal budget constraint, which can be written in terms of the rate of return as
-
 > $$W = c_0 + \frac{c_1}{1 + r}.$$
 
 > This illustrates that it is the “present value” of $c_1$ that enters into the individual’s current budget constraint. The concept of present value is discussed in more detail later in this chapter.
-
-> **[Note 4]**　Equation 17.15 is sometimes called the “Euler equation” for intertemporal utility maximization. As we show, once a specific utility function is defined, the equation indicates how consumption changes over time.
-
-> **[Note 5]**　For a discussion of some of this debate, see M. Blaug, *Economic Theory in Retrospect*, rev. ed. (Homewood, IL: Richard D. Irwin, 1978), chap. 12.
-
-> **[Note 6]**　This is a much simplified form of an analysis originally presented by I. Fisher, *The Rate of Interest* (New York: Macmillan, 1907).
 
 ## 17.3 PRICING OF RISKY ASSETS
 
@@ -279,6 +279,8 @@ $$p_i = E(m \cdot x_i). \tag{17.35}$$
 
 This shows that the price of the risky asset is given by the expected value of the product of two random variables. The random term $m$ in the expression serves to discount the risky return $x_i$ in the same way that the real interest rate serves to discount a one-period certain return of $x$ as $x/(1 + r)$. For this reason, $m$ is sometimes called the “stochastic discount factor.”[7] This factor itself is random because the return on the asset affects consumption (and the marginal utility thereof) in period 1.
 
+> **[Note 7]**　An extensive use of this concept is provided in J. Cochrane *Asset Pricing*, Revised Edition (Princeton: Princeton University Press, 2005).
+
 ### 17.3.1 Risk-free rate of return
 
 When the return on an asset is certain, Equation 17.35 basically repeats what we have shown in Example 17.1. If we denote the period 1 value of this risk free asset as $x_f$ we get:
@@ -300,6 +302,8 @@ $$p_i = E(m \cdot x_i) = E(m) \cdot E(x_i) + Cov(m, x_i) = \frac{E(x_i)}{R_f} + 
 This decomposition provides one of the most important insights from the consumption-based approach to the pricing of risky assets. If the stochastic discount factor ($m$) and the random return from a risky asset are uncorrelated (that is, their covariance is zero), then the period 0 price of the risky asset will be simply the expected value of the period 1 uncertain return discounted (using the risk-free rate) to period 0. Such an absence of relation between $m$ and $x_i$ would occur if the variation in the return to the risky asset were “noise” related only to that asset itself and not to any other outcome relevant to the individual’s consumption planning. In financial economics such risk is said to be “idiosyncratic.” The conclusion then is that idiosyncratic risk does not affect the pricing of risky assets.
 
 Possible correlations between $m$ and $x_i$ are termed “systematic risk.” To see how such risk affects asset pricing, remember that the only random element in the stochastic discount factor $m$ is the marginal utility of consumption in period 1 [that is $U'(c_1)$]. Consider a risky assets whose payoff is positively correlated with “good times” in the economy as a whole. When good times occur, the asset will have a favorable payoff and consumption will also be high. But when consumption is high, the marginal utility of consumption is low. Hence $m$ and $x_i$ will be negatively correlated and the price of this asset will be lower than that of an otherwise similar risky asset that incorporates only idiosyncratic risk. Alternatively, an asset that pays off favorably in “bad times” will induce a positive correlation between $m$ and $x_i$. Its price will exceed that of an otherwise similar asset that incorporates only idiosyncratic risk. The conclusion then is that the pricing[8] of risky assets will reflect individuals’ desire to mitigate fluctuations in consumption. Assets that help to do that will be highly priced whereas those that exacerbate such fluctuations will be priced lower.
+
+> **[Note 8]**　Often this result is stated in terms of expected rates of return, $E(R_i) = E(x_i)/p_i$. Assets whose returns are negatively correlated with $m$ will have higher expected rates of return than those whose returns are positively correlated with $m$. For a somewhat different approach that reaches the same conclusion see the discussion of the “beta approach” to portfolio theory in the Extensions to Chapter 7.
 
 Of course, our presentation of the consumption-based approach to the pricing of risky assets is extremely simplistic. The results shown here provide only the most elementary start to the vast subject of financial economics. A few additional results are illustrated in Problem 17.12. But all of these only scratch the surface of this rapidly expanding field.
 
@@ -333,6 +337,8 @@ Our analysis so far has assumed that firms rent all of the machines they use. Al
 
 A firm uses *capital services* to produce output. These services are a *flow* magnitude. It is the number of machine-hours that is relevant to the productive process (just as it is labor-hours), not the number of machines per se. Often, however, the assumption is made that the flow of capital services is proportional to the stock of machines (100 machines, if fully employed for 1 hour, can deliver 100 machine-hours of service); therefore, these two different concepts are often used synonymously. If during a period a firm desires a certain number of machine-hours, this is usually taken to mean that the firm desires a certain number of machines. The firm’s demand for capital services is also a demand for capital.[9]
 
+> **[Note 9]**　Firms’ decisions on how intensively to use a given capital stock during a period are often analyzed as part of the study of business cycles.
+
 A profit-maximizing firm in perfect competition will choose its level of inputs so that the marginal revenue product from an extra unit of any input is equal to its cost. This result also holds for the demand for machine-hours. The cost of capital services is given by the rental rate ($v$) in Equation 17.39. This cost is borne by the firm whether it rents the machine in the open market or owns the machine itself. In the former case it is an explicit cost, whereas in the latter case the firm is essentially in two businesses: (1) producing output and (2) owning machines and renting them to itself. In this second role the firm’s decisions would be the same as any other machine rental firm because it incurs the same costs. The fact of ownership, to a first approximation, is irrelevant to the determination of cost. Hence our prior analysis of capital demand applies to the owners by case as well.
 
 **DEFINITION　Demand for capital.** A profit-maximizing firm that faces a perfectly competitive rental market for capital will hire additional capital input up to the point at which its marginal revenue product ($MRP_k$) is equal to the market rental rate, $v$. Under perfect competition, the rental rate will reflect both depreciation costs and opportunity costs of alternative investments. Thus we have
@@ -348,6 +354,8 @@ Investment demand is an important component of “aggregate demand” in macroec
 ## 17.5 PRESENT DISCOUNTED VALUE CRITERION
 
 Often analysts will take a different approach to the theory of firms’ physical investments by focusing on the present value of the returns such an investment provides. This approach arrives at many of the same conclusions we have already seen. When a firm buys a machine, it is saving itself a stream of net rentals that lasts as long as the machine is being used. To decide whether to purchase the machine, therefore, the firm must compute the present discounted value[10] ($PDV$) of this stream of rentals and compare this to the present price of the machine. In this way the firm will be taking into account the opportunity costs associated with the interest payments foregone by putting its funds into the piece of equipment. If the price of the machine exceeds the $PDV$ of the stream of rental rates, this is not a good investment and the firm will decline to make it. On the other hand, the firm will buy any machine for which its price falls below the $PDV$ of its rental stream and the firm will continue to buy additional machines until no further such gains can be made.
+
+> **[Note 10]**　For a discussion of the logic of the present discounted value process, see the Appendix to this chapter.
 
 ### 17.5.1 A Simple Case
 
@@ -370,6 +378,10 @@ as was already shown in Equation 17.40. For this case, the present discounted va
 Equation 17.39 can also be derived for the more general case in which the rental rate on machines is not constant over time and in which there is some depreciation. This analysis is most easily carried out by using continuous time. Suppose that the rental rate for a *new* machine at anytime $s$ is given by $v(s)$. Assume also that the machine depreciates exponentially at the rate of $d$.[11] Therefore, the net rental rate (and the marginal revenue product) of a machine decreases over time as the machine gets older. In year $s$, the net rental rate of an *old* machine bought in a previous year ($t$) would be
 
 $$v(s)e^{-d(s - t)}, \tag{17.45}$$
+
+> **[Note 11]**　In this view of depreciation, machines are assumed to “evaporate” at a fixed rate per unit of time. This model of decay is in many ways identical to the assumptions of radioactive decay made in physics. There are other possible forms that physical depreciation might take; this is just one that is mathematically tractable.
+>
+> It is important to keep the concept of physical depreciation (depreciation that affects a machine’s productivity) distinct from accounting depreciation. The latter concept is important only in that the method of accounting depreciation chosen may affect the rate of taxation on the profits from a machine. From an economic point of view, however, the cost of a machine is a sunk cost: any choice on how to “write off” this cost is to some extent arbitrary.
 
 because $s - t$ is the number of years over which the machine has been decaying. For example, suppose that a machine is bought new in 2011. Its net rental rate in 2016 then would be the rental rate earned by new machines in 2016 [$v(2016)$] discounted by the $e^{-5d}$ to account for the amount of depreciation that has taken place over the 5 years of the machine’s life.
 
@@ -398,6 +410,8 @@ Hence
 $$v(t) = (r + d)p(t) - \frac{dp(t)}{dt}. \tag{17.51}$$
 
 This is precisely the result shown earlier in Equation 17.39 except that the term $-dp(t)/dt$ has been added. The economic explanation for the presence of this added term is that it represents the capital gains accruing to the owner of the machine. If the machine’s price can be expected to increase, for example, the owner may accept somewhat less than $(r + d)p$ for its rental.[12] On the other hand, if the price of the machine is expected to decrease [$dp(t)/dt < 0$], the owner will require more in rent than is specified in Equation 17.39. If the price of the machine is expected to remain constant over time, then $dp(t)/dt = 0$ and the equations are identical. This analysis shows there is a definite relationship between the price of a machine at anytime, the stream of future implicit rentals the machine promises, and the current rental rate for the machine.
+
+> **[Note 12]**　For example, rental houses in suburbs with rapidly appreciating house prices will usually rent for less than the landlord’s actual costs because the landlord also gains from price appreciation.
 
 **Example 17.3　Cutting Down a Tree**
 
@@ -457,20 +471,6 @@ where the final inequality derives from the second order condition for a maximum
 
 **QUERY:** Suppose all prices (including those of trees) were increasing at 10 percent per year. How would this change the optimal harvesting results in this problem?
 
-> **[Note 7]**　An extensive use of this concept is provided in J. Cochrane *Asset Pricing*, Revised Edition (Princeton: Princeton University Press, 2005).
-
-> **[Note 8]**　Often this result is stated in terms of expected rates of return, $E(R_i) = E(x_i)/p_i$. Assets whose returns are negatively correlated with $m$ will have higher expected rates of return than those whose returns are positively correlated with $m$. For a somewhat different approach that reaches the same conclusion see the discussion of the “beta approach” to portfolio theory in the Extensions to Chapter 7.
-
-> **[Note 9]**　Firms’ decisions on how intensively to use a given capital stock during a period are often analyzed as part of the study of business cycles.
-
-> **[Note 10]**　For a discussion of the logic of the present discounted value process, see the Appendix to this chapter.
-
-> **[Note 11]**　In this view of depreciation, machines are assumed to “evaporate” at a fixed rate per unit of time. This model of decay is in many ways identical to the assumptions of radioactive decay made in physics. There are other possible forms that physical depreciation might take; this is just one that is mathematically tractable.
->
-> It is important to keep the concept of physical depreciation (depreciation that affects a machine’s productivity) distinct from accounting depreciation. The latter concept is important only in that the method of accounting depreciation chosen may affect the rate of taxation on the profits from a machine. From an economic point of view, however, the cost of a machine is a sunk cost: any choice on how to “write off” this cost is to some extent arbitrary.
-
-> **[Note 12]**　For example, rental houses in suburbs with rapidly appreciating house prices will usually rent for less than the landlord’s actual costs because the landlord also gains from price appreciation.
-
 ## 17.6 NATURAL RESOURCE PRICING
 
 Pricing of natural resources has been a concern of economists at least since the time of Thomas Malthus. A primary issue has been whether the market system can achieve a desirable allocation of such resources given their ultimately finite and exhaustible nature. In this section we look at a simple model of resource pricing to illustrate some of the insights that economic analysis can provide.
@@ -507,6 +507,8 @@ Notice that the price change has two components. The second component shows that
 
 $$\dot{p} = rp, \tag{17.68}$$
 
+> **[Note 13]**　H. Hotelling, “The Economics of Exhaustible Resources,” *Journal of Political Economy* (April 1931): 137–75.
+
 whose solution is
 
 $$p = p_0e^{rt}. \tag{17.69}$$
@@ -520,8 +522,6 @@ where $\gamma$ may be either positive or negative. In this case, the solution to
 $$p(t) = (p_0 - c_0)e^{rt} + c_0e^{\gamma t}. \tag{17.71}$$
 
 This makes it even clearer that the resource price is influenced by two trends: an increasing scarcity rent that reflects the asset value of the resource and the trend in marginal extraction costs.
-
-> **[Note 13]**　H. Hotelling, “The Economics of Exhaustible Resources,” *Journal of Political Economy* (April 1931): 137–75.
 
 **Example 17.4　Can Resource Prices Decrease?**
 
@@ -675,9 +675,9 @@ b. Use Jensen’s inequality (see Chapters 2 and 7) to show that this person wil
 
 c. Kimball[15] suggests using the term “prudence” to describe a person whose utility function is characterized by $u''' > 0$. Describe why the results from part (b) show that such a definition is consistent with everyday usage.
 
-d. In Example 17.2 we showed that real interest rates in the U.S. economy seem too low to reconcile actual consumption growth rates with evidence on individuals’ willingness to experience consumption fluctuations. If consumption growth rates were uncertain, would this explain or exacerbate the paradox?
-
 > **[Note 15]**　M. S. Kimball, “Precautionary Savings in the Small and in the Large,” *Econometrica* (January 1990): 53–73.
+
+d. In Example 17.2 we showed that real interest rates in the U.S. economy seem too low to reconcile actual consumption growth rates with evidence on individuals’ willingness to experience consumption fluctuations. If consumption growth rates were uncertain, would this explain or exacerbate the paradox?
 
 **17.10 Monopoly and natural resource prices**
 
@@ -795,6 +795,10 @@ We assume there is a current prevailing market interest rate of $i$ per period�
 
 $$\$1 \times (1 + i);$$
 
+> **[Note 16]**　The assumption of a constant $i$ is obviously unrealistic. Because problems introduced by considering an interest rate that varies from period to period greatly complicate the notation without adding a commensurate degree of conceptual knowledge, such an analysis is not undertaken here. In many cases the generalization to a varying interest rate is merely a trivial application of the notion that any multiperiod interest rate can be regarded as resulting from compounding several single-period rates. If we let $r_{ij}$ be the interest rate prevailing between periods $i$ and $j$ (where $i < j$), then
+>
+> $$1 + r_{ij} = (1 + r_{i,i+1}) \times (1 + r_{i+1,i+2}) \times \cdots \times (1 + r_{j-1,j}).$$
+
 at the end of two periods, \$1 will be
 
 $$\$1 \times (1 + i) \times (1 + i) = \$1 \times (1 + i)^2;$$
@@ -806,10 +810,6 @@ $$\$1 \times (1 + i)^n.$$
 Similarly, \$N grows like
 
 $$\$N \times (1 + i)^n.$$
-
-> **[Note 16]**　The assumption of a constant $i$ is obviously unrealistic. Because problems introduced by considering an interest rate that varies from period to period greatly complicate the notation without adding a commensurate degree of conceptual knowledge, such an analysis is not undertaken here. In many cases the generalization to a varying interest rate is merely a trivial application of the notion that any multiperiod interest rate can be regarded as resulting from compounding several single-period rates. If we let $r_{ij}$ be the interest rate prevailing between periods $i$ and $j$ (where $i < j$), then
->
-> $$1 + r_{ij} = (1 + r_{i,i+1}) \times (1 + r_{i+1,i+2}) \times \cdots \times (1 + r_{j-1,j}).$$
 
 ### 17A.1 Present Discounted Value
 
@@ -903,6 +903,8 @@ $$r = \ln(1 + i). \tag{17A.13}$$
 
 Using this formula, it is a simple matter to translate from discrete interest rates into continuous ones. If $i$ is measured as a decimal yearly rate, then $r$ is a yearly continuous rate. Table 17A.1 shows the effective annual interest rate ($i$) associated with selected interest rates ($r$) that are continuously compounded.[18] Tables similar to 17A.1 often appear in the windows of banks advertising the “true” yields on their accounts.
 
+> **[Note 18]**　To compute the figures in Table 17A.1, interest rates are used in decimal rather than percent form (that is, a 5 percent interest rate is recorded as 0.05 for use in Equation 17A.12).
+
 **Table 17A.1　Effective Annual Interest Rates for Selected Continuously Compounded Rates**
 
 ![Table 17A.1](../images/chapter17/table17a-1-effective-annual-interest-rates.png)
@@ -927,8 +929,6 @@ Continuously Compounded Rate & Effective Annual Rate \\
 \hline
 \end{tabular}
 -->
-
-> **[Note 18]**　To compute the figures in Table 17A.1, interest rates are used in decimal rather than percent form (that is, a 5 percent interest rate is recorded as 0.05 for use in Equation 17A.12).
 
 #### 17A.2.1 Continuous growth
 
@@ -993,3 +993,4 @@ $$e = \frac{\partial V}{\partial e^{-r}} \cdot \frac{e^{-r}}{V} = \frac{\int_0^T
 Hence the elasticity of the present value of this payment stream with respect to the annual discount factor (which is similar to, say, the elasticity of bond prices with respect to changes in interest rates) is given by the ratio of the present value of a time-weighted stream of payments to an unweighted stream. Conceptually, then, this elasticity represents the average time an individual must wait to receive the typical payment. In the financial press this concept is termed the *duration* of the payment stream. This is an important measure of the volatility of the present value of such a stream with respect to interest rate changes.[20]
 
 > **[Note 20]**　As an example, a duration of 8 years would mean that the mean length of time that the individual must wait for the typical payment is 8 years. It also means that the elasticity of the value of this stream with respect to the discount factor is 8.0. Because the elasticity of the discount factor itself with respect to the interest rate is simply $-r$, the elasticity of the value of the stream with respect to this interest rate is $-8r$. If $r = 0.05$, for example, then the elasticity of the present value of this stream with respect to $r$ is $-0.40$. A more common way of stating this is that each percentage point change in the interest rate will change the price of the bond by $D$ percent. In this case, each .01 change in $r$ would change the bond price by 8 percent.
+

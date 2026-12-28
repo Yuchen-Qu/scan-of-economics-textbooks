@@ -227,6 +227,8 @@ For the Bertrand model to generate the Bertrand paradox (the result that two fir
 
 Consider a two-stage game in which firms build capacity in the first stage and firms choose prices $p_1$ and $p_2$ in the second stage.[4] Firms cannot sell more in the second stage than the capacity built in the first stage. If the cost of building capacity is sufficiently high, it turns out that the subgame-perfect equilibrium of this sequential game leads to the same outcome as the Nash equilibrium of the Cournot model.
 
+> **[Note 4]**　The model is due to D. Kreps and J. Scheinkman, "Quantity Precommitment and Bertrand Competition Yield Cournot Outcomes," *Bell Journal of Economics* (Autumn 1983): 326–37.
+
 To see this result, we will analyze the game using backward induction. Consider the second-stage pricing game supposing the firms have already built capacities $\bar{q}_1$ and $\bar{q}_2$ in the first stage. Let $\bar{p}$ be the price that would prevail when production is at capacity for both firms. A situation in which
 
 $$p_1 = p_2 < \bar{p} \tag{15.21}$$
@@ -239,11 +241,9 @@ is not a Nash equilibrium because now total sales fall short of capacity. At lea
 
 $$p_1 = p_2 = \bar{p}. \tag{15.23}$$
 
-Anticipating that the price will be set such that firms sell all their capacity, the first-stage capacity choice game is essentially the same as the Cournot game. Therefore, the equilibrium quantities, price, and profits will be the same as in the Cournot game. Thus, even in markets (such as orange juice sold in grocery stores) where it looks like firms are setting prices, the Cournot model may prove more realistic than it first seems.
-
-> **[Note 4]**　The model is due to D. Kreps and J. Scheinkman, "Quantity Precommitment and Bertrand Competition Yield Cournot Outcomes," *Bell Journal of Economics* (Autumn 1983): 326–37.
-
 > **[Note 5]**　For completeness, it should be noted that there is no pure-strategy Nash equilibrium of the second-stage game with unequal prices ($p_1 \neq p_2$). The low-price firm would have an incentive to increase its price and/or the high-price firm would have an incentive to lower its price. For large capacities, there may be a complicated mixed-strategy Nash equilibrium, but this can be ruled out by supposing the cost of building capacity is sufficiently high.
+
+Anticipating that the price will be set such that firms sell all their capacity, the first-stage capacity choice game is essentially the same as the Cournot game. Therefore, the equilibrium quantities, price, and profits will be the same as in the Cournot game. Thus, even in markets (such as orange juice sold in grocery stores) where it looks like firms are setting prices, the Cournot model may prove more realistic than it first seems.
 
 ## 15.5 PRODUCT DIFFERENTIATION
 
@@ -329,6 +329,10 @@ The smile turns up as $p_1$ approaches 0 because the denominator of $100/p_1$ ap
 
 A simple model in which identical products are differentiated because of the location of their suppliers (spatial differentiation) was provided by H. Hotelling in the 1920s.[6] As shown in Figure 15.5, two ice cream stands, labeled $A$ and $B$, are located along a beach of length $L$. The stands make identical ice cream cones, which for simplicity are assumed to be costless to produce. Let $a$ and $b$ represent the firms' locations on the beach. (We will take the locations of the ice cream stands as given; in a later example we will revisit firms' equilibrium location choices.) Assume that demanders are located uniformly along the beach, one at each unit of length. Carrying ice cream a distance $d$ back to one's beach umbrella costs $td^2$ because ice cream melts more the higher the temperature $t$ and the further one must walk.[7] Consistent with the Bertrand assumption, firms choose prices $p_A$ and $p_B$ simultaneously.
 
+> **[Note 6]**　H. Hotelling, "Stability in Competition," *Economic Journal* 39 (1929): 41–57.
+
+> **[Note 7]**　The assumption of quadratic "transportation costs" turns out to simplify later work, when we compute firms' equilibrium locations in the model.
+
 ![Figure 15.5](../images/chapter15/fig15-5-hotellings-beach.png)
 
 *Figure 15.5　Hotelling's Beach*
@@ -373,21 +377,17 @@ The transportation/melting cost is the only source of differentiation in the mod
 
 **QUERY:** What happens to prices and profits if ice cream stands locate in the same spot? If they locate at the opposite ends of the beach?
 
-> **[Note 6]**　H. Hotelling, "Stability in Competition," *Economic Journal* 39 (1929): 41–57.
-
-> **[Note 7]**　The assumption of quadratic "transportation costs" turns out to simplify later work, when we compute firms' equilibrium locations in the model.
-
 ### 15.5.3 Consumer search and price dispersion
 
 Hotelling's model analyzed in Example 15.5 suggests the possibility that competitors may have some ability to charge prices above marginal cost and earn positive profits even if the physical characteristics of the goods they sell are identical. Firms' various locations—closer to some demanders and farther from others—may lead to spatial differentiation. The Internet makes the physical location of stores less relevant to consumers, especially if shipping charges are independent of distance (or are not assessed). Even in this setting, firms can avoid the Bertrand paradox if we drop the assumption that demanders know every firm's price in the market. Instead we will assume that demanders face a small cost $s$, called a *search cost*, to visit the store (or click to its website) to find its price.
 
 Peter Diamond, winner of the Nobel Prize in economics in 2010, developed a model in which demanders search by picking one of the $n$ stores at random and learning its price. Demanders know the equilibrium distribution of prices but not which store is charging which price. Demanders get their first price search for free but then must pay $s$ for additional searches. They need at most one unit of the good, and they all have the same gross surplus $v$ for the one unit.[8]
 
+> **[Note 8]**　P. Diamond, "A Model of Price Adjustment," *Journal of Economic Theory* 3 (1971): 156–68.
+
 Not only do stores manage to avoid the Bertrand paradox in this model, they obtain the polar opposite outcome: All charge the monopoly price $v$, which extracts all consumer surplus! This outcome holds no matter how small the search cost $s$ is—as long as $s$ is positive (say, a penny). It is easy to see that all stores charging $v$ is an equilibrium. If all charge the same price $v$, then demanders may as well buy from the first store they search because additional searches are costly and do not end up revealing a lower price. It can also be seen that this is the only equilibrium. Consider any outcome in which at least one store charges less than $v$, and consider the lowest-price store (label it $i$) in this outcome. Store $i$ could raise its price $p_i$ by as much as $s$ and still make all the sales it did before. The lowest price a demander could expect to pay elsewhere is no less than $p_i$, and the demander would have to pay the cost $s$ to find this other price.
 
 Less extreme equilibria are found in models where consumers have different search costs.[9] For example, suppose one group of consumers can search for free and another group has to pay $s$ per search. In equilibrium, there will be some price dispersion across stores. One set of stores serves the low-search-cost demanders (and the lucky high-search-cost consumers who happen to stumble on a bargain). These bargain stores sell at marginal cost. The other stores serve the high-search-cost demanders at a price that makes these demanders indifferent between buying immediately and taking a chance that the next price search will uncover a bargain store.
-
-> **[Note 8]**　P. Diamond, "A Model of Price Adjustment," *Journal of Economic Theory* 3 (1971): 156–68.
 
 > **[Note 9]**　The following model is due to S. Salop and J. Stiglitz, "Bargains and Ripoffs: A Model of Monopolistically Competitive Price Dispersion," *Review of Economic Studies* 44 (1977): 493–510.
 

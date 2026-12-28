@@ -27,6 +27,8 @@ The fact that firms are often not run by the owner leads to another complication
 
 Even a concept as simple as the size of the firm is open to question. The simple definition of the firm includes all the inputs it uses to produce its output, for example, all the machines and factories involved. If part of this production process is outsourced to another firm using its machines and factories, then several firms, rather than one, are responsible for supply. A classic example is provided by the automaker, General Motors (GM).[1] Initially GM purchased the car bodies from another firm, Fisher Body, who designed and made these to order; GM was only responsible for final assembly of the body with the other auto parts. After experiencing a sequence of supply disruptions over several decades, GM decided to acquire Fisher Body in 1926. Overnight, much more of the production—the construction of the body and final assembly—was concentrated in a single firm. What then should we say about the size of a firm in the auto-making business? Is the combination of GM and Fisher Body after the acquisition or the smaller GM beforehand a better definition of the “firm” in this case? Should we expect the acquisition of Fisher Body to make any real economic difference to the auto market, say, reducing input supply disruptions, or is it a mere name change? These are deep questions we will touch on in the Extensions to this chapter. For now, we will take the size and nature of the firm as given, specified by the production function $f(k, l)$.
 
+> **[Note 1]**　GM’s acquisition of Fisher Body has been extensively analyzed by economists. See, for example, B. Klein, “Vertical Integration as Organization Ownership: the Fisher-Body–General Motors Relationship Revisited,” *Journal of Law, Economics and Organization* (Spring 1988): 199–213.
+
 ### 11.1.3 Relationship to consumer theory
 
 Part 2 of this book was devoted to understanding the decisions of consumers on the demand side of the market; this Part 4 is devoted to understanding firms on the supply side. As we have already seen, there are many common elements between the two analyses, and much of the same mathematical methods can be used in both. There are two essential differences that merit all the additional space devoted to the study of firms. First, as just discussed, firms are not individuals but can be much more complicated organizations. We will mostly “finesse” this difference by assuming that the firm is represented by the entrepreneur as an individual decision-maker, dealing with the complications in more detail in the Extensions.
@@ -66,6 +68,8 @@ Because both revenues and costs depend on the quantity produced, economic profit
 The necessary condition for choosing the value of $q$ that maximizes profits is found by setting the derivative of Equation 11.2 with respect to $q$ equal to 0:[2]
 
 $$\frac{d\pi}{dq} = \pi'(q) = \frac{dR}{dq} - \frac{dC}{dq} = 0, \tag{11.3}$$
+
+> **[Note 2]**　Notice that this is an unconstrained maximization problem; the constraints in the problem are implicit in the revenue and cost functions. Specifically, the demand curve facing the firm determines the revenue function, and the firm’s production function (together with input prices) determines its costs.
 
 so the first-order condition for a maximum is that
 
@@ -220,6 +224,10 @@ We are now ready to study the supply decision of a profit-maximizing firm. In th
 
 Figure 11.3 shows the firm’s short-run decision. The market price[3] is given by $P^*$. Therefore, the demand curve facing the firm is a horizontal line through $P^*$. This line is labeled $P^* = MR$ as a reminder that an extra unit can always be sold by this price-taking firm without affecting the price it receives. Output level $q^*$ provides maximum profits because at $q^*$ price is equal to short-run marginal cost. The fact that profits are positive can be seen by noting that price at $q^*$ exceeds average costs. The firm earns a profit on each unit sold. If price were below average cost (as is the case for $P^{***}$), the firm would have a loss on each unit sold. If price and average cost were equal, profits would be zero. Notice that at $q^*$ the marginal cost curve has a positive slope. This is required if profits are to be a true maximum. If $P = MC$ on a negatively sloped section of the marginal cost curve, then this would not be a point of maximum profits because increasing output would yield more in revenues (price times the amount produced) than this production would cost (marginal cost would decrease if the $MC$ curve has a negative slope). Consequently, profit maximization requires both that $P = MC$ and that marginal cost increase at this point.[4]
 
+> **[Note 3]**　We will usually use an uppercase italic $P$ to denote market price here and in later chapters. When notation is complex, however, we will sometimes revert to using a lowercase $p$.
+
+> **[Note 4]**　Mathematically: because $\pi(q) = Pq - C(q)$, profit maximization requires (the first-order condition) $\pi'(q) = P - MC(q) = 0$ and (the second-order condition) $\pi''(q) = -MC'(q) < 0$. Hence, it is required that $MC'(q) > 0$; marginal cost must be increasing.
+
 ![Figure 11.3](../images/chapter11/fig11-3-short-run-supply-curve.png)
 
 *Figure 11.3　Short-Run Supply Curve for a Price-Taking Firm*
@@ -233,6 +241,8 @@ The positively sloped portion of the short-run marginal cost curve is the short-
 ### 11.4.3 The shutdown decision
 
 For low prices we must be careful about this conclusion. Should market price fall below $P_s$ (the “shutdown price”), the profit-maximizing decision would be to produce nothing. As Figure 11.3 shows, prices less than $P_s$ do not cover average variable costs. There will be a loss on each unit produced in addition to the loss of all fixed costs. By shutting down production, the firm must still pay fixed costs but avoids the losses incurred on each unit produced. Because, in the short run, the firm cannot close down and avoid all costs, its best decision is to produce no output. On the other hand, a price only slightly above $P_s$ means the firm should produce some output. Although profits may be negative (which they will be if price falls below short-run average total costs, the case at $P^{***}$), the profit-maximizing decision is to continue production as long as variable costs are covered. Fixed costs must be paid in any case, and any price that covers variable costs will provide revenue as an offset to the fixed costs.[5] Hence we have a complete description of this firm’s supply decisions in response to alternative prices for its output. These are summarized in the following definition.
+
+> **[Note 5]**　Some algebra may clarify matters. We know that total costs equal the sum of fixed and variable costs, $SC = SFC + SVC$, and that profits are given by $\pi = R - SC = P\cdot q - SFC - SVC$. If $q = 0$, then variable costs and revenues are 0, and thus $\pi = -SFC$. The firm will produce something only if $\pi > -SFC$. But that means that $p\cdot q > SVC$ or $p > SVC/q$.
 
 **DEFINITION　Short-run supply curve.** The firm’s *short-run supply curve* shows how much it will produce at various possible output prices. For a profit-maximizing firm that takes the price of its output as given, this curve consists of the positively sloped segment of the firm’s short-run marginal cost above the point of minimum average variable cost. For prices below this level, the firm’s profit-maximizing decision is to shut down and produce no output.
 
@@ -248,6 +258,8 @@ where $k_1$ is the level of capital input that is held constant in the short run
 
 $$SMC(v, w, q, k_1) = \frac{\partial SC}{\partial q} = \frac{w}{\beta}q^{(1-\beta)/\beta}k_1^{-\alpha/\beta}. \tag{11.19}$$
 
+> **[Note 6]**　Because capital input is held constant, the short-run cost function exhibits increasing marginal cost and will therefore yield a unique profit-maximizing output level. If we had used a constant returns-to-scale production function in the long run, there would have been no such unique output level. We discuss this point later in this chapter and in Chapter 12.
+
 Notice that short-run marginal cost increases in output for all values of $q$. Short-run profit maximization for a price-taking firm requires that output be chosen so that market price ($P$) is equal to short-run marginal cost:
 
 $$SMC = \frac{w}{\beta}q^{(1-\beta)/\beta}k_1^{-\alpha/\beta} = P, \tag{11.20}$$
@@ -257,6 +269,8 @@ and we can solve for quantity supplied as
 $$q = \left(\frac{w}{\beta}\right)^{-\beta/(1-\beta)}k_1^{\alpha/(1-\beta)}P^{\beta/(1-\beta)}. \tag{11.21}$$
 
 This supply function provides a number of insights that should be familiar from earlier economics courses: (1) The supply curve is positively sloped—increases in $P$ cause the firm to produce more because it is willing to incur a higher marginal cost;[7] (2) the supply curve is shifted to the left by increases in the wage rate, $w$—that is, for any given output price, less is supplied with a higher wage; (3) the supply curve is shifted outward by increases in capital input, $k_1$—with more capital in the short run, the firm incurs a given level of short-run marginal cost at a higher output level; and (4) the rental rate of capital, $v$, is irrelevant to short-run supply decisions because it is only a component of fixed costs.
+
+> **[Note 7]**　In fact, the short-run elasticity of supply can be read directly from Equation 11.21 as $\beta/(1 - \beta)$.
 
 **Numerical example.** We can pursue once more the numerical example from Example 10.5, where $\alpha = \beta = 0.5$, $v = 3$, $w = 12$, and $k_1 = 80$. For these specific parameters, the supply function is
 
@@ -284,6 +298,8 @@ Additional insights into the profit-maximization process for a price-taking firm
 
 $$\pi = Pq - C = Pf(k, l) - vk - wl. \tag{11.25}$$
 
+> **[Note 8]**　Much of the analysis here would also apply to a firm that had some market power over the price it received for its product, but we will delay a discussion of that possibility until Part 5.
+
 Only the variables $k$ and $l$ [and also $q = f(k, l)$] are under the firm’s control in this expression. The firm chooses levels of these inputs to maximize profits, treating the three prices $P$, $v$, and $w$ as fixed parameters in its decision. Looked at in this way, the firm’s maximum profits ultimately depend only on these three exogenous prices (together with the form of the production function). We summarize this dependence by the profit function.
 
 **DEFINITION　Profit function.** The firm’s *profit function* shows its maximal profits as a function of the prices that the firm faces:
@@ -302,6 +318,8 @@ As for the other optimized functions we have already looked at, the profit funct
 4. **Profit functions are convex in output prices.** This important feature of profit functions says that the profits obtainable by averaging those available from two different output prices will be at least as large as those obtainable from the average[9] of the two prices. Mathematically,
 
 $$\frac{\Pi(P_1, v, w) + \Pi(P_2, v, w)}{2} \geq \Pi\left(\frac{P_1 + P_2}{2}, v, w\right). \tag{11.27}$$
+
+> **[Note 9]**　Although we only discuss a simple averaging of prices here, it is clear that with convexity a condition similar to Equation 11.27 holds for any weighted average price $\bar P = tP_1 + (1 - t)P_2$, where $0 \leq t \leq 1$.
 
 The intuitive reason for this convexity is that, when firms can freely adapt their decisions to two different prices, better results are possible than when they can make only one set of choices in response to the single average price. More formally, let $P_3 = (P_1 + P_2)/2$ and let $q_i, k_i, l_i$ represent the profit-maximizing output and input choices for these various prices. Then
 
@@ -322,6 +340,10 @@ $$\frac{\partial \Pi(P, v, w)}{\partial v} = -k(P, v, w), \tag{11.30}$$
 $$\frac{\partial \Pi(P, v, w)}{\partial w} = -l(P, v, w). \tag{11.31}$$
 
 Again, these equations make intuitive sense: A small increase in output price will increase profits in proportion to how much the firm is producing, whereas a small increase in the price of an input will reduce profits in proportion to the amount of that input being used. The first of these equations says that the firm’s supply function can be calculated from its profit function by partial differentiation with respect to the output price.[10] The second and third equations show that input demand functions[11] can also be derived from the profit functions. Because the profit function itself is homogeneous of degree 1, all the functions described in Equations 11.29–11.31 are homogeneous of degree 0. That is, a doubling of both output and input prices will not change the input levels that the firm chooses, nor will this change the firm’s profit-maximizing output level. All these findings also have short-run analogs, as will be shown later with a specific example.
+
+> **[Note 10]**　This relationship is sometimes referred to as “Hotelling’s lemma”—after the economist Harold Hotelling, who discovered it in the 1930s.
+
+> **[Note 11]**　Unlike the input demand functions derived in Chapter 10, these input demand functions are not conditional on output levels. Rather, the firm’s profit-maximizing output decision has already been taken into account in the functions. Therefore, this demand concept is more general than the one we introduced in Chapter 10, and we will have much more to say about it in the next section.
 
 ### 11.5.3 Producer surplus in the short run
 
@@ -393,6 +415,8 @@ $$\Pi(P, v, w, k_1) = \Pi(12, 3, 12, 80) = 0.25\cdot 12^{-1}\cdot 12^2\cdot 80 -
 
 Thus, at a price of 12, the firm earns 240 in profits on its variable costs, and these are precisely offset by fixed costs in arriving at the final total. With a higher price for its output, the firm earns positive profits. If the price falls below 12, however, the firm incurs short-run losses.[12]
 
+> **[Note 12]**　In Table 10.2, we showed that if $q = 40$, then $SAC = 12$. Hence zero profits are also indicated by $P = 12 = SAC$.
+
 **Hotelling’s lemma.** We can use the profit function in Equation 11.40 together with the envelope theorem to derive this firm’s short-run supply function:
 
 $$q(P, v, w, k_1) = \frac{\partial \Pi}{\partial P} = \left(\frac{w}{\beta}\right)^{\beta/(\beta-1)}k_1^{\alpha/(1-\beta)}P^{\beta/(1-\beta)}, \tag{11.42}$$
@@ -419,9 +443,13 @@ $$\frac{\partial \pi}{\partial k} = P\frac{\partial f}{\partial k} - v = 0, \tag
 
 $$\frac{\partial \pi}{\partial l} = P\frac{\partial f}{\partial l} - w = 0. \tag{11.46}$$
 
+> **[Note 13]**　Throughout our discussion in this section, we assume that the firm is a price-taker; thus, the prices of its output and its inputs can be treated as fixed parameters. Results can be generalized fairly easily in the case where prices depend on quantity.
+
 These conditions make the intuitively appealing point that a profit-maximizing firm should hire any input up to the point at which the input’s marginal contribution to revenue is equal to the marginal cost of hiring the input. Because the firm is assumed to be a price-taker in its hiring, the marginal cost of hiring any input is equal to its market price. The input’s marginal contribution to revenue is given by the extra output it produces (the marginal product) times that good’s market price. This demand concept is given a special name as follows.
 
 **DEFINITION　Marginal revenue product.** The *marginal revenue product* is the extra revenue a firm receives when it uses one more unit of an input. In the price-taking[14] case, $MRP_l = Pf_l$ and $MRP_k = Pf_k$.
+
+> **[Note 14]**　If the firm is not a price-taker in the output market, then this definition is generalized by using marginal revenue in place of price. That is, $MRP_l = \partial R/\partial l = \partial R/\partial q\cdot\partial q/\partial l = MR\cdot MP_l$. A similar derivation holds for capital input.
 
 Hence profit maximization requires that the firm hire each input up to the point at which its marginal revenue product is equal to its market price. Notice also that the profit-maximizing Equations 11.45 and 11.46 also imply cost minimization because $RTS = f_l/f_k = w/v$.
 
@@ -509,6 +537,8 @@ Differentiation of this expression with respect to the wage (and holding the oth
 $$\frac{\partial l(P, v, w)}{\partial w} = \frac{\partial l^c(v, w, q)}{\partial w} + \frac{\partial l^c(v, w, q)}{\partial q}\cdot\frac{\partial q(P, v, w)}{\partial w}. \tag{11.53}$$
 
 Thus, the effect of a change in the wage on the demand for labor is the sum of two components: a substitution effect in which output is held constant; and an output effect in which the wage change has its effect through changing the quantity of output that the firm opts to produce. The first of these effects is clearly negative—because the production function is quasi-concave (i.e., it has convex isoquants), the output-contingent demand for labor must be negatively sloped. Figure 11.5b provides an intuitive illustration of why the output effect in Equation 11.53 is negative, but it can hardly be called a proof. The particular complicating factor is the possibility that the input under consideration (here, labor) may be inferior. Perhaps oddly, inferior inputs also have negative output effects, but for rather arcane reasons that are best relegated to a footnote.[15] The bottom line, however, is that Giffen’s paradox cannot occur in the theory of the firm’s demand for inputs: Input demand functions are unambiguously downward sloping. In this case, the theory of profit maximization imposes more restrictions on what might happen than does the theory of utility maximization. In Example 11.5 we show how decomposing input demand into its substitution and output components can yield useful insights into how changes in input prices affect firms.
+
+> **[Note 15]**　In other words, an increase in the price of an inferior reduces marginal cost and thereby increases output. But when output increases, less of the inferior input is hired. Hence the end result is a decrease in quantity demanded in response to an increase in price. A formal proof makes extensive use of envelope relationships. The output effect equals
 
 **Example 11.5　Decomposing Input Demand into Substitution and Output Components**
 
@@ -814,6 +844,8 @@ To make the ideas in the Extensions concrete, we will couch the discussion in te
 
 A considerable amount of theoretical and empirical research continues to be directed toward the fundamental question of the nature of the firm, but it is fair to say that it has not provided a “final answer.” Reflecting this uncertainty, the Extensions presents two different theories that have been proposed as alternatives to the neoclassical model studied in Chapter 11. The first is the property rights theory associated with the work of Sanford Grossman, Oliver Hart, and John Moore. The second is the transactions cost theory associated with the work of Oliver Williamson, co-winner of the Nobel Prize in economics in 2009.[16]
 
+> **[Note 16]**　Seminal articles on the property rights theory are Grossman and Hart (1986) and Hart and Moore (1990). See Williamson (1979) for a comprehensive treatment of the transactions cost theory. Gibbons (2005) provides a good summary of these and other alternatives to the neoclassical model.
+
 The theories share some features. Both acknowledge that if all markets looked like the supply–demand model encountered in principles courses—where a large number of suppliers and buyers trade a commodity anonymously—that would be the most efficient way to organize transactions, leaving no role for firms. However, it is unrealistic to assume that all transactions work that way. Three factors—uncertainty, complexity, and specialization—can lead a transaction to look more like haggling among a few participants rather than an impersonal sale on a large exchange.
 
 We can see how these three factors would have operated in the GM–Fisher Body example. The presence of uncertainty and complexity would have made it difficult for GM to sign contracts years in advance for auto bodies. Such contracts would have to specify how the auto bodies should be designed, but successful design depends on the vagaries of consumer taste, which are difficult to predict (after all, large tail fins were popular at one point in history) and hard to specify in writing. The best way to cope with uncertainty and complexity may be for GM to negotiate the purchase of auto bodies at the time they are needed for assembly rather than years in advance at the signing of a long-term contract. The third factor, specialization, leads to obvious advantages. Auto bodies that are tailored to GM’s styling and other technical requirements would be more valuable than “generic” ones. But specialization has the drawback of limiting GM to a small set of suppliers rather than buying auto bodies as it would an input on a competitive commodity market.
@@ -835,6 +867,8 @@ $$\frac{\partial S}{\partial x_F} = \frac{\partial S}{\partial x_G} = 1. \tag{ii
 The efficient investment levels equalize the total marginal benefit with the marginal cost.
 
 Next, let’s compute equilibrium investment levels under various ownership structures. Assume the investments are too complicated to specify in a contract before they are undertaken. So too is the specification of the auto bodies themselves. Instead, starting with the case in which Fisher Body and GM are separate firms, they must bargain over the terms of trade of the auto bodies (prices, quantities, nature of the product) when they are needed. There is a large body of literature on how to model bargaining (we will touch on this a bit more in Chapter 13 when we introduce Edgeworth boxes and contract curves). To make the analysis as simple as possible, we will not solve for all the terms of the bargain but will just assume that they come to an agreement to split any gains from the transaction equally.[17] Because cars cannot be produced without auto bodies, no surplus is generated if parties do not consummate a deal. Therefore, the gain from bargaining is the whole surplus, $S(x_F, x_G)$. The investment expenditures are not part of the negotiation because they were sunk before. Fisher Body and GM each end up with $S(x_F, x_G)/2$ in equilibrium from bargaining.
+
+> **[Note 17]**　This is a special case of so-called Nash bargaining, an influential bargaining theory developed by the same John Nash behind Nash equilibrium.
 
 To solve for equilibrium investments, subtract Fisher Body’s cost of investment from its share of the bargaining gains, yielding the objective function
 
@@ -859,6 +893,8 @@ yielding first-order condition
 $$\frac{\partial S}{\partial x_G} = 1. \tag{vii}$$
 
 When both parties were in separate firms, each had less than efficient investment incentives [compare the first-order conditions in the efficient outcome in Equation (ii) with Equations (iv) and (v)] because they only obtain half the bargaining surplus. Combining the two units under GM’s ownership further dilutes Fisher Body’s investment incentives, reducing its investment all the way down to $x_F = 0$, but boosts GM’s, so that GM’s first-order condition resembles the efficient one. Intuitively, asset ownership gives parties more bargaining power, and this bargaining power in turn protects the party from having the returns from their investment appropriated by the other party in bargaining.[18] Of course there is only so much bargaining power to go around. A shift of assets from one party to another will increase one’s bargaining power at the expense of the other. Therefore, a trade-off is involved in merging two units into one; the merger only makes economic sense under certain conditions. If GM’s investment is much more important for surplus, then it will be efficient to allocate ownership over all the assets to GM. If both units’ investments are roughly equally important, then maintaining both parties’ bargaining power by apportioning some of the assets to each might be a good idea. If Fisher Body’s investment is the most important, then having Fisher Body acquire GM may produce the most efficient structure. More specific recommendations would depend on functional forms, as will be illustrated in the following numerical example.
+
+> **[Note 18]**　The appropriation of the returns from one party’s investment by the other party in bargaining is called the hold-up problem, referring to the colorful image of a bandit holding up a citizen at gunpoint. Nothing illegal is happening here; hold up is just a feature of bargaining.
 
 ### E11.3 Numerical example
 
@@ -932,42 +968,7 @@ Monteverde, K., and D. J. Teece. “Supplier Switching Costs and Vertical Integr
 
 Williamson, O. “Transaction Cost Economics: The Governance of Contractual Relations.” *Journal of Law and Economics* (October 1979): 233–61.
 
-> **[Note 1]**　GM’s acquisition of Fisher Body has been extensively analyzed by economists. See, for example, B. Klein, “Vertical Integration as Organization Ownership: the Fisher-Body–General Motors Relationship Revisited,” *Journal of Law, Economics and Organization* (Spring 1988): 199–213.
-
-> **[Note 2]**　Notice that this is an unconstrained maximization problem; the constraints in the problem are implicit in the revenue and cost functions. Specifically, the demand curve facing the firm determines the revenue function, and the firm’s production function (together with input prices) determines its costs.
-
-> **[Note 3]**　We will usually use an uppercase italic $P$ to denote market price here and in later chapters. When notation is complex, however, we will sometimes revert to using a lowercase $p$.
-
-> **[Note 4]**　Mathematically: because $\pi(q) = Pq - C(q)$, profit maximization requires (the first-order condition) $\pi'(q) = P - MC(q) = 0$ and (the second-order condition) $\pi''(q) = -MC'(q) < 0$. Hence, it is required that $MC'(q) > 0$; marginal cost must be increasing.
-
-> **[Note 5]**　Some algebra may clarify matters. We know that total costs equal the sum of fixed and variable costs, $SC = SFC + SVC$, and that profits are given by $\pi = R - SC = P\cdot q - SFC - SVC$. If $q = 0$, then variable costs and revenues are 0, and thus $\pi = -SFC$. The firm will produce something only if $\pi > -SFC$. But that means that $p\cdot q > SVC$ or $p > SVC/q$.
-
-> **[Note 6]**　Because capital input is held constant, the short-run cost function exhibits increasing marginal cost and will therefore yield a unique profit-maximizing output level. If we had used a constant returns-to-scale production function in the long run, there would have been no such unique output level. We discuss this point later in this chapter and in Chapter 12.
-
-> **[Note 7]**　In fact, the short-run elasticity of supply can be read directly from Equation 11.21 as $\beta/(1 - \beta)$.
-
-> **[Note 8]**　Much of the analysis here would also apply to a firm that had some market power over the price it received for its product, but we will delay a discussion of that possibility until Part 5.
-
-> **[Note 9]**　Although we only discuss a simple averaging of prices here, it is clear that with convexity a condition similar to Equation 11.27 holds for any weighted average price $\bar P = tP_1 + (1 - t)P_2$, where $0 \leq t \leq 1$.
-
-> **[Note 10]**　This relationship is sometimes referred to as “Hotelling’s lemma”—after the economist Harold Hotelling, who discovered it in the 1930s.
-
-> **[Note 11]**　Unlike the input demand functions derived in Chapter 10, these input demand functions are not conditional on output levels. Rather, the firm’s profit-maximizing output decision has already been taken into account in the functions. Therefore, this demand concept is more general than the one we introduced in Chapter 10, and we will have much more to say about it in the next section.
-
-> **[Note 12]**　In Table 10.2, we showed that if $q = 40$, then $SAC = 12$. Hence zero profits are also indicated by $P = 12 = SAC$.
-
-> **[Note 13]**　Throughout our discussion in this section, we assume that the firm is a price-taker; thus, the prices of its output and its inputs can be treated as fixed parameters. Results can be generalized fairly easily in the case where prices depend on quantity.
-
-> **[Note 14]**　If the firm is not a price-taker in the output market, then this definition is generalized by using marginal revenue in place of price. That is, $MRP_l = \partial R/\partial l = \partial R/\partial q\cdot\partial q/\partial l = MR\cdot MP_l$. A similar derivation holds for capital input.
-
-> **[Note 15]**　In other words, an increase in the price of an inferior reduces marginal cost and thereby increases output. But when output increases, less of the inferior input is hired. Hence the end result is a decrease in quantity demanded in response to an increase in price. A formal proof makes extensive use of envelope relationships. The output effect equals
-
 > $$\frac{\partial l^c}{\partial q}\cdot\frac{\partial q}{\partial w} = \frac{\partial l^c}{\partial q}\cdot\frac{\partial^2\Pi}{\partial w\,\partial P} = \frac{\partial l^c}{\partial q}\cdot\left(-\frac{\partial l}{\partial P}\right) = -\left(\frac{\partial l^c}{\partial q}\right)^2\cdot\frac{\partial q}{\partial P} = -\left(\frac{\partial l^c}{\partial q}\right)^2\cdot\frac{\partial^2\Pi}{\partial P^2},$$
 
 > where the first step holds by Equation 11.52, the second by Equation 11.29, the third by Young’s theorem and Equation 11.31, the fourth by Equation 11.52, and the last by Equation 11.29. But the convexity of the profit function in output prices implies the last factor is positive, so the whole expression is clearly negative.
 
-> **[Note 16]**　Seminal articles on the property rights theory are Grossman and Hart (1986) and Hart and Moore (1990). See Williamson (1979) for a comprehensive treatment of the transactions cost theory. Gibbons (2005) provides a good summary of these and other alternatives to the neoclassical model.
-
-> **[Note 17]**　This is a special case of so-called Nash bargaining, an influential bargaining theory developed by the same John Nash behind Nash equilibrium.
-
-> **[Note 18]**　The appropriation of the returns from one party’s investment by the other party in bargaining is called the hold-up problem, referring to the colorful image of a bandit holding up a citizen at gunpoint. Nothing illegal is happening here; hold up is just a feature of bargaining.

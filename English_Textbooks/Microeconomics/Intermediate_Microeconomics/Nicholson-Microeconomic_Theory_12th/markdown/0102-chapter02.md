@@ -19,9 +19,9 @@ We can motivate our study of optimization with a simple example. Suppose that a 
 
 $$\pi = f(q).\tag{2.1}$$
 
-Figure 2.1 shows a possible relationship between $\pi$ and $q$. Clearly, to achieve maximum profits, the manager should produce output $q^*$, which yields profits $\pi^*$. If a graph such as that of Figure 2.1 were available, this would seem to be a simple matter to be accomplished with a ruler.
-
 > **[Note 1]**　Here we will generally explore maximization problems. A virtually identical approach would be taken to study minimization problems because maximization of $f(x)$ is equivalent to minimizing $-f(x)$.
+
+Figure 2.1 shows a possible relationship between $\pi$ and $q$. Clearly, to achieve maximum profits, the manager should produce output $q^*$, which yields profits $\pi^*$. If a graph such as that of Figure 2.1 were available, this would seem to be a simple matter to be accomplished with a ruler.
 
 ![Figure 2.1](../images/chapter2/fig2-1-hypothetical-quantity-profit.png)
 
@@ -588,9 +588,9 @@ $$\begin{aligned}\frac{\partial\mathcal{L}}{\partial x_1} &= f_1 + \lambda g_1 =
 
 The equations comprised by Equation 2.47 are then the conditions for a critical point for the function $\mathcal{L}$. Notice that there are $n + 1$ equations (one for each $x$ and a final one for $\lambda$) in $n + 1$ unknowns. The equations can generally be solved for $x_1, x_2, \ldots, x_n$ and $\lambda$. Such a solution will have two properties: (1) The $x$’s will obey the constraint because the last line in Equation 2.47 imposes that condition and (2) among all those values of $x$’s that satisfy the constraint, those that also solve Equation 2.47 will make $\mathcal{L}$ (and hence $f$) as large as possible (assuming second-order conditions are met). Therefore, the Lagrange multiplier method provides a way to find a solution to the constrained maximization problem we posed at the outset.[10]
 
-The solution to Equation 2.47 will usually differ from that in the unconstrained case (see Equation 2.29). Rather than proceeding to the point where the marginal contribution of each $x$ is 0, Equation 2.47 requires us to stop short because of the constraint. Only if the constraint were ineffective (in which case, as we show below, $\lambda$ would be 0) would the constrained and unconstrained equations (and their respective solutions) agree. These revised marginal conditions have economic interpretations in many different situations.
-
 > **[Note 10]**　Strictly speaking, these are the necessary conditions for an interior local maximum. In some economic problems, it is necessary to amend these conditions (in fairly obvious ways) to take account of the possibility that some of the $x$’s may be on the boundary of the region of permissible $x$’s. For example, if all the $x$’s are required to be non-negative, it may be that the conditions of Equation 2.47 will not hold exactly because these may require negative $x$’s. We look at this situation later in this chapter.
+
+The solution to Equation 2.47 will usually differ from that in the unconstrained case (see Equation 2.29). Rather than proceeding to the point where the marginal contribution of each $x$ is 0, Equation 2.47 requires us to stop short because of the constraint. Only if the constraint were ineffective (in which case, as we show below, $\lambda$ would be 0) would the constrained and unconstrained equations (and their respective solutions) agree. These revised marginal conditions have economic interpretations in many different situations.
 
 ### 2.5.4 Interpretation of the Lagrange multiplier
 
@@ -930,9 +930,9 @@ The differences between concave and quasi-concave functions can be illustrated w
 
 $$y=f(x_1,x_2)=(x_1\cdot x_2)^k,\tag{2.101}$$
 
-where the $x$'s take on only positive values, and the parameter $k$ can take on a variety of positive values.
-
 > **[Note 16]**　This function is a special case of the Cobb–Douglas function. See also Problem 2.10 and the Extensions to this chapter for more details on this function.
+
+where the $x$'s take on only positive values, and the parameter $k$ can take on a variety of positive values.
 
 No matter what value $k$ takes, this function is quasi-concave. One way to show this is to look at the “level curves” of the function by setting $y$ equal to a specific value, say $c$. In this case,
 
@@ -1182,6 +1182,8 @@ This expression shows that we can first partially differentiate $f(x,y)$, with r
 
 Some optimization problems that arise in microeconomics involve multiple periods.[18] We are interested in finding the optimal time path for a variable or set of variables that succeeds in optimizing some goal. For example, an individual may wish to choose a path of lifetime consumptions that maximizes his or her utility. Or a firm may seek a path for input and output choices that maximizes the present value of all future profits. The particular feature of such problems that makes them difficult is that decisions made in one period affect outcomes in later periods. Hence one must explicitly take account of this interrelationship in choosing optimal paths. If decisions in one period did not affect later periods, the problem would not have a “dynamic” structure—one could just proceed to optimize decisions in each period without regard for what comes next. Here, however, we wish to explicitly allow for dynamic considerations.
 
+> **[Note 18]**　Throughout this section we treat dynamic optimization problems as occurring over time. In other contexts, the same techniques can be used to solve optimization problems that occur across a continuum of firms or individuals when the optimal choices for one agent affect what is optimal for others. The material in this section will be used in only a few places in the text, but is provided here as a convenient reference.
+
 ### 2.11.1 The optimal control problem
 
 Mathematicians and economists have developed many techniques for solving problems in dynamic optimization. The references at the end of this chapter provide broad introductions to these methods. Here, however, we will be concerned with only one such method that has many similarities to the optimization techniques discussed earlier in this chapter—the optimal control problem. The framework of the problem is relatively simple. A decision-maker wishes to find the optimal time path for some variable $x(t)$ over a specified time interval $[t_{0},t_{1}]$. Changes in $x$ are governed by a differential equation:
@@ -1191,8 +1193,6 @@ $$\frac{dx(t)}{dt}=g[x(t),c(t),t],\tag{2.134}$$
 where the variable $c(t)$ is used to “control” the change in $x(t)$. In each period, the decision-maker derives value from $x$ and $c$ according to the function $f[x(t),c(t),t]$ and his or her goal to optimize $\int_{t_{0}}^{t_{1}}f[x(t),c(t),t]dt$. Often this problem will also be subject to “end-point” constraints on the variable $x$. These might be written as $x(t_{0})=x_{0}$ and $x(t_{1})=x_{1}$.
 
 Notice how this problem is “dynamic.” Any decision about how much to change $x$ this period will affect not only the future value of $x$, but it will also affect future values of the outcome function $f$. The problem then is how to keep $x(t)$ on its optimal path.
-
-> **[Note 18]**　Throughout this section we treat dynamic optimization problems as occurring over time. In other contexts, the same techniques can be used to solve optimization problems that occur across a continuum of firms or individuals when the optimal choices for one agent affect what is optimal for others. The material in this section will be used in only a few places in the text, but is provided here as a convenient reference.
 
 Economic intuition can help to solve this problem. Suppose that we just focused on the function $f$ and chose $x$ and $c$ to maximize it at each instant of time. There are two difficulties with this “myopic” approach. First, we are not really free to “choose” $x$ at any time. Rather, the value of $x$ will be determined by its initial value $x_{0}$ and by its history of changes as given by Equation 2.134. A second problem with this myopic approach is that it disregards the dynamic nature of the problem by forgetting to ask how this period’s decisions affect the future. We need some way to reflect the dynamics of this problem in a single period’s decisions. Assigning the correct value (price) to $x$ at each instant of time will do just that. Because this implicit price will have many similarities to the Lagrange multipliers studied earlier in this chapter, we will call it $\lambda(t)$. The value of $\lambda$ is treated as a function of time because the importance of $x$ can obviously change over time.
 
@@ -1206,17 +1206,17 @@ and so at any time $t$, a comprehensive measure of the value of concern[19] to t
 
 $$H=f[x(t),c(t),t]+\lambda(t)g[x(t),c(t),t]+x(t)\frac{d\lambda(t)}{dt}.\tag{2.136}$$
 
+> **[Note 19]**　We denote this current value expression by $H$ to suggest its similarity to the Hamiltonian expression used in formal dynamic optimization theory. Usually the Hamiltonian expression does not have the final term in Equation 2.136, however.
+
 This comprehensive value represents both the current benefits being received and the instantaneous change in the value of $x$. Now we can ask what conditions must hold for $x(t)$ and $c(t)$ to optimize this expression.[20] That is:
 
 $$\begin{aligned}\frac{\partial H}{\partial c}&=f_{c}+\lambda g_{c}=0\quad\text{or}\quad f_{c}=-\lambda g_{c};\\ \frac{\partial H}{\partial x}&=f_{x}+\lambda g_{x}+\frac{d\lambda(t)}{dt}=0\quad\text{or}\quad f_{x}+\lambda g_{x}=-\frac{d\lambda(t)}{dt}.\end{aligned}\tag{2.137}$$
 
+> **[Note 20]**　Notice that the variable $x$ is not really a choice variable here—its value is determined by history. Differentiation with respect to $x$ can be regarded as implicitly asking the question: “If $x(t)$ were optimal, what characteristics would it have?”
+
 These are then the two optimality conditions for this dynamic problem. They are usually referred to as the *maximum principle*. This solution to the optimal control problem was first proposed by the Russian mathematician L. S. Pontryagin and his colleagues in the early 1960s.
 
 Although the logic of the maximum principle can best be illustrated by the economic applications we will encounter later in this book, a brief summary of the intuition behind them may be helpful. The first condition asks about the optimal choice of $c$. It suggests that, at the margin, the gain from increasing $c$ in terms of the function $f$ must be balanced by the losses from increasing $c$ in terms of the way in which such a change would affect the change in $x$ (where that change is valued by the time-varying Lagrangian multiplier). That is, present gains must be weighed against future costs.
-
-> **[Note 19]**　We denote this current value expression by $H$ to suggest its similarity to the Hamiltonian expression used in formal dynamic optimization theory. Usually the Hamiltonian expression does not have the final term in Equation 2.136, however.
-
-> **[Note 20]**　Notice that the variable $x$ is not really a choice variable here—its value is determined by history. Differentiation with respect to $x$ can be regarded as implicitly asking the question: “If $x(t)$ were optimal, what characteristics would it have?”
 
 The second condition relates to the characteristics that an optimal time path of $x(t)$ should have. It implies that, at the margin, any net gains from more current $x$ (either in terms of $f$ or in terms of the accompanying value of changes in $x$) must be balanced by changes in the implied value of $x$ itself. That is, the net current gain from more $x$ must be weighed against the declining future value of $x$.
 
@@ -1232,6 +1232,8 @@ Let $x(t)$ represent the number of bottles of wine remaining at time $t$. This s
 
 $$\frac{dx(t)}{dt}=-c(t).\tag{2.139}$$
 
+> **[Note 21]**　The simple form of this differential equation (where $dx/dt$ depends only on the value of the control variable, $c$) means that this problem is identical to the one explored using the “calculus of variations” approach to dynamic optimization. In such a case, one can substitute $dx/dt$ into the function $f$ and the first-order conditions for a maximum can be compressed into the single equation $f_{x}=df_{dx/dt}/dt$, which is termed the *Euler equation*. In Chapter 17 we will encounter many Euler equations.
+
 That is, each instant’s consumption just reduces the stock of remaining bottles by the amount consumed. The current value Hamiltonian expression for this problem is
 
 $$H=\ln c(t)+\lambda[-c(t)]+x(t)\frac{d\lambda}{dt},\tag{2.140}$$
@@ -1241,8 +1243,6 @@ and the first-order conditions for a maximum are
 $$\begin{aligned}\frac{\partial H}{\partial c}&=\frac{1}{c}-\lambda=0,\\ \frac{\partial H}{\partial x}&=\frac{d\lambda}{dt}=0.\end{aligned}\tag{2.141}$$
 
 The second of these conditions requires that $\lambda$ (the implicit value of wine) be constant over time. This makes intuitive sense: Because consuming a bottle of wine always reduces the available stock by one bottle, any solution where the value of wine differed over time would provide an incentive to change behavior by drinking more wine when it is cheap and less when it is expensive. Combining this second condition for a maximum with the first condition implies that $c(t)$ itself must be constant over time. If $c(t)=k$, the number of bottles remaining at any time will be $x(t)=1{,}000-kt$. If $k=50$, the system will obey the endpoint constraints $x(0)=1{,}000$ and $x(20)=0$. Of course, in this problem you could probably guess that the optimum plan would be to drink the wine at the rate of 50 bottles per year for 20 years because diminishing marginal utility suggests one does not want to drink excessively in any period. The maximum principle confirms this intuition.
-
-> **[Note 21]**　The simple form of this differential equation (where $dx/dt$ depends only on the value of the control variable, $c$) means that this problem is identical to the one explored using the “calculus of variations” approach to dynamic optimization. In such a case, one can substitute $dx/dt$ into the function $f$ and the first-order conditions for a maximum can be compressed into the single equation $f_{x}=df_{dx/dt}/dt$, which is termed the *Euler equation*. In Chapter 17 we will encounter many Euler equations.
 
 **More complicated utility.** Now let’s take a more complicated utility function that may yield more interesting results. Suppose that the utility of consuming wine at any date, $t$, is given by
 
@@ -1368,6 +1368,8 @@ The *expected value* of a random variable is the numerical value that the random
 
 $$E(x)=\sum_{i=1}^{n}x_{i}f(x_{i}).\tag{2.162}$$
 
+> **[Note 23]**　The expected value of a random variable is sometimes referred to as the *mean* of that variable. In the study of sampling this can sometimes lead to confusion between the expected value of a random variable and the separate concept of the sample arithmetic average.
+
 That is, each outcome is weighted by the probability that it will occur, and the result is summed over all possible outcomes. For a continuous random variable, Equation 2.162 is readily generalized as
 
 $$E(x)=\int\limits_{-\infty}^{+\infty}xf(x)dx.\tag{2.163}$$
@@ -1393,8 +1395,6 @@ That is, $F(x)$ represents the probability that the random variable $t$ is less 
 $$E(x)=\int\limits_{-\infty}^{+\infty}xdF(x).\tag{2.167}$$
 
 Because of the fundamental theorem of calculus, Equation 2.167 and Equation 2.163 mean exactly the same thing.
-
-> **[Note 23]**　The expected value of a random variable is sometimes referred to as the *mean* of that variable. In the study of sampling this can sometimes lead to confusion between the expected value of a random variable and the separate concept of the sample arithmetic average.
 
 ![Figure 2.6](../images/chapter2/fig2-6-four-common-pdfs.png)
 
@@ -1504,9 +1504,9 @@ The covariance between two random variables may be positive, negative, or zero. 
 
 $$\begin{aligned}\text{Cov}(x,y)&=\int\limits_{-\infty}^{+\infty}\int\limits_{-\infty}^{+\infty}[x-E(x)][y-E(y)]g(x)h(y)dxdy\\&=\int\limits_{-\infty}^{+\infty}[x-E(x)]g(x)dx\cdot\int\limits_{-\infty}^{+\infty}[y-E(y)]h(y)dy=0\cdot0=0.\end{aligned}\tag{2.181}$$
 
-The converse of this statement is not necessarily true, however. A zero covariance does not necessarily imply statistical independence.
-
 > **[Note 24]**　A formal definition relies on the concept of conditional probability. The conditional probability of an event $B$ given that $A$ has occurred (written $P(B|A)$) is defined as $P(B|A)=P(A\text{ and }B)/P(A)$; $B$ and $A$ are defined to be independent if $P(B|A)=P(B)$. In this case, $P(A\text{ and }B)=P(A)\cdot P(B)$.
+
+The converse of this statement is not necessarily true, however. A zero covariance does not necessarily imply statistical independence.
 
 　　Finally, the covariance concept is crucial for understanding the variance of sums or differences of random variables. Although the expected value of a sum of two random variables is (as one might guess) the sum of their expected values:
 
@@ -1900,11 +1900,11 @@ Not every square matrix has an inverse. A necessary and sufficient condition for
 
 **6.** An $n\times n$ square matrix, $\mathbf{A}$, is *positive definite* if all its leading principal minors are positive. The matrix is *negative definite* if its principal minors alternate in sign starting with a minus.[25]
 
+> **[Note 25]**　If some of the determinants in this definition are 0 then the matrix is said to be positive semidefinite or negative semidefinite.
+
 **7.** A particularly useful symmetric matrix is the *Hessian matrix* formed by all the second-order partial derivatives of a function. If $f$ is a continuous and twice differentiable function of $n$ variables, then its Hessian is given by
 
 $$\mathbf{H}(f)=\begin{bmatrix}f_{11}&f_{12}&\cdots&f_{1n}\\f_{21}&f_{22}&\cdots&f_{2n}\\\vdots&\vdots&&\vdots\\f_{n1}&f_{n2}&\cdots&f_{nn}\end{bmatrix}.$$
-
-> **[Note 25]**　If some of the determinants in this definition are 0 then the matrix is said to be positive semidefinite or negative semidefinite.
 
 ### E2.1 Concave and convex functions
 
@@ -1928,6 +1928,8 @@ Extending this intuitive idea to many dimensions is cumbersome in terms of funct
 
 conditions amount to requiring that the function move consistently away from any tangent to it no matter what direction is taken.[26]
 
+> **[Note 26]**　A proof using the multivariable version of Taylor’s approximation is provided in Simon and Blume (1994), chapter 21.
+
 　　If $f(x_{1},x_{2})$ is a function of two variables, the Hessian is given by
 
 $$\mathbf{H}=\begin{bmatrix}f_{11}&f_{12}\\f_{21}&f_{22}\end{bmatrix}.$$
@@ -1937,8 +1939,6 @@ This is negative definite if
 $$f_{11}<0\quad\text{and}\quad f_{11}f_{12}-f_{21}f_{12}>0,$$
 
 which is precisely the condition described in Equation 2.84. Generalizations to functions of three or more variables follow the same matrix pattern.
-
-> **[Note 26]**　A proof using the multivariable version of Taylor’s approximation is provided in Simon and Blume (1994), chapter 21.
 
 **Example 1**
 
@@ -1992,6 +1992,8 @@ subject to the constraint[28]
 
 $$g(x_{1},\dots,x_{n})=0.$$
 
+> **[Note 28]**　Here we look only at the case of a single constraint. Generalization to many constraints is conceptually straightforward but notationally complex. For a concise statement *see* Sydsaeter, Strom, and Berck (2005), p. 103.
+
 We saw in Chapter 2 that the first-order conditions for a maximum are of the form
 
 $$f_{i}+\lambda g_{i}=0,$$
@@ -1999,8 +2001,6 @@ $$f_{i}+\lambda g_{i}=0,$$
 where λ is the Lagrange multiplier for this problem. Second-order conditions for a maximum are based on the augmented (“bordered”) Hessian[29]
 
 $$\mathbf{H_{b}}=\begin{bmatrix}0&g_{1}&g_{2}&\cdots&g_{n}\\g_{1}&f_{11}&f_{12}&&f_{1n}\\g_{2}&f_{21}&f_{22}&&f_{2n}\\\vdots&&&&\vdots\\g_{n}&f_{n1}&f_{n2}&\cdots&f_{nn}\end{bmatrix}.$$
-
-> **[Note 28]**　Here we look only at the case of a single constraint. Generalization to many constraints is conceptually straightforward but notationally complex. For a concise statement *see* Sydsaeter, Strom, and Berck (2005), p. 103.
 
 > **[Note 29]**　Notice that, if $g_{ij}=0$ for all $i$ and $j$, then $\mathbf{H_{b}}$ can be regarded as the simple Hessian associated with the Lagrangian expression given in Equation 2.46, which is a function of the $n+1$ variables $\lambda,x_{1},\dots,x_{n}$.
 
@@ -2038,9 +2038,9 @@ $$\mathbf{H'}=\begin{bmatrix}0&f_{1}&f_{2}&\cdots&f_{n}\\f_{1}&f_{11}&f_{12}&&f_
 
 have the same leading principal minors except for a (positive) constant of proportionality.[31] The conditions for a maximum of $f$ subject to a linear constraint will be satisfied provided $\mathbf{H'}$ follows the same sign conventions as $\mathbf{H_{b}}$—that is, $(-1)\mathbf{H'}$ must be negative definite. A function $f$ for which $\mathbf{H'}$ does follow this pattern is called *quasi-concave*. As we shall see, $f$ has the property that the set of points $x$ for which $f(x)\geq c$ (where
 
-$c$ is any constant) is convex. For such a function, the necessary conditions for a maximum are also sufficient.
-
 > **[Note 31]**　This can be shown by noting that multiplying a row (or a column) of a matrix by a constant multiplies the determinant by that constant.
+
+$c$ is any constant) is convex. For such a function, the necessary conditions for a maximum are also sufficient.
 
 **Example**
 

@@ -573,8 +573,6 @@ We will solve this system of equations by first using Equation 18.66 to get an e
 
 $$\theta v'(q(\theta)) = c + \frac{1 - \Phi(\theta)}{\varphi(\theta)}v'(q(\theta)). \tag{18.67}$$
 
-This equation tells us a lot about the second best. Since $\Phi(\theta_H) = 1$, for the highest type the equation reduces to $\theta_H v'(q(\theta_H)) = c$, the first-best condition. We again get “no distortion at the top” for the high type. All other types face some downward distortion in $q(\theta)$. To see this, note $\theta v'(q(\theta)) > c$ for these, implying $q(\theta)$ is less than the first best for all $\theta < \theta_H$.
-
 > **[Note 10]**　We have
 >
 > $$\lambda(\theta_H) - \lambda(\theta) = \int_{\theta}^{\theta_H}\lambda'(s)ds = \int_{\theta}^{\theta_H}\varphi(s)ds = \Phi(\theta_H) - \Phi(\theta) = 1 - \Phi(\theta),$$
@@ -584,6 +582,8 @@ This equation tells us a lot about the second best. Since $\Phi(\theta_H) = 1$, 
 > $$\lambda(\theta) = \lambda(\theta_H) + \Phi(\theta) - 1 = \Phi(\theta) - 1$$
 >
 > since $\lambda(\theta_H) = 0$ as there are no types above $\theta_H$ from whom to extract surplus and thus the value, as measured by $\lambda(\theta_H)$, from distorting the contract offered to type $\theta_H$ is 0.
+
+This equation tells us a lot about the second best. Since $\Phi(\theta_H) = 1$, for the highest type the equation reduces to $\theta_H v'(q(\theta_H)) = c$, the first-best condition. We again get “no distortion at the top” for the high type. All other types face some downward distortion in $q(\theta)$. To see this, note $\theta v'(q(\theta)) > c$ for these, implying $q(\theta)$ is less than the first best for all $\theta < \theta_H$.
 
 ## 18.8 ADVERSE SELECTION IN INSURANCE
 
@@ -598,6 +598,16 @@ As we will see, if the insurance company is clever then it can mitigate the adve
 In the first best, the insurer can observe the individual’s risk type and offer a different policy to each. Our previous analysis of insurance makes it clear that the first best involves full insurance for each type, so the insurance payment $x$ in case of a loss equals the full amount of the loss $l$. Different premiums are charged to each type and are set to extract all of the surplus that each type obtains from the insurance.
 
 The solution is shown in Figure 18.7 (the construction of this figure is discussed further in Chapter 7). Without insurance, each type finds himself at point $E$. Point $A$ (resp., $B$) is the first-best policy offered to the high-risk (resp., low-risk) type. Points $A$ and $B$ lie on the certainty line because both are fully insured. Since the premiums extract each type’s surplus from insurance, both types are on their indifference curves through the no-insurance point $E$. The high type’s premium is higher, so $A$ is further down the certainty line toward the origin than is $B$.[11]
+
+> **[Note 11]**　Mathematically, $A$ appears further down the certainty line than $B$ in Figure 18.7 because the high type’s indifference curve through $E$ is flatter than the low type’s. To see this, note that expected utility equals $(1 - \pi)U(W_1) + \pi U(W_2)$ and so the MRS is given by
+>
+> $$-\frac{dW_1}{dW_2} = \frac{(1 - \pi)U'(W_1)}{\pi U'(W_2)}.$$
+>
+> At a given $(W_1, W_2)$ combination on the graph, the marginal rates of substitution differ only because the underlying probabilities of loss differ. Since
+>
+> $$\frac{1 - \pi_H}{\pi_H} < \frac{1 - \pi_L}{\pi_L},$$
+>
+> it follows that the high-risk type’s indifference curve will be flatter. This proof follows the analysis presented in M. Rothschild and J. Stiglitz, “Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information,” *Quarterly Journal of Economics* (November 1976): 629–50.
 
 ![Figure 18.7](../images/chapter18/fig18-7-first-best-monopoly-insurer.png)
 
@@ -655,6 +665,14 @@ Graphing the expression for profit in Equation 18.71 as a function of $p_L$ show
 
 Assume now that insurance is provided not by a monopoly but rather by a perfectly competitive market, resulting in fair insurance. Figure 18.10 depicts the equilibrium in which insurers can observe each individual’s risk type. Lines $EF$ and $EG$ are drawn with slopes $-(1 - \pi_L)/\pi_L$ and $-(1 - \pi_H)/\pi_H$, respectively, and show the market opportunities for each person to trade $W_1$ for $W_2$ by purchasing fair insurance.[12] The low-risk type is sold policy $F$, and the high-risk type is sold policy $G$. Each type receives full insurance at a fair premium.
 
+> **[Note 12]**　To derive these slopes, called odds ratios, note that fair insurance requires the premium to satisfy $p = \pi x$. Substituting into $W_1$ and $W_2$ yields
+>
+> $$W_1 = W_0 - p = W_0 - \pi x$$
+>
+> $$W_2 = W_0 - p - l + x = W_0 - l + (1 - \pi)x.$$
+>
+> Hence a \$1 increase in the insurance payment ($x$) reduces $W_1$ by $\pi$ and increases $W_2$ by $1 - \pi$.
+
 ![Figure 18.10](../images/chapter18/fig18-10-competitive-equilibrium-perfect-info.png)
 
 *Figure 18.10　Competitive Insurance Equilibrium with Perfect Information*
@@ -680,6 +698,8 @@ With hidden types, the competitive equilibrium must involve a set of separating 
 Pooling contract $M$ cannot be an equilibrium because there exist insurance policies such as $N$ that are profitable to insurers and are attractive to low-risk types but not to high-risk types.
 
 Assuming that no barriers prevent insurers from offering new contracts, policies such as $N$ will be offered and will “skim the cream” of low-risk individuals from any pooling equilibrium. Insurers that continue to offer $M$ are left with the “adversely selected” individuals, whose risk is so high that insurers cannot expect to earn any profit by serving them.[13]
+
+> **[Note 13]**　Demonstrating that a pooling contract is unstable does not ensure the stability of separating contracts. In some cases, separating contracts such as shown in Figure 18.11 can themselves be vulnerable to deviating entry by a pooling contract, in which case no pure-strategy equilibrium exists. One way to generate an equilibrium in this case is to posit duopoly insurers that set policies simultaneously and solve for the mixed-strategy equilibrium. Another way would be to ignore entry by deviating contracts, taking any set of posted contracts yielding zero profit as a competitive equilibrium. This leads to a proliferation of equilibria, which can be pared down using an equilibrium refinement such as proposed by E. Azevedo and D. Gottlieb (“Perfect Competition in Markets with Adverse Selection,” Wharton Business School working paper, May 2015).
 
 **Example 18.6　Competitive Insurance for the Little Red Corvette**
 
@@ -727,31 +747,11 @@ The owner of the red car would pay a bribe as high as \$2,000—the difference b
 
 Markets for used goods raise an interesting possibility for signaling. Cars are a leading example: Having driven the car over a long period of time, the seller has much better information about its reliability and performance than a buyer, who can take only a short test drive. Yet even the mere act of offering the car for sale can be taken as a signal of car quality by the market. The signal is not positive: The quality of the good must be below the threshold that would have induced the seller to keep it. As George Akerlof showed in the article for which he won the Nobel Prize in economics, the market may unravel in equilibrium so that only the lowest-quality goods, the “lemons,” are sold.[14]
 
+> **[Note 14]**　G. A. Akerlof, “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism,” *Quarterly Journal of Economics* (August 1970): 488–500.
+
 To gain more insight into this result, consider the used-car market. Suppose there is a continuum of qualities from low-quality lemons to high-quality gems and that only the owner of a car knows its type. Because buyers cannot differentiate between lemons and gems, all used cars will sell for the same price, which is a function of the average car quality. A car’s owner will choose to keep it if the car is at the upper end of the quality spectrum (since a good car is worth more than the prevailing market price) but will sell the car if it is at the low end (since these are worth less than the market price). This reduction in average quality of cars offered for sale will reduce market price, leading would-be sellers of the highest-quality remaining cars to withdraw from the market. The market continues to unravel until only the worst-quality lemons are offered for sale.
 
 The lemons problem leads the market for used cars to be much less efficient than it would be under the standard competitive model in which quality is known. (Indeed, in the standard model the issue of quality does not arise, because all goods are typically assumed to be of the same quality.) Whole segments of the market disappear—along with the gains from trade in these segments—because higher-quality items are no longer traded. In the extreme, the market can simply break down with nothing (or perhaps just a few of the worst items) being sold. The lemons problem can be mitigated by trustworthy used-car dealers, by development of car-buying expertise by the general public, by sellers providing proof that their cars are trouble-free, and by sellers offering money-back guarantees. But anyone who has ever shopped for a used car knows that the problem of potential lemons is a real one.
-
-> **[Note 11]**　Mathematically, $A$ appears further down the certainty line than $B$ in Figure 18.7 because the high type’s indifference curve through $E$ is flatter than the low type’s. To see this, note that expected utility equals $(1 - \pi)U(W_1) + \pi U(W_2)$ and so the MRS is given by
->
-> $$-\frac{dW_1}{dW_2} = \frac{(1 - \pi)U'(W_1)}{\pi U'(W_2)}.$$
->
-> At a given $(W_1, W_2)$ combination on the graph, the marginal rates of substitution differ only because the underlying probabilities of loss differ. Since
->
-> $$\frac{1 - \pi_H}{\pi_H} < \frac{1 - \pi_L}{\pi_L},$$
->
-> it follows that the high-risk type’s indifference curve will be flatter. This proof follows the analysis presented in M. Rothschild and J. Stiglitz, “Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information,” *Quarterly Journal of Economics* (November 1976): 629–50.
-
-> **[Note 12]**　To derive these slopes, called odds ratios, note that fair insurance requires the premium to satisfy $p = \pi x$. Substituting into $W_1$ and $W_2$ yields
->
-> $$W_1 = W_0 - p = W_0 - \pi x$$
->
-> $$W_2 = W_0 - p - l + x = W_0 - l + (1 - \pi)x.$$
->
-> Hence a \$1 increase in the insurance payment ($x$) reduces $W_1$ by $\pi$ and increases $W_2$ by $1 - \pi$.
-
-> **[Note 13]**　Demonstrating that a pooling contract is unstable does not ensure the stability of separating contracts. In some cases, separating contracts such as shown in Figure 18.11 can themselves be vulnerable to deviating entry by a pooling contract, in which case no pure-strategy equilibrium exists. One way to generate an equilibrium in this case is to posit duopoly insurers that set policies simultaneously and solve for the mixed-strategy equilibrium. Another way would be to ignore entry by deviating contracts, taking any set of posted contracts yielding zero profit as a competitive equilibrium. This leads to a proliferation of equilibria, which can be pared down using an equilibrium refinement such as proposed by E. Azevedo and D. Gottlieb (“Perfect Competition in Markets with Adverse Selection,” Wharton Business School working paper, May 2015).
-
-> **[Note 14]**　G. A. Akerlof, “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism,” *Quarterly Journal of Economics* (August 1970): 488–500.
 
 **Example 18.8　Used-Car Market**
 
@@ -772,6 +772,8 @@ There may be multiple equilibria, but the one with the most sales involves the h
 The monopolist has difficulty extracting surplus from the agent in the nonlinear pricing problem because high-demand consumers could guarantee themselves a certain surplus by choosing the low demanders' bundle. A seller can often do better if several consumers compete against each other for her scarce supplies in an auction. Competition among consumers in an auction can help the seller solve the hidden-type problem, because high-value consumers are then pushed to bid high so they don't lose the good to another bidder. In the setting of an auction, the principal’s “offer” is no longer a simple contract or menu of contracts as in the nonlinear pricing problem; instead, her offer is the format of the auction itself. Different formats might lead to substantially different outcomes and more or less revenue for the seller, so there is good reason for sellers to think carefully about how to design the auction. There is also good reason for buyers to think carefully about what bidding strategies to use.
 
 Auctions have received a great deal of attention in the economics literature ever since William Vickrey's seminal work, for which he won the Nobel Prize in economics.[15] Auctions continue to grow in significance as a market mechanism and are used for selling such goods as airwave spectrum, Treasury bills, foreclosed houses, and collectibles on the Internet auction site eBay.
+
+> **[Note 15]**　W. Vickrey, “Counterspeculation, Auctions, and Competitive Sealed Tenders,” *Journal of Finance* (March 1961): 8–37.
 
 There are a host of different auction formats. Auctions can involve sealed bids or open outcries. Sealed-bid auctions can be first price (the highest bidder wins the object and must pay the amount bid) or second price (the highest bidder still wins but need only pay the next-highest bid). Open-outcry auctions can be either ascending, as in the so-called English auction where buyers yell out successively higher bids until no one is willing to top the last, or descending, as in the so-called Dutch auction where the auctioneer starts with a high price and progressively lowers it until one of the participants stops the auction by accepting the price at that point. The seller can decide whether or not to set a “reserve clause,” which requires bids to be over a certain threshold else the object will not be sold. Even more exotic auction formats are possible. In an “all-pay” auction, for example, bidders pay their bids even if they lose.
 
@@ -834,8 +836,6 @@ In more complicated economic environments, the many different auction formats do
 The most interesting issue that arises in a common values setting is the so-called winner's curse. The winning bidder realizes that every other bidder probably thought the good was worth less, meaning that he or she probably overestimated the value of the good. The winner's curse sometimes leads inexperienced bidders to regret having won the auction. Sophisticated bidders take account of the winner's curse by shading down their bids below their (imprecise) estimates of the value of the good, so they never regret having won the auction in equilibrium.
 
 Analysis of the common values setting is rather complicated, and the different auction formats previously listed no longer yield equivalent revenue. Roughly speaking, auctions that incorporate other bidders' information in the price paid tend to provide the seller with more revenue. For example, a second-price auction tends to be better than a first-price auction because the price paid in a second-price auction depends on what other bidders think the object is worth. If other bidders thought the object was not worth much, then the second-highest bid will be low and the price paid by the winning bidder will be low, precluding the winner's curse.
-
-> **[Note 15]**　W. Vickrey, “Counterspeculation, Auctions, and Competitive Sealed Tenders,” *Journal of Finance* (March 1961): 8–37.
 
 ## SUMMARY
 
@@ -955,6 +955,8 @@ d. For each auction format, how do bidders’ strategies and the seller’s reve
 
 Increasing the size of a team that creates a joint product may dull incentives, as this problem will illustrate.[16] Suppose $n$ partners together produce a revenue of $R = e_1 + \dots + e_n$; here $e_i$ is partner $i$’s effort, which costs him $c(e_i) = e_i^2/2$ to exert.
 
+> **[Note 16]**　B. Holmström, “Moral Hazard in Teams,” *Bell Journal of Economics* (Autumn 1982): 324–40.
+
 a. Compute the equilibrium effort and surplus (revenue minus effort cost) if each partner receives an equal share of the revenue.
 
 b. Compute the equilibrium effort and average surplus if only one partner gets a share. Is it better to concentrate the share or disperse it?
@@ -963,13 +965,15 @@ c. Return to part (a) and take the derivative of surplus per partner with respec
 
 d. Some commentators say that ESOPs (employee stock ownership plans, whereby part of the firm’s shares are distributed among all its workers) are beneficial because they provide incentives for employees to work hard. What does your answer to part (c) say about the incentive properties of ESOPs for modern corporations, which may have thousands of workers?
 
-> **[Note 16]**　B. Holmström, “Moral Hazard in Teams,” *Bell Journal of Economics* (Autumn 1982): 324–40.
-
 ## Behavioral Problem
 
 **18.12 Nudging consumers into adverse selection**
 
 The best-selling book Nudge suggests that rather than restricting consumer choice, nudging them toward wise options (lower calorie foods, lower-expense mutual funds), either by making those options the default or by providing clearer information about the features of the choices, might be a more efficient policy, allowing the subset of consumers who would benefit from other options to still choose them.[17] A recent paper by Benjamin Handel suggests that nudges may not be completely innocuous.[18] In insurance markets, nudging consumers toward policies that are better suited to their risk classes may exacerbate the adverse-selection problem on the overall market.
+
+> **[Note 17]**　Richard Thaler and Cass Sunstein, *Nudge: Improving Decisions About Health, Wealth, and Happiness* (London: Penguin Books, 2009).
+
+> **[Note 18]**　“Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts,” *American Economic Review* 103 (December 2013).
 
 To illustrate this point, we will return to Example 18.6 in the text, in which competitive firms offer automobile insurance to drivers with logarithmic utilities and initial wealth \$100,000, whose types (car colors) are private information. Owners of red cars have a 0.25 chance that their \$20,000 car is stolen; owners of gray cars have a 0.15 chance. Red cars make up 10 percent of the population and the remaining 90 percent are gray. The example showed that the equilibrium separating contracts involved full insurance for the \$20,000 loss at a \$5,000 premium, which is purchased by red-car owners, and partial insurance repaying \$3,021 (rounded off) in case of a loss at a \$453 premium, which is purchased by gray-car owners.
 
@@ -980,10 +984,6 @@ b. Suppose that either because of inertia, misinformation, or other behavioral b
 c. Instead of fixing the contract terms, now suppose contract terms adjust to account for the actual cost of insurance provision given consumers’ behavioral biases. Find the competitive equilibrium. Compute the average certainty equivalent across consumers in this equilibrium. Compare your result to that from part (a) to prove that a nudge to convert behavioral consumers into the rational ones of part (a) reduces welfare.
 
 Handel’s article does more than make this theoretical point. According to his estimates of demand for insurance (health, not auto, insurance in his study) at a large firm that makes up his sample, the average employee has \$2,000 of inertia, that is, he or she would not change insurance plans for less than \$2,000 of savings. This inertia keeps some high-risk consumers from switching into adequate insurance, a welfare loss. The offsetting welfare gain is that inertia keeps low-risk types in the pool for the fuller insurance contract, reducing the average cost of providing insurance, thus reducing competitive premiums. On balance, Handel estimates that the beneficial effects of inertia outweigh the harmful effects, implying that a nudge eliminating this inertia would reduce welfare, as in part (c).
-
-> **[Note 17]**　Richard Thaler and Cass Sunstein, *Nudge: Improving Decisions About Health, Wealth, and Happiness* (London: Penguin Books, 2009).
-
-> **[Note 18]**　“Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts,” *American Economic Review* 103 (December 2013).
 
 ## SUGGESTIONS FOR FURTHER READING
 

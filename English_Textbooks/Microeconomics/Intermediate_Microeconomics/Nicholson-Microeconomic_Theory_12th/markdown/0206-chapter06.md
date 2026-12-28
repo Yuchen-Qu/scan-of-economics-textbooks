@@ -319,9 +319,9 @@ A particularly simple form of the household production model was first developed
 
 $$a_1 = a_x^1 x + a_y^1 y + a_z^1 z,\qquad a_2 = a_x^2 x + a_y^2 y + a_z^2 z, \tag{6.46}$$
 
-where $a_x^1$ represents the number of calories per unit of food $x$, $a_x^2$ represents the number of vitamins per unit of food $x$, and so forth. In this form of the model, there is no actual “production” in the home. Rather, the decision problem is how to choose a diet that provides the optimal mix of calories and vitamins given the available food budget.
-
 > **[Note 7]**　See K. J. Lancaster, “A New Approach to Consumer Theory,” *Journal of Political Economy* 74 (April 1966): 132–57.
+
+where $a_x^1$ represents the number of calories per unit of food $x$, $a_x^2$ represents the number of vitamins per unit of food $x$, and so forth. In this form of the model, there is no actual “production” in the home. Rather, the decision problem is how to choose a diet that provides the optimal mix of calories and vitamins given the available food budget.
 
 ### 6.6.3 Illustrating the budget constraints
 

@@ -19,6 +19,8 @@ In Part 2 we studied the way in which an individual chooses to allocate a fixed 
 
 For simplicity we start by assuming there are only two uses to which an individual may devote his or her time—either engaging in market work at a real wage rate of $w$ per hour or not working. We shall refer to nonwork time as "leisure," but this word is not meant to carry any connotation of idleness. Time not spent in market work can be devoted to work in the home, to self-improvement, or to consumption (it takes time to use a television set or a bowling ball).[1] All of those activities contribute to an individual's well-being, and time will be allocated to them in what might be assumed to be a utility-maximizing way.
 
+> **[Note 1]**　Perhaps the first formal theoretical treatment of the allocation of time was given by G. S. Becker in "A Theory of the Allocation of Time," *Economic Journal* 75 (September 1965): 493–517.
+
 More specifically, assume that an individual's utility ($U$) during a typical day depends on consumption during that period ($c$) and on hours of leisure enjoyed ($h$):
 
 $$utility = U(c, h). \tag{16.1}$$
@@ -26,6 +28,8 @@ $$utility = U(c, h). \tag{16.1}$$
 Notice that in writing this utility function we have used two "composite" goods, consumption and leisure. Of course, utility is actually derived by devoting real income and time to the consumption of a wide variety of goods and services.[2] In seeking to maximize utility, an individual is bound by two constraints. The first of these concerns the time that is available. If we let $l$ represent hours of work, then
 
 $$l + h = 24. \tag{16.2}$$
+
+> **[Note 2]**　The production of goods in the home has received considerable attention, especially since household time allocation diaries have become available. For a survey, see R. Granau, "The Theory of Home Production: The Past Ten Years" in J. T. Addison, Ed. *Recent Developments in Labor Economics*. (Cheltenham, UK: Elgar Reference Collection, 2007), vol. 1, pp. 235–43.
 
 That is, the day's time must be allocated either to work or to leisure (nonwork). A second constraint records the fact that an individual can purchase consumption items only by working (later in this chapter we will allow for the availability of nonlabor income). If the real hourly market wage rate the individual can earn is given by $w$, then the income constraint is given by
 
@@ -65,6 +69,8 @@ Of course, the result derived in Equation 16.8 is only a necessary condition for
 
 A change in the real wage rate ($w$) can be analyzed in a manner identical to that used in Chapter 5. When $w$ increases, the "price" of leisure becomes higher: A person must give up more in lost wages for each hour of leisure consumed. As a result, the substitution effect of an increase in $w$ on the hours of leisure will be negative. As leisure becomes more expensive, there is reason to consume less of it. However, the income effect will be positive—because leisure is a normal good, the higher income resulting from a higher $w$ will increase the demand for leisure. Thus, the income and substitution effects work in opposite directions. It is impossible to predict on a priori grounds whether an increase in $w$ will increase or decrease the demand for leisure time. Because leisure and work are mutually exclusive ways to spend one's time, it is also impossible to predict what will happen to the number of hours worked. The substitution effect tends to increase hours worked when $w$ increases, whereas the income effect—because it increases the demand for leisure time—tends to decrease the number of hours worked. Which of these two effects is the stronger is an important empirical question.[3]
 
+> **[Note 3]**　If the family is taken to be the relevant decision unit, then even more complex questions arise about the income and substitution effects that changes in the wages of one family member will have on the labor force behavior of other family members.
+
 ### 16.1.4 A graphical analysis
 
 The two possible reactions to a change in $w$ are illustrated in Figure 16.1. In both graphs, the initial wage is $w_0$, and the initial optimal choices of $c$ and $h$ are given by the point $c_0, h_0$. When the wage rate increases to $w_1$, the optimal combination moves to point $c_1, h_1$. This movement can be considered the result of two effects. The substitution effect is represented by the movement of the optimal point from $c_0, h_0$ to $S$ and the income effect by the movement from $S$ to $c_1, h_1$. In the two panels of Figure 16.1, these two effects combine to produce different results. In panel (a) the substitution effect of an increase in $w$ outweighs the income effect, and the individual demands less leisure ($h_1 < h_0$). Another way of saying this is that the individual will work longer hours when $w$ increases.
@@ -88,6 +94,8 @@ $$c = wl + n, \tag{16.9}$$
 where $n$ is real nonlabor income and may include such items as dividend and interest income, receipt of government transfer benefits, or simply gifts from other persons. Indeed, $n$ could stand for lump-sum taxes paid by this individual, in which case its value would be negative.
 
 Maximization of utility subject to this new budget constraint would yield results virtually identical to those we have already derived. That is, the necessary condition for a maximum described in Equation 16.8 would continue to hold as long as the value of $n$ is unaffected by the labor-leisure choices being made; that is, so long as $n$ is a lump-sum receipt or loss of income,[4] the only effect of introducing nonlabor income into the analysis is to shift the budget constraints in Figure 16.1 outward or inward in a parallel manner without affecting the trade-off rate between earnings and leisure.
+
+> **[Note 4]**　In many situations, however, $n$ itself may depend on labor supply decisions. For example, the value of welfare or unemployment benefits a person can receive depends on his or her earnings, as does the amount of income taxes paid. In such cases the slope of the individual's budget constraint will no longer be reflected by the real wage but must instead reflect the net return to additional work after taking increased taxes and reductions in transfer payments into account. For some examples, see the problems at the end of this chapter.
 
 This discussion suggests that we can write the individual's labor supply function as $l(w, n)$ to indicate that the number of hours worked will depend both on the real wage rate and on the amount of real nonlabor income received. On the assumption that leisure is a normal good, $\partial l/\partial n$ will be negative; that is, an increase in $n$ will increase the demand for leisure and (because there are only 24 hours in the day) reduce $l$. Before studying wage effects on labor supply ($\partial l/\partial w$), we will find it helpful to consider the dual problem to the individual's primary utility-maximization problem.
 
@@ -193,17 +201,9 @@ $$l(w, n) = \frac{w^{0.5} - n}{w + w^{0.5}} = \frac{1 - n/w^{0.5}}{1 + w^{0.5}}.
 
 Now (when $n = 0$) $\partial l/\partial w < 0$; because there is a smaller degree of substitutability in the utility function, the income effect outweighs the substitution effect in labor supply.[5]
 
-**QUERY:** Why does the effect of nonlabor income in the CES case depend on the consumption/leisure substitutability in the utility function?
-
-> **[Note 1]**　Perhaps the first formal theoretical treatment of the allocation of time was given by G. S. Becker in "A Theory of the Allocation of Time," *Economic Journal* 75 (September 1965): 493–517.
-
-> **[Note 2]**　The production of goods in the home has received considerable attention, especially since household time allocation diaries have become available. For a survey, see R. Granau, "The Theory of Home Production: The Past Ten Years" in J. T. Addison, Ed. *Recent Developments in Labor Economics*. (Cheltenham, UK: Elgar Reference Collection, 2007), vol. 1, pp. 235–43.
-
-> **[Note 3]**　If the family is taken to be the relevant decision unit, then even more complex questions arise about the income and substitution effects that changes in the wages of one family member will have on the labor force behavior of other family members.
-
-> **[Note 4]**　In many situations, however, $n$ itself may depend on labor supply decisions. For example, the value of welfare or unemployment benefits a person can receive depends on his or her earnings, as does the amount of income taxes paid. In such cases the slope of the individual's budget constraint will no longer be reflected by the real wage but must instead reflect the net return to additional work after taking increased taxes and reductions in transfer payments into account. For some examples, see the problems at the end of this chapter.
-
 > **[Note 5]**　In the Cobb–Douglas case ($\delta = 0, \kappa = 0$), the constant-share result (for $n = 0$) is given by $l(w, n) = (w - n)/2w = 0.5 - n/2w$.
+
+**QUERY:** Why does the effect of nonlabor income in the CES case depend on the consumption/leisure substitutability in the utility function?
 
 ## 16.3 MARKET SUPPLY CURVE FOR LABOR
 
@@ -259,6 +259,8 @@ The labor market equilibrium illustrated in Figure 16.3 implies that there is a 
 
 Workers vary significantly in the skills and other attributes they bring to a job. Because firms pay wages commensurate with the values of workers' productivities, such differences can clearly lead to large differences in wages. By drawing a direct analogy to the "physical" capital used by firms, economists[6] refer to such differences as differences in "human capital." Such capital can be accumulated in many ways by workers. Elementary and secondary education often provides the foundation for human capital—the basic skills learned in school make most other learning possible. Formal education after high school can also provide a variety of job-related skills. College and university courses offer many general skills, and professional schools provide specific skills for entry into specific occupations. Other types of formal education may also enhance human capital, often by providing training in specific tasks. Of course, elementary and secondary education is compulsory in many countries, but postsecondary education is often voluntary, and thus attendance may be more amenable to economic analysis. In particular, the general methods to study a firm's investment in physical capital (see Chapter 17) have been widely applied to the study of individuals' investments in human capital.
 
+> **[Note 6]**　Widespread use of the term human capital is generally attributed to the American economist T. W. Schultz. An important pioneering work in the field is G. Becker, *Human Capital: A Theoretical and Empirical Analysis with Special Reference to Education* (New York: National Bureau of Economic Research, 1964).
+
 Workers may also acquire skills on the job. As they gain experience their productivity will increase, and presumably, they will be paid more. Skills accumulated on the job may sometimes be transferable to other possible employment. Acquiring such skills is similar to acquiring formal education and hence is termed *general human capital*. In other cases, the skills acquired on a job may be quite specific to a particular job or employer. These skills are termed *specific human capital*. As Example 16.3 shows, the economic consequences of these two types of investment in human capital can be quite different.
 
 **Example 16.3　General and Specific Human Capital**
@@ -270,6 +272,8 @@ $$v_2(g, s) = v_1 + v^g(g) + v^s(s) \tag{16.35}$$
 where $v^g$ and $v^s$ represent the increase in human capital as a result of the firm's investments in period one. Assume also that both investments are profitable in that $v^g(g) > p_g g$ and $v^s(s) > p_s s$ (where $p_g$ and $p_s$ are the per-unit prices of providing the different types of skills). Profits[7] for the firm are given by
 
 $$\begin{aligned} \pi_1 &= v_1 - w_1 - p_g g - p_s s, \\ \pi_2 &= v_1 + v^g(g) + v^s(s) - w_2, \\ \pi &= \pi_1 + \pi_2 = 2v_1 + v^g(g) - p_g g + v^s(s) - p_s s - w_1 - w_2. \end{aligned} \tag{16.36}$$
+
+> **[Note 7]**　For simplicity we do not discount future profits here.
 
 where $w_2$ is the second-period wage paid to the worker. In this contractual situation, the worker wishes to maximize $w_1 + w_2$, and the firm wishes to maximize two-period profits.
 
@@ -333,6 +337,8 @@ Suppose that the job search process proceeds as follows. An individual samples t
 
 One way to approach the job seeker strategy is to argue that he or she should choose the number of employer contacts ($n$) for which the marginal benefit of further searching (and thereby possibly finding a higher wage) is equal to the marginal cost of the additional contact. Because search encounters diminish returns,[8] such an optimal $n^*$ will generally exist,
 
+> **[Note 8]**　The probability that a job seeker will encounter a specific high wage, say, $w_0$, for the first time on the $n$th employer contact is given by $[F(w_0)]^{n-1} f(w_0)$ (where $F(w)$ is the cumulative distribution of wages showing the probability that wages are less than or equal to a given level; see Chapter 2). Hence the expected maximum wage after $n$ contacts is $w_{\max}^n = \int_0^\infty [F(w)]^{n-1} f(w) w\,dw$. It is a fairly simple matter to show that $w_{\max}^{n+1} - w_{\max}^n$ diminishes as $n$ increases.
+
 although its value will depend on the precise shape of the wage distribution. Therefore, individuals with differing views of the distribution of potential wages may adopt differing search intensities and may ultimately settle for differing wage rates.
 
 Setting the optimal search intensity on a priori grounds may not be the best strategy in this situation. If a job seeker encountered an especially attractive job on, say, the third employer contact, it would make little sense for him or her to continue looking. An alternative strategy would be to set a "reservation wage" and take the first job that offered this wage. An optimal reservation wage ($w_r$) would be set so that the expected gain from one more employer contact should be equal to the cost of that contact. That is, $w_r$ should be chosen so that
@@ -342,12 +348,6 @@ $$c = \int_{w_r}^{\infty} (w - w_r) f(w) dw. \tag{16.43}$$
 Equation 16.43 makes clear that an increase in $c$ will cause this person to reduce his or her reservation wage. Hence people with high search costs may end the job search process with low wages. Alternatively, people with low search costs (perhaps because the search is subsidized by unemployment benefits) will opt for higher reservation wages and possibly higher future wages, although at the cost of a longer search.
 
 Examining issues related to job search calls into question the definition of equilibrium in the labor market. Figure 16.3 implies that labor markets will function smoothly, settling at an equilibrium wage at which the quantity of labor supplied equals the quantity demanded. In a dynamic context, however, it is clear that labor markets experience considerable flows into and out of employment and that there may be significant frictions involved in this process. Economists have developed a number of models that explore what "equilibrium" might look like in a market with search unemployment, but we will not pursue these here.[9]
-
-> **[Note 6]**　Widespread use of the term human capital is generally attributed to the American economist T. W. Schultz. An important pioneering work in the field is G. Becker, *Human Capital: A Theoretical and Empirical Analysis with Special Reference to Education* (New York: National Bureau of Economic Research, 1964).
-
-> **[Note 7]**　For simplicity we do not discount future profits here.
-
-> **[Note 8]**　The probability that a job seeker will encounter a specific high wage, say, $w_0$, for the first time on the $n$th employer contact is given by $[F(w_0)]^{n-1} f(w_0)$ (where $F(w)$ is the cumulative distribution of wages showing the probability that wages are less than or equal to a given level; see Chapter 2). Hence the expected maximum wage after $n$ contacts is $w_{\max}^n = \int_0^\infty [F(w)]^{n-1} f(w) w\,dw$. It is a fairly simple matter to show that $w_{\max}^{n+1} - w_{\max}^n$ diminishes as $n$ increases.
 
 > **[Note 9]**　For a pioneering example, see P. Diamond, "Wage Determination and Efficiency in Search Equilibrium," *Review of Economic Studies* XLIX (1982): 217–27.
 
@@ -367,11 +367,15 @@ A profit-maximizing firm will hire any input up to the point at which its margin
 
 The monopsonist’s choice of labor input is illustrated in Figure 16.4. The firm’s demand curve for labor ($D$) is drawn negatively sloped, as we have shown it must be.[10] Here
 
+> **[Note 10]**　Figure 16.4 is intended only as a pedagogic device and cannot be rigorously defended. In particular, the curve labeled D, although it is supposed to represent the “demand” (or marginal revenue product) curve for labor, has no precise meaning for the monopsonist buyer of labor, because we cannot construct this curve by confronting the firm with a fixed wage rate. Instead, the firm views the entire supply curve, S, and uses the auxiliary curve $ME_l$ to choose the most favorable point on S. In a strict sense, there is no such thing as the monopsonist’s demand curve. This is analogous to the case of a monopoly, for which we could not speak of a monopolist’s “supply curve.”
+
 ![Figure 16.4](../images/chapter16/fig16-4-pricing-monopsonistic-labor-market.png)
 
 *Figure 16.4　Pricing in a Monopsonistic Labor Market*
 
 also the $ME_l$ curve associated with the labor supply curve ($S$) is constructed in much the same way that the marginal revenue curve associated with a demand curve can be constructed. Because $S$ is positively sloped, the $ME_l$ curve lies everywhere above $S$. The profit-maximizing level of labor input for the monopsonist is given by $l_1$, for at this level of input the profit-maximizing condition holds. At $l_1$ the wage rate in the market is given by $w_1$. Notice that the quantity of labor demanded falls short of that which would be hired in a perfectly competitive labor market ($l^*$). The firm has restricted input demand by virtue of its monopsonistic position in the market. The formal similarities between this analysis and that of monopoly presented in Chapter 14 should be clear. In particular, the “demand curve” for a monopsonist consists of a single point given by $l_1, w_1$. The monopsonist has chosen this point as the most desirable of all points on the supply curve, $S$. A different point will not be chosen unless some external change (such as a shift in the demand for the firm’s output or a change in technology) affects labor’s marginal revenue product.[11]
+
+> **[Note 11]**　A monopsony may also practice price discrimination in all of the ways described for a monopoly in Chapter 14. For a detailed discussion of the comparative statics analysis of factor demand in the monopoly and monopsony cases, see W. E. Diewert, “Duality Approaches to Microeconomic Theory,” in K. J. Arrow and M. D. Intriligator, Eds., *Handbook of Mathematical Economics* (Amsterdam: North-Holland, 1982), vol. 2, pp. 584–90.
 
 **Example 16.4　Monopsonistic Hiring**
 
@@ -399,9 +403,13 @@ Workers may at times find it advantageous to join together in a labor union to p
 
 A good starting place for our analysis of union behavior is to describe union goals. A first assumption we might make is that the goals of a union are in some sense an adequate representation of the goals of its members. This assumption avoids the problem of union leadership and disregards the personal aspirations of those leaders, which may be in conflict with rank-and-file goals. Therefore, union leaders are assumed to be conduits for expressing the desires of the membership.[12]
 
+> **[Note 12]**　Much recent analysis, however, revolves around whether “potential” union members have some voice in setting union goals and how union goals may affect the desires of workers with differing amounts of seniority on the job.
+
 In some respects, unions can be analyzed in the same way as monopoly firms. The union faces a demand curve for labor; because it is the sole source of supply, it can choose at which point on this curve it will operate. The point actually chosen by the union will obviously depend on what particular goals it has decided to pursue. Three possible choices are illustrated in Figure 16.5. For example, the union may choose to offer that quantity of labor that maximizes the total wage bill ($w \cdot l$). If this is the case, it will offer that quantity for which the “marginal revenue” from labor demand is equal to 0. This quantity is given by $l_1$ in Figure 16.5, and the wage rate associated with this quantity is $w_1$. Therefore, the point $E_1$ is the preferred wage-quantity combination. Notice that at wage rate $w_1$ there may be an excess supply of labor, and the union must somehow allocate available jobs to those workers who want them.
 
 Another possible goal the union may pursue would be to choose the quantity of labor that would maximize the total economic rent (that is, wages less opportunity costs) obtained by those members who are employed. This would necessitate choosing that quantity of labor for which the additional total wages obtained by having one more employed union member (the marginal revenue) are equal to the extra cost of luring that member into the market. Therefore, the union should choose that quantity, $l_2$, at which the marginal revenue curve crosses the supply curve.[13] The wage rate associated with this quantity is $w_2$, and the desired wage-quantity combination is labeled $E_2$ in the diagram. With the wage $w_2$, many individuals who desire to work at the prevailing wage are left unemployed. Perhaps the union may “tax” the large economic rent earned by those who do work to transfer income to those who don’t.
+
+> **[Note 13]**　Mathematically, the union’s goal is to choose $l$ so as to maximize $wl -$ (area under S), where S is the compensated supply curve for labor and reflects workers’ opportunity costs in terms of forgone leisure.
 
 ![Figure 16.5](../images/chapter16/fig16-5-union-choice-points-labor-demand.png)
 
@@ -669,6 +677,8 @@ It is relatively easy to extend the single-period model of labor supply presente
 
 $$W_0 = c_1 + c_2 - w_1(1 - h_1) - w_2(1 - h_2),$$
 
+> **[Note 14]**　Here we assume that the individual does not discount utility in the second period and that the real interest rate between the two periods is zero. Discounting in a multiperiod context is taken up in Chapter 17. The discussion in that chapter also generalizes the approach to studying changes in the Lagrange multiplier over time shown in part (c).
+
 where the w’s are the real wage rates prevailing in each period. Here we treat $w_2$ as uncertain, so utility in period 2 will also be uncertain. If we assume utility is additive across the two periods, we have
 
 $$E[U(c_1, h_1, c_2, h_2)] = U(c_1, h_1) + E[U(c_2, h_2)].$$
@@ -701,12 +711,3 @@ Silberberg, E., and W. Suen. *The Structure of Economics: A Mathematical Analysi
 
 　　*Provides a nice discussion of the dual approach to labor supply theory.*
 
-> **[Note 10]**　Figure 16.4 is intended only as a pedagogic device and cannot be rigorously defended. In particular, the curve labeled D, although it is supposed to represent the “demand” (or marginal revenue product) curve for labor, has no precise meaning for the monopsonist buyer of labor, because we cannot construct this curve by confronting the firm with a fixed wage rate. Instead, the firm views the entire supply curve, S, and uses the auxiliary curve $ME_l$ to choose the most favorable point on S. In a strict sense, there is no such thing as the monopsonist’s demand curve. This is analogous to the case of a monopoly, for which we could not speak of a monopolist’s “supply curve.”
-
-> **[Note 11]**　A monopsony may also practice price discrimination in all of the ways described for a monopoly in Chapter 14. For a detailed discussion of the comparative statics analysis of factor demand in the monopoly and monopsony cases, see W. E. Diewert, “Duality Approaches to Microeconomic Theory,” in K. J. Arrow and M. D. Intriligator, Eds., *Handbook of Mathematical Economics* (Amsterdam: North-Holland, 1982), vol. 2, pp. 584–90.
-
-> **[Note 12]**　Much recent analysis, however, revolves around whether “potential” union members have some voice in setting union goals and how union goals may affect the desires of workers with differing amounts of seniority on the job.
-
-> **[Note 13]**　Mathematically, the union’s goal is to choose $l$ so as to maximize $wl -$ (area under S), where S is the compensated supply curve for labor and reflects workers’ opportunity costs in terms of forgone leisure.
-
-> **[Note 14]**　Here we assume that the individual does not discount utility in the second period and that the real interest rate between the two periods is zero. Discounting in a multiperiod context is taken up in Chapter 17. The discussion in that chapter also generalizes the approach to studying changes in the Lagrange multiplier over time shown in part (c).

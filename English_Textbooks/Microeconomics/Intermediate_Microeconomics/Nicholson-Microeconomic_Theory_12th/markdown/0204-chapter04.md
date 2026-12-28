@@ -107,11 +107,11 @@ subject to the budget constraint[3]
 
 $$I = p_1x_1 + p_2x_2 + \cdots + p_nx_n \tag{4.5}$$
 
+> **[Note 3]**　Again, the budget constraint has been written as an equality because, given the assumption of nonsatiation, it is clear that the individual will spend all available income.
+
 or
 
 $$I - p_1x_1 - p_2x_2 - \cdots - p_nx_n = 0. \tag{4.6}$$
-
-> **[Note 3]**　Again, the budget constraint has been written as an equality because, given the assumption of nonsatiation, it is clear that the individual will spend all available income.
 
 Following the techniques developed in Chapter 2 for maximizing a function subject to a constraint, we set up the Lagrangian expression
 
@@ -159,6 +159,8 @@ The first-order conditions of Equations 4.8 hold exactly only for interior maxim
 
 $$\frac{\partial \mathcal{L}}{\partial x_i} = \frac{\partial U}{\partial x_i} - \lambda p_i \le 0 \qquad (i = 1, \ldots, n), \tag{4.13}$$
 
+> **[Note 4]**　Formally, these conditions are called the *Kuhn–Tucker* conditions for nonlinear programming.
+
 and if
 
 $$\frac{\partial \mathcal{L}}{\partial x_i} = \frac{\partial U}{\partial x_i} - \lambda p_i < 0, \tag{4.14}$$
@@ -170,8 +172,6 @@ $$x_i = 0. \tag{4.15}$$
 To interpret these conditions, we can rewrite Equation 4.14 as
 
 $$p_i > \frac{\partial U/\partial x_i}{\lambda}. \tag{4.16}$$
-
-> **[Note 4]**　Formally, these conditions are called the *Kuhn–Tucker* conditions for nonlinear programming.
 
 Hence the optimal conditions are as before, except that any good whose price ($p_i$) exceeds its marginal value to the consumer will not be purchased ($x_i = 0$). Thus, the mathematical results conform to the commonsense idea that individuals will not purchase goods that they believe are not worth the money. Although corner solutions do not provide a major focus for our analysis in this book, the reader should keep in mind the possibilities for such solutions arising and the economic interpretation that can be attached to the optimal conditions in such cases.
 
@@ -261,11 +261,11 @@ $$y^* = \frac{I}{p_y[1 + (p_y/p_x)]}. \tag{4.33}$$
 
 $$U(x, y) = -x^{-1} - y^{-1}, \tag{4.34}$$
 
+> **[Note 6]**　One way to measure substitutability is by the elasticity of substitution, which for the CES function is given by $\sigma = 1/(1 - \delta)$. Here $\delta = 0.5$ implies $\sigma = 2$, $\delta = 0$ (the Cobb–Douglas) implies $\sigma = 1$, and $\delta = -1$ implies $\sigma = 0.5$. See also the discussion of the CES function in connection with the theory of production in Chapter 9.
+
 and it is easy to show that the first-order conditions for a maximum require
 
 $$\frac{y}{x} = \left(\frac{p_x}{p_y}\right)^{0.5}. \tag{4.35}$$
-
-> **[Note 6]**　One way to measure substitutability is by the elasticity of substitution, which for the CES function is given by $\sigma = 1/(1 - \delta)$. Here $\delta = 0.5$ implies $\sigma = 2$, $\delta = 0$ (the Cobb–Douglas) implies $\sigma = 1$, and $\delta = -1$ implies $\sigma = 0.5$. See also the discussion of the CES function in connection with the theory of production in Chapter 9.
 
 Again, substitution of this condition into the budget constraint, together with some messy algebra, yields the demand functions
 

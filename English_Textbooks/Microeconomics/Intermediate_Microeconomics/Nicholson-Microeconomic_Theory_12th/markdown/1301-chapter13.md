@@ -15,6 +15,8 @@ The partial equilibrium models of perfect competition that were introduced in Ch
 
 The model we will develop in this chapter is primarily an elaboration of the supply–demand mechanism presented in Chapter 12. Here we will assume that all markets are of the type described in that chapter and refer to such a set of markets as a *perfectly competitive price system*. The assumption is that there is some large number of homogeneous goods in this simple economy. Included in this list of goods are not only consumption items but also factors of production. Each of these goods has an *equilibrium price*, established by the action of supply and demand.[1] At this set of prices, every market is cleared in the sense that suppliers are willing to supply the quantity that is demanded and consumers will demand the quantity that is supplied. We also assume that there are no transaction or transportation charges and that both individuals and firms have perfect knowledge of prevailing market prices.
 
+> **[Note 1]**　One aspect of this market interaction should be made clear from the outset. The perfectly competitive market determines only relative (not absolute) prices. In this chapter, we speak only of relative prices. It makes no difference whether the prices of apples and oranges are \$0.10 and \$0.20, respectively, or \$10 and \$20. The important point in either case is that two apples can be exchanged for one orange in the market. The absolute level of prices is determined mainly by monetary factors—a topic usually covered in macroeconomics.
+
 ### 13.1.1 The law of one price
 
 Because we assume zero transaction cost and perfect information, each good obeys the law of one price: A homogeneous good trades at the same price no matter who buys it or which firm sells it. If one good traded at two different prices, demanders would rush to buy the good where it was cheaper, and firms would try to sell all their output where the good was more expensive. These actions in themselves would tend to equalize the price of the good. In the perfectly competitive market, each good must have only one price. This is why we may speak unambiguously of *the* price of a good.
@@ -24,6 +26,9 @@ Because we assume zero transaction cost and perfect information, each good obeys
 The perfectly competitive model assumes that people and firms react to prices in specific ways.
 
 1. There are assumed to be a large number of people buying any one good. Each person takes all prices as given and adjusts his or her behavior to *maximize utility*, given the prices and his or her budget constraint. People may also be suppliers of productive services (e.g., labor), and in such decisions they also regard prices as given.[2]
+
+> **[Note 2]**　Hence, unlike our partial equilibrium models, incomes are endogenously determined in general equilibrium models.
+
 2. There are assumed to be a large number of firms producing each good, and each firm produces only a small share of the output of any one good. In making input and output choices, firms are assumed to operate to *maximize profits*. The firms treat all prices as given when making these profit-maximizing decisions.
 
 These various assumptions should be familiar because we have been making them throughout this book. Our purpose here is to show how an entire economic system operates when all markets work in this way.
@@ -35,6 +40,8 @@ We begin our analysis with a graphical model of general equilibrium involving on
 ### 13.2.1 General equilibrium demand
 
 Ultimately, demand patterns in an economy are determined by individuals’ preferences. For our simple model we will assume that all individuals have identical preferences, which can be represented by an indifference curve map[3] defined over quantities of the two goods, $x$ and $y$. The benefit of this approach for our purposes is that this indifference curve map (which is identical to the ones used in Chapters 3–6) shows how individuals rank consumption bundles containing both goods. These rankings are precisely what we mean by “demand” in a general equilibrium context. Of course, we cannot illustrate which bundles of commodities will be chosen until we know the budget constraints that demanders face. Because incomes are generated as individuals supply labor, capital, and other resources to the production process, we must delay introducing budget constraints until we have examined the forces of production and supply in our model.
+
+> **[Note 3]**　There are some technical problems in using a single indifference curve map to represent the preferences of an entire community of individuals. In this case the marginal rate of substitution (i.e., the slope of the community indifference curve) will depend on how the available goods are distributed among individuals: The increase in total $y$ required to compensate for a one-unit reduction in $x$ will depend on which specific individual(s) the $x$ is taken from. Although we will not discuss this issue in detail here, it has been widely examined in the international trade literature.
 
 ### 13.2.2 General equilibrium supply
 
@@ -114,6 +121,8 @@ In words, the $RPT$ is given by the ratios of the marginal productivities of bot
 
 $$RPT = \frac{f_l^y}{f_l^x} = \frac{MC_x}{MC_y}. \tag{13.7}$$
 
+> **[Note 4]**　A similar set of manipulations could also be done for capital input choice given the rental rate on capital, $v$. This would also show that, with competitively determined input prices, cost minimization in the production of the two goods will result in their having the same Rates of Technical Substitution, as is required for productive efficiency.
+
 That is, the $RPT$ is also given by the ratio of the two outputs’ marginal costs. With diminishing returns to production of these goods we would expect the marginal cost of $x$ to increase as its output increases and the marginal cost of $y$ to decrease as its output decreases. Overall, then the $RPT$ will increase as production is reallocated toward greater $x$ output.
 
 **13.2.7.3 Factor intensities.** Diminishing returns are not necessary for the production possibility frontier to take a concave shape. Even when both goods exhibit constant returns to scale, if efficiency requires that they use the inputs with differing “intensities” the frontier will still be concave. This is best illustrated by returning to the construction of the frontier from Figure 13.2. In that figure the efficiency locus took a general bowed shape above the $O_x$, $O_y$ diagonal of the Edgeworth Box. This shows that, when the inputs are efficiently allocated, production of good $x$ will be “capital intensive”—that is, the ratio of capital to labor input will be higher in the production of good $x$ than it is in the production of good $y$ (you can check this out by noticing that the overall ratio of capital to labor in this economy is $\bar{k}/\bar{l}$—the fact that the efficiency locus is above the $O_x$, $O_y$ diagonal of the box implies that $x$ production will have a capital–labor ratio that always exceeds this average). To show why this implies that, with constant returns to scale, the production possibility frontier will be concave, consider input allocations along the diagonal. All of these have the average capital–labor ratio. With constant returns to scale production of good $x$ would increase proportionally to the increase in inputs along the diagonal as more resources are allocated to its production. Similarly, production of good $y$ would fall proportionally as these resources are taken away. Hence, the production possibilities generated by moving along $O_x$, $O_y$ could be represented by a negatively sloped straight line. But we know that input allocations along $O_x$, $O_y$ are inefficient—that is, more of both goods could be produced by moving from the diagonal to the efficiency locus. Hence, the true production possibility frontier must bulge out beyond linear—that is, it must be concave. The intuitive reason for this is that as resource allocations move from $O_x$ toward $O_y$ the capital–labor ratio must fall for both goods (check this out for yourself). This has the effect of raising the relative marginal cost of producing the capital intensive good ($x$) so the $RPT$ must increase. Example 13.1 provides a numerical illustration of this phenomenon when production is characterized by Cobb–Douglas production functions. More generally, the fact that Figure 13.2 can be used to examine how the capital–labor ratio changes as one moves along the production possibility frontier has important implications for input pricing and lies at the heart of traditional “theorems” about the effect of international trade on such prices (see Figure 13.6 and Problem 13.10).
@@ -188,23 +197,15 @@ which shows that the actual frontier is bowed outward beyond a linear frontier. 
 
 Given these notions of demand and supply in our simple two-good economy, we can now illustrate how equilibrium prices are determined. Figure 13.4 shows $PP$, the production possibility frontier for the economy, and the set of indifference curves represents individuals’ preferences for these goods. First, consider the price ratio $p_x/p_y$. At this price ratio, firms will choose to produce the output combination $x_1$, $y_1$. Profit-maximizing firms will choose the more profitable point on $PP$. At $x_1$, $y_1$ the ratio of the two goods’ prices $(p_x/p_y)$ is equal to the ratio of the goods’ marginal costs (the $RPT$); thus, profits are maximized there. On the other hand, given this budget constraint (line $C$),[5] individuals will demand $x_1'$, $y_1'$. Consequently, with these prices, there is an excess demand for good $x$ (individuals demand more than is being produced) but an excess supply of good $y$. The workings of the marketplace will cause $p_x$ to increase and $p_y$ to decrease. The price ratio $p_x/p_y$ will increase; the price line will take on a steeper slope. Firms will respond to these price changes by moving clockwise along the production possibility frontier; that is, they will increase their production of good $x$ and decrease their production of good $y$. Similarly, individuals will respond to the changing prices by substituting $y$ for $x$ in their consumption choices. These actions of both firms and individuals serve to eliminate the excess demand for $x$ and the excess supply of $y$ as market prices change.
 
+> **[Note 5]**　It is important to recognize why the budget constraint has this location. Because $p_x$ and $p_y$ are given, the value of total production is $p_x \cdot x_1 + p_y \cdot y_1$. This is the value of “GDP” in the simple economy pictured in Figure 13.4. It is also, therefore, the total income accruing to people in society. Society’s budget constraint therefore passes through $x_1, y_1$ and has a slope of $-p_x/p_y$. This is precisely the budget constraint labeled $C$ in the figure.
+
 Equilibrium is reached at $x^*$, $y^*$ with a price ratio of $p_x^*/p_y^*$. With this price ratio,[6] supply and demand are equilibrated for both good $x$ and good $y$. Given $p_x$ and $p_y$, firms will produce $x^*$ and $y^*$ in maximizing their profits. Similarly, with a budget constraint given by $C^*$, individuals will demand $x^*$ and $y^*$. The operation of the price system has cleared the markets for both $x$ and $y$ simultaneously. Therefore, this figure provides a “general equilibrium” view of the supply–demand process for two markets working together. For this reason we will make considerable use of this figure in our subsequent analysis.
+
+> **[Note 6]**　Notice again that competitive markets determine only equilibrium relative prices. Determination of the absolute price level requires the introduction of money into this barter model.
 
 ![Figure 13.4](../images/chapter13/fig13-4-general-equilibrium-prices.png)
 
 *Figure 13.4　Determination of Equilibrium Prices*
-
-> **[Note 1]**　One aspect of this market interaction should be made clear from the outset. The perfectly competitive market determines only relative (not absolute) prices. In this chapter, we speak only of relative prices. It makes no difference whether the prices of apples and oranges are \$0.10 and \$0.20, respectively, or \$10 and \$20. The important point in either case is that two apples can be exchanged for one orange in the market. The absolute level of prices is determined mainly by monetary factors—a topic usually covered in macroeconomics.
-
-> **[Note 2]**　Hence, unlike our partial equilibrium models, incomes are endogenously determined in general equilibrium models.
-
-> **[Note 3]**　There are some technical problems in using a single indifference curve map to represent the preferences of an entire community of individuals. In this case the marginal rate of substitution (i.e., the slope of the community indifference curve) will depend on how the available goods are distributed among individuals: The increase in total $y$ required to compensate for a one-unit reduction in $x$ will depend on which specific individual(s) the $x$ is taken from. Although we will not discuss this issue in detail here, it has been widely examined in the international trade literature.
-
-> **[Note 4]**　A similar set of manipulations could also be done for capital input choice given the rental rate on capital, $v$. This would also show that, with competitively determined input prices, cost minimization in the production of the two goods will result in their having the same Rates of Technical Substitution, as is required for productive efficiency.
-
-> **[Note 5]**　It is important to recognize why the budget constraint has this location. Because $p_x$ and $p_y$ are given, the value of total production is $p_x \cdot x_1 + p_y \cdot y_1$. This is the value of “GDP” in the simple economy pictured in Figure 13.4. It is also, therefore, the total income accruing to people in society. Society’s budget constraint therefore passes through $x_1, y_1$ and has a slope of $-p_x/p_y$. This is precisely the budget constraint labeled $C$ in the figure.
-
-> **[Note 6]**　Notice again that competitive markets determine only equilibrium relative prices. Determination of the absolute price level requires the introduction of money into this barter model.
 
 ## 13.3 COMPARATIVE STATICS ANALYSIS
 
@@ -350,11 +351,11 @@ A key aspect of the modern proofs of the existence of equilibrium prices is the 
 
 $$p_i' = \frac{p_i}{\sum_{k=1}^{n} p_k}. \tag{13.33}$$
 
+> **[Note 11]**　This is possible only if at least one of the prices is nonzero. Throughout our discussion we will assume that not all equilibrium prices can be zero.
+
 These new prices will have the properties that $\sum_{k=1}^{n} p_k' = 1$ and that relative price ratios are maintained:
 
 $$\frac{p_i'}{p_j'} = \frac{p_i/\sum p_k}{p_j/\sum p_k} = \frac{p_i}{p_j}. \tag{13.34}$$
-
-> **[Note 11]**　This is possible only if at least one of the prices is nonzero. Throughout our discussion we will assume that not all equilibrium prices can be zero.
 
 Because this sort of mathematical process can always be done, we will assume, without loss of generality, that the price vectors we use ($\mathbf{p}$) have all been normalized in this way.
 
@@ -572,9 +573,9 @@ As in the study of an exchange economy, it is possible to use some form of fixed
 
 $$\mathbf{z}(\mathbf{p}) = \mathbf{x}(\mathbf{p}) - \mathbf{y}(\mathbf{p}) - \bar{\mathbf{x}} \tag{13.61}$$
 
-are homogeneous of degree 0 in prices; therefore, any price vector for which $\mathbf{z}(\mathbf{p}^*) = \mathbf{0}$ will also have the property that $\mathbf{z}(t\mathbf{p}^*) = \mathbf{0}$ and $t > 0$. Frequently it is convenient to normalize prices so that they sum to one. But many other normalization rules can also be used. In macroeconomic versions of general equilibrium models it is usually the case that the absolute level of prices is determined by monetary factors.
-
 > **[Note 20]**　For some illustrative proofs, see K. J. Arrow and F. H. Hahn, *General Competitive Analysis* (San Francisco, CA: Holden-Day, 1971) chap. 5.
+
+are homogeneous of degree 0 in prices; therefore, any price vector for which $\mathbf{z}(\mathbf{p}^*) = \mathbf{0}$ will also have the property that $\mathbf{z}(t\mathbf{p}^*) = \mathbf{0}$ and $t > 0$. Frequently it is convenient to normalize prices so that they sum to one. But many other normalization rules can also be used. In macroeconomic versions of general equilibrium models it is usually the case that the absolute level of prices is determined by monetary factors.
 
 ### 13.6.3 Welfare economics in the Walrasian model with production
 
@@ -953,9 +954,9 @@ d. Characterization of the optimal tax structure when income is affected by effo
 
 $$T'(I_{\max}) = \frac{(1 + e_{L,w})(1 - k_i)}{2e_{L,w} + (1 + e_{L,w})(1 - k_i)},$$
 
-where $k_i$ ($0 \leq k_i \leq 1$) is the top income person’s relative weight in the social welfare function and $e_{L,w}$ is the elasticity of labor supply with respect to the after-tax wage rate. Try a few simulations of possible values for these two parameters, and describe what the top marginal rate should be. Give an intuitive discussion of these results.
-
 > **[Note 25]**　P. Diamond, “Optimal Income Taxation: An Example with a U-Shaped Pattern of Optimal Marginal Tax Rates.” *American Economic Review* (March 1998): 83–93.
+
+where $k_i$ ($0 \leq k_i \leq 1$) is the top income person’s relative weight in the social welfare function and $e_{L,w}$ is the elasticity of labor supply with respect to the after-tax wage rate. Try a few simulations of possible values for these two parameters, and describe what the top marginal rate should be. Give an intuitive discussion of these results.
 
 ## SUGGESTIONS FOR FURTHER READING
 

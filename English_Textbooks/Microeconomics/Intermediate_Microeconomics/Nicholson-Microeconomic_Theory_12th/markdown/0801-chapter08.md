@@ -530,9 +530,9 @@ For many stage games, repeating them a known, finite number of times does not in
 
 Reinhard Selten, winner of the Nobel Prize in economics for his contributions to game theory, showed that this logic is general: For any stage game with a unique Nash equilibrium, the unique subgame-perfect equilibrium of the finitely repeated game involves playing the Nash equilibrium every period.[7]
 
-If the stage game has multiple Nash equilibria, it may be possible to achieve some cooperation in a finitely repeated game. Players can use trigger strategies, sustaining cooperation in early periods on an outcome that is not an equilibrium of the stage game, by threatening to play in later periods the Nash equilibrium that yields a worse outcome for the player who deviates from cooperation.[8] Rather than delving into the details of finitely repeated games, we will instead turn to infinitely repeated games, which greatly expand the possibility of cooperation.
-
 > **[Note 7]**　R. Selten, “A Simple Model of Imperfect Competition, Where 4 Are Few and 6 Are Many,” *International Journal of Game Theory* 2 (1973): 141–201.
+
+If the stage game has multiple Nash equilibria, it may be possible to achieve some cooperation in a finitely repeated game. Players can use trigger strategies, sustaining cooperation in early periods on an outcome that is not an equilibrium of the stage game, by threatening to play in later periods the Nash equilibrium that yields a worse outcome for the player who deviates from cooperation.[8] Rather than delving into the details of finitely repeated games, we will instead turn to infinitely repeated games, which greatly expand the possibility of cooperation.
 
 > **[Note 8]**　J. P. Benoit and V. Krishna, “Finitely Repeated Games,” *Econometrica* 53 (1985): 890–940.
 
@@ -543,6 +543,8 @@ With finitely repeated games, the folk theorem applies only if the stage game ha
 With infinitely repeated games, however, there is no definite ending period $T$ from which to start backward induction. Outcomes involving cooperation do not necessarily end up unraveling. Under some conditions the opposite may be the case, with essentially anything being possible in equilibrium of the infinitely repeated game. This result is sometimes called the folk theorem because it was part of the “folk wisdom” of game theory before anyone bothered to prove it formally.
 
 One difficulty with infinitely repeated games involves adding up payoffs across periods. An infinite stream of low payoffs sums to infinity just as an infinite stream of high payoffs. How can the two streams be ranked? We will circumvent this problem with the aid of discounting. Let $\delta$ be the discount factor (discussed in the Chapter 17 Appendix) measuring how much a payoff unit is worth if received one period in the future rather than today. In Chapter 17 we show that $\delta$ is inversely related to the interest rate.[9] If the interest rate is high, then a person would much rather receive payment today than next period because investing today's payment would provide a return of principal plus a large interest payment next period. Besides the interest rate, $\delta$ can also incorporate uncertainty about whether the game continues in future periods. The higher the probability that the game ends after the current period, the lower the expected return from stage games that might not actually be played.
+
+> **[Note 9]**　Beware of the subtle difference between the formulas for the present value of an annuity stream used here and in Chapter 17 Appendix. There the payments came at the end of the period rather than at the beginning as assumed here. So here the present value of \$1 payment per period from now on is $1 + \$1 \cdot \delta + \$1 \cdot \delta^2 + \$1 \cdot \delta^3 + \ldots = \$1/(1 - \delta)$.
 
 Factoring in a probability that the repeated game ends after each period makes the setting of an infinitely repeated game more believable. The crucial issue with an infinitely repeated game is not that it goes on forever but that its end is indeterminate. Interpreted in this way, there is a sense in which infinitely repeated games are more realistic than finitely repeated games with large $T$. Suppose we expect two neighboring gasoline stations to play a pricing game each day until electric cars replace gasoline-powered ones. It is unlikely the gasoline stations would know that electric cars were coming in exactly $T = 2{,}000$ days. More realistically, the gasoline stations will be uncertain about the end of gasoline-powered cars; thus, the end of their pricing game is indeterminate.
 
@@ -564,11 +566,9 @@ After multiplying through by $1 - \delta$ and rearranging, we obtain $\delta \ge
 
 The trigger strategy we considered has players revert to the stage-game Nash equilibrium of finking each period forever. This strategy, which involves the harshest possible punishment for deviation, is called the grim strategy. Less harsh punishments include the so-called tit-for-tat strategy, which involves only one round of punishment for cheating. Because the grim strategy involves the harshest punishment possible, it elicits cooperation for the largest range of cases (the lowest value of $\delta$) of any strategy. Harsh punishments work well because, if players succeed in cooperating, they never experience the losses from the punishment in equilibrium.[10]
 
-The discount factor $\delta$ is crucial in determining whether trigger strategies can sustain cooperation in the Prisoners' Dilemma or, indeed, in any stage game. As $\delta$ approaches 1, grim-strategy punishments become infinitely harsh because they involve an unending stream of undiscounted losses. Infinite punishments can be used to sustain a wide range of possible outcomes. This is the logic behind the folk theorem for infinitely repeated games. Take any stage-game payoff for a player between Nash equilibrium one and the highest one that appears anywhere in the payoff matrix. Let $V$ be the present discounted value of the infinite stream of this payoff. The folk theorem says that the player can earn $V$ in some subgame-perfect equilibrium for $\delta$ close enough to 1.[11]
-
-> **[Note 9]**　Beware of the subtle difference between the formulas for the present value of an annuity stream used here and in Chapter 17 Appendix. There the payments came at the end of the period rather than at the beginning as assumed here. So here the present value of \$1 payment per period from now on is $1 + \$1 \cdot \delta + \$1 \cdot \delta^2 + \$1 \cdot \delta^3 + \ldots = \$1/(1 - \delta)$.
-
 > **[Note 10]**　Nobel Prize-winning economist Gary Becker introduced a related point, the maximal punishment principle for crime. The principle says that even minor crimes should receive draconian punishments, which can deter crime with minimal expenditure on policing. The punishments are costless to society because no crimes are committed in equilibrium, so punishments never have to be carried out. See G. Becker, “Crime and Punishment: An Economic Approach,” *Journal of Political Economy* 76 (1968): 169–217. Less harsh punishments may be suitable in settings involving uncertainty. For example, citizens may not be certain about the penal code; police may not be certain they have arrested the guilty party.
+
+The discount factor $\delta$ is crucial in determining whether trigger strategies can sustain cooperation in the Prisoners' Dilemma or, indeed, in any stage game. As $\delta$ approaches 1, grim-strategy punishments become infinitely harsh because they involve an unending stream of undiscounted losses. Infinite punishments can be used to sustain a wide range of possible outcomes. This is the logic behind the folk theorem for infinitely repeated games. Take any stage-game payoff for a player between Nash equilibrium one and the highest one that appears anywhere in the payoff matrix. Let $V$ be the present discounted value of the infinite stream of this payoff. The folk theorem says that the player can earn $V$ in some subgame-perfect equilibrium for $\delta$ close enough to 1.[11]
 
 > **[Note 11]**　A more powerful version of the folk theorem was proved by D. Fudenberg and Nobel laureate E. Maskin (“The Folk Theorem in Repeated Games with Discounting or with Incomplete Information,” *Econometrica* 54 (1986): 533–56). Payoffs below even the Nash equilibrium ones can be generated by some subgame-perfect equilibrium, payoffs all the way down to players' “minmax” level (the lowest level a player can be reduced to by all other players working against him or her).
 
@@ -587,6 +587,8 @@ In this section we study a two-player, simultaneous-move game in which player 1 
 ### 8.10.1 Player types and beliefs
 
 John Harsanyi, who received the Nobel Prize in economics for his work on games with incomplete information, provided a simple way to model private information by introducing player characteristics or types.[12] Player 1 can be one of a number of possible such types, denoted $t$. Player 1 knows his own type. Player 2 is uncertain about $t$ and must decide on her strategy based on beliefs about $t$.
+
+> **[Note 12]**　J. Harsanyi, “Games with Incomplete Information Played by Bayesian Players,” *Management Science* 14 (1967–68): 159–82, 320–34, 486–502.
 
 Formally, the game begins at an initial node, called a chance node, at which a particular value $t_k$ is randomly drawn for player 1's type $t$ from a set of possible types $T = \{t_1, \ldots, t_k, \ldots, t_K\}$. Let $\Pr(t_k)$ be the probability of drawing the particular type $t_k$. Player 1 sees which type is drawn. Player 2 does not see the draw and only knows the probabilities, using them to form her beliefs about player 1's type. Thus, the probability that player 2 places on player 1's being of type $t_k$ is $\Pr(t_k)$.
 
@@ -616,8 +618,6 @@ Figure 8.13 provides a simple example of a simultaneous Bayesian game. Each play
 *Figure 8.14　Extensive Form for Simple Game of Incomplete Information*
 
 *This figure translates Figure 8.13 into an extensive-form game. The initial chance node is indicated by an open circle. Player 2's decision nodes are in the same information set because she does not observe player 1's type or action before moving.*
-
-> **[Note 12]**　J. Harsanyi, “Games with Incomplete Information Played by Bayesian Players,” *Management Science* 14 (1967–68): 159–82, 320–34, 486–502.
 
 ### 8.10.2 Bayesian–Nash equilibrium
 
@@ -734,17 +734,6 @@ Bayes' rule gives the following formula for computing player 2's posterior belie
 
 $$\Pr(H\mid E) = \frac{\Pr(E\mid H)\Pr(H)}{\Pr(E\mid H)\Pr(H) + \Pr(E\mid L)\Pr(L)}. \tag{8.33}$$
 
-Similarly, $\Pr(H\mid NE)$ is given by
-
-$$\Pr(H\mid NE) = \frac{\Pr(NE\mid H)\Pr(H)}{\Pr(NE\mid H)\Pr(H) + \Pr(NE\mid L)\Pr(L)}. \tag{8.34}$$
-
-Two sorts of probabilities appear on the left side of Equations 8.33 and 8.34:
-
-- the prior beliefs $\Pr(H)$ and $\Pr(L)$;
-- the conditional probabilities $\Pr(E\mid H)$, $\Pr(NE\mid L)$, and so forth.
-
-The prior beliefs are given in the specification of the game by the probabilities of the different branches from the initial chance node. The conditional probabilities $\Pr(E\mid H)$, $\Pr(NE\mid L)$, and so forth are given by player 1's equilibrium strategy. For example, $\Pr(E\mid H)$ is the probability that player 1 plays $E$ if he or she is of type $H$; $\Pr(NE\mid L)$ is the probability that player 1 plays $NE$ if he or she is of type $L$; and so forth. As the schematic diagram in Figure 8.17 summarizes, Bayes' rule can be thought of as a “black box” that takes prior beliefs and strategies as inputs and gives as outputs the beliefs we must know to solve for an equilibrium of the game: player 2's posterior beliefs.
-
 > **[Note 14]**　Equation 8.33 can be derived from the definition of conditional probability in footnote 25 of Chapter 2. (Equation 8.34 can be derived similarly.) By definition,
 >
 > $$\Pr(H\mid E) = \frac{\Pr(H \text{ and } E)}{\Pr(E)}.$$
@@ -760,6 +749,17 @@ The prior beliefs are given in the specification of the game by the probabilitie
 > Substituting the preceding equation into the first displayed equation of this footnote gives the numerator of Equation 8.33. The denominator follows because the events of player 1's being of type $H$ or $L$ are mutually exclusive and jointly exhaustive, so
 >
 > $$\Pr(E) = \Pr(E \text{ and } H) + \Pr(E \text{ and } L) = \Pr(E\mid H)\Pr(H) + \Pr(E\mid L)\Pr(L).$$
+
+Similarly, $\Pr(H\mid NE)$ is given by
+
+$$\Pr(H\mid NE) = \frac{\Pr(NE\mid H)\Pr(H)}{\Pr(NE\mid H)\Pr(H) + \Pr(NE\mid L)\Pr(L)}. \tag{8.34}$$
+
+Two sorts of probabilities appear on the left side of Equations 8.33 and 8.34:
+
+- the prior beliefs $\Pr(H)$ and $\Pr(L)$;
+- the conditional probabilities $\Pr(E\mid H)$, $\Pr(NE\mid L)$, and so forth.
+
+The prior beliefs are given in the specification of the game by the probabilities of the different branches from the initial chance node. The conditional probabilities $\Pr(E\mid H)$, $\Pr(NE\mid L)$, and so forth are given by player 1's equilibrium strategy. For example, $\Pr(E\mid H)$ is the probability that player 1 plays $E$ if he or she is of type $H$; $\Pr(NE\mid L)$ is the probability that player 1 plays $NE$ if he or she is of type $L$; and so forth. As the schematic diagram in Figure 8.17 summarizes, Bayes' rule can be thought of as a “black box” that takes prior beliefs and strategies as inputs and gives as outputs the beliefs we must know to solve for an equilibrium of the game: player 2's posterior beliefs.
 
 When player 1 plays a pure strategy, Bayes' rule often gives a simple result. Suppose, for example, that $\Pr(E\mid H) = 1$ and $\Pr(E\mid L) = 0$ or, in other words, that player 1 obtains an education if and only if he or she is high-skilled. Then Equation 8.33 implies
 

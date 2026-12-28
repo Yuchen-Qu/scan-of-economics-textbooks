@@ -23,6 +23,8 @@ Economists and accountants regard labor costs in much the same way. To accountan
 
 The two cost concepts diverge more in the case of capital services (machine-hours). In calculating capital costs, accountants use the historical price of the particular machine under investigation and apply some more-or-less arbitrary depreciation rule to determine how much of that machine’s original price to charge to current costs. Economists regard the historical price of a machine as a “sunk cost,” which is irrelevant to output decisions. They instead regard the *implicit* cost of the machine to be what someone else would be willing to pay for its use. Thus, the cost of one machine-hour is the *rental rate* for that machine in its best alternative use. By continuing to use the machine itself, the firm is implicitly forgoing what someone else would be willing to pay to use it. This rental rate for one machine-hour will be denoted by $v$.[1]
 
+> **[Note 1]**　Sometimes the symbol $r$ is chosen to represent the rental rate on capital. Because this variable is often confused with the related but distinct concept of the market interest rate, an alternative symbol was chosen here. The exact relationship between $v$ and the interest rate is examined in Chapter 17.
+
 Suppose a company buys a computer for \$2,000. An accountant applying a “straight-line” depreciation method over 5 years would regard the computer as having a cost of \$400 a year. An economist would look at the market value of the computer. The availability of much faster computers in subsequent years can cause the second-hand price of the original computer to decrease precipitously. If the second-hand price decreases all the way to, for example, \$200 after the first year, the economic cost will be related to this \$200; the original \$2,000 price will no longer be relevant. (All these yearly costs can easily be converted into computer-hour costs, of course.)
 
 The distinction between accounting and economic costs of capital largely disappears if the company rents it at a price of $v$ each period rather than purchasing. Then $v$ reflects a current company expenditure that shows up directly as an accounting cost; it also reflects the market value of one period’s use of the capital and thus is an opportunity/economic cost.
@@ -217,6 +219,8 @@ To produce $m$ units of output, $mk_1$ units of capital and $ml_1$ units of labo
 
 $$\begin{aligned}C(v, w, m) &= vmk_1 + wml_1 = m(vk_1 + wl_1)\\ &= mC(v, w, 1),\end{aligned}\tag{10.20}$$
 
+> **[Note 2]**　The input combination $(ml_1, mk_1)$ minimizes the cost of producing $m$ units of output because the ratio of the inputs is still $k_1/l_1$ and the $RTS$ for a constant returns-to-scale production function depends only on that ratio.
+
 and the proportionality between output and cost is established.
 
 ![Figure 10.4](../images/chapter10/fig10-4-constant-returns-cost-curves.png)
@@ -233,6 +237,9 @@ A variety of other explanations have been offered for the cubic-type total cost 
 
 Information from the total cost curves can be used to construct the average and marginal cost curves shown in Figures 10.4b and 10.5b. For the constant returns-to-scale case (Figure 10.4), this is simple. Because total costs are proportional to output, average and marginal costs are constant and equal for all levels of output.[3] These costs are shown by the horizontal line $AC = MC$ in Figure 10.4b.
 
+> **[Note 3]**　Mathematically, because $C = aq$ (where $a$ is the cost of one unit of output),
+> $$AC = \frac{C}{q} = a = \frac{\partial C}{\partial q} = MC.$$
+
 For the cubic total cost curve case (Figure 10.5), computation of the average and marginal cost curves requires some geometric intuition. As the definition in Equation 10.18
 
 ![Figure 10.5](../images/chapter10/fig10-5-cubic-cost-curves.png)
@@ -243,15 +250,6 @@ For the cubic total cost curve case (Figure 10.5), computation of the average an
 
 makes clear, marginal cost is simply the slope of the total cost curve. Hence because of the assumed shape of the curve, the $MC$ curve is U-shaped, with $MC$ falling over the concave portion of the total cost curve and rising beyond the point of inflection. Because the slope is always positive, however, $MC$ is always greater than 0. Average costs ($AC$) start out being equal to marginal costs for the “first” unit of output.[4] As output expands, however, $AC$ exceeds $MC$ because $AC$ reflects both the marginal cost of the last unit produced and the higher marginal costs of the previously produced units. As long as $AC > MC$, average costs must be decreasing. Because the lower costs of the newly produced units are below average cost, they continue to pull average costs downward. Marginal costs increase, however, and eventually (at $q^*$) equal average cost. Beyond this point, $MC > AC$, and average costs will increase because they are pulled upward by increasingly higher marginal costs. Consequently, we have shown that the $AC$ curve also has a U-shape and that it reaches a low point at $q^*$, where $AC$ and $MC$ intersect.[5]
 
-In empirical studies of cost functions, there is considerable interest in this point of minimum average cost. It reflects the *minimum efficient scale* (*MES*) for the particular production process being examined. The point is also theoretically important because of the role it plays in perfectly competitive price determination in the long run (see Chapter 12). Although we identified $q^*$ using properties of the $AC$ and $MC$ curves in Figure 10.5b, it can also be identified in Figure 10.5a as the output level at which a chord from the origin to the total cost curve is tangent to that curve.[6]
-
-> **[Note 1]**　Sometimes the symbol $r$ is chosen to represent the rental rate on capital. Because this variable is often confused with the related but distinct concept of the market interest rate, an alternative symbol was chosen here. The exact relationship between $v$ and the interest rate is examined in Chapter 17.
-
-> **[Note 2]**　The input combination $(ml_1, mk_1)$ minimizes the cost of producing $m$ units of output because the ratio of the inputs is still $k_1/l_1$ and the $RTS$ for a constant returns-to-scale production function depends only on that ratio.
-
-> **[Note 3]**　Mathematically, because $C = aq$ (where $a$ is the cost of one unit of output),
-> $$AC = \frac{C}{q} = a = \frac{\partial C}{\partial q} = MC.$$
-
 > **[Note 4]**　Technically, $AC$ and $MC$ approach each other in the limit as $q$ approaches 0. This can be shown by l’Hôpital’s rule, which states that if $f(a) = g(a) = 0$, then
 > $$\lim_{x \to a}\frac{f(x)}{g(x)} = \lim_{x \to a}\frac{f'(x)}{g'(x)}.$$
 > Applying the rule to unit cost functions, because $C = 0$ at $q = 0$, we have
@@ -261,6 +259,8 @@ In empirical studies of cost functions, there is considerable interest in this p
 > $$\frac{\partial AC}{\partial q} = \frac{\partial(C/q)}{\partial q} = \frac{q\cdot(\partial C/\partial q) - C\cdot 1}{q^2} = \frac{q\cdot MC - C}{q^2} = 0,$$
 > implying $q\cdot MC - C = 0$ or $MC = C/q = AC$. Thus, $MC = AC$ when $AC$ is minimized.
 
+In empirical studies of cost functions, there is considerable interest in this point of minimum average cost. It reflects the *minimum efficient scale* (*MES*) for the particular production process being examined. The point is also theoretically important because of the role it plays in perfectly competitive price determination in the long run (see Chapter 12). Although we identified $q^*$ using properties of the $AC$ and $MC$ curves in Figure 10.5b, it can also be identified in Figure 10.5a as the output level at which a chord from the origin to the total cost curve is tangent to that curve.[6]
+
 > **[Note 6]**　To understand why, we need to be able to “read” marginal and average costs of panel (a) of Figure 10.5. Marginal cost can be read of panel (a) simply as the slope of $C$. Reading average cost off panel (a) requires the device of a chord from the origin to $C$. Since this chord starts at $(0,0)$, it is easy to compute its slope:
 > $$\text{slope of chord from origin} = \frac{\text{rise}}{\text{run}} = \frac{C - 0}{q - 0} = AC.$$
 > We saw from panel (b) that $MC = AC$ at $q^*$. Therefore, at output level $q^*$, the slope of $C$ must equal the slope of a chord from the origin to $C$, implying that the chord must be tangent to $C$.
@@ -268,6 +268,8 @@ In empirical studies of cost functions, there is considerable interest in this p
 ## 10.5 SHIFTS IN COST CURVES
 
 The cost curves illustrated in Figures 10.4 and 10.5 show the relationship between costs and quantity produced on the assumption that all other factors are held constant. Specifically, construction of the curves assumes that input prices and the level of technology do not change.[7] If these factors do change, the cost curves will shift. In this section, we delve further into the mathematics of cost functions as a way of studying these shifts. We begin with some examples.
+
+> **[Note 7]**　For multiproduct firms, an additional complication must be considered. For such firms it is possible that the costs associated with producing one output (say, $q_1$) are also affected by the amount of some other output being produced ($q_2$). In this case the firm is said to exhibit “economies of scope,” and the total cost function will be of the form $C(v, w, q_1, q_2)$. Hence $q_2$ must also be held constant in constructing the $q_1$ cost curves. Presumably increases in $q_2$ shift the $q_1$ cost curves downward.
 
 **Example 10.2　Some Illustrative Cost Functions**
 
@@ -325,6 +327,13 @@ These examples illustrate some properties of total cost functions that are gener
 
 **2. Total cost functions are nondecreasing in $q$, $v$, and $w$.** This property seems obvious, but it is worth dwelling on it a bit. Because cost functions are derived from a cost-minimization process, any decrease in costs from an increase in one of the function’s arguments would lead to a contradiction. For example, if an increase in output from $q_1$ to $q_2$ caused total costs to decrease, it must be the case that the firm was not minimizing costs in the first place. It should have produced $q_2$ and thrown away an output of $q_2 - q_1$, thereby producing $q_1$ at a lower cost. Similarly, if an increase in the price of an input ever reduced total cost, the firm could not have been minimizing its costs in the first place. To see this, suppose the firm was using the input combination $(l_1, k_1)$ and that $w$ increases. Clearly that will increase the cost of the initial input combination. But if changes in input choices caused total costs to decrease, that must imply that there was a lower-cost input mix than $(l_1, k_1)$ initially. Hence we have a contradiction, and this property of cost functions is established.[8]
 
+> **[Note 8]**　A formal proof could also be based on the envelope theorem as applied to constrained minimization problems. Consider the Lagrangian in Equation 10.3. As was pointed out in Chapter 2, we can calculate the change in the objective in such an expression (here, total cost) with respect to a change in a variable by differentiating the Lagrangian. Performing this differentiation yields
+> $$MC = \frac{\partial C}{\partial q} = \frac{\partial\mathcal{L}}{\partial q} = \lambda \geq 0,$$
+> $$\frac{\partial C}{\partial v} = \frac{\partial\mathcal{L}}{\partial v} = k^c \geq 0,$$
+> $$\frac{\partial C}{\partial w} = \frac{\partial\mathcal{L}}{\partial w} = l^c \geq 0.$$
+>
+> Not only do these envelope results prove this property of cost functions, but they also are useful in their own right, as we will show later in this chapter.
+
 **3. Total cost functions are concave in input prices.** It is probably easiest to illustrate this property with a graph. Figure 10.6 shows total costs for various values of an input price, say, $w$, holding $q$ and $v$ constant. Suppose that initially input prices $w'$ and $v'$ prevail and
 
 ![Figure 10.6](../images/chapter10/fig10-6-concave-in-input-prices.png)
@@ -343,7 +352,13 @@ and[9]
 
 $$MC(tv, tw, q) = \frac{\partial C(tv, tw, q)}{\partial q} = \frac{t\partial C(v, w, q)}{\partial q} = tMC(v, w, q). \tag{10.31}$$
 
+> **[Note 9]**　This result does not violate the theorem that the derivative of a function that is homogeneous of degree $k$ is homogeneous of degree $k - 1$ because we are differentiating with respect to $q$ and total costs are homogeneous with respect to input prices only.
+
 The effects of changes in $q$, $v$, and $w$ on average and marginal costs are sometimes ambiguous, however. We have already shown that average and marginal cost curves may have negatively sloped segments, so neither $AC$ nor $MC$ is nondecreasing in $q$. Because total costs must not decrease when an input price increases, it is clear that average cost is increasing in $w$ and $v$. But the case of marginal cost is more complex. The main complication arises because of the possibility of input inferiority. In that (admittedly rare) case, an increase in an inferior input’s price will actually cause marginal cost to decrease. Although the proof of this is relatively straightforward,[10] an intuitive explanation for it is elusive. Still, in most cases, it seems clear that the increase in the price of an input will increase marginal cost as well.
+
+> **[Note 10]**　The proof follows the envelope theorem results presented in footnote 8. Because the $MC$ function can be derived by differentiation from the Lagrangian for cost minimization, we can use Young’s theorem to show
+> $$\frac{\partial MC}{\partial v} = \frac{\partial(\partial\mathcal{L}/\partial q)}{\partial v} = \frac{\partial^2\mathcal{L}}{\partial v\partial q} = \frac{\partial^2\mathcal{L}}{\partial q\partial v} = \frac{\partial k}{\partial q}.$$
+> Hence, if capital is a normal input, an increase in $v$ will raise $MC$ whereas, if capital is inferior, an increase in $v$ will actually reduce $MC$.
 
 ### 10.5.2 Input substitution
 
@@ -356,6 +371,8 @@ $$\sigma = \frac{d(k/l)}{dRTS}\cdot\frac{RTS}{k/l} = \frac{d\ln(k/l)}{d\ln RTS}.
 But the cost-minimization principle says that $RTS$ (of $l$ for $k$) $= w/v$ at an optimum. Substituting gives a new version of the elasticity of substitution:[11]
 
 $$s = \frac{d(k/l)}{d(w/v)}\cdot\frac{w/v}{k/l} = \frac{d\ln(k/l)}{d\ln(w/v)}, \tag{10.33}$$
+
+> **[Note 11]**　This definition is usually attributed to R. G. D. Allen, who developed it in an alternative form in his *Mathematical Analysis for Economists* (New York: St. Martin’s Press, 1938), pp. 504–9.
 
 distinguished by changing the label from $\sigma$ to $s$. The elasticities differ in two respects. Whereas $\sigma$ applies to any point on any isoquant, $s$ applies only to a single point on a single isoquant (the equilibrium point where there is a tangency between the isoquant and an equal total cost line). Although this would seem to be a drawback of $s$, the big advantage of focusing on the equilibrium point is that $s$ then involves only easily observable variables: input amounts and prices. By contrast, $\sigma$ involves the $RTS$, the slope of an isoquant. Knowledge of the $RTS$ would require detailed knowledge of the production process that even the firm’s engineers may not have, let alone an outside observer.
 
@@ -373,6 +390,8 @@ where output and all other input prices are held constant.
 
 A subtle point that did not arise in the two-input case regards what is assumed about the firm’s usage of the other inputs besides $i$ and $j$. Should we perform the thought experiment of holding them fixed as are other input prices and output? Or should we take into account the adjustment of these other inputs to achieve cost minimization? The latter assumption has proved to be more useful in economic analysis; therefore, that is the one we will take to be embodied in Equation 10.34.[12] For example, a major topic in the theory of firms’ input choices is to describe the relationship between capital and energy inputs. The definition in Equation 10.34 would permit a researcher to study how the ratio of energy to capital input changes when relative energy prices increase while permitting the firm to make any adjustments to labor input (whose price has not changed) that would be required for cost minimization. Hence this would give a realistic picture of how firms behave with regard to whether energy and capital are more like substitutes or complements. Later in this chapter we will look at this definition in a bit more detail because it is widely used in empirical studies of production.
 
+> **[Note 12]**　This definition is attributed to the Japanese economist M. Morishima, and these elasticities are sometimes referred to as Morishima elasticities. In this version, the elasticity of substitution for substitute inputs is positive. Some authors reverse the order of subscripts in the denominator of Equation 10.34, and in this usage the elasticity of substitution for substitute inputs is negative.
+
 ### 10.5.4 Quantitative size of shifts in cost curves
 
 We have already shown that increases in an input price will raise total, average, and (except in the inferior input case) marginal costs. We are now in a position to judge the extent of such increases. First, and most obviously, the increase in costs will be influenced importantly by the relative significance of the input in the production process. If an input constitutes a large fraction of total costs, an increase in its price will raise costs significantly. An increase in the wage rate would sharply increase home-builders’ costs because labor is a major input in construction. On the other hand, a price increase for a relatively minor input will have a small cost impact. An increase in nail prices will not raise home costs much.
@@ -380,6 +399,8 @@ We have already shown that increases in an input price will raise total, average
 A less obvious determinant of the extent of cost increases is input substitutability. If firms can easily substitute another input for the one that has increased in price, there may be little increase in costs. Increases in copper prices in the late 1960s, for example, had little impact on electric utilities’ costs of distributing electricity because they found they could easily substitute aluminum for copper cables. Alternatively, if the firm finds it difficult or impossible to substitute for the input that has become more costly, then costs may increase rapidly. The cost of gold jewelry, along with the price of gold, rose rapidly during the early 1970s because there was simply no substitute for the raw input.
 
 It is possible to give a precise mathematical statement of the quantitative sizes of all these effects by using the elasticity of substitution. To do so, however, would risk further cluttering the book with symbols.[13] For our purposes, it is sufficient to rely on the previous intuitive discussion. This should serve as a reminder that changes in the price of an input will have the effect of shifting firms’ cost curves, with the size of the shift depending on the relative importance of the input and on the substitution possibilities that are available.
+
+> **[Note 13]**　For a complete statement, see C. Ferguson, *Neoclassical Theory of Production and Distribution* (Cambridge, UK: Cambridge University Press, 1969), pp. 154–60.
 
 ### 10.5.5 Technical change
 
@@ -396,6 +417,12 @@ Therefore, we can compute the total cost function in period $t$ as
 $$C_t(v, w, q) = qC_t(v, w, 1) = \frac{qC_0(v, w, 1)}{A(t)} = \frac{C_0(v, w, q)}{A(t)}. \tag{10.37}$$
 
 Hence total costs decrease over time at the rate of technical change.[14]
+
+> **[Note 14]**　To see that the indicated rates of change are the same, note first that the rate of change of technical progress is
+> $$r(t) = \frac{A'(t)}{A(t)},$$
+> while the rate of change in total cost is
+> $$\frac{\partial C_t}{\partial t}\cdot\frac{1}{C_t} = \frac{C_0 A'(t)}{A(t)^2}\cdot\frac{1}{C_t} = \frac{A'(t)}{A(t)} = r(t)$$
+> using Equation 10.37.
 
 Note that in this case technical change is “neutral” in that it does not affect the firm’s input choices (as long as input prices stay constant). This neutrality result might not hold in cases where technical progress takes a more complex form or where there are variable returns to scale. Even in these more complex cases, however, technical improvements will cause total costs to decrease.
 
@@ -445,6 +472,8 @@ Consequently, costs will have decreased by nearly 50 percent as a result of the 
 
 As we described earlier, the process of cost minimization creates an implicit demand for inputs. Because that process holds quantity produced constant, this demand for inputs will also be “contingent” on the quantity being produced. This relationship is fully reflected in the firm’s total cost function and, perhaps surprisingly, contingent demand functions for all the firm’s inputs can be easily derived from that function. The process involves what has come to be called Shephard’s lemma,[15] which states that the contingent demand function for any input is given by the partial derivative of the total cost function with respect to that input’s price. Because Shephard’s lemma is widely used in many areas of economic research, we will provide a relatively detailed examination of it.
 
+> **[Note 15]**　Named for R. W. Shephard, who highlighted the important relationship between cost functions and input demand functions in his *Cost and Production Functions* (Princeton, NJ: Princeton University Press, 1970).
+
 The intuition behind Shephard’s lemma is straightforward. Suppose that the price of labor ($w$) were to increase slightly. How would this affect total costs? If nothing else changed, it seems that costs would increase by approximately the amount of labor ($l$) that the firm was currently hiring. Roughly speaking then, $\partial C/\partial w = l$, and that is what Shephard’s lemma claims. Figure 10.6 makes roughly the same point graphically. Along the “pseudo” cost function all inputs are held constant; therefore, an increase in the wage increases costs in direct proportion to the amount of labor used. Because the true cost function is tangent to the pseudo-function at the current wage, its slope (i.e., its partial derivative) also will show the current amount of labor input demanded.
 
 Technically, Shephard’s lemma is one result of the envelope theorem that was first discussed in Chapter 2. There we showed that the change in the optimal value in a constrained optimization problem with respect to one of the parameters of the problem can be found by differentiating the Lagrangian for that optimization problem with respect to this changing parameter. In the cost-minimization case, the Lagrangian is
@@ -456,6 +485,8 @@ and the envelope theorem applied to either input is
 $$\begin{aligned}\frac{\partial C(v, w, q)}{\partial v} &= \frac{\partial\mathcal{L}(v, w, q, \lambda)}{\partial v} = k^c(v, w, q),\\ \frac{\partial C(v, w, q)}{\partial w} &= \frac{\partial\mathcal{L}(v, w, q, \lambda)}{\partial w} = l^c(v, w, q),\end{aligned} \tag{10.47}$$
 
 where the notation is intended to make clear that the resulting demand functions for capital and labor input depend on $v$, $w$, and $q$. Because quantity produced enters these functions, input demand is indeed contingent on that variable. This feature of the demand functions is also reflected by the “c” in the notation.[16] Hence the demand relations in Equation 10.47 do not represent a complete picture of input demand because they still depend on a variable that is under the firm’s control. In the next chapter, we will complete the study of input demand by showing how the assumption of profit maximization allows us to effectively replace $q$ in the input demand relationships with the market price of the firm’s output, $p$.
+
+> **[Note 16]**　The notation mirrors the one used for compensated demand curves in Chapter 5 (which were derived from the expenditure function). In that case, such demand functions were contingent on the utility target assumed.
 
 **Example 10.4　Contingent Input Demand Functions**
 
@@ -487,36 +518,6 @@ These functions collapse when $\sigma = 1$ (the Cobb–Douglas case), but we can
 
 $$\begin{aligned}k^c(3, 12, 40) &= 40(3^{-1} + 12^{-1})^{-2}\cdot 3^{-2} = 25.6,\\ l^c(3, 12, 40) &= 40(3^{-1} + 12^{-1})^{-2}\cdot 12^{-2} = 1.6.\end{aligned} \tag{10.52}$$
 
-> **[Note 7]**　For multiproduct firms, an additional complication must be considered. For such firms it is possible that the costs associated with producing one output (say, $q_1$) are also affected by the amount of some other output being produced ($q_2$). In this case the firm is said to exhibit “economies of scope,” and the total cost function will be of the form $C(v, w, q_1, q_2)$. Hence $q_2$ must also be held constant in constructing the $q_1$ cost curves. Presumably increases in $q_2$ shift the $q_1$ cost curves downward.
-
-> **[Note 8]**　A formal proof could also be based on the envelope theorem as applied to constrained minimization problems. Consider the Lagrangian in Equation 10.3. As was pointed out in Chapter 2, we can calculate the change in the objective in such an expression (here, total cost) with respect to a change in a variable by differentiating the Lagrangian. Performing this differentiation yields
-> $$MC = \frac{\partial C}{\partial q} = \frac{\partial\mathcal{L}}{\partial q} = \lambda \geq 0,$$
-> $$\frac{\partial C}{\partial v} = \frac{\partial\mathcal{L}}{\partial v} = k^c \geq 0,$$
-> $$\frac{\partial C}{\partial w} = \frac{\partial\mathcal{L}}{\partial w} = l^c \geq 0.$$
->
-> Not only do these envelope results prove this property of cost functions, but they also are useful in their own right, as we will show later in this chapter.
-
-> **[Note 9]**　This result does not violate the theorem that the derivative of a function that is homogeneous of degree $k$ is homogeneous of degree $k - 1$ because we are differentiating with respect to $q$ and total costs are homogeneous with respect to input prices only.
-
-> **[Note 10]**　The proof follows the envelope theorem results presented in footnote 8. Because the $MC$ function can be derived by differentiation from the Lagrangian for cost minimization, we can use Young’s theorem to show
-> $$\frac{\partial MC}{\partial v} = \frac{\partial(\partial\mathcal{L}/\partial q)}{\partial v} = \frac{\partial^2\mathcal{L}}{\partial v\partial q} = \frac{\partial^2\mathcal{L}}{\partial q\partial v} = \frac{\partial k}{\partial q}.$$
-> Hence, if capital is a normal input, an increase in $v$ will raise $MC$ whereas, if capital is inferior, an increase in $v$ will actually reduce $MC$.
-
-> **[Note 11]**　This definition is usually attributed to R. G. D. Allen, who developed it in an alternative form in his *Mathematical Analysis for Economists* (New York: St. Martin’s Press, 1938), pp. 504–9.
-
-> **[Note 12]**　This definition is attributed to the Japanese economist M. Morishima, and these elasticities are sometimes referred to as Morishima elasticities. In this version, the elasticity of substitution for substitute inputs is positive. Some authors reverse the order of subscripts in the denominator of Equation 10.34, and in this usage the elasticity of substitution for substitute inputs is negative.
-
-> **[Note 13]**　For a complete statement, see C. Ferguson, *Neoclassical Theory of Production and Distribution* (Cambridge, UK: Cambridge University Press, 1969), pp. 154–60.
-
-> **[Note 14]**　To see that the indicated rates of change are the same, note first that the rate of change of technical progress is
-> $$r(t) = \frac{A'(t)}{A(t)},$$
-> while the rate of change in total cost is
-> $$\frac{\partial C_t}{\partial t}\cdot\frac{1}{C_t} = \frac{C_0 A'(t)}{A(t)^2}\cdot\frac{1}{C_t} = \frac{A'(t)}{A(t)} = r(t)$$
-> using Equation 10.37.
-
-> **[Note 15]**　Named for R. W. Shephard, who highlighted the important relationship between cost functions and input demand functions in his *Cost and Production Functions* (Princeton, NJ: Princeton University Press, 1970).
-
-> **[Note 16]**　The notation mirrors the one used for compensated demand curves in Chapter 5 (which were derived from the expenditure function). In that case, such demand functions were contingent on the utility target assumed.
 That is, the level of capital input is 16 times the amount of labor input. With less substitutability ($\sigma = 0.5$), contingent input demands are
 
 $$\begin{aligned}k^c(3, 12, 40) &= 40(3^{0.5} + 12^{0.5})^1\cdot 3^{-0.5} = 120,\\ l^c(3, 12, 40) &= 40(3^{0.5} + 12^{0.5})^1\cdot 12^{-0.5} = 60.\end{aligned} \tag{10.53}$$
@@ -541,6 +542,8 @@ To illustrate why short-run and long-run reactions might differ, assume that cap
 
 $$q = f(k_1, l), \tag{10.55}$$
 
+> **[Note 17]**　Of course, this approach is for illustrative purposes only. In many actual situations, labor input may be less flexible in the short run than is capital input.
+
 where this notation explicitly shows that capital inputs may not vary. Of course, the level of output still may be changed if the firm alters its use of labor.
 
 ### 10.6.1 Short-run total costs
@@ -554,6 +557,8 @@ for our short-run analysis, but now capital input is fixed at $k_1$. To denote t
 $$SC = vk_1 + wl, \tag{10.57}$$
 
 where the $S$ indicates that we are analyzing short-run costs with the level of capital input fixed. Throughout our analysis, we will use this method to indicate short-run costs. Usually we will not denote the level of capital input explicitly, but it is understood that this input is fixed. The cost concepts introduced earlier—$C$, $AC$, $MC$—are in fact long-run concepts because, in their definitions, all inputs were allowed to vary freely. Their long-run nature is indicated by the absence of a leading $S$.[18]
+
+> **[Note 18]**　The astute reader may worry that, since capital $k_1$ is locked in the firm and thus cannot be rented out for alternative uses, short-run fixed cost $vk_1$ is an accounting cost and not an economic cost and thus should not figure into the short-run cost function at all. While there is some merit to this perspective, the standard convention is to include $vk_1$ as part of short-run costs. The reason for the convention is that it allows an “apples-to-apples” comparison to the theoretical case in which the firm is free to choose capital rather than “inheriting” a given level $k_1$. Certainly, $vk$ is an economic cost when the firm can flexibly choose capital, so it is important to include the analogous capital expenditure $vk_1$ as a cost when capital is inflexible. Otherwise, we would erroneously conclude that inflexibility somehow helps to reduce a firm’s costs.
 
 ### 10.6.2 Fixed and variable costs
 
@@ -706,10 +711,6 @@ Fixed costs arise for reasons other than input inflexibility in other settings, 
 Fixed costs arise in a broader set of high-tech markets besides digital media. Any product that must be invented—ranging from a new drug to a faster flying drone—may require substantial investment in research and development. Because this investment is expended before output is produced, it is of necessity independent of the subsequent output level and in that sense is a fixed cost. The $vk_1$ term used earlier for expenditures on inflexible inputs can be reinterpreted as the research and development investment. The more inputs $k_1$ devoted to research and development, the better the resulting product (“better” can mean that the product can subsequently be manufactured at lower variable cost or that it is higher quality, generating higher demand).
 
 Network markets such as electricity, natural gas, and fixed-line telephone utilities also involve a large up-front cost to connect to consumers’ homes. The cost of connecting the consumer to the distribution network is fixed in that it is independent of the consumer’s subsequent usage. Solving for the optimal up-front investment in media, high-tech, network, or other markets raises complex issues that are not addressed until Chapter 17, where we develop a detailed theory of investment; so we are content with just mentioning these cases here.[19]
-
-> **[Note 17]**　Of course, this approach is for illustrative purposes only. In many actual situations, labor input may be less flexible in the short run than is capital input.
-
-> **[Note 18]**　The astute reader may worry that, since capital $k_1$ is locked in the firm and thus cannot be rented out for alternative uses, short-run fixed cost $vk_1$ is an accounting cost and not an economic cost and thus should not figure into the short-run cost function at all. While there is some merit to this perspective, the standard convention is to include $vk_1$ as part of short-run costs. The reason for the convention is that it allows an “apples-to-apples” comparison to the theoretical case in which the firm is free to choose capital rather than “inheriting” a given level $k_1$. Certainly, $vk$ is an economic cost when the firm can flexibly choose capital, so it is important to include the analogous capital expenditure $vk_1$ as a cost when capital is inflexible. Otherwise, we would erroneously conclude that inflexibility somehow helps to reduce a firm’s costs.
 
 > **[Note 19]**　One approach is to treat the up-front investment as a sunk cost that can be ignored in the analysis of the subsequent output choice. There is merit to this approach if the output choice is the only decision of interest, and in essence is the approach adopted in this chapter. However, if one is interested in analyzing the up-front investment decision, at that point it is not sunk and so is involves real, economic costs. In that analysis, the up-front investment would need to be treated as a fixed cost since it will not vary with the number of units subsequently sold.
 
