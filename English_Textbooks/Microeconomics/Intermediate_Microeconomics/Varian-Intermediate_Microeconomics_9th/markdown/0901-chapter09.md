@@ -42,7 +42,7 @@ Putting these facts together shows that the budget line has a slope of $-p_1/p_2
 
 ![Figure 9.1](../images/chapter09/fig9-1-budget-line.png)
 
-*The budget line. The budget line passes through the endowment and has a slope of $-p_1/p_2$.*
+*Figure 9.1 The budget line. The budget line passes through the endowment and has a slope of $-p_1/p_2$.*
 
 Given this budget constraint, the consumer can choose the optimal consumption bundle just as before. In Figure 9.1 we have shown an example of an optimal consumption bundle $(x_1^*, x_2^*)$. Just as before, it will satisfy the optimality condition that the marginal rate of substitution is equal to the price ratio.
 
@@ -70,7 +70,7 @@ There’s one more case to consider: what happens if $p_1 \omega_1 + p_2 \omega_
 
 ![Figure 9.2](../images/chapter09/fig9-2-endowment-value.png)
 
-*Changes in the value of the endowment. In case A the value of the endowment decreases, and in case B it increases.*
+*Figure 9.2 Changes in the value of the endowment. In case A the value of the endowment decreases, and in case B it increases.*
 
 ## 9.4 Price Changes
 
@@ -80,7 +80,7 @@ Let us first think about this geometrically. If the price of good 1 decreases, w
 
 ![Figure 9.3](../images/chapter09/fig9-3-price-decrease-seller.png)
 
-*Decreasing the price of good 1. Lowering the price of good 1 makes the budget line pivot around the endowment. If the consumer remains a supplier she must be worse off.*
+*Figure 9.3 Decreasing the price of good 1. Lowering the price of good 1 makes the budget line pivot around the endowment. If the consumer remains a supplier she must be worse off.*
 
 In this case, the consumer is initially a seller of good 1 and remains a seller of good 1 even after the price has *declined*. What can we say about this consumer’s welfare? In the case depicted, the consumer is on a lower indifference curve after the price change than before, but will this be true in general? The answer comes from applying the principle of revealed preference.
 
@@ -94,7 +94,7 @@ Revealed preference also allows us to make some interesting points about the dec
 
 ![Figure 9.4](../images/chapter09/fig9-4-price-decrease-buyer.png)
 
-*Decreasing the price of good 1. If a person is a buyer and the price of what she is buying decreases, she remains a buyer.*
+*Figure 9.4 Decreasing the price of good 1. If a person is a buyer and the price of what she is buying decreases, she remains a buyer.*
 
 As usual we don’t know for certain whether the consumer will buy more or less of good 1—it depends on her tastes. However, we can say something for sure: **the consumer will continue to be a net buyer of good 1—she will not switch to being a seller.**
 
@@ -110,7 +110,7 @@ Consider, for example, Figure 9.5, which illustrates the price offer curve and t
 
 ![Figure 9.5](../images/chapter09/fig9-5-offer-and-demand.png)
 
-*The offer curve and the demand curve. These are two ways of depicting the relationship between the demanded bundle and the prices when an endowment is present.*
+*Figure 9.5 The offer curve and the demand curve. These are two ways of depicting the relationship between the demanded bundle and the prices when an endowment is present.*
 
 As we’ve seen, the consumer may decide to be a buyer of good 1 for some prices and a seller of good 1 for other prices. Thus the offer curve will generally pass to the left and to the right of the endowment point.
 
@@ -130,7 +130,7 @@ $$s_1(p_1, p_2) = \begin{cases} \omega_1 - x_1(p_1, p_2) & \text{if this is posi
 
 ![Figure 9.6](../images/chapter09/fig9-6-gross-net-supply.png)
 
-*Gross demand, net demand, and net supply. Using the gross demand and net demand to depict the demand and supply behavior.*
+*Figure 9.6 Gross demand, net demand, and net supply. Using the gross demand and net demand to depict the demand and supply behavior.*
 
 Everything that we’ve established about the properties of demand behavior applies directly to the supply behavior of a consumer—because supply is just negative demand. If the gross demand curve is always downward sloping, then the net demand curve will be downward sloping and the supply curve will be upward sloping. Think about it: if an increase in the price makes the net demand more negative, then the net supply will be more positive.
 
@@ -174,7 +174,7 @@ As before, each of these changes can be depicted graphically, although the graph
 
 ![Figure 9.7](../images/chapter09/fig9-7-slutsky-revisited.png)
 
-*The Slutsky equation revisited. Breaking up the effect of the price change into the substitution effect ($A$ to $B$), the ordinary income effect ($B$ to $D$), and the endowment income effect ($D$ to $C$).*
+*Figure 9.7 The Slutsky equation revisited. Breaking up the effect of the price change into the substitution effect ($A$ to $B$), the ordinary income effect ($B$ to $D$), and the endowment income effect ($D$ to $C$).*
 
 ## 9.7 Use of the Slutsky Equation
 
@@ -238,7 +238,7 @@ The optimal choice occurs where the marginal rate of substitution—the tradeoff
 
 ![Figure 9.8](../images/chapter09/fig9-8-labor-supply.png)
 
-*Labor supply. The optimal choice describes the demand for leisure measured from the origin to the right, and the supply of labor measured from the endowment to the left.*
+*Figure 9.8 Labor supply. The optimal choice describes the demand for leisure measured from the origin to the right, and the supply of labor measured from the endowment to the left.*
 
 ## 9.9 Comparative Statics of Labor Supply
 
@@ -270,7 +270,7 @@ A backward-bending labor supply curve is depicted in Figure 9.9. When the wage r
 
 ![Figure 9.9](../images/chapter09/fig9-9-backward-bending.png)
 
-*Backward-bending labor supply. As the wage rate increases, the supply of labor increases from $L_1$ to $L_2$. But a further increase in the wage rate reduces the supply of labor back to $L_1$.*
+*Figure 9.9 Backward-bending labor supply. As the wage rate increases, the supply of labor increases from $L_1$ to $L_2$. But a further increase in the wage rate reduces the supply of labor back to $L_1$.*
 
 ### EXAMPLE: Overtime and the Supply of Labor
 
@@ -282,7 +282,7 @@ Note that we get an unambiguous increase in labor supply with an overtime wage, 
 
 ![Figure 9.10](../images/chapter09/fig9-10-overtime.png)
 
-*Overtime versus an ordinary wage increase. An increase in the overtime wage definitely increases the supply of labor, while an increase in the straight wage could decrease the supply of labor.*
+*Figure 9.10 Overtime versus an ordinary wage increase. An increase in the overtime wage definitely increases the supply of labor, while an increase in the straight wage could decrease the supply of labor.*
 
 ## Summary
 

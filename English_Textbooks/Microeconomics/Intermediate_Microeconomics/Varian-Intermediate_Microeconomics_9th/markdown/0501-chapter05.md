@@ -12,7 +12,7 @@ The choice $(x_1^*, x_2^*)$ is an **optimal choice** for the consumer. The set o
 
 ![Figure 5.1](../images/chapter05/fig5-1-optimal-choice.png)
 
-*Optimal choice. The optimal consumption position is where the indifference curve is tangent to the budget line.*
+*Figure 5.1 Optimal choice. The optimal consumption position is where the indifference curve is tangent to the budget line.*
 
 Note an important feature of this optimal bundle: at this choice, the indifference curve is tangent to the budget line. If you think about it a moment you’ll see that this has to be the case: if the indifference curve weren’t tangent, it would cross the budget line, and if it crossed the budget line, there would be some nearby point on the budget line that lies above the indifference curve—which means that we couldn’t have started at an optimal bundle.
 
@@ -22,7 +22,7 @@ First, the indifference curve might not have a tangent line, as in Figure 5.2. H
 
 ![Figure 5.2](../images/chapter05/fig5-2-kinky-tastes.png)
 
-*Kinky tastes. Here is an optimal consumption bundle where the indifference curve doesn’t have a tangent.*
+*Figure 5.2 Kinky tastes. Here is an optimal consumption bundle where the indifference curve doesn’t have a tangent.*
 
 The second exception is more interesting. Suppose that the optimal point occurs where the consumption of some good is zero as in Figure 5.3. Then the slope of the indifference curve and the slope of the budget line are different, but the indifference curve still doesn’t cross the budget line.
 
@@ -30,7 +30,7 @@ We say that Figure 5.3 represents a **boundary optimum**, while a case like Figu
 
 ![Figure 5.3](../images/chapter05/fig5-3-boundary-optimum.png)
 
-*Boundary optimum. The optimal consumption involves consuming zero units of good 2. The indifference curve is not tangent to the budget line.*
+*Figure 5.3 Boundary optimum. The optimal consumption involves consuming zero units of good 2. The indifference curve is not tangent to the budget line.*
 
 If we are willing to rule out “kinky tastes” we can forget about the example given in Figure 5.2.[1] And if we are willing to restrict ourselves only to interior optima, we can rule out the other example. If we have an interior optimum with smooth indifference curves, the slope of the indifference curve and the slope of the budget line must be the same . . . because if they were different the indifference curve would cross the budget line, and we couldn’t be at the optimal point.
 
@@ -42,7 +42,7 @@ Look at Figure 5.4. Here we have three bundles where the tangency condition is s
 
 ![Figure 5.4](../images/chapter05/fig5-4-more-than-one-tangency.png)
 
-*More than one tangency. Here there are three tangencies, but only two optimal points, so the tangency condition is necessary but not sufficient.*
+*Figure 5.4 More than one tangency. Here there are three tangencies, but only two optimal points, so the tangency condition is necessary but not sufficient.*
 
 So in general, the tangency condition is only a necessary condition for optimality, not a sufficient condition.
 
@@ -76,7 +76,7 @@ Are these results consistent with common sense? All they say is that if two good
 
 ![Figure 5.5](../images/chapter05/fig5-5-perfect-substitutes.png)
 
-*Optimal choice with perfect substitutes. If the goods are perfect substitutes, the optimal choice will usually be on the boundary.*
+*Figure 5.5 Optimal choice with perfect substitutes. If the goods are perfect substitutes, the optimal choice will usually be on the boundary.*
 
 ### Perfect Complements
 
@@ -98,7 +98,7 @@ The demand function for the optimal choice here is quite intuitive. Since the tw
 
 ![Figure 5.6](../images/chapter05/fig5-6-perfect-complements.png)
 
-*Optimal choice with perfect complements. If the goods are perfect complements, the quantities demanded will always lie on the diagonal since the optimal choice occurs where $x_1$ equals $x_2$.*
+*Figure 5.6 Optimal choice with perfect complements. If the goods are perfect complements, the quantities demanded will always lie on the diagonal since the optimal choice occurs where $x_1$ equals $x_2$.*
 
 ### Neutrals and Bads
 
@@ -116,7 +116,7 @@ Alternatively, we can use the indifference-curve analysis in Figure 5.7. As usua
 
 ![Figure 5.7](../images/chapter05/fig5-7-discrete-goods.png)
 
-*Discrete goods. In panel A the demand for good 1 is zero, while in panel B one unit will be demanded.*
+*Figure 5.7 Discrete goods. In panel A the demand for good 1 is zero, while in panel B one unit will be demanded.*
 
 ### Concave Preferences
 
@@ -124,7 +124,7 @@ Consider the situation illustrated in Figure 5.8. Is $X$ the optimal choice? No!
 
 ![Figure 5.8](../images/chapter05/fig5-8-concave-preferences.png)
 
-*Optimal choice with concave preferences. The optimal choice is the boundary point, $Z$, not the interior tangency point, $X$, because $Z$ lies on a higher indifference curve.*
+*Figure 5.8 Optimal choice with concave preferences. The optimal choice is the boundary point, $Z$, not the interior tangency point, $X$, because $Z$ lies on a higher indifference curve.*
 
 ### Cobb-Douglas Preferences
 
@@ -154,17 +154,27 @@ For example, suppose that we observe a consumer’s choices at several different
 
 For these data, the expenditure shares are relatively constant. There are small variations from observation to observation, but they probably aren’t large enough to worry about. The average expenditure share for good 1 is about $1/4$, and the average income share for good 2 is about $3/4$. It appears that a utility function of the form $u(x_1, x_2) = x_1^{1/4} x_2^{3/4}$ seems to fit these data pretty well. That is, a utility function of this form would generate choice behavior that is pretty close to the observed choice behavior. For convenience we have calculated the utility associated with each observation using this estimated Cobb-Douglas utility function.
 
-**Some data describing consumption behavior.**
+![Table 5.1](../images/chapter05/table5-1-consumption-data.png)
 
-| Year | $p_1$ | $p_2$ | $m$ | $x_1$ | $x_2$ | $s_1$ | $s_2$ | Utility |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 1 | 100 | 25 | 75 | .25 | .75 | 57.0 |
-| 2 | 1 | 2 | 100 | 24 | 38 | .24 | .76 | 33.9 |
-| 3 | 2 | 1 | 100 | 13 | 74 | .26 | .74 | 47.9 |
-| 4 | 1 | 2 | 200 | 48 | 76 | .24 | .76 | 67.8 |
-| 5 | 2 | 1 | 200 | 25 | 150 | .25 | .75 | 95.8 |
-| 6 | 1 | 4 | 400 | 100 | 75 | .25 | .75 | 80.6 |
-| 7 | 4 | 1 | 400 | 24 | 304 | .24 | .76 | 161.1 |
+<!--
+\caption{Some data describing consumption behavior.}
+\label{tab:consumption-data}
+\begin{tabular}{c|c|c|c|c|c|c|c|c}
+\hline
+Year & $p_1$ & $p_2$ & $m$ & $x_1$ & $x_2$ & $s_1$ & $s_2$ & Utility \\
+\hline
+1 & 1 & 1 & 100 & 25 & 75 & .25 & .75 & 57.0 \\
+2 & 1 & 2 & 100 & 24 & 38 & .24 & .76 & 33.9 \\
+3 & 2 & 1 & 100 & 13 & 74 & .26 & .74 & 47.9 \\
+4 & 1 & 2 & 200 & 48 & 76 & .24 & .76 & 67.8 \\
+5 & 2 & 1 & 200 & 25 & 150 & .25 & .75 & 95.8 \\
+6 & 1 & 4 & 400 & 100 & 75 & .25 & .75 & 80.6 \\
+7 & 4 & 1 & 400 & 24 & 304 & .24 & .76 & 161.1 \\
+\hline
+\end{tabular}
+-->
+
+*Table 5.1 Some data describing consumption behavior.*
 
 As far as we can tell from the observed behavior it appears as though the consumer is maximizing the function $u(x_1, x_2) = x_1^{1/4} x_2^{3/4}$. It may well be that further observations on the consumer’s behavior would lead us to reject this hypothesis. But based on the data we have, the fit to the optimizing model is pretty good.
 
@@ -242,7 +252,7 @@ It is easy to see that it has the same slope as the original budget line, $-p_1/
 
 ![Figure 5.9](../images/chapter05/fig5-9-income-vs-quantity-tax.png)
 
-*Income tax versus a quantity tax. Here we consider a quantity tax that raises revenue $R^*$ and an income tax that raises the same revenue. The consumer will be better off under the income tax, since he can choose a point on a higher indifference curve.*
+*Figure 5.9 Income tax versus a quantity tax. Here we consider a quantity tax that raises revenue $R^*$ and an income tax that raises the same revenue. The consumer will be better off under the income tax, since he can choose a point on a higher indifference curve.*
 
 Is it true that
 

@@ -12,19 +12,44 @@ For example, consider the game depicted in Table 30.1, which we used to illustra
 
 ![Table 30.1](../images/chapter30/table30-1-simple.png)
 
-*Table 30.1. A simple game.*
+<!--
+\caption{A simple game.}
+\label{tab:t30-1-simple}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Column} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Row} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$2, 1$} & \multicolumn{1}{|c|}{$0, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$1, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.1 A simple game*
 
 row's best response is to choose bottom. Similarly, the best responses for column are to play left in response to top and to play right in response to bottom.
 
 We can write this out in a little table:
 
-| Column's choice: | Left | Right |
-|---|---|---|
-| Row's best response: | Top | Bottom |
+![Table 30 best response, column's choice](../images/chapter30/table30-best-response-column.png)
 
-| Row's choice: | Top | Bottom |
-|---|---|---|
-| Column's best response: | Left | Right |
+<!--
+\caption{Best response to column's choice.}
+\label{tab:t30-best-response-column}
+\begin{tabular}{lll}
+Column's choice: & Left & Right \\
+Row's best response: & Top & Bottom \\
+\end{tabular}
+-->
+
+![Table 30 best response, row's choice](../images/chapter30/table30-best-response-row.png)
+
+<!--
+\caption{Best response to row's choice.}
+\label{tab:t30-best-response-row}
+\begin{tabular}{lll}
+Row's choice: & Top & Bottom \\
+Column's best response: & Left & Right \\
+\end{tabular}
+-->
 
 Notice that if column thinks that row will play top, then column will want to play left, and if row thinks that column will play left, row will want to play top. So the pair of choices (top, left) are mutually consistent in the sense that each player is making an optimal response to the other player's choice.
 
@@ -50,18 +75,36 @@ Let us use best response functions to analyze the game shown in Table 30.2.
 
 ![Table 30.2](../images/chapter30/table30-2-nash.png)
 
-*Table 30.2. Solving for Nash equilibrium.*
+<!--
+\caption{Solving for Nash equilibrium.}
+\label{tab:t30-2-nash}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Ms. Column} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Mr. Row} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$2, 1$} & \multicolumn{1}{|c|}{$0, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$1, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.2 Solving for Nash equilibrium.*
 
 We are interested in looking for mixed strategy equilibria as well as pure strategy equilibria, so we let $r$ be the probability that row plays top, and $(1-r)$ the probability that he plays bottom. Similarly, let $c$ be the probability that column plays left, and $(1-c)$ the probability that she plays right. The pure strategies occur when $r$ and $c$ equal 0 or 1.
 
 Let us calculate row's expected payoff if he chooses probability $r$ of playing top and column chooses probability $c$ of playing left. Look at the following array
 
-| Combination | Probability | Payoff to Row |
-|---|---|---|
-| Top, Left | $rc$ | 2 |
-| Bottom, Left | $(1-r)c$ | 0 |
-| Top, Right | $r(1-c)$ | 0 |
-| Bottom, Right | $(1-r)(1-c)$ | 1 |
+![Payoff array](../images/chapter30/table30-payoff-array.png)
+
+<!--
+\caption{Payoff combinations by strategy and probability.}
+\label{tab:t30-payoff-array}
+\begin{tabular}{lll}
+Combination & Probability & Payoff to Row \\
+Top, Left & $rc$ & 2 \\
+Bottom, Left & $(1-r)c$ & 0 \\
+Top, Right & $r(1-c)$ & 0 \\
+Bottom, Right & $(1-r)(1-c)$ & 1 \\
+\end{tabular}
+-->
 
 To calculate the expected payoff to row, we weight row's payoffs in the third column by the probability that they occur, given in the second column, and add these up. The answer is
 
@@ -93,7 +136,7 @@ These curves are depicted in Figure 30.1. It is easy to see that they cross in t
 
 ![Figure 30.1](../images/chapter30/fig30-1-best-response.png)
 
-*Figure 30.1. Best response curves. The two curves depict the best response of row and column to each other's choices. The intersections of the curves are Nash equilibria. In this case there are three equilibria, two with pure strategies and one with mixed strategies.*
+*Figure 30.1 Best response curves. The two curves depict the best response of row and column to each other's choices. The intersections of the curves are Nash equilibria. In this case there are three equilibria, two with pure strategies and one with mixed strategies.*
 
 ## 30.3 Games of Coordination
 
@@ -107,7 +150,18 @@ The boy wants to see the latest action flick, while the girl would rather go to 
 
 ![Table 30.3](../images/chapter30/table30-3-battle.png)
 
-*Table 30.3. The battle of the sexes.*
+<!--
+\caption{The battle of the sexes.}
+\label{tab:t30-3-battle}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Girl} \\
+ & & Action & Art \\ \cline{3-4}
+\multirow{2}{*}{Boy} & \multicolumn{1}{c|}{Action} & \multicolumn{1}{|c|}{$2, 1$} & \multicolumn{1}{|c|}{$0, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Art} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$1, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.3 The battle of the sexes.*
 
 Table 30.3. Note the defining feature of coordination games: the payoffs are higher when the players coordinate their actions than when they don't.
 
@@ -123,7 +177,18 @@ The prisoner's dilemma, which we discussed extensively in the last chapter, is a
 
 ![Table 30.4](../images/chapter30/table30-4-dilemma.png)
 
-*Table 30.4. The prisoner's dilemma.*
+<!--
+\caption{The prisoner's dilemma.}
+\label{tab:t30-4-dilemma}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Confess & Deny \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Confess} & \multicolumn{1}{|c|}{$-3, -3$} & \multicolumn{1}{|c|}{$0, -6$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Deny} & \multicolumn{1}{|c|}{$-6, 0$} & \multicolumn{1}{|c|}{$-1, -1$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.4 The prisoner's dilemma.*
 
 The striking feature of the prisoner's dilemma is that confessing is a dominant strategy, even though coordination (both choose deny) is far superior in terms of the total payoff. Coordination would allow the prisoners to choose the best payoff, but the problem is that there is no easy way to make it happen in a single-shot game.
 
@@ -137,7 +202,18 @@ Consider the U.S.-U.S.S.R. arms race of the 1950s in which each country could bu
 
 ![Table 30.5](../images/chapter30/table30-5-arms.png)
 
-*Table 30.5. An arms race.*
+<!--
+\caption{An arms race.}
+\label{tab:t30-5-arms}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{U.S.S.R.} \\
+ & & Refrain & Build \\ \cline{3-4}
+\multirow{2}{*}{U.S.} & \multicolumn{1}{c|}{Refrain} & \multicolumn{1}{|c|}{$4, 4$} & \multicolumn{1}{|c|}{$1, 3$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Build} & \multicolumn{1}{|c|}{$3, 1$} & \multicolumn{1}{|c|}{$2, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.5 An arms race.*
 
 It is not hard to see that there are two pure strategy Nash equilibria, (refrain, refrain) and (build, build). However, (refrain, refrain) is better for both parties. The trouble is, neither party knows which choice the other will make. Before committing to refrain, each party wants some *assurance* that the other will refrain.
 
@@ -149,7 +225,18 @@ Our last coordination game is based on an automobile game popularized in the mov
 
 ![Table 30.6](../images/chapter30/table30-6-chicken.png)
 
-*Table 30.6. Chicken.*
+<!--
+\caption{Chicken.}
+\label{tab:t30-6-chicken}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Column} \\
+ & & Swerve & Straight \\ \cline{3-4}
+\multirow{2}{*}{Row} & \multicolumn{1}{c|}{Swerve} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$-1, 1$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Straight} & \multicolumn{1}{|c|}{$1, -1$} & \multicolumn{1}{|c|}{$-2, -2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.6 Chicken.*
 
 There are two pure strategy Nash equilibria, (row swerves, column doesn't) and (column swerves, row doesn't). Column prefers the first equilibrium and row the second, but each equilibrium is better than a crash. Note the difference between this and the assurance game; there, both players were better off doing the same thing (building or refraining) than doing different things. Here, both players are worse off doing the same thing (driving straight or swerving) than if they did different things.
 
@@ -177,7 +264,18 @@ Let us assume that row will score 80 percent of the time if he kicks to the left
 
 ![Table 30.7](../images/chapter30/table30-7-soccer.png)
 
-*Table 30.7. Penalty point in soccer.*
+<!--
+\caption{Penalty point in soccer.}
+\label{tab:t30-7-soccer}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Column} \\
+ & & Defend left & Defend right \\ \cline{3-4}
+\multirow{2}{*}{Row} & \multicolumn{1}{c|}{Kick left} & \multicolumn{1}{|c|}{$50, -50$} & \multicolumn{1}{|c|}{$80, -80$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Kick right} & \multicolumn{1}{|c|}{$90, -90$} & \multicolumn{1}{|c|}{$20, -20$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.7 Penalty point in soccer.*
 
 Note that the payoffs in each entry sum to zero, indicating that the players have diametrically opposed goals. Row wants to maximize his expected payoff, and column wants to maximize her expected payoff—which means she wants to minimize row's payoff.
 
@@ -195,7 +293,7 @@ Row recognizes that column will always try to minimize his expected payoff. Thus
 
 ![Figure 30.2](../images/chapter30/fig30-2-row-strategy.png)
 
-*Figure 30.2. Row's strategy. The two curves show row's expected payoff as a function of $p$, the probability that he kicks to the left. Whatever $p$ he chooses, column will try to minimize row's payoff.*
+*Figure 30.2 Row's strategy. The two curves show row's expected payoff as a function of $p$, the probability that he kicks to the left. Whatever $p$ he chooses, column will try to minimize row's payoff.*
 
 Where does the maximum of these minimum payoffs occur? Obviously, it occurs at the peak of the colored line, or, equivalently, where the two lines intersect. We can calculate this value algebraically by solving
 
@@ -217,7 +315,7 @@ which implies $q = .6$.
 
 ![Figure 30.3](../images/chapter30/fig30-3-column-strategy.png)
 
-*Figure 30.3. Column's strategy. The two lines show row's expected payoff as a function of $q$, the probability that column jumps to the left. Whatever $q$ column chooses, row will try to maximize his own payoff.*
+*Figure 30.3 Column's strategy. The two lines show row's expected payoff as a function of $q$, the probability that column jumps to the left. Whatever $q$ column chooses, row will try to maximize his own payoff.*
 
 We have now calculated the equilibrium strategies for each of the two players. Row should kick to the left with probability .7, and column should jump to the left with probability .6. These values were chosen so that row's payoffs and column's payoffs will be the same, whatever the other player does, since we found the values by equating the payoffs from the two strategies the opposing player could choose.
 
@@ -233,7 +331,7 @@ Figure 30.4 depicts these best response curves. Note that they intersect at the 
 
 ![Figure 30.4](../images/chapter30/fig30-4-best-response.png)
 
-*Figure 30.4. Best response curves. These are the best response curves for row and column, as a function of $p$, the probability that row kicks to the left, and $q$, the probability that column jumps to the left.*
+*Figure 30.4 Best response curves. These are the best response curves for row and column, as a function of $p$, the probability that row kicks to the left, and $q$, the probability that column jumps to the left.*
 
 ## 30.5 Games of Coexistence
 
@@ -251,7 +349,18 @@ A possible set of payoffs is given in Table 30.8.
 
 ![Table 30.8](../images/chapter30/table30-8-hawk-dove.png)
 
-*Table 30.8. Hawk-dove game.*
+<!--
+\caption{Hawk-dove game.}
+\label{tab:t30-8-hawk-dove}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Column} \\
+ & & Hawk & Dove \\ \cline{3-4}
+\multirow{2}{*}{Row} & \multicolumn{1}{c|}{Hawk} & \multicolumn{1}{|c|}{$-2, -2$} & \multicolumn{1}{|c|}{$4, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Dove} & \multicolumn{1}{|c|}{$0, 4$} & \multicolumn{1}{|c|}{$2, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.8 Hawk-dove game.*
 
 If both wild dogs play dove, they end up with (2, 2). If one plays hawk and the other plays dove, the hawkish player wins everything. But if both play hawk, each dog will be seriously injured.
 
@@ -281,7 +390,7 @@ The Nash equilibrium concept was designed to deal with calculating, rational ind
 
 ![Figure 30.5](../images/chapter30/fig30-5-hawk-dove.png)
 
-*Figure 30.5. Payoffs in the hawk-dove game. The payoff to hawk is depicted in color; the payoff to dove is in black. When $p > 1/2$, the payoff to hawk is less than dove and vice versa, showing that the equilibrium is stable.*
+*Figure 30.5 Payoffs in the hawk-dove game. The payoff to hawk is depicted in color; the payoff to dove is in black. When $p > 1/2$, the payoff to hawk is less than dove and vice versa, showing that the equilibrium is stable.*
 
 ## 30.6 Games of Commitment
 
@@ -301,7 +410,7 @@ Let's look at the frog and the scorpion from the viewpoint of game theory. Figur
 
 ![Figure 30.6](../images/chapter30/fig30-6-frog-scorpion.png)
 
-*Figure 30.6. The frog and the scorpion. If the frog chooses to carry the scorpion, the scorpion will choose to sting him and both will die.*
+*Figure 30.6 The frog and the scorpion. If the frog chooses to carry the scorpion, the scorpion will choose to sting him and both will die.*
 
 It is best to start with the final move of the game: the scorpion's choice of sting or refrain. Stinging has a higher payoff to the scorpion because "it is his nature" to sting. Hence the frog should rationally choose to refuse to carry the scorpion. Unfortunately, the frog didn't understand the scorpion's payoffs; apparently, he thought that the scorpion's payoffs looked something like those in Figure 30.7. Alas, this mistake was fatal for the frog.
 
@@ -309,7 +418,7 @@ A smart frog would figure out some way to make the scorpion commit to not stingi
 
 ![Figure 30.7](../images/chapter30/fig30-7-frog-scorpion-kind.png)
 
-*Figure 30.7. The frog and the scorpion. With these payoffs, if the frog chooses to carry the scorpion, the scorpion will not choose to sting him, and both will make it across the river safely.*
+*Figure 30.7 The frog and the scorpion. With these payoffs, if the frog chooses to carry the scorpion, the scorpion will not choose to sting him, and both will make it across the river safely.*
 
 ### The Kindly Kidnapper
 
@@ -325,7 +434,7 @@ Figure 30.8 depicts some possible payoffs. The kidnapper would feel bad about ki
 
 ![Figure 30.8](../images/chapter30/fig30-8-kidnap.png)
 
-*Figure 30.8. Kidnap game. The kidnapper would like to release the hostage, but if he does, the hostage will identify him.*
+*Figure 30.8 Kidnap game. The kidnapper would like to release the hostage, but if he does, the hostage will identify him.*
 
 Now it is the hostage who has the commitment problem: how can he convince the kidnappers that he won't renege on his promise and reveal their identity?
 
@@ -347,7 +456,18 @@ Somewhat surprisingly the outcome of the experiment was that the dominant pig pr
 
 ![Table 30.9](../images/chapter30/table30-9-pigs.png)
 
-*Table 30.9. Pigs pressing levers.*
+<!--
+\caption{Pigs pressing levers.}
+\label{tab:t30-9-pigs}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Dominant Pig} \\
+ & & \shortstack{Don't\\press lever} & Press lever \\ \cline{3-4}
+\multirow{2}{*}{Subordinate Pig} & \multicolumn{1}{c|}{\shortstack{Don't\\press lever}} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$4, 1$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Press lever} & \multicolumn{1}{|c|}{$0, 5$} & \multicolumn{1}{|c|}{$2, 3$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.9 Pigs pressing levers.*
 
 The subordinate pig compares a payoff of (0, 4) to (0, 2) and concludes, sensibly enough, that pressing the lever is dominated by not pressing it. Given that the subordinate pig doesn't press the lever, the dominant pig has no choice but to do so.
 
@@ -365,7 +485,18 @@ To formulate this in a game between the generations, let's consider two strategi
 
 ![Table 30.10](../images/chapter30/table30-10-savings.png)
 
-*Table 30.10. Intergenerational conflict over savings.*
+<!--
+\caption{Intergenerational conflict over savings.}
+\label{tab:t30-10-savings}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Younger Generation} \\
+ & & Support & Refrain \\ \cline{3-4}
+\multirow{2}{*}{Older Generation} & \multicolumn{1}{c|}{Save} & \multicolumn{1}{|c|}{$2, -1$} & \multicolumn{1}{|c|}{$1, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Squander} & \multicolumn{1}{|c|}{$3, -1$} & \multicolumn{1}{|c|}{$-2, -2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 30.10 Intergenerational conflict over savings.*
 
 If the older generation saves and the younger generation also supports them, the old folks end up with a utility level of 2 and the young folks end up with −1. If the older generation squanders and the younger generation supports them, the elders end up with a utility of 3 and the young folks end up with −1.
 
@@ -377,7 +508,7 @@ However, this analysis ignores the time structure of the game: one of the (few) 
 
 ![Figure 30.9](../images/chapter30/fig30-9-savings.png)
 
-*Figure 30.9. The savings game in extended form. Knowing that the younger generation will support them, the older generation chooses to squander. The subgame perfect equilibrium is (support, squander).*
+*Figure 30.9 The savings game in extended form. Knowing that the younger generation will support them, the older generation chooses to squander. The subgame perfect equilibrium is (support, squander).*
 
 If the oldsters save, the youngsters will choose to neglect them, so the oldsters end up with a payoff of 1. If the oldsters squander, they know that the youngsters won't be able to bear watching them starve, so the oldsters end up with a payoff of 3. Hence the sensible thing for the oldsters to do is to squander, knowing they will be bailed out later on.
 
@@ -411,7 +542,7 @@ As can be seen, the optimal choice for the contractor is to extort the payment, 
 
 ![Figure 30.10](../images/chapter30/fig30-10-hold-up.png)
 
-*Figure 30.10. The hold-up problem. The contractor charges a high price for the change since the client has no alternative.*
+*Figure 30.10 The hold-up problem. The contractor charges a high price for the change since the client has no alternative.*
 
 How do firms solve the hold-up problem? The basic answer is contracts. Normally, contractors negotiate a contract specifying what kinds of change orders are appropriate and how their costs will be determined. Sometimes there are even arbitration or other dispute resolution procedures built into the contracts. A lot of time, energy, and money goes into writing contracts just to make certain that hold up won't occur.
 
@@ -453,7 +584,7 @@ Note that if α = 1 and β < 1, then Alice receives the entire payoff.
 
 ![Figure 30.11](../images/chapter30/fig30-11-bargaining.png)
 
-*Figure 30.11. A bargaining game. The heavy line connects together the equilibrium outcomes in the subgames. The point on the line that is furthest out is the subgame perfect equilibrium.*
+*Figure 30.11 A bargaining game. The heavy line connects together the equilibrium outcomes in the subgames. The point on the line that is furthest out is the subgame perfect equilibrium.*
 
 ### The Ultimatum Game
 

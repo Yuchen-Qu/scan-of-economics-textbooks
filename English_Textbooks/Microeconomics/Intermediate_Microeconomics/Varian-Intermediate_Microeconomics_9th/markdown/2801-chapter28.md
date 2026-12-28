@@ -84,7 +84,7 @@ Note that profits to firm 2 will increase as we move to isoprofit lines that are
 
 ![Figure 28.1](../images/chapter28/fig28-1-reaction-curve.png)
 
-* **Derivation of a reaction curve.** This reaction curve gives the profit-maximizing output for the follower, firm 2, for each output choice of the leader, firm 1. For each choice of $y_1$ the follower chooses the output level $f_2(y_1)$ associated with the isoprofit line farthest to the left.*
+*Figure 28.1 **Derivation of a reaction curve.** This reaction curve gives the profit-maximizing output for the follower, firm 2, for each output choice of the leader, firm 1. For each choice of $y_1$ the follower chooses the output level $f_2(y_1)$ associated with the isoprofit line farthest to the left.*
 
 For each possible choice of firm 1's output, firm 2 wants to choose its own output to make its profits as large as possible. This means that for each choice of $y_1$, firm 2 will pick the value of $y_2$ that puts it on the isoprofit line furthest to the left, as illustrated in Figure 28.1. This point will satisfy the usual sort of tangency condition: the slope of the isoprofit line must be vertical at the optimal choice. The locus of these tangencies describes firm 2's reaction curve, $f_2(y_1)$.
 
@@ -158,7 +158,7 @@ Firm 2 is behaving as a follower, which means that it will choose an output alon
 
 ![Figure 28.2](../images/chapter28/fig28-2-stackelberg-equilibrium.png)
 
-*Stackelberg equilibrium. Firm 1, the leader, chooses the point on firm 2's reaction curve that touches firm 1's lowest possible isoprofit line, thus yielding the highest possible profits for firm 1.*
+*Figure 28.2 Stackelberg equilibrium. Firm 1, the leader, chooses the point on firm 2's reaction curve that touches firm 1's lowest possible isoprofit line, thus yielding the highest possible profits for firm 1.*
 
 ## 28.3 Price Leadership
 
@@ -176,7 +176,7 @@ This leads to the familiar condition that the follower will want to choose an ou
 
 ![Figure 28.3](../images/chapter28/fig28-3-price-leadership.png)
 
-*Price leader. The demand curve facing the leader is the market demand curve minus the follower's supply curve. The leader equates marginal revenue and marginal cost to find the optimal quantity to supply, $y_L^*$. The total amount supplied to the market is $y_T^*$ and the equilibrium price is $p^*$.*
+*Figure 28.3 Price leader. The demand curve facing the leader is the market demand curve minus the follower's supply curve. The leader equates marginal revenue and marginal cost to find the optimal quantity to supply, $y_L^*$. The total amount supplied to the market is $y_T^*$ and the equilibrium price is $p^*$.*
 
 Turn now to the problem facing the leader. It realizes that if it sets a price $p$, the follower will supply $S(p)$. That means that the amount of output the leader will sell will be $R(p) = D(p) - S(p)$. This is called the **residual demand curve** facing the leader.
 
@@ -274,7 +274,7 @@ Figure 28.4 depicts this pair of reaction curves. The intersection of the two li
 
 ![Figure 28.4](../images/chapter28/fig28-4-cournot-equilibrium.png)
 
-*Cournot equilibrium. Each firm is maximizing its profits, given its beliefs about the other firm's output decision. The Cournot equilibrium is at $(y_1^*, y_2^*)$, where the two reaction curves cross.*
+*Figure 28.4 Cournot equilibrium. Each firm is maximizing its profits, given its beliefs about the other firm's output decision. The Cournot equilibrium is at $(y_1^*, y_2^*)$, where the two reaction curves cross.*
 
 In order to calculate the Cournot equilibrium algebraically, we look for the point $(y_1, y_2)$ where each firm is doing what the other firm expects it to do. We set $y_1 = y_1^e$ and $y_2 = y_2^e$, which gives us the following two equations in two unknowns:
 
@@ -424,7 +424,7 @@ This solution is shown in Figure 28.5. Here we have illustrated the isoprofit cu
 
 ![Figure 28.5](../images/chapter28/fig28-5-cartel.png)
 
-* **A cartel.** If industry profits are maximized, then the marginal profit from producing more output in either firm must be the same. This implies that the isoprofit curves must be tangent to one another at the profit-maximizing levels of output.*
+*Figure 28.5 **A cartel.** If industry profits are maximized, then the marginal profit from producing more output in either firm must be the same. This implies that the isoprofit curves must be tangent to one another at the profit-maximizing levels of output.*
 
 Figure 28.5 also illustrates the temptation to cheat that is present at the cartel solution. Consider, for example, the point where the two firms split the market equally. Think about what would happen if firm 1 believed that firm 2 would keep its output constant. If firm 1 increased its output and firm 2 kept constant output, then firm 1 would move to a lower isoprofit curve—which means that firm 1 would increase its profits. This is exactly the story told in the algebra above. If one firm thinks that the other's output will remain constant, it will be tempted to increase its own output and thereby make higher profits.
 

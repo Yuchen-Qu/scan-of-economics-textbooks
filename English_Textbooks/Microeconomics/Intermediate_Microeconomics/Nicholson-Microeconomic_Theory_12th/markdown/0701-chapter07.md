@@ -773,10 +773,7 @@ where $Y_{NR}$ and $Y_R$ represent the farmer’s income in the states of “nor
 
 a. Suppose the farmer must choose between two crops that promise the following income prospects:
 
-| Crop | $Y_{NR}$ | $Y_R$ |
-| --- | --- | --- |
-| Wheat | \$28,000 | \$10,000 |
-| Corn | \$19,000 | \$15,000 |
+![Crop income prospects](../images/chapter7/table7-8-crop-income-prospects.png)
 
 Which of the crops will he plant?
 

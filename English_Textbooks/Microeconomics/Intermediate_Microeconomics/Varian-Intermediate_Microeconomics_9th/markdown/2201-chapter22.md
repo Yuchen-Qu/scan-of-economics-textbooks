@@ -20,7 +20,7 @@ where $AVC(y)$ stands for average variable costs and $AFC(y)$ stands for average
 
 ![Figure 22.1](../images/chapter22/fig22-1-average-cost.png)
 
-*Construction of the average cost curve. (A) The average fixed costs decrease as output is increased. (B) The average variable costs eventually increase as output is increased. (C) The combination of these two effects produces a U-shaped average cost curve.*
+*Figure 22.1 Construction of the average cost curve. (A) The average fixed costs decrease as output is increased. (B) The average variable costs eventually increase as output is increased. (C) The combination of these two effects produces a U-shaped average cost curve.*
 
 Consider the variable cost function. Start at a zero level of output and consider producing one unit. Then the average variable costs at $y=1$ is just the variable cost of producing this one unit. Now increase the level of production to 2 units. We would expect that, at worst, variable costs would double, so that average variable costs would remain constant. If we can organize production in a more efficient way as the scale of output is increased, the average variable costs might even decrease initially. But eventually we would expect the average variable costs to rise. Why? If fixed factors are present, they will eventually constrain the production process.
 
@@ -60,7 +60,7 @@ Exactly the same kind of argument applies for the average cost curve. If average
 
 ![Figure 22.2](../images/chapter22/fig22-2-cost-curves.png)
 
-*Cost curves. The average cost curve ($AC$), the average variable cost curve ($AVC$), and the marginal cost curve ($MC$).*
+*Figure 22.2 Cost curves. The average cost curve ($AC$), the average variable cost curve ($AVC$), and the marginal cost curve ($MC$).*
 
 To review the important points:
 
@@ -87,7 +87,7 @@ Thus each term in the sum represents the area of a rectangle with height $MC(y)$
 
 ![Figure 22.3](../images/chapter22/fig22-3-marginal-variable.png)
 
-*Marginal cost and variable costs. The area under the marginal cost curve gives the variable costs.*
+*Figure 22.3 Marginal cost and variable costs. The area under the marginal cost curve gives the variable costs.*
 
 ### EXAMPLE: Specific Cost Curves
 
@@ -112,7 +112,7 @@ which can be solved to give $y_{\min}=1$. The average cost at $y=1$ is 2, which 
 
 ![Figure 22.4](../images/chapter22/fig22-4-specific-costs.png)
 
-*Cost curves. The cost curves for $c(y)=y^2+1$.*
+*Figure 22.4 Cost curves. The cost curves for $c(y)=y^2+1$.*
 
 ### EXAMPLE: Marginal Cost Curves for Two Plants
 
@@ -132,7 +132,7 @@ We depict the two marginal cost curves, $MC_1(y_1)$ and $MC_2(y_2)$, in Figure 2
 
 ![Figure 22.5](../images/chapter22/fig22-5-two-plants.png)
 
-*Marginal costs for a firm with two plants. The overall marginal cost curve on the right is the horizontal sum of the marginal cost curves for the two plants shown on the left.*
+*Figure 22.5 Marginal costs for a firm with two plants. The overall marginal cost curve on the right is the horizontal sum of the marginal cost curves for the two plants shown on the left.*
 
 For any fixed level of marginal costs, say $c$, we will produce $y_1^*$ and $y_2^*$ such that $MC_1(y_1^*)=MC_2(y_2^*)=c$, and we will thus have $y_1^*+y_2^*$ units of output produced. Thus the amount of output produced at any marginal cost $c$ is just the sum of the outputs where the marginal cost of plant 1 equals $c$ and the marginal cost of plant 2 equals $c$: the horizontal sum of the marginal cost curves.
 
@@ -152,7 +152,7 @@ This process is shown in Figure 22.6, which is a standard plot of average cost a
 
 ![Figure 22.6](../images/chapter22/fig22-6-click-cost.png)
 
-*Click-cost curves. The profit-maximizing number of clicks is where value equals marginal cost, which determines the appropriate bid and average cost per click.*
+*Figure 22.6 Click-cost curves. The profit-maximizing number of clicks is where value equals marginal cost, which determines the appropriate bid and average cost per click.*
 
 How does the advertising discover its cost curve? One answer is that the advertiser can experiment with different bids and record the resulting number of clicks and cost. Or, the search engine can provide an estimate of the cost function by using the information from the auctions.
 
@@ -190,13 +190,13 @@ If the short-run cost is always greater than the long-run cost and they are equa
 
 ![Figure 22.7](../images/chapter22/fig22-7-sac-lac.png)
 
-*Short-run and long-run average costs. The short-run average cost curve must be tangent to the long-run average cost curve.*
+*Figure 22.7 Short-run and long-run average costs. The short-run average cost curve must be tangent to the long-run average cost curve.*
 
 We can do the same sort of construction for levels of output other than $y^*$. Suppose we pick outputs $y_1,y_2,\ldots,y_n$ and accompanying plant sizes $k_1=k(y_1), k_2=k(y_2),\ldots, k_n=k(y_n)$. Then we get a picture like that in Figure 22.8. We summarize Figure 22.8 by saying that the long-run average cost curve is the **lower envelope** of the short-run average cost curves.
 
 ![Figure 22.8](../images/chapter22/fig22-8-envelope.png)
 
-*Short-run and long-run average costs. The long-run average cost curve is the envelope of the short-run average cost curves.*
+*Figure 22.8 Short-run and long-run average costs. The long-run average cost curve is the envelope of the short-run average cost curves.*
 
 ## 22.6 Discrete Levels of Plant Size
 
@@ -210,7 +210,7 @@ Thus the long-run average cost curve will be the lower envelope of the short-run
 
 ![Figure 22.9](../images/chapter22/fig22-9-discrete.png)
 
-*Discrete levels of plant size. The long-run cost curve is the lower envelope of the short-run curves, just as before.*
+*Figure 22.9 Discrete levels of plant size. The long-run cost curve is the lower envelope of the short-run curves, just as before.*
 
 ## 22.7 Long-Run Marginal Costs
 
@@ -218,13 +218,13 @@ We've seen in the last section that the long-run average cost curve is the lower
 
 ![Figure 22.10](../images/chapter22/fig22-10-lrmc-discrete.png)
 
-*Long-run marginal costs. When there are discrete levels of the fixed factor, the firm will choose the amount of the fixed factor to minimize average costs. Thus the long-run marginal cost curve will consist of the various segments of the short-run marginal cost curves associated with each different level of the fixed factor.*
+*Figure 22.10 Long-run marginal costs. When there are discrete levels of the fixed factor, the firm will choose the amount of the fixed factor to minimize average costs. Thus the long-run marginal cost curve will consist of the various segments of the short-run marginal cost curves associated with each different level of the fixed factor.*
 
 This has to hold true no matter how many different plant sizes there are, so the picture for the continuous case looks like Figure 22.11. The long-run marginal cost at any output level $y$ has to equal the short-run marginal cost associated with the optimal level of plant size to produce $y$.
 
 ![Figure 22.11](../images/chapter22/fig22-11-lrmc-continuous.png)
 
-*Long-run marginal costs. The relationship between the long-run and the short-run marginal costs with continuous levels of the fixed factor.*
+*Figure 22.11 Long-run marginal costs. The relationship between the long-run and the short-run marginal costs with continuous levels of the fixed factor.*
 
 ## Summary
 

@@ -12,7 +12,7 @@ Robinson's preferences for coconuts and leisure are depicted in Figure 33.1. The
 
 ![Figure 33.1](../images/chapter33/fig33-1-crusoe-economy.png)
 
-*The Robinson Crusoe economy. The indifference curves depict Robinson's preferences for coconuts and leisure. The production function depicts the technological relationship between the amount he works and the amount of coconuts he produces.*
+*Figure 33.1 The Robinson Crusoe economy. The indifference curves depict Robinson's preferences for coconuts and leisure. The production function depicts the technological relationship between the amount he works and the amount of coconuts he produces.*
 
 Now let's draw in the **production function**, the function that illustrates the relationship between how much Robinson works and how many coconuts he gets. This will typically have the shape depicted in Figure 33.1. The more Robinson works, the more coconuts he will get; but, due to diminishing returns to labor, the marginal product of his labor declines: the number of extra coconuts that he gets from an extra hour's labor decreases as the hours of labor increase.
 
@@ -44,7 +44,7 @@ Just as in Chapter 20, this formula describes the isoprofit lines—all combinat
 
 ![Figure 33.2](../images/chapter33/fig33-2-profit-maximization.png)
 
-*Profit maximization. Crusoe, Inc. chooses a production plan that maximizes profits. At the optimal point the production function must be tangent to an isoprofit line.*
+*Figure 33.2 Profit maximization. Crusoe, Inc. chooses a production plan that maximizes profits. At the optimal point the production function must be tangent to an isoprofit line.*
 
 Thus the vertical intercept of the isoprofit line measures the maximal level of profits measured in units of coconuts: if Robinson generates $\pi^*$ dollars of profit, this money can buy $\pi^*$ coconuts, since the price of coconuts has been chosen to be 1. There we have it. Crusoe, Inc. has done its job. Given the wage $w$, it has determined how much labor it wants to hire, how many coconuts it wants to produce, and what profits it will generate by following this plan. So Crusoe, Inc. declares a stock dividend of $\pi^*$ dollars and mails it off to its sole shareholder, Robinson.
 
@@ -60,7 +60,7 @@ Robinson's budget line is also illustrated in Figure 33.3. It has a slope of $w$
 
 ![Figure 33.3](../images/chapter33/fig33-3-robinson-problem.png)
 
-*Robinson's maximization problem. Robinson the consumer decides how much to work and consume given the prices and wages. The optimal point will occur where the indifference curve is tangent to the budget line.*
+*Figure 33.3 Robinson's maximization problem. Robinson the consumer decides how much to work and consume given the prices and wages. The optimal point will occur where the indifference curve is tangent to the budget line.*
 
 ## 33.5 Putting Them Together
 
@@ -68,7 +68,7 @@ Now we superimpose Figures 33.2 and 33.3 to get Figure 33.4. Look at what has ha
 
 ![Figure 33.4](../images/chapter33/fig33-4-consumption-production.png)
 
-*Equilibrium in both consumption and production. The amount of coconuts demanded by the consumer Robinson equals the amount of coconuts supplied by Crusoe, Inc.*
+*Figure 33.4 Equilibrium in both consumption and production. The amount of coconuts demanded by the consumer Robinson equals the amount of coconuts supplied by Crusoe, Inc.*
 
 Since the marginal rate of substitution between leisure and consumption equals the wage, and the marginal product of labor equals the wage, we are assured that the marginal rate of substitution between labor and consumption equals the marginal product—that is, that the slopes of the indifference curve and the production set are the same.
 
@@ -84,7 +84,7 @@ It is useful to consider some other possibilities. Suppose, for example, that th
 
 ![Figure 33.5](../images/chapter33/fig33-5-constant-returns.png)
 
-*Constant returns to scale. If the technology exhibits constant returns to scale, Crusoe, Inc., makes zero profits.*
+*Figure 33.5 Constant returns to scale. If the technology exhibits constant returns to scale, Crusoe, Inc., makes zero profits.*
 
 Since the technology has constant returns to scale, the argument in Chapter 20 implies that the only reasonable operating position for a competitive firm is at zero profits. This is because if the profits were ever greater than zero, it would pay for the firm to expand output indefinitely, and if profits were ever less than zero, it would pay the firm to produce zero output.
 
@@ -94,7 +94,7 @@ The situation is somewhat different with an increasing returns to scale technolo
 
 ![Figure 33.6](../images/chapter33/fig33-6-increasing-returns.png)
 
-*Increasing returns to scale. The production set exhibits increasing returns to scale and the Pareto efficient allocation cannot be achieved by a competitive market.*
+*Figure 33.6 Increasing returns to scale. The production set exhibits increasing returns to scale and the Pareto efficient allocation cannot be achieved by a competitive market.*
 
 If the firm exhibits increasing returns to scale at the optimal choice, then the average costs of production will exceed the marginal costs of production—and that means that the firm will be making negative profits. The goal of profit maximization would lead the firm to want to increase its output—but this would be incompatible with the demands for output and the supplies of inputs from the consumers. In the case depicted, there is *no* price at which the utility-maximizing demand by the consumer will equal the profit-maximizing supply from the firm.
 
@@ -126,7 +126,7 @@ So let us suppose that there is some other good that Robinson might produce—sa
 
 ![Figure 33.7](../images/chapter33/fig33-7-production-possibilities.png)
 
-*A production possibilities set. The production possibilities set measures the set of outputs that are feasible given the technology and the amounts of inputs.*
+*Figure 33.7 A production possibilities set. The production possibilities set measures the set of outputs that are feasible given the technology and the amounts of inputs.*
 
 The shape of the production possibilities set will depend on the nature of the underlying technologies. If the technologies for producing coconuts and fish exhibit constant returns to scale the production possibilities set will take an especially simple form. Since by assumption there is only one input to production—Robinson's labor—the production functions for fish and coconuts will be simply *linear* functions of labor.
 
@@ -176,7 +176,7 @@ In this circumstance we say that Friday has a **comparative advantage** in fish 
 
 ![Figure 33.8](../images/chapter33/fig33-8-joint-production.png)
 
-*Joint production possibilities. Robinson's and Friday's production possibilities sets and the joint production possibilities set.*
+*Figure 33.8 Joint production possibilities. Robinson's and Friday's production possibilities sets and the joint production possibilities set.*
 
 The joint production possibilities set combines the best of both workers. If both workers are used entirely to produce coconuts, we will get 300 coconuts—100 from Friday and 200 from Robinson. If we want to get more fish, it makes sense to shift the person who is most productive at fish—Friday—out of coconut production and into fish production. For each pound of coconuts that Friday doesn't produce we get 2 pounds of fish; thus the slope of the joint production possibilities set is $-1/2$—which is exactly Friday's marginal rate of transformation.
 
@@ -196,7 +196,7 @@ These allocations are Pareto efficient as far as the consumption decisions are c
 
 ![Figure 33.9](../images/chapter33/fig33-9-production-edgeworth.png)
 
-*Production and the Edgeworth box. At each point on the production possibilities frontier, we can draw an Edgeworth box to illustrate the possible consumption allocations.*
+*Figure 33.9 Production and the Edgeworth box. At each point on the production possibilities frontier, we can draw an Edgeworth box to illustrate the possible consumption allocations.*
 
 The Pareto set describes the set of Pareto efficient bundles *given* the amounts of goods 1 and 2 available, but in an economy with production those amounts can themselves be chosen out of the production possibilities set. Which choices from the production possibilities set will be Pareto efficient choices?
 
@@ -244,7 +244,7 @@ This means that in equilibrium the prices of the two goods will measure the marg
 
 ![Figure 33.10](../images/chapter33/fig33-10-profit-maximization-possibilities.png)
 
-*Profit maximization. At the point yielding maximum profits, the marginal rate of transformation must equal the slope of the isoprofit line, $-p_F/p_C$.*
+*Figure 33.10 Profit maximization. At the point yielding maximum profits, the marginal rate of transformation must equal the slope of the isoprofit line, $-p_F/p_C$.*
 
 ## 33.13 Robinson and Friday as Consumers
 

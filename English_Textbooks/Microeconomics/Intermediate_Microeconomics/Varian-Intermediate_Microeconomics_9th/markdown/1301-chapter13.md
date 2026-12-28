@@ -28,7 +28,7 @@ We will make the natural assumption that a higher expected return is good, other
 
 ![Figure 13.1](../images/chapter13/fig13-1-mean-variance.png)
 
-*Mean and variance. The probability distribution depicted in panel A has a positive mean, while that depicted in panel B has a negative mean. The distribution in panel A is more “spread out” than the one in panel B, which means that it has a larger variance.*
+*Figure 13.1 Mean and variance. The probability distribution depicted in panel A has a positive mean, while that depicted in panel B has a negative mean. The distribution in panel A is more “spread out” than the one in panel B, which means that it has a larger variance.*
 
 Let us use the mean-variance model to analyze a simple portfolio problem. Suppose that you can invest in two different assets. One of them, the **risk-free asset**, always pays a fixed rate of return, $r_f$. This would be something like a Treasury bill that pays a fixed rate of interest regardless of what happens.
 
@@ -66,7 +66,7 @@ It is natural to assume that $r_m > r_f$, since a risk-averse investor would nev
 
 ![Figure 13.2](../images/chapter13/fig13-2-risk-return.png)
 
-*Risk and return. The budget line measures the cost of achieving a larger expected return in terms of the increased standard deviation of the return. At the optimal choice the indifference curve must be tangent to this budget line.*
+*Figure 13.2 Risk and return. The budget line measures the cost of achieving a larger expected return in terms of the increased standard deviation of the return. At the optimal choice the indifference curve must be tangent to this budget line.*
 
 If you set $x = 1$ you will put all of your money in the risky asset and you will have an expected return and standard deviation of $(r_m, \sigma_m)$. If you set $x = 0$ you will put all of your wealth in the sure asset and you have an expected return and standard deviation of $(r_f, 0)$. If you set $x$ somewhere between 0 and 1, you will end up somewhere in the middle of the line connecting these two points. This line gives us a budget line describing the market tradeoff between risk and return.
 
@@ -88,7 +88,7 @@ If offered the choice between investing in $x$ and investing in $y$, which will 
 
 ![Figure 13.3](../images/chapter13/fig13-3-preferences-risk-return.png)
 
-*Preferences between risk and return. The asset with risk-return combination $y$ is preferred to the one with combination $x$.*
+*Figure 13.3 Preferences between risk and return. The asset with risk-return combination $y$ is preferred to the one with combination $x$.*
 
 set since the new budget set contains the old one. Thus investing in the asset $y$ and the risk-free asset is definitely better than investing in $x$ and the risk-free asset, since the consumer can choose a better final portfolio.
 
@@ -178,7 +178,7 @@ In Figure 13.4 we have illustrated this line in a graph with the different value
 
 ![Figure 13.4](../images/chapter13/fig13-4-market-line.png)
 
-*The market line. The market line depicts the combinations of expected return and beta for assets held in equilibrium.*
+*Figure 13.4 The market line. The market line depicts the combinations of expected return and beta for assets held in equilibrium.*
 
 What if some asset’s expected return and beta didn’t lie on the market line? What would happen?
 
@@ -228,7 +228,7 @@ One interesting thing you can do with the mutual fund diagram is to compare inve
 
 ![Figure 13.5](../images/chapter13/fig13-5-mutual-funds.png)
 
-*Mutual funds. Comparing the returns on mutual fund investment to the market line.*
+*Figure 13.5 Mutual funds. Comparing the returns on mutual fund investment to the market line.*
 
 An **index fund** is a mutual fund that holds the stocks that make up such an index. This means that you are guaranteed to get the average performance of the stocks in the index, virtually by definition. Since holding the average is not a very difficult thing to do—at least compared to trying to beat the average—index funds typically have low management fees. Since an index fund holds a very broad base of risky assets, it will have a beta that is very close to 1—it will be just as risky as the market as a whole, because the index fund holds nearly all the stocks in the market as a whole.
 

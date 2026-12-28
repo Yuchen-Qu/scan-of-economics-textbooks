@@ -20,11 +20,21 @@ There are a variety of statistical techniques that can be used to answer such qu
 
 The simplest way to summarize data is with a table. For example, Table 17.1 depicts data from an online survey of 1,000 consumers who were asked, “On average how many cups of coffee do you drink per day?” The table shows that about 45% of those who responded indicated that they drink zero cups of coffee per day. Closer inspection reveals that 16% averaged one cup a day and about the same number drank two cups per day.
 
-**Table 17.1**　Coffee consumption from an online survey
+![Table 17.1](../images/chapter17/table17-1-coffee-survey.png)
 
-| 0 cups | 1 cup | 2 cups | 3 cups | 4+ cups |
-| --- | --- | --- | --- | --- |
-| 0.448 | 0.163 | 0.161 | 0.110 | 0.119 |
+<!--
+\caption{Coffee consumption from an online survey.}
+\label{tab:t17-1-coffee-survey}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+0 cups & 1 cup & 2 cups & 3 cups & 4+ cups \\
+\hline
+0.448 & 0.163 & 0.161 & 0.110 & 0.119 \\
+\hline
+\end{tabular}
+-->
+
+*Table 17.1 Coffee consumption from an online survey*
 
 This information can be presented in a more vivid way using a barplot (or barchart) as in Figure 17.1. In this chart it is clear that about the same fraction of respondents indicated they consumed 1 or 2 cups a day, and roughly the same number of respondents indicated they consumed 3 or 4+ cups per day.
 
@@ -32,23 +42,33 @@ We can also break down the information by category. The same survey reported gen
 
 It is often useful to compute various **summary statistics** based on the data. The **mean** number of cups of coffee consumed per day turns out to be 1.28. We can also compute **conditional means**, such as the average number of cups of coffee consumed by those who drink coffee, or the average number of cups of coffee consumed by males. Computing the conditional mean just involves computing an average over those consumers who satisfy the relevant condition (drink more than 0 cups per day, are males, and so on). In our sample, men drank 1.24 cups per day on average and women drank 1.39 cups per day.
 
-**Table 17.2**　Average coffee consumption by gender
+![Table 17.2](../images/chapter17/table17-2-coffee-gender.png)
 
-| Cups | Female | Male |
-| --- | --- | --- |
-| 0 | 0.176 | 0.219 |
-| 1 | 0.093 | 0.057 |
-| 2 | 0.079 | 0.070 |
-| 3 | 0.050 | 0.046 |
-| 4+ | 0.057 | 0.052 |
+<!--
+\caption{Average coffee consumption by gender.}
+\label{tab:t17-2-coffee-gender}
+\begin{tabular}{|c|c|c|}
+\hline
+Cups & Female & Male \\
+\hline
+0 & 0.176 & 0.219 \\
+1 & 0.093 & 0.057 \\
+2 & 0.079 & 0.070 \\
+3 & 0.050 & 0.046 \\
+4+ & 0.057 & 0.052 \\
+\hline
+\end{tabular}
+-->
+
+*Table 17.2 Average coffee consumption by gender*
 
 ![Figure 17.1](../images/chapter17/fig17-1-coffee-consumption-barplot.png)
 
-*Coffee consumption in sample. The vertical distance indicates the fraction of the sample that said they consumed 0 to 4 or more cups of coffee per day.*
+*Figure 17.1 Coffee consumption in sample. The vertical distance indicates the fraction of the sample that said they consumed 0 to 4 or more cups of coffee per day.*
 
 ![Figure 17.2](../images/chapter17/fig17-2-coffee-consumption-gender.png)
 
-*Coffee consumption by gender. The vertical height indicates the fraction of the sample that said they consumed the indicated number of cups of coffee per day.*
+*Figure 17.2 Coffee consumption by gender. The vertical height indicates the fraction of the sample that said they consumed the indicated number of cups of coffee per day.*
 
 ### EXAMPLE: Simpson's paradox
 
@@ -56,29 +76,51 @@ Conditional means can sometimes behave in surprising ways. Suppose that we plot 
 
 ![Figure 17.3](../images/chapter17/fig17-3-simpsons-paradox.png)
 
-*Simpson's paradox. In this hypothetical example, coffee consumption increases as income increases for both men and women (the two upward-sloping solid lines), but decreases as income increases overall.*
+*Figure 17.3 Simpson's paradox. In this hypothetical example, coffee consumption increases as income increases for both men and women (the two upward-sloping solid lines), but decreases as income increases overall.*
 
 Simpson's paradox is not uncommon in real life. Table 17.3 shows the application and admission statistics for men and women to graduate school at the University of California, Berkeley in Fall 1973.
 
-**Table 17.3**　Applicants and admissions to UC Berkeley, Fall 1973
+![Table 17.3](../images/chapter17/table17-3-berkeley-admissions.png)
 
-| Gender | Applicants | Admitted |
-| --- | --- | --- |
-| Men | 8442 | 44% |
-| Women | 4321 | 35% |
+<!--
+\caption{Applicants and admissions to UC Berkeley, Fall 1973.}
+\label{tab:t17-3-berkeley-admissions}
+\begin{tabular}{|c|c|c|}
+\hline
+Gender & Applicants & Admitted \\
+\hline
+Men & 8442 & 44\% \\
+Women & 4321 & 35\% \\
+\hline
+\end{tabular}
+-->
+
+*Table 17.3 Applicants and admissions to UC Berkeley, Fall 1973*
 
 It appears that men are more likely to have been admitted than were women. Is this an example of gender bias? Table 17.4 breaks the data down by department. In this table, it is easy to see that no department was significantly biased in favor of men; in fact, most departments had a small bias towards women.
 
-**Table 17.4**　Admission by department
+![Table 17.4](../images/chapter17/table17-4-admission-department.png)
 
-| Department | Men Applied | Men Admitted | Women Applied | Women Admitted |
-| --- | --- | --- | --- | --- |
-| A | 825 | 62% | 108 | 82% |
-| B | 560 | 63% | 25 | 68% |
-| C | 325 | 37% | 593 | 34% |
-| D | 417 | 33% | 375 | 35% |
-| E | 191 | 28% | 393 | 24% |
-| F | 272 | 6% | 341 | 7% |
+<!--
+\caption{Admission by department.}
+\label{tab:t17-4-admission-department}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\multirow{2}{*}{Department} & \multicolumn{2}{c|}{Men} & \multicolumn{2}{c|}{Women} \\
+\cline{2-5}
+ & Applied & Admitted & Applied & Admitted \\
+\hline
+A & 825 & 62\% & 108 & 82\% \\
+B & 560 & 63\% & 25 & 68\% \\
+C & 325 & 37\% & 593 & 34\% \\
+D & 417 & 33\% & 375 & 35\% \\
+E & 191 & 28\% & 393 & 24\% \\
+F & 272 & 6\% & 341 & 7\% \\
+\hline
+\end{tabular}
+-->
+
+*Table 17.4 Admission by department*
 
 A report concluded that the explanation for this apparent paradox was that women tended to apply to departments with low admission rates, while men tended to apply to departments with high admission rates. Even though there was no evidence of bias at a department level, the overall statistics gave an impression of bias.[1]
 
@@ -188,7 +230,7 @@ In estimating the demand for coffee, we argued that the world price of coffee wa
 
 ![Figure 17.4](../images/chapter17/fig17-4-shift-in-supply.png)
 
-*Shift in supply. In this example, the shifts in the supply curve of coffee trace out the demand curve.*
+*Figure 17.4 Shift in supply. In this example, the shifts in the supply curve of coffee trace out the demand curve.*
 
 But suppose we are interested in the world demand for coffee. In this case it is unreasonable to assume that the price is determined exogenously; rather it is determined by the interaction of supply and demand.
 
@@ -198,7 +240,7 @@ The problematic case is where both supply and demand are shifting, as in Figure 
 
 ![Figure 17.5](../images/chapter17/fig17-5-estimating-demand.png)
 
-*Estimating demand. Here both demand and supply curves shift over time, so we can't estimate either curve without further information.*
+*Figure 17.5 Estimating demand. Here both demand and supply curves shift over time, so we can't estimate either curve without further information.*
 
 ## 17.7 What can go wrong?
 

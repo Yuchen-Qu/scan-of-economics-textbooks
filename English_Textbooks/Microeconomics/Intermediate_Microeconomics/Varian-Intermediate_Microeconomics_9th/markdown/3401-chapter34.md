@@ -16,13 +16,23 @@ Given the preferences of all the agents, we would like to have a way to "aggrega
 
 One way to aggregate individual preferences is to use some kind of voting. We could agree that **x** is "socially preferred" to **y** if a majority of the individuals prefer **x** to **y**. However, there is a problem with this method—it may not generate a transitive social preference ordering. Consider, for example, the case illustrated in Table 34.1.
 
-**Preferences that lead to intransitive voting.**
+![Table 34.1](../images/chapter34/table34-1-intransitive.png)
 
-| Person A | Person B | Person C |
-| --- | --- | --- |
-| x | y | z |
-| y | z | x |
-| z | x | y |
+<!--
+\caption{Preferences that lead to intransitive voting.}
+\label{tab:table34-1-intransitive}
+\begin{tabular}{|c|c|c|}
+\hline
+Person A & Person B & Person C \\
+\hline
+$x$ & $y$ & $z$ \\
+$y$ & $z$ & $x$ \\
+$z$ & $x$ & $y$ \\
+\hline
+\end{tabular}
+-->
+
+*Table 34.1 Preferences that lead to intransitive voting.*
 
 Here we have listed the rankings for three alternatives, **x**, **y**, and **z**, by three people. Note that a majority of the people prefer **x** to **y**, a majority prefer **y** to **z**, and a majority prefer **z** to **x**. Thus aggregating individual preferences by majority vote won't work since, in general, the social preferences resulting from majority voting aren't well-behaved preferences, since they are not transitive. Since the preferences aren't transitive, there will be no "best" alternative from the set of alternatives (**x, y, z**). Which outcome society chooses will depend on the order in which the vote is taken.
 
@@ -34,13 +44,23 @@ Another kind of voting mechanism that we might consider is rank-order voting. He
 
 In Table 34.2 we have illustrated a possible preference ordering for three allocations **x**, **y**, and **z** by two people. Suppose first that only alternatives **x** and **y** were available. Then in this example **x** would be given a rank of 1 by person A and 2 by person B. The alternative **y** would be given just the reverse ranking. Thus the outcome of the voting would be a tie with each alternative having an aggregate rank of 3.
 
-**The choice between x and y depends on z.**
+![Table 34.2](../images/chapter34/table34-2-choice-zy.png)
 
-| Person A | Person B |
-| --- | --- |
-| x | y |
-| y | z |
-| z | x |
+<!--
+\caption{The choice between x and y depends on z.}
+\label{tab:table34-2-choice-zy}
+\begin{tabular}{|c|c|}
+\hline
+Person A & Person B \\
+\hline
+$x$ & $y$ \\
+$y$ & $z$ \\
+$z$ & $x$ \\
+\hline
+\end{tabular}
+-->
+
+*Table 34.2 The choice between x and y depends on z.*
 
 But now suppose that **z** is introduced to the ballot. Person A would give **x** a score of 1, **y** a score of 2, and **z** a rank of 3. Person B would give **y** a score of 1, **z** a score of 2, and **x** a score of 3. This means that **x** would now have an aggregate rank of 4, and **y** would have an aggregate rank of 3. In this case **y** would be preferred to **x** by rank-order voting.
 
@@ -118,7 +138,7 @@ We can illustrate this situation in Figure 34.1, where the set $U$ indicates the
 
 ![Figure 34.1](../images/chapter34/fig34-1-welfare-maximization.png)
 
-*Welfare maximization. An allocation that maximizes a welfare function must be Pareto efficient.*
+*Figure 34.1 Welfare maximization. An allocation that maximizes a welfare function must be Pareto efficient.*
 
 The "indifference curves" in this diagram are called **isowelfare curves** since they depict those distributions of utility that have constant welfare. As usual, the optimal point is characterized by a tangency condition. But for our purposes, the notable thing about this maximal welfare point is that it is Pareto efficient—it must occur on the boundary of the utility possibilities set.
 
@@ -130,7 +150,7 @@ In Figure 34.2 we have picked a Pareto efficient allocation and found a set of i
 
 ![Figure 34.2](../images/chapter34/fig34-2-weighted-sum-welfare.png)
 
-*Maximization of the weighted-sum-of-utilities welfare function. If the utility possibility set is convex, then every Pareto efficient point is a maximum for a weighted-sum-of-utilities welfare function.*
+*Figure 34.2 Maximization of the weighted-sum-of-utilities welfare function. If the utility possibility set is convex, then every Pareto efficient point is a maximum for a weighted-sum-of-utilities welfare function.*
 
 ## 34.4 Individualistic Social Welfare Functions
 
@@ -176,7 +196,7 @@ Note also that the allocation in Figure 34.3 is also Pareto efficient. Thus it i
 
 ![Figure 34.3](../images/chapter34/fig34-3-fair-allocation.png)
 
-*Fair allocations. A fair allocation in an Edgeworth box. Each person prefers the fair allocation to the swapped allocation.*
+*Figure 34.3 Fair allocations. A fair allocation in an Edgeworth box. Each person prefers the fair allocation to the swapped allocation.*
 
 It turns out that fair allocations will generally exist, and there is an easy way to see that this is so. We start as we did in the last section, where we had an equal division allocation and considered trading to a Pareto efficient allocation. Instead of using just any old way to trade, let us use the special mechanism of the competitive market. This will move us to a new allocation where each agent is choosing the best bundle of goods he or she can afford at the equilibrium prices $(p_1,p_2)$, and we know from Chapter 32 that such an allocation must be Pareto efficient.
 

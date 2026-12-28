@@ -705,22 +705,29 @@ $$\begin{aligned} s_x &= \frac{p_xx}{I} = \alpha \quad \text{and} \\ s_y &= \fra
 
 and budget shares are constant for all observed income levels and relative prices. Because of this shortcoming, economists have investigated a number of other possible forms for the utility function that permit more flexibility.
 
-**TABLE E4.1　BUDGET SHARES OF U.S. HOUSEHOLDS, 2008**
+![Table E4.1 Budget Shares of U.S. Households](../images/chapter4/tableE4-1-budget-shares-households.png)
 
-*Annual income*
+<!--
+\caption{Budget Shares of U.S. Households, 2008}
+\label{tab:budget-shares-households}
+\begin{tabular}{lccc}
+& \multicolumn{3}{c}{Annual Income} \\ \cline{2-4}
+& \$10{,}000–\$14{,}999 & \$40{,}000–\$49{,}999 & Over \$70{,}000 \\ \hline
+Expenditure Item & & & \\ \hline
+Food & 15.7 & 13.4 & 11.8 \\ \hline
+Shelter & 23.1 & 21.2 & 19.3 \\ \hline
+Utilities, fuel, and public services & 11.2 & 8.6 & 5.8 \\ \hline
+Transportation & 14.1 & 17.8 & 16.8 \\ \hline
+Health insurance & 5.3 & 4.0 & 2.6 \\ \hline
+Other health-care expenses & 2.6 & 2.8 & 2.3 \\ \hline
+Entertainment (including alcohol) & 4.6 & 5.2 & 5.8 \\ \hline
+Education & 2.3 & 1.2 & 2.6 \\ \hline
+Insurance and pensions & 2.2 & 8.5 & 14.6 \\ \hline
+Other (apparel, personal care, other housing expenses, and misc.) & 18.9 & 17.3 & 18.4
+\end{tabular}
+-->
 
-| Expenditure item | \$10,000–\$14,999 | \$40,000–\$49,999 | Over \$70,000 |
-| --- | --- | --- | --- |
-| Food | 15.7 | 13.4 | 11.8 |
-| Shelter | 23.1 | 21.2 | 19.3 |
-| Utilities, fuel, and public services | 11.2 | 8.6 | 5.8 |
-| Transportation | 14.1 | 17.8 | 16.8 |
-| Health insurance | 5.3 | 4.0 | 2.6 |
-| Other health-care expenses | 2.6 | 2.8 | 2.3 |
-| Entertainment (including alcohol) | 4.6 | 5.2 | 5.8 |
-| Education | 2.3 | 1.2 | 2.6 |
-| Insurance and pensions | 2.2 | 8.5 | 14.6 |
-| Other (apparel, personal care, other housing expenses, and misc.) | 18.9 | 17.3 | 18.4 |
+*Table E4.1　Budget Shares of U.S. Households, 2008*
 
 ### E4.2 Linear expenditure system
 

@@ -169,7 +169,7 @@ This argument is illustrated in Figure 11.1. In Figure 11.1A we have plotted the
 
 ![Figure 11.1](../images/chapter11/fig11-1-forest-harvesting.png)
 
-*Harvesting a forest. The optimal time to cut a forest is when the rate of growth of the forest equals the interest rate.*
+*Figure 11.1 Harvesting a forest. The optimal time to cut a forest is when the rate of growth of the forest equals the interest rate.*
 
 The effect on total wealth is illustrated in Figure 11.1B. Before $T$ wealth grows most rapidly when invested in the forest. After $T$ it grows most rapidly when invested in the bank. Therefore, the optimal strategy is to invest in the forest up until time $T$, then harvest the forest, and invest the proceeds in the bank.
 

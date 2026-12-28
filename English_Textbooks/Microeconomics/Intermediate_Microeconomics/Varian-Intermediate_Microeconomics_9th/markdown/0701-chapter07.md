@@ -12,7 +12,7 @@ Consider Figure 7.1, where we have depicted a consumer’s demanded bundle, $(x_
 
 ![Figure 7.1](../images/chapter07/fig7-1-revealed-preference.png)
 
-*Revealed preference. The bundle $(x_1, x_2)$ that the consumer chooses is revealed preferred to the bundle $(y_1, y_2)$, a bundle that he could have chosen.*
+*Figure 7.1 Revealed preference. The bundle $(x_1, x_2)$ that the consumer chooses is revealed preferred to the bundle $(y_1, y_2)$, a bundle that he could have chosen.*
 
 Well, the bundle $(y_1, y_2)$ is certainly an affordable purchase at the given budget—the consumer could have bought it if he or she wanted to, and would even have had money left over. Since $(x_1, x_2)$ is the *optimal* bundle, it must be better than anything else that the consumer could afford. Hence, in particular it must be better than $(y_1, y_2)$.
 
@@ -60,7 +60,7 @@ This argument is illustrated in Figure 7.2. Revealed preference and transitivity
 
 ![Figure 7.2](../images/chapter07/fig7-2-indirect-revealed-preference.png)
 
-*Indirect revealed preference. The bundle $(x_1, x_2)$ is indirectly revealed preferred to the bundle $(z_1, z_2)$.*
+*Figure 7.2 Indirect revealed preference. The bundle $(x_1, x_2)$ is indirectly revealed preferred to the bundle $(z_1, z_2)$.*
 
 It is natural to say that in this case $(x_1, x_2)$ is **indirectly revealed preferred** to $(z_1, z_2)$. Of course the “chain” of observed choices may be longer than just three: if bundle $A$ is directly revealed preferred to $B$, and $B$ to $C$, and $C$ to $D$, … all the way to $M$, say, then bundle $A$ is still indirectly revealed preferred to $M$. The chain of direct comparisons can be of any length.
 
@@ -76,7 +76,7 @@ If we are willing to add more assumptions about consumer preferences, we can get
 
 ![Figure 7.3](../images/chapter07/fig7-3-trapping-indifference-curve.png)
 
-*Trapping the indifference curve. The upper shaded area consists of bundles preferred to $X$, and the lower shaded area consists of bundles revealed worse than $X$. The indifference curve through $X$ must lie somewhere in the region between the two shaded areas.*
+*Figure 7.3 Trapping the indifference curve. The upper shaded area consists of bundles preferred to $X$, and the lower shaded area consists of bundles revealed worse than $X$. The indifference curve through $X$ must lie somewhere in the region between the two shaded areas.*
 
 The region labeled “Worse bundles” in Figure 7.3 consists of all the bundles to which $X$ is revealed preferred. That is, this region consists of all the bundles that cost less than $X$, along with all the bundles that cost less than bundles that cost less than $X$, and so on.
 
@@ -90,7 +90,7 @@ Consider the situation illustrated in Figure 7.4. Could both of these choices be
 
 ![Figure 7.4](../images/chapter07/fig7-4-warp-violation.png)
 
-*Violation of the Weak Axiom of Revealed Preference. A consumer who chooses both $(x_1, x_2)$ and $(y_1, y_2)$ violates the Weak Axiom of Revealed Preference.*
+*Figure 7.4 Violation of the Weak Axiom of Revealed Preference. A consumer who chooses both $(x_1, x_2)$ and $(y_1, y_2)$ violates the Weak Axiom of Revealed Preference.*
 
 Clearly, this consumer cannot be a maximizing consumer. Either the consumer is not choosing the best bundle she can afford, or there is some other aspect of the choice problem that has changed that we have not observed. Perhaps the consumer’s tastes or some other aspect of her economic environment have changed. In any event, a violation of this sort is not consistent with the model of consumer choice in an unchanged environment.
 
@@ -119,27 +119,47 @@ It is important to understand that WARP is a condition that must be satisfied by
 
 ![Figure 7.5](../images/chapter07/fig7-5-satisfying-warp.png)
 
-*Satisfying WARP. Consumer choices that satisfy the Weak Axiom of Revealed Preference and some possible indifference curves.*
+*Figure 7.5 Satisfying WARP. Consumer choices that satisfy the Weak Axiom of Revealed Preference and some possible indifference curves.*
 
 Let's consider how we would go about systematically testing WARP in practice. Suppose that we observe several choices of bundles of goods at different prices. Let us use $(p_1^t, p_2^t)$ to denote the $t^{th}$ observation of prices and $(x_1^t, x_2^t)$ to denote the $t^{th}$ observation of choices. To use a specific example, let's take the data in Table 7.1.
 
-**Some consumption data.**
+![Table 7.1](../images/chapter07/table7-1-consumption-data.png)
 
-| Observation | $p_1$ | $p_2$ | $x_1$ | $x_2$ |
-| --- | --- | --- | --- | --- |
-| 1 | 1 | 2 | 1 | 2 |
-| 2 | 2 | 1 | 2 | 1 |
-| 3 | 1 | 1 | 2 | 2 |
+<!--
+\caption{Some consumption data.}
+\label{tab:t7-1-consumption-data}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Observation & $p_1$ & $p_2$ & $x_1$ & $x_2$ \\
+\hline
+1 & 1 & 2 & 1 & 2 \\
+2 & 2 & 1 & 2 & 1 \\
+3 & 1 & 1 & 2 & 2 \\
+\hline
+\end{tabular}
+-->
+
+*Table 7.1 Some consumption data.*
 
 Given these data, we can compute how much it would cost the consumer to purchase each bundle of goods at each different set of prices, as we've done in Table 7.2. For example, the entry in row 3, column 1, measures how much money the consumer would have to spend at the third set of prices to purchase the first bundle of goods.
 
-**Cost of each bundle at each set of prices.**
+![Table 7.2](../images/chapter07/table7-2-cost-bundle.png)
 
-| Prices \ Bundles | 1 | 2 | 3 |
-| --- | --- | --- | --- |
-| 1 | 5 | 4* | 6 |
-| 2 | 4* | 5 | 6 |
-| 3 | 3* | 3* | 4 |
+<!--
+\caption{Cost of each bundle at each set of prices.}
+\label{tab:t7-2-cost-bundle}
+\begin{tabular}{c c | c | c | c |}
+\multicolumn{2}{c}{} & \multicolumn{3}{c}{Bundles} \\
+\multicolumn{2}{c}{} & \multicolumn{1}{c}{1} & \multicolumn{1}{c}{2} & \multicolumn{1}{c}{3} \\
+\cline{3-5}
+\multirow{3}{*}{Prices} & 1 & 5 & $4^*$ & 6 \\
+ & 2 & $4^*$ & 5 & 6 \\
+ & 3 & $3^*$ & $3^*$ & 4 \\
+\cline{3-5}
+\end{tabular}
+-->
+
+*Table 7.2 Cost of each bundle at each set of prices.*
 
 The diagonal terms in Table 7.2 measure how much money the consumer is spending at each choice. The other entries in each row measure how much she would have spent if she had purchased a different bundle. Thus we can see whether bundle 3, say, is revealed preferred to bundle 1, by seeing if the entry in row 3, column 1 (how much the consumer would have to spend at the third set of prices to purchase the first bundle) is less than the entry in row 3, column 3 (how much the consumer actually spent at the third set of prices to purchase the third bundle). In this particular case, bundle 1 was affordable when bundle 3 was purchased, which means that bundle 3 is revealed preferred to bundle 1. Thus we put a star in row 3, column 1, of the table.
 
@@ -175,13 +195,23 @@ Let us suppose that we have a table like Table 7.2 that has a star in row $t$ an
 
 The easiest way is first to transform the table. An example is given in Table 7.3. This is a table just like Table 7.2, but it uses a different set of numbers. Here the stars indicate direct revealed preference. The star in parentheses will be explained below.
 
-**How to check SARP.**
+![Table 7.3](../images/chapter07/table7-3-sarp.png)
 
-| Prices \ Bundles | 1 | 2 | 3 |
-| --- | --- | --- | --- |
-| 1 | 20 | 10* | 22(*) |
-| 2 | 21 | 20 | 15* |
-| 3 | 12 | 15 | 10 |
+<!--
+\caption{How to check SARP.}
+\label{tab:t7-3-sarp}
+\begin{tabular}{c c | c | c | c |}
+\multicolumn{2}{c}{} & \multicolumn{3}{c}{Bundles} \\
+\multicolumn{2}{c}{} & \multicolumn{1}{c}{1} & \multicolumn{1}{c}{2} & \multicolumn{1}{c}{3} \\
+\cline{3-5}
+\multirow{3}{*}{Prices} & 1 & 20 & $10^*$ & $22^{(*)}$ \\
+ & 2 & 21 & 20 & $15^*$ \\
+ & 3 & 12 & 15 & 10 \\
+\cline{3-5}
+\end{tabular}
+-->
+
+*Table 7.3 How to check SARP.*
 
 Now we systematically look through the entries of the table and see if there are any chains of observations that make some bundle indirectly revealed preferred to that one. For example, bundle 1 is directly revealed preferred to bundle 2 since there is a star in row 1, column 2. And bundle 2 is directly revealed preferred to bundle 3, since there is a star in row 2, column 3. Therefore bundle 1 is indirectly revealed preferred to bundle 3, and we indicate this by putting a star (in parentheses) in row 1, column 3.
 
@@ -291,7 +321,7 @@ One indexing proposal goes as follows. In some base year $b$, economists measure
 
 ![Figure 7.6](../images/chapter07/fig7-6-social-security.png)
 
-*Social Security. Changing prices will typically make the consumer better off than in the base year.*
+*Figure 7.6 Social Security. Changing prices will typically make the consumer better off than in the base year.*
 
 One curious result of this indexing scheme is that the average senior citizen will almost always be better off than he or she was in the base year $b$. Suppose that year $b$ is chosen as the base year for the price index. Then the bundle $(x_1^b, x_2^b)$ is the optimal bundle at the prices $(p_1^b, p_2^b)$. This means that the budget line at prices $(p_1^b, p_2^b)$ must be tangent to the indifference curve through $(x_1^b, x_2^b)$.
 

@@ -18,7 +18,7 @@ If we fix all the money incomes and the price of good 2, we can illustrate the r
 
 ![Figure 15.1](../images/chapter15/fig15-1-market-demand.png)
 
-*The market demand curve. The market demand curve is the sum of the individual demand curves.*
+*Figure 15.1 The market demand curve. The market demand curve is the sum of the individual demand curves.*
 
 For example, if goods 1 and 2 are substitutes, then we know that increasing the price of good 2 will tend to increase the demand for good 1 whatever its price. This means that increasing the price of good 2 will tend to shift the aggregate demand curve for good 1 outward. Similarly, if goods 1 and 2 are complements, increasing the price of good 2 will shift the aggregate demand curve for good 1 inward.
 
@@ -44,7 +44,7 @@ What economists call “linear” demand curves actually aren't linear functions
 
 ![Figure 15.2](../images/chapter15/fig15-2-linear-demand-sum.png)
 
-*The sum of two “linear” demand curves. Since the demand curves are only linear for positive quantities, there will typically be a kink in the market demand curve.*
+*Figure 15.2 The sum of two “linear” demand curves. Since the demand curves are only linear for positive quantities, there will typically be a kink in the market demand curve.*
 
 ## 15.3 Discrete Goods
 
@@ -54,7 +54,7 @@ In this case the demand of a consumer is completely described by his reservation
 
 ![Figure 15.3](../images/chapter15/fig15-3-discrete-market-demand.png)
 
-*Market demand for a discrete good. The market demand curve is the sum of the demand curves of all the consumers in the market, here represented by the two consumers A and B.*
+*Figure 15.3 Market demand for a discrete good. The market demand curve is the sum of the demand curves of all the consumers in the market, here represented by the two consumers A and B.*
 
 ## 15.4 The Extensive and the Intensive Margin
 
@@ -103,7 +103,7 @@ When $p=0$, the elasticity of demand is zero. When $q=0$, the elasticity of dema
 
 ![Figure 15.4](../images/chapter15/fig15-4-linear-elasticity.png)
 
-*The elasticity of a linear demand curve. Elasticity is infinite at the vertical intercept, one halfway down the curve, and zero at the horizontal intercept.*
+*Figure 15.4 The elasticity of a linear demand curve. Elasticity is infinite at the vertical intercept, one halfway down the curve, and zero at the horizontal intercept.*
 
 To find such a price, we write down the equation
 
@@ -153,7 +153,7 @@ This is treated geometrically in Figure 15.5. The revenue is just the area of th
 
 ![Figure 15.5](../images/chapter15/fig15-5-revenue-box.png)
 
-*How revenue changes when price changes. The change in revenue is the sum of the box on the top minus the box on the side.*
+*Figure 15.5 How revenue changes when price changes. The change in revenue is the sum of the box on the top minus the box on the side.*
 
 When will the net result of these two effects be positive? That is, when do we satisfy the following inequality:
 
@@ -215,7 +215,7 @@ is the formula for a demand function with constant elasticity of $-1$. The graph
 
 ![Figure 15.6](../images/chapter15/fig15-6-unit-elastic-demand.png)
 
-*Unit elastic demand. For this demand curve price times quantity is constant at every point. Thus the demand curve has a constant elasticity of $-1$.*
+*Figure 15.6 Unit elastic demand. For this demand curve price times quantity is constant at every point. Thus the demand curve has a constant elasticity of $-1$.*
 
 The general formula for a demand with a constant elasticity of $\epsilon$ turns out to be
 
@@ -300,7 +300,7 @@ This marginal revenue curve is depicted in Figure 15.7A. The marginal revenue cu
 
 ![Figure 15.7](../images/chapter15/fig15-7-marginal-revenue.png)
 
-*Marginal revenue. (A) Marginal revenue for a linear demand curve. (B) Marginal revenue for a constant elasticity demand curve.*
+*Figure 15.7 Marginal revenue. (A) Marginal revenue for a linear demand curve. (B) Marginal revenue for a constant elasticity demand curve.*
 
 quantity demand will be inelastic, which implies that marginal revenue is negative.
 
@@ -412,7 +412,7 @@ Suppose that we graph tax revenue versus the tax rate. If the tax rate is zero, 
 
 ![Figure 15.8](../images/chapter15/fig15-8-laffer-curve.png)
 
-*Laffer curve. A possible shape for the Laffer curve, which relates tax rates and tax revenues.*
+*Figure 15.8 Laffer curve. A possible shape for the Laffer curve, which relates tax rates and tax revenues.*
 
 The interesting feature of the Laffer curve is that it suggests that when the tax rate is high enough, an increase in the tax rate will end up reducing the revenues collected. The reduction in the supply of the good due to the increase in the tax rate can be so large that tax revenue actually decreases. This is called the Laffer effect, after the economist who popularized this diagram in the early eighties. It has been said that the virtue of the Laffer curve is that you can explain it to a congressman in half an hour and he can talk about it for six months. Indeed, the Laffer curve figured prominently in the debate over the effect of the 1980 tax cuts. The catch in the above argument is the phrase “high enough.” Just how high does the tax rate have to be for the Laffer effect to work?
 
@@ -420,7 +420,7 @@ To answer this question let's consider the following simple model of the labor m
 
 ![Figure 15.9](../images/chapter15/fig15-9-labor-market.png)
 
-*Labor market. Equilibrium in the labor market with a horizontal demand curve for labor. When labor income is taxed, less will be supplied at each wage rate.*
+*Figure 15.9 Labor market. Equilibrium in the labor market with a horizontal demand curve for labor. When labor income is taxed, less will be supplied at each wage rate.*
 
 If we put a tax on labor at the rate $t$, then if the firm pays $\bar w$, the worker only gets $w=(1-t)\bar w$. Thus the supply curve of labor tilts to the left, and the amount of labor sold drops, as in Figure 15.9. The after-tax wage has gone down and this has discouraged the sale of labor. So far so good.
 

@@ -40,7 +40,7 @@ The budget set is depicted in Figure 2.1. The heavy line is the budget line—th
 
 ![Figure 2.1](../images/chapter02/fig2-1-budget-set.png)
 
-*The budget set. The budget set consists of all bundles that are affordable at the given prices and income.*
+*Figure 2.1 The budget set. The budget set consists of all bundles that are affordable at the given prices and income.*
 
 We can rearrange the budget line in equation (2.3) to give us the formula
 
@@ -82,7 +82,7 @@ Let us first consider changes in income. It is easy to see from equation (2.4) t
 
 ![Figure 2.2](../images/chapter02/fig2-2-income-shift.png)
 
-*Increasing income. An increase in income causes a parallel shift outward of the budget line.*
+*Figure 2.2 Increasing income. An increase in income causes a parallel shift outward of the budget line.*
 
 What about changes in prices? Let us first consider increasing price 1 while holding price 2 and income fixed. According to equation (2.4), increasing $p_1$ will not change the vertical intercept, but it will make the budget line steeper since $p_1/p_2$ will become larger.
 
@@ -90,7 +90,7 @@ Another way to see how the budget line changes is to use the trick described ear
 
 ![Figure 2.3](../images/chapter02/fig2-3-price-tilt.png)
 
-*Increasing price. If good 1 becomes more expensive, the budget line becomes steeper.*
+*Figure 2.3 Increasing price. If good 1 becomes more expensive, the budget line becomes steeper.*
 
 What happens to the budget line when we change the prices of good 1 and good 2 at the same time? Suppose for example that we double the prices of both goods 1 and 2. In this case both the horizontal and vertical intercepts shift inward by a factor of one-half, and therefore the budget line shifts inward by one-half as well. Multiplying both prices by two is just like dividing income by 2.
 
@@ -156,13 +156,13 @@ Suppose, for example, that good 1 were rationed so that no more than $\bar{x}_1$
 
 ![Figure 2.4](../images/chapter02/fig2-4-rationing.png)
 
-*Budget set with rationing. If good 1 is rationed, the section of the budget set beyond the rationed quantity will be lopped off.*
+*Figure 2.4 Budget set with rationing. If good 1 is rationed, the section of the budget set beyond the rationed quantity will be lopped off.*
 
 Sometimes taxes, subsidies, and rationing are combined. For example, we could consider a situation where a consumer could consume good 1 at a price of $p_1$ up to some level $\bar{x}_1$, and then had to pay a tax $t$ on all consumption in excess of $\bar{x}_1$. The budget set for this consumer is depicted in Figure 2.5. Here the budget line has a slope of $-p_1/p_2$ to the left of $\bar{x}_1$, and a slope of $-(p_1 + t)/p_2$ to the right of $\bar{x}_1$.
 
 ![Figure 2.5](../images/chapter02/fig2-5-two-tier-tax.png)
 
-*Taxing consumption greater than $\bar{x}_1$. In this budget set the consumer must pay a tax only on the consumption of good 1 that is in excess of $\bar{x}_1$, so the budget line becomes steeper to the right of $\bar{x}_1$.*
+*Figure 2.5 Taxing consumption greater than $\bar{x}_1$. In this budget set the consumer must pay a tax only on the consumption of good 1 that is in excess of $\bar{x}_1$, so the budget line becomes steeper to the right of $\bar{x}_1$.*
 
 ### EXAMPLE: The Food Stamp Program
 
@@ -184,7 +184,7 @@ If the household is allowed to buy $153 of food stamps for $25, then this repres
 
 ![Figure 2.6](../images/chapter02/fig2-6-food-stamps.png)
 
-*Food stamps. How the budget line is affected by the Food Stamp program. Part A shows the pre-1979 program and part B the post-1979 program.*
+*Figure 2.6 Food stamps. How the budget line is affected by the Food Stamp program. Part A shows the pre-1979 program and part B the post-1979 program.*
 
 These effects lead to the kind of “kink” depicted in Figure 2.6. Households with higher incomes had to pay more for their allotment of food stamps. Thus the slope of the budget line would become steeper as household income increased.
 

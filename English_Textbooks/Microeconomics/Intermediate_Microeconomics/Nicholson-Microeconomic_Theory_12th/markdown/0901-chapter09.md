@@ -199,11 +199,20 @@ These concepts can be defined technically as follows:
 
 **DEFINITION　Returns to scale.** If the production function is given by $q = f(k, l)$ and if all inputs are multiplied by the same positive constant $t$ (where $t > 1$), then we classify the *returns to scale* of the production function by
 
-| Effect on Output | Returns to Scale |
-| --- | --- |
-| $f(tk, tl) = tf(k, l) = tq$ | Constant |
-| $f(tk, tl) < tf(k, l) = tq$ | Decreasing |
-| $f(tk, tl) > tf(k, l) = tq$ | Increasing |
+![Table 9.1 Returns to Scale](../images/chapter9/table9-1-returns-to-scale.png)
+
+<!--
+\caption{Returns to Scale Classification}
+\label{tab:returns-to-scale}
+\begin{tabular}{ll}
+Effect on Output & Returns to Scale \\ \hline
+$f(tk,tl) = tf(k,l) = tq$ & Constant \\ \hline
+$f(tk,tl) < tf(k,l) = tq$ & Decreasing \\ \hline
+$f(tk,tl) > tf(k,l) = tq$ & Increasing
+\end{tabular}
+-->
+
+*Table 9.1　Returns to Scale Classification*
 
 In intuitive terms, if a proportionate increase in inputs increases output by the same proportion, the production function exhibits constant returns to scale. If output increases less than proportionately, the function exhibits diminishing returns to scale. And if output increases more than proportionately, there are increasing returns to scale. As we shall see, it is theoretically possible for a function to exhibit constant returns to scale for some levels of input usage and increasing or decreasing returns for other levels.[5] Often, however, economists refer to returns to scale of a production function with the implicit understanding that only a fairly narrow range of variation in input usage and the related level of output is being considered.
 
@@ -566,10 +575,19 @@ In this chapter we illustrated the ways in which economists conceptualize the pr
 
 Power Goat Lawn Company uses two sizes of mowers to cut lawns. The smaller mowers have a 22-inch deck. The larger ones combine two of the 22-inch decks in a single mower. For each size of mower, Power Goat has a different production function, given by the rows of the following table.
 
-| | Output per Hour (square feet) | Capital Input (# of 22″ mowers) | Labor Input |
-| --- | --- | --- | --- |
-| Small mowers | 5,000 | 1 | 1 |
-| Large mowers | 8,000 | 2 | 1 |
+![Table 9.2 Mower Production Functions](../images/chapter9/table9-2-mower-production-functions.png)
+
+<!--
+\caption{Mower Production Functions (Problem 9.1)}
+\label{tab:mower-production-functions}
+\begin{tabular}{lccc}
+& \shortstack{Output per Hour\\(square feet)} & \shortstack{Capital Input\\(\# of 22" mowers)} & Labor Input \\ \hline
+Small mowers & 5,000 & 1 & 1 \\ \hline
+Large mowers & 8,000 & 2 & 1
+\end{tabular}
+-->
+
+*Table 9.2　Mower Production Functions (Problem 9.1)*
 
 a. Graph the $q = 40{,}000$ square feet isoquant for the first production function. How much $k$ and $l$ would be used if these factors were combined without waste?
 

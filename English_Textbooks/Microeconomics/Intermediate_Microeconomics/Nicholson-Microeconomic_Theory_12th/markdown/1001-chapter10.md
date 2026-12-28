@@ -633,31 +633,45 @@ $$\begin{aligned}SC(3, 12, q, 80) &= 3\cdot 80 + 12\cdot q^2\cdot\frac{1}{80} = 
 
 which is just what we found before. We can also use Equation 10.65 to show how costs differ in the short and long run. Table 10.1 shows that, for output levels other than $q = 40$, short-run costs are larger than long-run costs and that this difference is proportionally larger the farther one gets from the output level for which $k = 80$ is optimal.
 
-**TABLE 10.1　DIFFERENCE BETWEEN SHORT-RUN AND LONG-RUN TOTAL COST, $k = 80$**
+![Table 10.1 Short-Run and Long-Run Total Cost](../images/chapter10/table10-1-short-long-run-total-cost.png)
 
-| $q$ | $C = 12q$ | $SC = 240 + 3q^2/20$ |
-| --- | --- | --- |
-| 10 | 120 | 255 |
-| 20 | 240 | 300 |
-| 30 | 360 | 375 |
-| 40 | 480 | 480 |
-| 50 | 600 | 615 |
-| 60 | 720 | 780 |
-| 70 | 840 | 975 |
-| 80 | 960 | 1,200 |
+<!--
+\caption{Difference between Short-Run and Long-Run Total Cost, $k = 80$}
+\label{tab:short-long-run-total-cost}
+\begin{tabular}{lcc}
+$q$ & $C = 12q$ & $SC = 240 + 3q^2/20$ \\ \hline
+10 & 120 & 255 \\ \hline
+20 & 240 & 300 \\ \hline
+30 & 360 & 375 \\ \hline
+40 & 480 & 480 \\ \hline
+50 & 600 & 615 \\ \hline
+60 & 720 & 780 \\ \hline
+70 & 840 & 975 \\ \hline
+80 & 960 & 1,200
+\end{tabular}
+-->
 
-**TABLE 10.2　UNIT COSTS IN THE LONG RUN AND THE SHORT RUN, $k = 80$**
+*Table 10.1　Difference between Short-Run and Long-Run Total Cost, $k = 80$*
 
-| $q$ | $AC$ | $MC$ | $SAC$ | $SMC$ |
-| --- | --- | --- | --- | --- |
-| 10 | 12 | 12 | 25.5 | 3 |
-| 20 | 12 | 12 | 15.0 | 6 |
-| 30 | 12 | 12 | 12.5 | 9 |
-| 40 | 12 | 12 | 12.0 | 12 |
-| 50 | 12 | 12 | 12.3 | 15 |
-| 60 | 12 | 12 | 13.0 | 18 |
-| 70 | 12 | 12 | 13.9 | 21 |
-| 80 | 12 | 12 | 15.0 | 24 |
+![Table 10.2 Unit Costs](../images/chapter10/table10-2-unit-costs.png)
+
+<!--
+\caption{Unit Costs in the Long Run and the Short Run, $k = 80$}
+\label{tab:unit-costs}
+\begin{tabular}{lcccc}
+$q$ & $AC$ & $MC$ & $SAC$ & $SMC$ \\ \hline
+10 & 12 & 12 & 25.5 & 3 \\ \hline
+20 & 12 & 12 & 15.0 & 6 \\ \hline
+30 & 12 & 12 & 12.5 & 9 \\ \hline
+40 & 12 & 12 & 12.0 & 12 \\ \hline
+50 & 12 & 12 & 12.3 & 15 \\ \hline
+60 & 12 & 12 & 13.0 & 18 \\ \hline
+70 & 12 & 12 & 13.9 & 21 \\ \hline
+80 & 12 & 12 & 15.0 & 24
+\end{tabular}
+-->
+
+*Table 10.2　Unit Costs in the Long Run and the Short Run, $k = 80$*
 
 It is also instructive to study differences between the long-run and short-run per-unit costs in this situation. Here $AC = MC = 12$. We can compute the short-run equivalents (when $k = 80$) as
 

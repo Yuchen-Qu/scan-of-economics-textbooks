@@ -16,7 +16,18 @@ In this case, we have a **dominant strategy**. There is one optimal choice of st
 
 ![Table 29.1](../images/chapter29/table29-1-payoff.png)
 
-*Table 29.1. A payoff matrix of a game.*
+<!--
+\caption{A payoff matrix of a game.}
+\label{tab:t29-1-payoff}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$1, 2$} & \multicolumn{1}{|c|}{$0, 1$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$2, 1$} & \multicolumn{1}{|c|}{$1, 0$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 29.1 A payoff matrix of a game.*
 
 If there is a dominant strategy for each player in some game, then we would predict that it would be the equilibrium outcome of the game. For a dominant strategy is a strategy that is best no matter what the other player does. In this example, we would expect an equilibrium outcome in which A plays bottom, receiving an equilibrium payoff of 2, and B plays left, receiving an equilibrium payoff of 1.
 
@@ -26,7 +37,18 @@ Dominant strategy equilibria are nice when they happen, but they don't happen al
 
 ![Table 29.2](../images/chapter29/table29-2-nash.png)
 
-*Table 29.2. A Nash equilibrium.*
+<!--
+\caption{A Nash equilibrium.}
+\label{tab:t29-2-nash}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$2, 1$} & \multicolumn{1}{|c|}{$0, 0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$1, 2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 29.2 A Nash equilibrium.*
 
 However, perhaps the dominant strategy equilibrium is too demanding. Rather than require that A's choice be optimal for *all* choices of B, we can just require that it be optimal for the *optimal* choices of B. For if B is a well-informed intelligent player, he will only want to choose optimal strategies. (Although, what is optimal for B will depend on A's choice as well!)
 
@@ -48,7 +70,18 @@ However, if we enlarge our definition of strategies, we can find a new sort of N
 
 ![Table 29.3](../images/chapter29/table29-3-no-nash.png)
 
-*Table 29.3. A game with no Nash equilibrium (in pure strategies).*
+<!--
+\caption{A game with no Nash equilibrium (in pure strategies).}
+\label{tab:t29-3-no-nash}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$0, -1$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$1, 0$} & \multicolumn{1}{|c|}{$-1, 3$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 29.3 A game with no Nash equilibrium (in pure strategies).*
 
 Another way to think about it is to allow the agents to *randomize* their strategies—to assign a probability to each choice and to play their choices according to those probabilities. For example, A might choose to play top 50 percent of the time and bottom 50 percent of the time, while B might choose to play left 50 percent of the time and right 50 percent of the time. This kind of strategy is called a **mixed strategy**.
 
@@ -78,7 +111,18 @@ Put yourself in the position of player A. If player B decides to deny committing
 
 ![Table 29.4](../images/chapter29/table29-4-prisoner-dilemma.png)
 
-*Table 29.4. The prisoner's dilemma.*
+<!--
+\caption{The prisoner's dilemma.}
+\label{tab:t29-4-prisoner-dilemma}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Confess & Deny \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Confess} & \multicolumn{1}{|c|}{$-3, -3$} & \multicolumn{1}{|c|}{$0, -6$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Deny} & \multicolumn{1}{|c|}{$-6, 0$} & \multicolumn{1}{|c|}{$-1, -1$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 29.4 The prisoner's dilemma.*
 
 The same thing goes for player B—he is better off confessing as well. Thus the unique Nash equilibrium for this game is for both players to confess. In fact, both players confessing is not only a Nash equilibrium, it is a dominant strategy equilibrium, since each player has the same optimal choice independent of the other player.
 
@@ -148,7 +192,18 @@ Let's describe a game like this. In the first round, player A gets to choose top
 
 ![Table 29.5](../images/chapter29/table29-5-sequential.png)
 
-*Table 29.5. The payoff matrix of a sequential game.*
+<!--
+\caption{The payoff matrix of a sequential game.}
+\label{tab:t29-5-sequential}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player B} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Player A} & \multicolumn{1}{c|}{Top} & \multicolumn{1}{|c|}{$1, 9$} & \multicolumn{1}{|c|}{$1, 9$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Bottom} & \multicolumn{1}{|c|}{$0, 0$} & \multicolumn{1}{|c|}{$2, 1$} \\ \cline{3-4}
+\end{tabular}
+-->
+
+*Table 29.5 The payoff matrix of a sequential game.*
 
 Note that when the game is presented in this form it has two Nash equilibria: (top, left) and (bottom, right). However, we'll show below that one of these equilibria isn't really reasonable. The payoff matrix hides the fact that one player gets to know what the other player has chosen before he makes his choice. In this case it is more useful to consider a diagram that illustrates the asymmetric nature of the game.
 
@@ -156,7 +211,7 @@ Figure 29.1 is a picture of the game in extensive form—a way to represent the 
 
 ![Figure 29.1](../images/chapter29/fig29-1-extensive.png)
 
-*Figure 29.1. Extensive form of the game. This way of depicting a game indicates the order in which the players move.*
+*Figure 29.1 Extensive form of the game. This way of depicting a game indicates the order in which the players move.*
 
 The way to analyze this game is to go to the end and work backward. Suppose that player A has already made his choice and we are sitting in one branch of the game tree. If player A has chosen top, then it doesn't matter what player B does, and the payoff is (1,9). If player A has chosen bottom, then the sensible thing for player B to do is to choose right, and the payoff is (2,1).
 
@@ -184,7 +239,7 @@ If the entrant decides to come in, then its payoff depends on whether the incumb
 
 ![Figure 29.2](../images/chapter29/fig29-2-entry-deterrence.png)
 
-*Figure 29.2. The new entry game. This figure depicts the entry game with the changed payoffs.*
+*Figure 29.2 The new entry game. This figure depicts the entry game with the changed payoffs.*
 
 Note that this is exactly the structure of the sequential game we studied earlier, and thus it has a structure identical to that depicted in Figure 29.1. The incumbent is player B, while the potential entrant is player A. The top strategy is to stay out, and the bottom strategy is to enter. The left strategy is to fight and the right strategy is not to fight. As we've seen in this game, the equilibrium outcome is for the potential entrant to enter and the incumbent not to fight.
 

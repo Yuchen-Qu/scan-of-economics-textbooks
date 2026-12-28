@@ -28,7 +28,7 @@ The Edgeworth box shown in Figure 32.1 can be used to illustrate these concepts 
 
 ![Figure 32.1](../images/chapter32/fig32-1-edgeworth-box.png)
 
-*An Edgeworth box. The width of the box measures the total amount of good 1 in the economy and the height measures the total amount of good 2. Person A's consumption choices are measured from the lower left-hand corner while person B's choices are measured from the upper right.*
+*Figure 32.1 An Edgeworth box. The width of the box measures the total amount of good 1 in the economy and the height measures the total amount of good 2. Person A's consumption choices are measured from the lower left-hand corner while person B's choices are measured from the upper right.*
 
 Note that the bundles in this box also indicate the amount of the goods that B can hold. If there are 10 units of good 1 and 20 units of good 2, then if A holds (7,12), B must be holding (3,8). We can depict how much A holds of good 1 by the distance along the horizontal axis from the origin in the lower left-hand corner of the box and the amount B holds of good 1 by measuring the distance along the horizontal axis from the upper right-hand corner. Similarly, distances along the vertical axes give the amounts of good 2 that A and B hold. Thus the points in this box give us both the bundles that A can hold and the bundles that B can hold—just measured from different origins. The points in the Edgeworth box can represent all feasible allocations in this simple economy.
 
@@ -56,7 +56,7 @@ An allocation such as this is known as a **Pareto efficient allocation**. The id
 
 ![Figure 32.2](../images/chapter32/fig32-2-contract-curve.png)
 
-*A Pareto efficient allocation. At a Pareto efficient allocation such as M, each person is on his highest possible indifference curve, given the indifference curve of the other person. The line connecting such points is known as the contract curve.*
+*Figure 32.2 A Pareto efficient allocation. At a Pareto efficient allocation such as M, each person is on his highest possible indifference curve, given the indifference curve of the other person. The line connecting such points is known as the contract curve.*
 
 A Pareto efficient allocation can be described as an allocation where:
 
@@ -91,7 +91,7 @@ Either way, we know how to analyze the consumer-choice problem in this framework
 
 ![Figure 32.3](../images/chapter32/fig32-3-gross-net-demand.png)
 
-*Gross demands and net demands. Gross demands are the amounts the person wants to consume; net demands are the amounts the person wants to purchase.*
+*Figure 32.3 Gross demands and net demands. Gross demands are the amounts the person wants to consume; net demands are the amounts the person wants to purchase.*
 
 As in Chapter 9 there are two relevant concepts of "demand" in this framework. The **gross demand** of agent A for good 1, say, is the total amount of good 1 that he wants at the going prices. The **net demand** of agent A for good 1 is the difference between this total demand and the initial endowment of good 1 that agent A holds. In the context of general equilibrium analysis, net demands are sometimes called **excess demands**. We will denote the excess demand of agent A for good 1 by $e_A^1$. By definition, if A's gross demand is $x_A^1$, and his endowment is $\omega_A^1$, we have
 
@@ -111,7 +111,7 @@ We know that if each agent is choosing the best bundle that he can afford, then 
 
 ![Figure 32.4](../images/chapter32/fig32-4-equilibrium-box.png)
 
-*Equilibrium in the Edgeworth box. In equilibrium, each person is choosing the most-preferred bundle in his budget set, and the choices exhaust the available supply.*
+*Figure 32.4 Equilibrium in the Edgeworth box. In equilibrium, each person is choosing the most-preferred bundle in his budget set, and the choices exhaust the available supply.*
 
 ## 32.5 The Algebra of Equilibrium
 
@@ -335,7 +335,7 @@ Thus, if agent A wants to choose the prices to offer to B that make A as well-of
 
 ![Figure 32.5](../images/chapter32/fig32-5-monopoly-box.png)
 
-*Monopoly in the Edgeworth box. A chooses the point on B's offer curve that gives her the highest utility.*
+*Figure 32.5 Monopoly in the Edgeworth box. A chooses the point on B's offer curve that gives her the highest utility.*
 
 This optimal choice will be characterized by a tangency condition as usual: A's indifference curve will be tangent to B's offer curve. If B's offer curve cut A's indifference curve, there would be some point on B's offer curve that A preferred—so we couldn't be at the optimal point for A.
 
@@ -351,7 +351,7 @@ The answer is depicted in Figure 32.6. Let us start at the initial endowment, *W
 
 ![Figure 32.6](../images/chapter32/fig32-6-discriminating-monopolist.png)
 
-*A perfectly discriminating monopolist. Person A chooses the point X on person B's indifference curve through the endowment that gives her the highest utility. Such a point must be Pareto efficient.*
+*Figure 32.6 A perfectly discriminating monopolist. Person A chooses the point X on person B's indifference curve through the endowment that gives her the highest utility. Such a point must be Pareto efficient.*
 
 It is easy to see that such a point must be Pareto efficient. Agent A will be as well-off as possible given B's indifference curve. At such a point, A has managed to extract all of B's consumer's surplus: B is no better off than he was at his endowment.
 
@@ -365,7 +365,7 @@ Let us pick a Pareto efficient allocation. Then we know that the set of allocati
 
 ![Figure 32.7](../images/chapter32/fig32-7-second-theorem.png)
 
-*The Second Theorem of Welfare Economics. When preferences are convex, a Pareto efficient allocation is an equilibrium for some set of prices.*
+*Figure 32.7 The Second Theorem of Welfare Economics. When preferences are convex, a Pareto efficient allocation is an equilibrium for some set of prices.*
 
 Suppose that the straight line represents the agents' budget sets. Then if each agent chooses the best bundle on his or her budget set, the resulting equilibrium will be the original Pareto efficient allocation.
 
@@ -375,7 +375,7 @@ Can the construction of such a budget line always be carried out? Unfortunately,
 
 ![Figure 32.8](../images/chapter32/fig32-8-nonconvex-efficient.png)
 
-*A Pareto efficient allocation that is not an equilibrium. It is possible to find Pareto efficient allocations such as X in this diagram that cannot be achieved by competitive markets if preferences are nonconvex.*
+*Figure 32.8 A Pareto efficient allocation that is not an equilibrium. It is possible to find Pareto efficient allocations such as X in this diagram that cannot be achieved by competitive markets if preferences are nonconvex.*
 
 The difference between Figure 32.7 and Figure 32.8 is that the preferences in Figure 32.7 are convex while the ones in Figure 32.8 are not. If the preferences of both agents are convex, then the common tangent will not intersect either indifference curve more than once, and everything will work out fine. This observation gives us the **Second Theorem of Welfare Economics**: if all agents have convex preferences, then there will always be a set of prices such that each Pareto efficient allocation is a market equilibrium for an appropriate assignment of endowments.
 

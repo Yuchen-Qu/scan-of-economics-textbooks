@@ -265,7 +265,7 @@ However, if we look at the plot of this curve in Figure 36.1, we see that it has
 
 ![Figure 36.1](../images/chapter36/fig36-1-network-externalities.png)
 
-*Network externalities. The demand is given by the curved hump, the supply by the horizontal line. Note that there are three intersections where demand equals supply.*
+*Figure 36.1 Network externalities. The demand is given by the curved hump, the supply by the horizontal line. Note that there are three intersections where demand equals supply.*
 
 Now that we understand the demand side of the market, let's look at the supply side. To keep things simple, let us suppose that the good can be provided by a constant returns to scale technology. As we've seen, this means that the supply curve is a flat line at price equals average cost.
 
@@ -289,7 +289,7 @@ We are now left with two possible stable equilibria; how can we tell which is li
 
 ![Figure 36.2](../images/chapter36/fig36-2-cost-adjustment-network.png)
 
-*Cost adjustment and network externalities. When the cost is high, the only equilibrium implies a market of size zero. As the cost goes down, other equilibria become possible.*
+*Figure 36.2 Cost adjustment and network externalities. When the cost is high, the only equilibrium implies a market of size zero. As the cost goes down, other equilibria become possible.*
 
 Now add some noise to the system. Think of perturbing the number of people connected to the network around the equilibrium point of $n^* = 0$. These perturbations could be random, or they could be part of business strategies such as initial discounts or other promotions. As the cost gets smaller and smaller, it becomes increasingly likely that one of these perturbations will kick the system up past the unstable equilibrium. When this happens, the dynamic adjustment will push the system up to the high-level equilibrium.
 
@@ -297,7 +297,7 @@ A possible path for the number of consumers of the good is depicted in Figure 36
 
 ![Figure 36.3](../images/chapter36/fig36-3-adjustment-equilibrium.png)
 
-*Possible adjustment to equilibrium. The number of users connected to the network is initially small, and increases only gradually as costs fall. When a critical mass is reached, the network growth takes off dramatically.*
+*Figure 36.3 Possible adjustment to equilibrium. The number of users connected to the network is initially small, and increases only gradually as costs fall. When a critical mass is reached, the network growth takes off dramatically.*
 
 It starts out at essentially zero, with a few small perturbations over time. The cost decreases, and at some point we reach a critical mass that kicks us up past the low-level equilibrium and the system then zooms up to the high-level equilibrium.
 
@@ -305,7 +305,7 @@ A real-life example of this kind of adjustment is the market for fax machines. F
 
 ![Figure 36.4](../images/chapter36/fig36-4-fax-market.png)
 
-*Fax market. The demand for fax machines was small for a long time since so few people used them. During the mid-eighties the price fell significantly and the demand suddenly exploded.*
+*Figure 36.4 Fax market. The demand for fax machines was small for a long time since so few people used them. During the mid-eighties the price fell significantly and the demand suddenly exploded.*
 
 ### EXAMPLE: Network Externalities in Computer Software
 
@@ -395,7 +395,7 @@ The first thing we observe is that there is always an equilibrium at $n_1 = n_2 
 
 ![Figure 36.5](../images/chapter36/fig36-5-two-sided-market.png)
 
-*Equilibrium in a two-sided market. In general there will be three equilibria in a two-sided market.*
+*Figure 36.5 Equilibrium in a two-sided market. In general there will be three equilibria in a two-sided market.*
 
 The challenge facing a supplier is how to get to the high-level equilibrium. One strategy, mentioned above, is to subsidize the production of one of the goods. Selling one good below cost can make sense if it leads to a larger market and more profits for other goods you sell.
 

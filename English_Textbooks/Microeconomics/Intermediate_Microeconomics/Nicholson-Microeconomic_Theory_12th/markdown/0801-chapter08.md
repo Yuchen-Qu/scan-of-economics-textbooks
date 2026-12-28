@@ -55,6 +55,17 @@ The Prisoners' Dilemma (and games like it) can be summarized by the matrix shown
 
 ![Figure 8.1](../images/chapter8/fig8-1-normal-form-prisoners-dilemma.png)
 
+<!--
+\caption{Normal Form for the Prisoners' Dilemma}
+\label{tab:normal-form-prisoners-dilemma}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Suspect 2} \\
+ & & Fink & Silent \\ \cline{3-4}
+\multirow{2}{*}{Suspect 1} & \multicolumn{1}{c|}{Fink} & \multicolumn{1}{|c|}{$U_1=1,\ U_2=1$} & \multicolumn{1}{|c|}{$U_1=3,\ U_2=0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Silent} & \multicolumn{1}{|c|}{$U_1=0,\ U_2=3$} & \multicolumn{1}{|c|}{$U_1=2,\ U_2=2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
 *Figure 8.1　Normal Form for the Prisoners' Dilemma*
 
 *Two suspects simultaneously choose to fink or be silent. Rows refer to player 1's actions and columns refer to player 2's. Each box is an outcome; the first entry is player 1's payoff and the second is player 2's in that outcome.*
@@ -117,6 +128,17 @@ A quick way to find the Nash equilibria of a game is to underline best-response 
 
 ![Figure 8.2](../images/chapter8/fig8-2-underlining-procedure-prisoners-dilemma.png)
 
+<!--
+\caption{Underlining Procedure in the Prisoners' Dilemma}
+\label{tab:underlining-procedure-prisoners-dilemma}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Suspect 2} \\
+ & & Fink & Silent \\ \cline{3-4}
+\multirow{2}{*}{Suspect 1} & \multicolumn{1}{c|}{Fink} & \multicolumn{1}{|c|}{$\underline{U_1=1},\ \underline{U_2=1}$} & \multicolumn{1}{|c|}{$\underline{U_1=3},\ U_2=0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Silent} & \multicolumn{1}{|c|}{$U_1=0,\ \underline{U_2=3}$} & \multicolumn{1}{|c|}{$U_1=2,\ U_2=2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
 *Figure 8.2　Underlining Procedure in the Prisoners' Dilemma*
 
 *The first step is to underline player 1's best responses. Player 1 prefers to fink if 2 finks, so we underline $U_1 = 1$ in the upper left box. Player 1 prefers to fink if 2 is silent, so we underline $U_1 = 3$ in the upper right box. The next step is to underline player 2's best responses. Player 2 prefers to fink if 1 finks, so we underline $U_2 = 1$ in the upper left box. Player 2 prefers to fink if 1 is silent, so we underline $U_2 = 3$ in the lower left box. The final step is to circle any box with both payoffs underlined, here showing the Nash equilibrium involves both finking.*
@@ -141,6 +163,17 @@ The famous Battle of the Sexes game is another example that illustrates the conc
 
 ![Figure 8.3](../images/chapter8/fig8-3-normal-form-battle-of-the-sexes.png)
 
+<!--
+\caption{Normal Form for the Battle of the Sexes}
+\label{tab:normal-form-battle-of-the-sexes}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{\shortstack{Player 2\\ (Husband)}} \\
+ & & Ballet & Boxing \\ \cline{3-4}
+\multirow{2}{*}{\shortstack{Player 1\\ (Wife)}} & \multicolumn{1}{c|}{Ballet} & \multicolumn{1}{|c|}{$2,1$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Boxing} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$1,2$} \\ \cline{3-4}
+\end{tabular}
+-->
+
 *Figure 8.3　Normal Form for the Battle of the Sexes*
 
 *The wife and husband simultaneously choose which event, ballet or boxing, to show up to. They obtain 0 payoff if they do not end up coordinating.*
@@ -155,6 +188,17 @@ Figure 8.4 applies the underlining procedure, used to find Nash equilibria quick
 
 ![Figure 8.4](../images/chapter8/fig8-4-underlining-procedure-battle-of-the-sexes.png)
 
+<!--
+\caption{Underlining Procedure in the Battle of the Sexes}
+\label{tab:underlining-procedure-battle-of-the-sexes}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{\shortstack{Player 2\\ (Husband)}} \\
+ & & Ballet & Boxing \\ \cline{3-4}
+\multirow{2}{*}{\shortstack{Player 1\\ (Wife)}} & \multicolumn{1}{c|}{Ballet} & \multicolumn{1}{|c|}{$\underline{2},\ \underline{1}$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Boxing} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$\underline{1},\ \underline{2}$} \\ \cline{3-4}
+\end{tabular}
+-->
+
 *Figure 8.4　Underlining Procedure in the Battle of the Sexes*
 
 *The underlining procedure yields two Nash equilibria in pure strategies: both go to ballet and both go to boxing.*
@@ -166,6 +210,30 @@ Example 8.1 provides additional practice in finding Nash equilibria in a more co
 Rock, Paper, Scissors is a children's game in which the two players simultaneously display one of three hand symbols. Figure 8.5 presents the normal form. The zero payoffs along the diagonal show that if players adopt the same strategy then no payments are made. In other cases, the payoffs indicate a \$1 payment from loser to winner under the usual hierarchy (rock breaks scissors, scissors cut paper, paper covers rock).
 
 ![Figure 8.5](../images/chapter8/fig8-5-rock-paper-scissors.png)
+
+<!--
+\caption{Rock, Paper, Scissors (Normal Form)}
+\label{tab:rock-paper-scissors-normal}
+\begin{tabular}{ccccc}
+ & & \multicolumn{3}{c}{Player 2} \\
+ & & Rock & Paper & Scissors \\ \cline{3-5}
+\multirow{3}{*}{Player 1} & \multicolumn{1}{c|}{Rock} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$-1,1$} & \multicolumn{1}{|c|}{$1,-1$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{Paper} & \multicolumn{1}{|c|}{$1,-1$} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$-1,1$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{Scissors} & \multicolumn{1}{|c|}{$-1,1$} & \multicolumn{1}{|c|}{$1,-1$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-5}
+\end{tabular}
+-->
+
+<!--
+\caption{Rock, Paper, Scissors (Underlining Procedure)}
+\label{tab:rock-paper-scissors-underlining}
+\begin{tabular}{ccccc}
+ & & \multicolumn{3}{c}{Player 2} \\
+ & & Rock & Paper & Scissors \\ \cline{3-5}
+\multirow{3}{*}{Player 1} & \multicolumn{1}{c|}{Rock} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$-1,\ \underline{1}$} & \multicolumn{1}{|c|}{$\underline{1},\ -1$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{Paper} & \multicolumn{1}{|c|}{$\underline{1},\ -1$} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$-1,\ \underline{1}$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{Scissors} & \multicolumn{1}{|c|}{$-1,\ \underline{1}$} & \multicolumn{1}{|c|}{$\underline{1},\ -1$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-5}
+\end{tabular}
+-->
 
 *Figure 8.5　Rock, Paper, Scissors*
 
@@ -350,20 +418,38 @@ To illustrate the new concepts raised by sequential games—and, in particular, 
 
 Consider the Battle of the Sexes game analyzed previously with all the same actions and payoffs, but now change the timing of moves. Rather than the wife and husband making a simultaneous choice, the wife moves first, choosing ballet or boxing; the husband observes this choice (say, the wife calls him from her chosen location), and then the husband makes his choice. The wife's possible strategies have not changed: She can choose the simple actions ballet or boxing (or perhaps a mixed strategy involving both actions, although this will not be a relevant consideration in the sequential game). The husband's set of possible strategies has expanded. For each of the wife's two actions, he can choose one of two actions; therefore, he has four possible strategies, which are listed in Table 8.1.
 
-**TABLE 8.1　HUSBAND'S CONTINGENT STRATEGIES**
+![Table 8.1 Husband's Contingent Strategies](../images/chapter8/table8-1-contingent-strategies.png)
 
-| Contingent Strategy | Written in Conditional Format |
-|---|---|
-| Always go to the ballet | (ballet \| ballet, ballet \| boxing) |
-| Follow his wife | (ballet \| ballet, boxing \| boxing) |
-| Do the opposite | (boxing \| ballet, ballet \| boxing) |
-| Always go to boxing | (boxing \| ballet, boxing \| boxing) |
+<!--
+\caption{Husband's Contingent Strategies}
+\label{tab:contingent-strategies}
+\begin{tabular}{ll}
+Contingent Strategy & Written in Conditional Format \\ \hline
+Always go to the ballet & (ballet $\mid$ ballet, ballet $\mid$ boxing) \\ \hline
+Follow his wife & (ballet $\mid$ ballet, boxing $\mid$ boxing) \\ \hline
+Do the opposite & (boxing $\mid$ ballet, ballet $\mid$ boxing) \\ \hline
+Always go to boxing & (boxing $\mid$ ballet, boxing $\mid$ boxing)
+\end{tabular}
+-->
+
+*Table 8.1　Husband's Contingent Strategies*
 
 The vertical bar in the husband's strategies means "conditional on" and thus, for example, "boxing \| ballet" should be read as "the husband chooses boxing conditional on the wife's choosing ballet."
 
 Given that the husband has four pure strategies rather than just two, the normal form (given in Figure 8.8) must now be expanded to eight boxes. Roughly speaking, the normal form is twice as complicated as that for the simultaneous version of the game in Figure 8.2. This motivates a new way to represent games, called the extensive form, which is especially convenient for sequential games.
 
 ![Figure 8.8](../images/chapter8/fig8-8-normal-form-sequential-bos.png)
+
+<!--
+\caption{Normal Form for the Sequential Battle of the Sexes}
+\label{tab:normal-form-sequential-bos}
+\begin{tabular}{cccccc}
+ & & \multicolumn{4}{c}{Husband} \\
+ & & \shortstack{(Ballet $\mid$ Ballet\\Ballet $\mid$ Boxing)} & \shortstack{(Ballet $\mid$ Ballet\\Boxing $\mid$ Boxing)} & \shortstack{(Boxing $\mid$ Ballet\\Ballet $\mid$ Boxing)} & \shortstack{(Boxing $\mid$ Ballet\\Boxing $\mid$ Boxing)} \\ \cline{3-6}
+\multirow{2}{*}{Wife} & \multicolumn{1}{c|}{Ballet} & \multicolumn{1}{|c|}{$2,1$} & \multicolumn{1}{|c|}{$2,1$} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-6}
+ & \multicolumn{1}{c|}{Boxing} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$1,2$} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$1,2$} \\ \cline{3-6}
+\end{tabular}
+-->
 
 *Figure 8.8　Normal Form for the Sequential Battle of the Sexes*
 
@@ -509,6 +595,17 @@ Because player 1 observes his type $t$ before moving, his strategy can be condit
 Figure 8.13 provides a simple example of a simultaneous Bayesian game. Each player chooses one of two actions. All payoffs are known except for player 1's payoff when 1 chooses up and 2 chooses left. Player 1's payoff in outcome (up, left) is identified as his type, $t$. There are two possible values for player 1's type, $t = 6$ and $t = 0$, each occurring with equal probability. Player 1 knows his type before moving. Player 2's beliefs are that each type has probability $1/2$. The extensive form is drawn in Figure 8.14.
 
 ![Figure 8.13](../images/chapter8/fig8-13-simple-game-incomplete-information.png)
+
+<!--
+\caption{Simple Game of Incomplete Information}
+\label{tab:simple-game-incomplete-information}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Player 2} \\
+ & & Left & Right \\ \cline{3-4}
+\multirow{2}{*}{Player 1} & \multicolumn{1}{c|}{Up} & \multicolumn{1}{|c|}{$t,2$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Down} & \multicolumn{1}{|c|}{$2,0$} & \multicolumn{1}{|c|}{$2,4$} \\ \cline{3-4}
+\end{tabular}
+-->
 
 *Figure 8.13　Simple Game of Incomplete Information*
 
@@ -818,6 +915,18 @@ Consider the following game:
 
 ![Problem 8.1 Payoff Matrix](../images/chapter8/fig8-p81-matrix.png)
 
+<!--
+\caption{Problem 8.1 Payoff Matrix}
+\label{tab:problem-8-1-matrix}
+\begin{tabular}{ccccc}
+ & & \multicolumn{3}{c}{Player 2} \\
+ & & D & E & F \\ \cline{3-5}
+\multirow{3}{*}{Player 1} & \multicolumn{1}{c|}{A} & \multicolumn{1}{|c|}{$7,6$} & \multicolumn{1}{|c|}{$5,8$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{B} & \multicolumn{1}{|c|}{$5,8$} & \multicolumn{1}{|c|}{$7,6$} & \multicolumn{1}{|c|}{$1,1$} \\ \cline{3-5}
+ & \multicolumn{1}{c|}{C} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$1,1$} & \multicolumn{1}{|c|}{$4,4$} \\ \cline{3-5}
+\end{tabular}
+-->
+
 *Problem 8.1　Payoff Matrix*
 
 a. Find the pure-strategy Nash equilibria (if any).
@@ -834,6 +943,17 @@ The mixed-strategy Nash equilibrium in the Battle of the Sexes in Figure 8.3 may
 
 ![Problem 8.2 Payoff Matrix](../images/chapter8/fig8-p82-bos-k-matrix.png)
 
+<!--
+\caption{Problem 8.2 Battle of the Sexes with Payoff Parameter $K$}
+\label{tab:problem-8-2-bos-k-matrix}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{\shortstack{Player 2\\ (Husband)}} \\
+ & & Ballet & Boxing \\ \cline{3-4}
+\multirow{2}{*}{\shortstack{Player 1\\ (Wife)}} & \multicolumn{1}{c|}{Ballet} & \multicolumn{1}{|c|}{$K,1$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Boxing} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$1,K$} \\ \cline{3-4}
+\end{tabular}
+-->
+
 *Problem 8.2　Battle of the Sexes with Payoff Parameter $K$*
 
 where $K \geq 1$. Show how the mixed-strategy Nash equilibrium depends on the value of $K$.
@@ -843,6 +963,17 @@ where $K \geq 1$. Show how the mixed-strategy Nash equilibrium depends on the va
 The game of Chicken is played by two macho teens who speed toward each other on a single-lane road. The first to veer off is branded the chicken, whereas the one who does not veer gains peer-group esteem. Of course, if neither veers, both die in the resulting crash. Payoffs to the Chicken game are provided in the following table.
 
 ![Problem 8.3 Chicken Game Payoff Matrix](../images/chapter8/fig8-p83-chicken-matrix.png)
+
+<!--
+\caption{Problem 8.3 Chicken Game Payoff Matrix}
+\label{tab:problem-8-3-chicken-matrix}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Teen 2} \\
+ & & Veer & \shortstack{Does not\\veer} \\ \cline{3-4}
+\multirow{2}{*}{Teen 1} & \multicolumn{1}{c|}{Veer} & \multicolumn{1}{|c|}{$2,2$} & \multicolumn{1}{|c|}{$1,3$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{\shortstack{Does not\\veer}} & \multicolumn{1}{|c|}{$3,1$} & \multicolumn{1}{|c|}{$0,0$} \\ \cline{3-4}
+\end{tabular}
+-->
 
 *Problem 8.3　Chicken Game Payoff Matrix*
 
@@ -887,6 +1018,17 @@ c. Show that the more males there are, the less likely it is in the equilibrium 
 The following game is a version of the Prisoners’ Dilemma, but the payoffs are slightly different than in Figure 8.1.
 
 ![Problem 8.6 Prisoners' Dilemma Payoff Matrix](../images/chapter8/fig8-p86-pd-matrix.png)
+
+<!--
+\caption{Problem 8.6 Prisoners' Dilemma Payoff Matrix}
+\label{tab:problem-8-6-pd-matrix}
+\begin{tabular}{cccc}
+ & & \multicolumn{2}{c}{Suspect 2} \\
+ & & Fink & Silent \\ \cline{3-4}
+\multirow{2}{*}{Suspect 1} & \multicolumn{1}{c|}{Fink} & \multicolumn{1}{|c|}{$0,0$} & \multicolumn{1}{|c|}{$3,-1$} \\ \cline{3-4}
+ & \multicolumn{1}{c|}{Silent} & \multicolumn{1}{|c|}{$-1,3$} & \multicolumn{1}{|c|}{$1,1$} \\ \cline{3-4}
+\end{tabular}
+-->
 
 *Problem 8.6　Prisoners’ Dilemma Payoff Matrix*
 

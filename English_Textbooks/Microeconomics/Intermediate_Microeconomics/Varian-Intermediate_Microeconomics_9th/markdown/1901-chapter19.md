@@ -28,7 +28,7 @@ Of course, the concept of a production function applies equally well if there ar
 
 ![Figure 19.1](../images/chapter19/fig19-1-production-set.png)
 
-*A production set. Here is a possible shape for a production set.*
+*Figure 19.1 A production set. Here is a possible shape for a production set.*
 
 In the two-input case there is a convenient way to depict production relations known as the **isoquant**. An isoquant is the set of all possible combinations of inputs 1 and 2 that are just sufficient to produce a given amount of output.
 
@@ -46,7 +46,7 @@ The isoquants look like those depicted in Figure 19.2. Note that these isoquants
 
 ![Figure 19.2](../images/chapter19/fig19-2-fixed-proportions.png)
 
-*Fixed proportions. Isoquants for the case of fixed proportions.*
+*Figure 19.2 Fixed proportions. Isoquants for the case of fixed proportions.*
 
 ### Perfect Substitutes
 
@@ -54,7 +54,7 @@ Suppose now that we are producing homework and the inputs are red pencils and bl
 
 ![Figure 19.3](../images/chapter19/fig19-3-perfect-substitutes.png)
 
-*Perfect substitutes. Isoquants for the case of perfect substitutes.*
+*Figure 19.3 Perfect substitutes. Isoquants for the case of perfect substitutes.*
 
 ### Cobb-Douglas
 
@@ -76,7 +76,7 @@ This is depicted in Figure 19.4. By choosing the level at which you operate each
 
 ![Figure 19.4](../images/chapter19/fig19-4-convexity.png)
 
-*Convexity. If you can operate production activities independently, then weighted averages of production plans will also be feasible. Thus the isoquants will have a convex shape.*
+*Figure 19.4 Convexity. If you can operate production activities independently, then weighted averages of production plans will also be feasible. Thus the isoquants will have a convex shape.*
 
 In this kind of technology, where you can scale the production process up and down easily and where separate production processes don't interfere with each other, convexity is a very natural assumption.
 
@@ -142,7 +142,7 @@ Let's suppose that factor 2, say, is fixed at $\bar{x}_2$ in the short run. Then
 
 ![Figure 19.5](../images/chapter19/fig19-5-short-run-production-function.png)
 
-*Production function. This is a possible shape for a short-run production function.*
+*Figure 19.5 Production function. This is a possible shape for a short-run production function.*
 
 Note that we have drawn the short-run production function as getting flatter and flatter as the amount of factor 1 increases. This is just the law of diminishing marginal product in action again. Of course, it can easily happen that there is an initial region of increasing marginal returns where the marginal product of factor 1 increases as we add more of it. In the case of the farmer adding labor, it might be that the first few workers added increase output more and more because they would be able to divide up jobs efficiently, and so on. But given the fixed amount of land, eventually the marginal product of labor will decline.
 

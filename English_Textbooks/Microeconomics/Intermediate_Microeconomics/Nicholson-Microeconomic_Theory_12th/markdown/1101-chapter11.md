@@ -149,15 +149,20 @@ As long as the demand curve facing the firm is negatively sloped, $e_{q,p} < 0$ 
 
 The relationship between marginal revenue and elasticity is summarized by Table 11.1.
 
-**Table 11.1　Relationship between Elasticity and Marginal Revenue**
+![Table 11.1 Relationship between Elasticity and Marginal Revenue](../images/chapter11/table11-1-elasticity-marginal-revenue.png)
 
-| $e_{q,p}$ | $MR$ |
-| ---
+<!--
+\caption{Relationship between Elasticity and Marginal Revenue}
+\label{tab:elasticity-marginal-revenue}
+\begin{tabular}{cc}
+$e_{q,p}$ & $MR$ \\ \hline
+$e_{q,p} < -1$ & $MR > 0$ \\ \hline
+$e_{q,p} = -1$ & $MR = 0$ \\ \hline
+$e_{q,p} > -1$ & $MR < 0$
+\end{tabular}
+-->
 
- | --- |
-| $e_{q,p} < -1$ | $MR > 0$ |
-| $e_{q,p} = -1$ | $MR = 0$ |
-| $e_{q,p} > -1$ | $MR < 0$ |
+*Table 11.1　Relationship between Elasticity and Marginal Revenue*
 
 ### 11.3.2 Price–marginal cost markup
 

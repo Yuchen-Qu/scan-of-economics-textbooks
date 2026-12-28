@@ -783,11 +783,7 @@ c. Use the expenditure function calculated in part (b) to compute the compensate
 
 Over a 3-year period, an individual exhibits the following consumption behavior:
 
-| | $p_x$ | $p_y$ | $x$ | $y$ |
-| --- | --- | --- | --- | --- |
-| Year 1 | 3 | 3 | 7 | 4 |
-| Year 2 | 4 | 2 | 6 | 6 |
-| Year 3 | 5 | 1 | 7 | 3 |
+![Consumption behavior over three years](../images/chapter5/table5-6-consumption-revealed-preference.png)
 
 Is this behavior consistent with the principles of revealed preference theory?
 

@@ -46,7 +46,7 @@ The two cases are depicted in Figure 16.1. In these two special cases the determ
 
 ![Figure 16.1](../images/chapter16/fig16-1-special-cases-equilibrium.png)
 
-*Special cases of equilibrium. Case A shows a vertical supply curve where the equilibrium price is determined solely by the demand curve. Case B depicts a horizontal supply curve where the equilibrium price is determined solely by the supply curve.*
+*Figure 16.1 Special cases of equilibrium. Case A shows a vertical supply curve where the equilibrium price is determined solely by the demand curve. Case B depicts a horizontal supply curve where the equilibrium price is determined solely by the supply curve.*
 
 ## 16.4 Inverse Demand and Supply Curves
 
@@ -118,7 +118,7 @@ which clearly has the same solution as the original demand equals supply conditi
 
 ![Figure 16.2](../images/chapter16/fig16-2-shifting-both-curves.png)
 
-*Shifting both curves. Both demand and supply curves shift to the left by the same amount, which implies the equilibrium price will remain unchanged.*
+*Figure 16.2 Shifting both curves. Both demand and supply curves shift to the left by the same amount, which implies the equilibrium price will remain unchanged.*
 
 ## 16.6 Taxes
 
@@ -178,7 +178,7 @@ Finally, we consider the geometry of the situation. This is most easily seen by 
 
 ![Figure 16.3](../images/chapter16/fig16-3-imposition-of-tax.png)
 
-*The imposition of a tax. In order to study the impact of a tax, we can either shift the demand curve down, as in panel A, or shift the supply curve up, as in panel B. The equilibrium prices paid by the demanders and received by the suppliers will be the same either way.*
+*Figure 16.3 The imposition of a tax. In order to study the impact of a tax, we can either shift the demand curve down, as in panel A, or shift the supply curve up, as in panel B. The equilibrium prices paid by the demanders and received by the suppliers will be the same either way.*
 
 From this diagram we can easily see the qualitative effects of the tax. The quantity sold must decrease, the price paid by the demanders must go up, and the price received by the suppliers must go down.
 
@@ -186,7 +186,7 @@ Figure 16.4 depicts another way to determine the impact of a tax. Think about th
 
 ![Figure 16.4](../images/chapter16/fig16-4-tax-line-segment.png)
 
-*Another way to determine the impact of a tax. Slide the line segment along the supply curve until it hits the demand curve.*
+*Figure 16.4 Another way to determine the impact of a tax. Slide the line segment along the supply curve until it hits the demand curve.*
 
 ### EXAMPLE: Taxation with Linear Demand and Supply
 
@@ -232,11 +232,11 @@ Now that we understand the special cases, we can examine the in-between case whe
 
 ![Figure 16.5](../images/chapter16/fig16-5-special-cases-taxation.png)
 
-*Special cases of taxation. (A) In the case of a perfectly elastic supply curve the tax gets completely passed along to the consumers. (B) In the case of a perfectly inelastic supply none of the tax gets passed along.*
+*Figure 16.5 Special cases of taxation. (A) In the case of a perfectly elastic supply curve the tax gets completely passed along to the consumers. (B) In the case of a perfectly inelastic supply none of the tax gets passed along.*
 
 ![Figure 16.6](../images/chapter16/fig16-6-passing-along-tax.png)
 
-*Passing along a tax. (A) If the supply curve is nearly horizontal, much of the tax can be passed along. (B) If it is nearly vertical, very little of the tax can be passed along.*
+*Figure 16.6 Passing along a tax. (A) If the supply curve is nearly horizontal, much of the tax can be passed along. (B) If it is nearly vertical, very little of the tax can be passed along.*
 
 ## 16.8 The Deadweight Loss of a Tax
 
@@ -248,7 +248,7 @@ Output has been decreased by this tax, and we can use the tools of consumers' an
 
 ![Figure 16.7](../images/chapter16/fig16-7-deadweight-loss-tax.png)
 
-*The deadweight loss of a tax. The area $B + D$ measures the deadweight loss of the tax.*
+*Figure 16.7 The deadweight loss of a tax. The area $B + D$ measures the deadweight loss of the tax.*
 
 Since we're after an expression for the social cost of the tax, it seems sensible to add the areas $A+B$ and $C+D$ to each other to get the total loss to the consumers and to the producers of the good in question. However, we've still left out one party—namely, the government.
 
@@ -334,7 +334,7 @@ which means that $t_l > t_b$. So if the tax bracket of lenders is greater than t
 
 ![Figure 16.8](../images/chapter16/fig16-8-loan-market-equilibrium.png)
 
-*Equilibrium in the loan market. If borrowers and lenders are in the same tax bracket, the after-tax interest rate and the amount borrowed are unchanged.*
+*Figure 16.8 Equilibrium in the loan market. If borrowers and lenders are in the same tax bracket, the after-tax interest rate and the amount borrowed are unchanged.*
 
 ### EXAMPLE: Food Subsidies
 
@@ -382,7 +382,7 @@ What would happen if there were an allocation of the good where the marginal rat
 
 ![Figure 16.9](../images/chapter16/fig16-9-pareto-efficiency.png)
 
-*Pareto efficiency. The competitive market determines a Pareto efficient amount of output because at $q^*$ the price that someone is willing to pay to buy an extra unit of the good is equal to the price that someone must be paid to sell an extra unit of the good.*
+*Figure 16.9 Pareto efficiency. The competitive market determines a Pareto efficient amount of output because at $q^*$ the price that someone is willing to pay to buy an extra unit of the good is equal to the price that someone must be paid to sell an extra unit of the good.*
 
 ### EXAMPLE: Waiting in Line
 

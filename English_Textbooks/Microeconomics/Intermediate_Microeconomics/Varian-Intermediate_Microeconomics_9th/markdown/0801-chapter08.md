@@ -24,7 +24,7 @@ This “pivot-shift” operation gives us a convenient way to decompose the chan
 
 ![Figure 8.1](../images/chapter08/fig8-1-pivot-and-shift.png)
 
-*Pivot and shift. When the price of good 1 changes and income stays fixed, the budget line pivots around the vertical axis. We will view this adjustment as occurring in two stages: first pivot the budget line around the original choice, and then shift this line outward to the new demanded bundle.*
+*Figure 8.1 Pivot and shift. When the price of good 1 changes and income stays fixed, the budget line pivots around the vertical axis. We will view this adjustment as occurring in two stages: first pivot the budget line around the original choice, and then shift this line outward to the new demanded bundle.*
 
 What are the economic meanings of the pivoted and the shifted budget lines? Let us first consider the pivoted line. Here we have a budget line with the same slope and thus the same relative prices as the final budget line. However, the money income associated with this budget line is different, since the vertical intercept is different. Since the original consumption bundle $(x_1, x_2)$ lies on the pivoted budget line, that consumption bundle is just affordable. The purchasing power of the consumer has remained constant in the sense that the original bundle of goods is just affordable at the new pivoted line.
 
@@ -66,7 +66,7 @@ The substitution effect is sometimes called the change in **compensated demand.*
 
 ![Figure 8.2](../images/chapter08/fig8-2-substitution-and-income-effect.png)
 
-*Substitution effect and income effect. The pivot gives the substitution effect, and the shift gives the income effect.*
+*Figure 8.2 Substitution effect and income effect. The pivot gives the substitution effect, and the shift gives the income effect.*
 
 ### EXAMPLE: Calculating the Substitution Effect
 
@@ -172,7 +172,7 @@ This is illustrated graphically in Figure 8.3. Here we illustrate the usual pivo
 
 ![Figure 8.3](../images/chapter08/fig8-3-inferior-goods.png)
 
-*Inferior goods. Panel A shows a good that is inferior enough to cause the Giffen case. Panel B shows a good that is inferior, but the effect is not strong enough to create a Giffen good.*
+*Figure 8.3 Inferior goods. Panel A shows a good that is inferior enough to cause the Giffen case. Panel B shows a good that is inferior, but the effect is not strong enough to create a Giffen good.*
 
 ## 8.5 Rates of Change
 
@@ -255,17 +255,17 @@ What about the case of perfect substitutes, illustrated in Figure 8.5? Here when
 
 ![Figure 8.4](../images/chapter08/fig8-4-perfect-complements.png)
 
-*Perfect complements. Slutsky decomposition with perfect complements.*
+*Figure 8.4 Perfect complements. Slutsky decomposition with perfect complements.*
 
 ![Figure 8.5](../images/chapter08/fig8-5-perfect-substitutes.png)
 
-*Perfect substitutes. Slutsky decomposition with perfect substitutes.*
+*Figure 8.5 Perfect substitutes. Slutsky decomposition with perfect substitutes.*
 
 As a third example, let us consider the case of quasilinear preferences. This situation is somewhat peculiar. We have already seen that a shift in income causes no change in demand for good 1 when preferences are quasilinear. This means that the entire change in demand for good 1 is due to the substitution effect, and that the income effect is zero, as illustrated in Figure 8.6.
 
 ![Figure 8.6](../images/chapter08/fig8-6-quasilinear.png)
 
-*Quasilinear preferences. In the case of quasilinear preferences, the entire change in demand is due to the substitution effect.*
+*Figure 8.6 Quasilinear preferences. In the case of quasilinear preferences, the entire change in demand is due to the substitution effect.*
 
 ### EXAMPLE: Rebating a Tax
 
@@ -301,7 +301,7 @@ Thus $(x', y')$ is a bundle that was affordable under the original budget constr
 
 ![Figure 8.7](../images/chapter08/fig8-7-rebating-a-tax.png)
 
-*Rebating a tax. Taxing a consumer and rebating the tax revenues makes the consumer worse off.*
+*Figure 8.7 Rebating a tax. Taxing a consumer and rebating the tax revenues makes the consumer worse off.*
 
 The equilibrium with a rebated tax is depicted in Figure 8.7. The tax makes good 1 more expensive, and the rebate increases money income. The original bundle is no longer affordable, and the consumer is definitely made worse off. The consumer’s choice under the tax-rebate plan involves consuming less gasoline and more of “all other goods.”
 
@@ -327,7 +327,7 @@ It is not hard to see that this pricing plan is a Slutsky pivot around the basel
 
 ![Figure 8.8](../images/chapter08/fig8-8-voluntary-real-time-pricing.png)
 
-*Voluntary real time pricing. Users pay higher rates for additional electricity when the real time price rises, but they also get rebates at the same price if they cut back their use. This results in a pivot around the baseline use and tends to make the customers better off.*
+*Figure 8.8 Voluntary real time pricing. Users pay higher rates for additional electricity when the real time price rises, but they also get rebates at the same price if they cut back their use. This results in a pivot around the baseline use and tends to make the customers better off.*
 
 ## 8.8 Another Substitution Effect
 
@@ -341,7 +341,7 @@ Suppose that instead of pivoting the budget line around the original consumption
 
 ![Figure 8.9](../images/chapter08/fig8-9-hicks-substitution-effect.png)
 
-*The Hicks substitution effect. Here we pivot the budget line around the indifference curve rather than around the original choice.*
+*Figure 8.9 The Hicks substitution effect. Here we pivot the budget line around the indifference curve rather than around the original choice.*
 
 Thus the Hicks substitution effect keeps *utility* constant rather than keeping purchasing power constant. The Slutsky substitution effect gives the consumer just enough money to get back to his old level of consumption, while the Hicks substitution effect gives the consumer just enough money to get back to his old indifference curve. Despite this difference in definition, it turns out that the Hicks substitution effect must be negative—in the sense that it is in a direction opposite that of the price change—just like the Slutsky substitution effect.
 

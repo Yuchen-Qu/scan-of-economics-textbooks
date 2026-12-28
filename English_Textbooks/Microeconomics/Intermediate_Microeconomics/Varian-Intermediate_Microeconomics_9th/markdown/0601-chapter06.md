@@ -26,13 +26,13 @@ $$\frac{\Delta x_1}{\Delta m} > 0.$$
 
 ![Figure 6.1](../images/chapter06/fig6-1-normal-goods.png)
 
-*Normal goods. The demand for both goods increases when income increases, so both goods are normal goods.*
+*Figure 6.1 Normal goods. The demand for both goods increases when income increases, so both goods are normal goods.*
 
 If something is called normal, you can be sure that there must be a *possibility* of being abnormal. And indeed there is. Figure 6.2 presents an example of nice, well-behaved indifference curves where an increase of income results in a *reduction* in the consumption of one of the goods. Such a good is called an **inferior good**. This may be “abnormal,” but when you think about it, inferior goods aren’t all that unusual. There are many goods for which demand decreases as income increases; examples might include gruel, bologna, shacks, or nearly any kind of low-quality good.
 
 ![Figure 6.2](../images/chapter06/fig6-2-inferior-good.png)
 
-*An inferior good. Good 1 is an inferior good, which means that the demand for it decreases when income increases.*
+*Figure 6.2 An inferior good. Good 1 is an inferior good, which means that the demand for it decreases when income increases.*
 
 Whether a good is inferior or not depends on the income level that we are examining. It might very well be that very poor people consume more bologna as their income increases. But after a point, the consumption of bologna would probably decline as income continued to increase. Since in real life the consumption of goods can increase or decrease when income increases, it is comforting to know that economic theory allows for both possibilities.
 
@@ -44,7 +44,7 @@ For each level of income, $m$, there will be some optimal choice for each of the
 
 ![Figure 6.3](../images/chapter06/fig6-3-income-offer-engel.png)
 
-*How demand changes as income changes. The income offer curve (or income expansion path) shown in panel A depicts the optimal choice at different levels of income and constant prices. When we plot the optimal choice of good 1 against income, m, we get the Engel curve, depicted in panel B.*
+*Figure 6.3 How demand changes as income changes. The income offer curve (or income expansion path) shown in panel A depicts the optimal choice at different levels of income and constant prices. When we plot the optimal choice of good 1 against income, m, we get the Engel curve, depicted in panel B.*
 
 ## 6.3 Some Examples
 
@@ -56,7 +56,7 @@ The case of perfect substitutes is depicted in Figure 6.4. If $p_1 < p_2$, so th
 
 ![Figure 6.4](../images/chapter06/fig6-4-perfect-substitutes.png)
 
-*Perfect substitutes. The income offer curve (A) and an Engel curve (B) in the case of perfect substitutes.*
+*Figure 6.4 Perfect substitutes. The income offer curve (A) and an Engel curve (B) in the case of perfect substitutes.*
 
 Since the demand for good 1 is $x_1 = m/p_1$ in this case, the Engel curve will be a straight line with a slope of $p_1$, as depicted in Figure 6.4B. (Since $m$ is on the vertical axis, and $x_1$ on the horizontal axis, we can write $m = p_1 x_1$, which makes it clear that the slope is $p_1$.)
 
@@ -66,7 +66,7 @@ The demand behavior for perfect complements is shown in Figure 6.5. Since the co
 
 ![Figure 6.5](../images/chapter06/fig6-5-perfect-complements.png)
 
-*Perfect complements. The income offer curve (A) and an Engel curve (B) in the case of perfect complements.*
+*Figure 6.5 Perfect complements. The income offer curve (A) and an Engel curve (B) in the case of perfect complements.*
 
 ### Cobb-Douglas Preferences
 
@@ -76,7 +76,7 @@ The demand for good 2 is $x_2 = (1-a)m/p_2$, and this is also clearly linear. Th
 
 ![Figure 6.6](../images/chapter06/fig6-6-cobb-douglas.png)
 
-*Cobb-Douglas. An income offer curve (A) and an Engel curve (B) for Cobb-Douglas utility.*
+*Figure 6.6 Cobb-Douglas. An income offer curve (A) and an Engel curve (B) for Cobb-Douglas utility.*
 
 ### Homothetic Preferences
 
@@ -90,7 +90,7 @@ If the consumer has homothetic preferences, then the income offer curves are all
 
 ![Figure 6.7](../images/chapter06/fig6-7-homothetic-preferences.png)
 
-*Homothetic preferences. An income offer curve (A) and an Engel curve (B) in the case of homothetic preferences.*
+*Figure 6.7 Homothetic preferences. An income offer curve (A) and an Engel curve (B) in the case of homothetic preferences.*
 
 Homothetic preferences are very convenient since the income effects are so simple. Unfortunately, homothetic preferences aren’t very realistic for the same reason! But they will often be of use in our examples.
 
@@ -100,7 +100,7 @@ Another kind of preferences that generates a special form of income offer curves
 
 ![Figure 6.8](../images/chapter06/fig6-8-quasilinear-preferences.png)
 
-*Quasilinear preferences. An income offer curve (A) and an Engel curve (B) with quasilinear preferences.*
+*Figure 6.8 Quasilinear preferences. An income offer curve (A) and an Engel curve (B) with quasilinear preferences.*
 
 What would be a real-life situation where this kind of thing might occur? Suppose good 1 is pencils and good 2 is money to spend on other goods. Initially I may spend my income only on pencils, but when my income gets large enough, I stop buying additional pencils—all of my extra income is spent on other goods. Other examples of this sort might be salt or toothpaste. When we are examining a choice between all other goods and some single good that isn’t a very large part of the consumer’s budget, the quasilinear assumption may well be plausible, at least when the consumer’s income is sufficiently large.
 
@@ -110,7 +110,7 @@ Let us now consider price changes. Suppose that we decrease the price of good 1 
 
 ![Figure 6.9](../images/chapter06/fig6-9-ordinary-good.png)
 
-*An ordinary good. Ordinarily, the demand for a good increases when its price decreases, as is the case here.*
+*Figure 6.9 An ordinary good. Ordinarily, the demand for a good increases when its price decreases, as is the case here.*
 
 When the price of good 1 decreases, the budget line becomes flatter. Or said another way, the vertical intercept is fixed and the horizontal intercept moves to the right. In Figure 6.9, the optimal choice of good 1 moves to the right as well: the quantity demanded of good 1 has increased. But we might wonder whether this always happens this way. Is it always the case that, no matter what kind of preferences the consumer has, the demand for a good must increase when its price goes down?
 
@@ -118,7 +118,7 @@ As it turns out, the answer is no. It is logically possible to find well-behaved
 
 ![Figure 6.10](../images/chapter06/fig6-10-giffen-good.png)
 
-*A Giffen good. Good 1 is a Giffen good, since the demand for it decreases when its price decreases.*
+*Figure 6.10 A Giffen good. Good 1 is a Giffen good, since the demand for it decreases when its price decreases.*
 
 What is going on here in economic terms? What kind of preferences might give rise to the peculiar behavior depicted in Figure 6.10? Suppose that the two goods that you are consuming are gruel and milk and that you are currently consuming 7 bowls of gruel and 7 cups of milk a week. Now the price of gruel declines. If you consume the same 7 bowls of gruel a week, you will have money left over with which you can purchase more milk. In fact, with the extra money you have saved because of the lower price of gruel, you may decide to consume even more milk and reduce your consumption of gruel. The reduction in the price of gruel has freed up some extra money to be spent on other things—but one thing you might want to do with it is reduce your consumption of gruel! Thus the price change is to some extent *like* an income change. Even though *money income* remains constant, a change in the price of a good will change purchasing power, and thereby change demand.
 
@@ -134,7 +134,7 @@ Suppose that we let the price of good 1 change while we hold $p_2$ and income fi
 
 ![Figure 6.11](../images/chapter06/fig6-11-price-offer-demand.png)
 
-*The price offer curve and demand curve. Panel A contains a price offer curve, which depicts the optimal choices as the price of good 1 changes. Panel B contains the associated demand curve, which depicts a plot of the optimal choice of good 1 as a function of its price.*
+*Figure 6.11 The price offer curve and demand curve. Panel A contains a price offer curve, which depicts the optimal choices as the price of good 1 changes. Panel B contains the associated demand curve, which depicts a plot of the optimal choice of good 1 as a function of its price.*
 
 We can depict this same information in a different way. Again, hold the price of good 2 and money income fixed, and for each different value of $p_1$ plot the optimal level of consumption of good 1. The result is the **demand curve** depicted in Figure 6.11B. The demand curve is a plot of the demand function, $x_1(p_1, p_2, m)$, holding $p_2$ and $m$ fixed at some predetermined values.
 
@@ -158,7 +158,7 @@ In order to find the demand curve, we fix the price of good 2 at some price $p_2
 
 ![Figure 6.12](../images/chapter06/fig6-12-perfect-substitutes.png)
 
-*Perfect substitutes. Price offer curve (A) and demand curve (B) in the case of perfect substitutes.*
+*Figure 6.12 Perfect substitutes. Price offer curve (A) and demand curve (B) in the case of perfect substitutes.*
 
 ### Perfect Complements
 
@@ -172,7 +172,7 @@ If we fix $m$ and $p_2$ and plot the relationship between $x_1$ and $p_1$, we ge
 
 ![Figure 6.13](../images/chapter06/fig6-13-perfect-complements.png)
 
-*Perfect complements. Price offer curve (A) and demand curve (B) in the case of perfect complements.*
+*Figure 6.13 Perfect complements. Price offer curve (A) and demand curve (B) in the case of perfect complements.*
 
 ### A Discrete Good
 
@@ -180,7 +180,7 @@ Suppose that good 1 is a discrete good. If $p_1$ is very high then the consumer 
 
 ![Figure 6.14](../images/chapter06/fig6-14-discrete-good.png)
 
-*A discrete good. As the price of good 1 decreases there will be some price, the reservation price, at which the consumer is just indifferent between consuming good 1 or not consuming it. As the price decreases further, more units of the discrete good will be demanded.*
+*Figure 6.14 A discrete good. As the price of good 1 decreases there will be some price, the reservation price, at which the consumer is just indifferent between consuming good 1 or not consuming it. As the price decreases further, more units of the discrete good will be demanded.*
 
 It is clear from the diagram that the demand behavior can be described by a sequence of reservation prices at which the consumer is just willing to purchase another unit of the good. At a price of $r_1$ the consumer is willing to buy 1 unit of the good; if the price falls to $r_2$, he is willing to buy another unit, and so on.
 
@@ -284,7 +284,7 @@ As long as we do have a downward-sloping demand curve, as is usual, it is meanin
 
 ![Figure 6.15](../images/chapter06/fig6-15-inverse-demand.png)
 
-*Inverse demand curve. If you view the demand curve as measuring price as a function of quantity, you have an inverse demand function.*
+*Figure 6.15 Inverse demand curve. If you view the demand curve as measuring price as a function of quantity, you have an inverse demand function.*
 
 Recall, for example, the Cobb-Douglas demand for good 1, $x_1 = am/p_1$. We could just as well write the relationship between price and quantity as $p_1 = am/x_1$. The first representation is the direct demand function; the second is the inverse demand function.
 

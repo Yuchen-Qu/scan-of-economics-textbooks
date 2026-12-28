@@ -12,7 +12,7 @@ which is the sum of the individual supply curves. Geometrically we take the sum 
 
 ![Figure 24.1](../images/chapter24/fig24-1-industry-supply.png)
 
-*The industry supply curve. The industry supply curve ($S_1 + S_2$) is the sum of the individual supply curves ($S_1$ and $S_2$).*
+*Figure 24.1 The industry supply curve. The industry supply curve ($S_1 + S_2$) is the sum of the individual supply curves ($S_1$ and $S_2$).*
 
 ## 24.2 Industry Equilibrium in the Short Run
 
@@ -32,7 +32,7 @@ Firm B is operating at a point where price is greater than average cost: $p > c(
 
 ![Figure 24.2](../images/chapter24/fig24-2-three-firms.png)
 
-*Short-run equilibrium. An example of a short-run equilibrium with three firms. Firm A is making zero profits, firm B is making positive profits, and firm C is making negative profits, that is, making a loss.*
+*Figure 24.2 Short-run equilibrium. An example of a short-run equilibrium with three firms. Firm A is making zero profits, firm B is making positive profits, and firm C is making negative profits, that is, making a loss.*
 
 Firm C is operating where price is less than average cost, so it is making negative profits, that is, making a loss.
 
@@ -60,7 +60,7 @@ Now add two more lines to the diagram: a horizontal line at $p^*$, the minimum p
 
 ![Figure 24.3](../images/chapter24/fig24-3-free-entry.png)
 
-*Industry supply curves with free entry. Supply curves for $1,\ldots,4$ firms. The equilibrium price, $p'$, occurs at the lowest possible intersection of demand and supply such that $p' \geq p^*$.*
+*Figure 24.3 Industry supply curves with free entry. Supply curves for $1,\ldots,4$ firms. The equilibrium price, $p'$, occurs at the lowest possible intersection of demand and supply such that $p' \geq p^*$.*
 
 more firm enters the market, profits are pushed to be negative. In this case, the maximum number of competitive firms this industry can support is three.
 
@@ -78,7 +78,7 @@ The parts of the supply curves on which the long-run equilibrium can actually oc
 
 ![Figure 24.4](../images/chapter24/fig24-4-lr-segments.png)
 
-*The long-run supply curve. We can eliminate portions of the supply curves that can never be intersections with a downward-sloping market demand curve in the long run, such as the points on each supply curve to the right of the dotted lines.*
+*Figure 24.4 The long-run supply curve. We can eliminate portions of the supply curves that can never be intersections with a downward-sloping market demand curve in the long run, such as the points on each supply curve to the right of the dotted lines.*
 
 Why do these curves get flatter? Think about it. If there is one firm in the market and the price goes up by $\Delta p$, it will produce, say, $\Delta y$ more output. If there are $n$ firms in the market and the price goes up by $\Delta p$, *each* firm will produce $\Delta y$ more output, so we will get $n\Delta y$ more output in total. This means that the supply curve will be getting flatter and flatter as there are more and more firms in the market, since the supply of output will be more and more sensitive to price.
 
@@ -86,7 +86,7 @@ By the time we get a reasonable number of firms in the market, the slope of the 
 
 ![Figure 24.5](../images/chapter24/fig24-5-approx-lr.png)
 
-*Approximate long-run supply curve. The long-run supply curve will be approximately flat at price equals minimum average cost.*
+*Figure 24.5 Approximate long-run supply curve. The long-run supply curve will be approximately flat at price equals minimum average cost.*
 
 This result has the important implication that in a competitive industry with free entry, profits cannot get very far from zero. If there are significant levels of profits in an industry with free entry, it will induce other firms to enter that industry and thereby push profits toward zero.
 
@@ -100,7 +100,7 @@ Consider an industry that has free entry and exit. Suppose that initially it is 
 
 ![Figure 24.6](../images/chapter24/fig24-6-taxation.png)
 
-*Taxation in the short run and long run. In the short run, with a fixed number of firms, the industry supply curve will have an upward slope, so that part of the tax falls on the consumers and part on the firms. In the long run, the industry supply curve will be horizontal so all of the tax falls on the consumers.*
+*Figure 24.6 Taxation in the short run and long run. In the short run, with a fixed number of firms, the industry supply curve will have an upward slope, so that part of the tax falls on the consumers and part on the firms. In the long run, the industry supply curve will be horizontal so all of the tax falls on the consumers.*
 
 What happens when we put a tax on this industry? We use the geometric analysis discussed in Chapter 16: in order to find the new price paid by the demanders, we shift the supply curve up by the amount of the tax.
 
@@ -191,7 +191,7 @@ This is precisely what we referred to as producer's surplus earlier. Indeed, it 
 
 ![Figure 24.7](../images/chapter24/fig24-7-economic-rent.png)
 
-*Economic rent for land. The area of the box represents the economic rent on the land.*
+*Figure 24.7 Economic rent for land. The area of the box represents the economic rent on the land.*
 
 Given the definition of rent in equation (24.1), it is now easy to see the truth of what we said earlier: it is the equilibrium price that determines rent, not the reverse. The firm supplies along its marginal cost curve—which is independent of the expenditures on the fixed factors. The rent will adjust to drive profits to zero.
 
@@ -265,7 +265,7 @@ The two-tiered oil pricing policy was simply a transfer from the domestic oil pr
 
 ![Figure 24.8](../images/chapter24/fig24-8-two-tiered-supply.png)
 
-*The supply curve for gasoline. Under the two-tiered oil pricing policy, the supply curve of gasoline would be discontinuous, jumping from the lower supply curve to the upper supply curve when the cheaper oil was exhausted.*
+*Figure 24.8 The supply curve for gasoline. Under the two-tiered oil pricing policy, the supply curve of gasoline would be discontinuous, jumping from the lower supply curve to the upper supply curve when the cheaper oil was exhausted.*
 
 ### Price Controls
 
@@ -291,7 +291,7 @@ Eventually this program was abandoned as well, and the U.S. imposed a tax on the
 
 ![Figure 24.9](../images/chapter24/fig24-9-entitlement-program.png)
 
-*The entitlement program. Under the entitlement program the supply curve of gasoline would lie between the supply curve if all oil were provided at the imported price and the supply curve if all oil were provided at the domestic price.*
+*Figure 24.9 The entitlement program. Under the entitlement program the supply curve of gasoline would lie between the supply curve if all oil were provided at the imported price and the supply curve if all oil were provided at the domestic price.*
 
 ## 24.11 Carbon Tax Versus Cap and Trade
 
@@ -317,13 +317,13 @@ Hence we have a simple principle: at the optimal solution, the marginal cost of 
 
 ![Figure 24.10](../images/chapter24/fig24-10-cost-emissions.png)
 
-*Cost function for emissions. The curve shows the cost associated with emission reductions.*
+*Figure 24.10 Cost function for emissions. The curve shows the cost associated with emission reductions.*
 
 for firm 1 and write the marginal cost of emission-reduction for firm 2 as a function of firm 1's output: $MC_2(T-x_1)$, assuming the target is met. We plot these two curves in Figure 24.11. The point where they intersect determines the optimal division of emission reductions between the two firms given that $T$ emission reductions are to be produced in total.
 
 ![Figure 24.11](../images/chapter24/fig24-11-cap-trade-equilibrium.png)
 
-*Equilibrium in the cap and trade market. The point $t^*$ gives the optimal carbon tax and emissions license price.*
+*Figure 24.11 Equilibrium in the cap and trade market. The point $t^*$ gives the optimal carbon tax and emissions license price.*
 
 ### A Carbon Tax
 

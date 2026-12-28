@@ -445,17 +445,24 @@ $$y = -x^2 + ax.\tag{2.31}$$
 
 For different values of the parameter $a$, this function represents a family of inverted parabolas. If $a$ is assigned a specific value, Equation 2.31 is a function of $x$ only, and the value of $x$ that maximizes $y$ can be calculated. For example, if $a = 1$, then $x^* = \frac{1}{2}$ and, for these values of $x$ and $a$, $y = \frac{1}{4}$ (its maximal value). Similarly, if $a = 2$, then $x^* = 1$ and $y^* = 1$. Hence an increase of 1 in the value of the parameter $a$ has increased the maximum value of $y$ by $\frac{3}{4}$. In Table 2.1, integral values of $a$ between 0 and 6 are used to calculate the optimal values for $x$ and the associated values of the objective, $y$. Notice that as $a$ increases, the maximal value for $y$ also increases. This is also illustrated in Figure 2.3, which shows that the relationship between $a$ and $y^*$ is quadratic. Now we wish to calculate explicitly how $y^*$ changes as the parameter $a$ changes.
 
-**Table 2.1　OPTIMAL VALUES OF $y$ AND $x$ FOR ALTERNATIVE VALUES OF $a$ IN $y = -x^2 + ax$**
+![Table 2.1 Optimal Values of y and x](../images/chapter2/table2-1-optimal-values-y-and-x.png)
 
-| Value of $a$ | Value of $x^*$ | Value of $y^*$ |
-| --- | --- | --- |
-| 0 | 0 | 0 |
-| 1 | $\frac{1}{2}$ | $\frac{1}{4}$ |
-| 2 | 1 | 1 |
-| 3 | $\frac{3}{2}$ | $\frac{9}{4}$ |
-| 4 | 2 | 4 |
-| 5 | $\frac{5}{2}$ | $\frac{25}{4}$ |
-| 6 | 3 | 9 |
+<!--
+\caption{Optimal Values of $y$ and $x$ for Alternative Values of $a$ in $y = -x^2 + ax$}
+\label{tab:optimal-values-y-and-x}
+\begin{tabular}{ccc}
+Value of $a$ & Value of $x^*$ & Value of $y^*$ \\ \hline
+0 & 0 & 0 \\ \hline
+1 & $\frac{1}{2}$ & $\frac{1}{4}$ \\ \hline
+2 & 1 & 1 \\ \hline
+3 & $\frac{3}{2}$ & $\frac{9}{4}$ \\ \hline
+4 & 2 & 4 \\ \hline
+5 & $\frac{5}{2}$ & $\frac{25}{4}$ \\ \hline
+6 & 3 & 9
+\end{tabular}
+-->
+
+*Table 2.1　Optimal Values of $y$ and $x$ for Alternative Values of $a$ in $y = -x^2 + ax$*
 
 > The envelope theorem states that the slope of the relationship between $y^*$ (the maximum value of $y$) and the parameter $a$ can be found by calculating the slope of the auxiliary relationship found by substituting the respective optimal values for $x$ into the objective function and calculating $\partial y/\partial a$.
 

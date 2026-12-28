@@ -60,7 +60,7 @@ If we make no further assumptions about preferences, indifference curves can tak
 
 ![Figure 3.1](../images/chapter03/fig3-1-weakly-preferred-set.png)
 
-*Weakly preferred set. The shaded area consists of all bundles that are at least as good as the bundle $(x_1, x_2)$.*
+*Figure 3.1 Weakly preferred set. The shaded area consists of all bundles that are at least as good as the bundle $(x_1, x_2)$.*
 
 In order to prove this, let us choose three bundles of goods, $X$, $Y$, and $Z$, such that $X$ lies only on one indifference curve, $Y$ lies only on the other indifference curve, and $Z$ lies at the intersection of the indifference curves. By assumption the indifference curves represent distinct levels of preference, so one of the bundles, say $X$, is strictly preferred to the other bundle, $Y$. We know that $X \sim Z$ and $Z \sim Y$, and the axiom of transitivity therefore implies that $X \sim Y$. But this contradicts the assumption that $X \succ Y$. This contradiction establishes the result—indifference curves representing distinct levels of preference cannot cross.
 
@@ -72,7 +72,7 @@ Let us try to relate preferences to indifference curves through some examples. W
 
 ![Figure 3.2](../images/chapter03/fig3-2-curves-cannot-cross.png)
 
-*Indifference curves cannot cross. If they did, $X$, $Y$, and $Z$ would all have to be indifferent to each other and thus could not lie on distinct indifference curves.*
+*Figure 3.2 Indifference curves cannot cross. If they did, $X$, $Y$, and $Z$ would all have to be indifferent to each other and thus could not lie on distinct indifference curves.*
 
 There is a general procedure for constructing indifference curves given a “verbal” description of the preferences. First plop your pencil down on the graph at some consumption bundle $(x_1, x_2)$. Now think about giving a little more of good 1, $\Delta x_1$, to the consumer, moving him to $(x_1 + \Delta x_1, x_2)$. Now ask yourself how would you have to *change* the consumption of $x_2$ to make the consumer indifferent to the original consumption point? Call this change $\Delta x_2$. Ask yourself the question “For a given change in good 1, how does good 2 have to change to make the consumer just indifferent between $(x_1 + \Delta x_1, x_2 + \Delta x_2)$ and $(x_1, x_2)$?” Once you have determined this movement at one consumption bundle you have drawn a piece of the indifference curve. Now try it at another bundle, and so on, until you develop a clear picture of the overall shape of the indifference curves.
 
@@ -86,7 +86,7 @@ How does this work in terms of general procedure for drawing indifference curves
 
 ![Figure 3.3](../images/chapter03/fig3-3-perfect-substitutes.png)
 
-*Perfect substitutes. The consumer only cares about the total number of pencils, not about their colors. Thus the indifference curves are straight lines with a slope of $-1$.*
+*Figure 3.3 Perfect substitutes. The consumer only cares about the total number of pencils, not about their colors. Thus the indifference curves are straight lines with a slope of $-1$.*
 
 The important fact about perfect substitutes is that the indifference curves have a *constant* slope. Suppose, for example, that we graphed blue pencils on the vertical axis and *pairs* of red pencils on the horizontal axis. The indifference curves for these two goods would have a slope of $-2$, since the consumer would be willing to give up two blue pencils to get one more *pair* of red pencils.
 
@@ -102,7 +102,7 @@ Thus the indifference curves are L-shaped, with the vertex of the L occurring wh
 
 ![Figure 3.4](../images/chapter03/fig3-4-perfect-complements.png)
 
-*Perfect complements. The consumer always wants to consume the goods in fixed proportions to each other. Thus the indifference curves are L-shaped.*
+*Figure 3.4 Perfect complements. The consumer always wants to consume the goods in fixed proportions to each other. Thus the indifference curves are L-shaped.*
 
 Increasing both the number of left shoes and the number of right shoes at the same time will move the consumer to a more preferred position, so the direction of increasing preference is again up and to the right, as illustrated in the diagram.
 
@@ -120,7 +120,7 @@ The direction of increasing preference is down and to the right—that is, towar
 
 ![Figure 3.5](../images/chapter03/fig3-5-bads.png)
 
-*Bads. Here anchovies are a “bad,” and pepperoni is a “good” for this consumer. Thus the indifference curves have a positive slope.*
+*Figure 3.5 Bads. Here anchovies are a “bad,” and pepperoni is a “good” for this consumer. Thus the indifference curves have a positive slope.*
 
 ### Neutrals
 
@@ -130,7 +130,7 @@ A good is a **neutral good** if the consumer doesn’t care about it one way or 
 
 ![Figure 3.6](../images/chapter03/fig3-6-neutrals.png)
 
-*A neutral good. The consumer likes pepperoni but is neutral about anchovies, so the indifference curves are vertical lines.*
+*Figure 3.6 A neutral good. The consumer likes pepperoni but is neutral about anchovies, so the indifference curves are vertical lines.*
 
 He only cares about the amount of pepperoni he has and doesn’t care at all about how many anchovies he has. The more pepperoni the better, but adding more anchovies doesn’t affect him one way or the other.
 
@@ -140,7 +140,7 @@ We sometimes want to consider a situation involving **satiation**, where there i
 
 ![Figure 3.7](../images/chapter03/fig3-7-satiation.png)
 
-*Satiated preferences. The bundle $(\bar{x}_1, \bar{x}_2)$ is the satiation point or bliss point, and the indifference curves surround this point.*
+*Figure 3.7 Satiated preferences. The bundle $(\bar{x}_1, \bar{x}_2)$ is the satiation point or bliss point, and the indifference curves surround this point.*
 
 In this case the indifference curves have a negative slope when the consumer has “too little” or “too much” of both goods, and a positive slope when he has “too much” of one of the goods. When he has too much of one of the goods, it becomes a bad—reducing the consumption of the bad good moves him closer to his “bliss point.” If he has too much of both goods, they both are bads, so reducing the consumption of each moves him closer to the bliss point.
 
@@ -160,7 +160,7 @@ The choice of whether to emphasize the discrete nature of a good or not will dep
 
 ![Figure 3.8](../images/chapter03/fig3-8-discrete-goods.png)
 
-*A discrete good. Here good 1 is only available in integer amounts. In panel A the dashed lines connect together the bundles that are indifferent, and in panel B the vertical lines represent bundles that are at least as good as the indicated bundle.*
+*Figure 3.8 A discrete good. Here good 1 is only available in integer amounts. In panel A the dashed lines connect together the bundles that are indifferent, and in panel B the vertical lines represent bundles that are at least as good as the indicated bundle.*
 
 ## 3.5 Well-Behaved Preferences
 
@@ -178,7 +178,7 @@ then the average bundle will be at least as good as or strictly preferred to eac
 
 ![Figure 3.9](../images/chapter03/fig3-9-monotonic-preferences.png)
 
-*Monotonic preferences. More of both goods is a better bundle for this consumer; less of both goods represents a worse bundle.*
+*Figure 3.9 Monotonic preferences. More of both goods is a better bundle for this consumer; less of both goods represents a worse bundle.*
 
 Actually, we’re going to assume this for any weight $t$ between 0 and 1, not just 1/2. Thus we are assuming that if $(x_1, x_2) \sim (y_1, y_2)$, then
 
@@ -192,7 +192,7 @@ Figure 3.10A depicts an example of convex preferences, while Figures 3.10B and 3
 
 ![Figure 3.10](../images/chapter03/fig3-10-various-kinds-of-preferences.png)
 
-*Various kinds of preferences. Panel A depicts convex preferences, panel B depicts nonconvex preferences, and panel C depicts “concave” preferences.*
+*Figure 3.10 Various kinds of preferences. Panel A depicts convex preferences, panel B depicts nonconvex preferences, and panel C depicts “concave” preferences.*
 
 Can you think of preferences that are not convex? One possibility might be something like my preferences for ice cream and olives. I like ice cream and I like olives . . . but I don’t like to have them together! In considering my consumption in the next hour, I might be indifferent between consuming 8 ounces of ice cream and 2 ounces of olives, or 8 ounces of olives and 2 ounces of ice cream. But either one of these bundles would be better than consuming 5 ounces of each! These are the kind of preferences depicted in Figure 3.10C.
 
@@ -216,7 +216,7 @@ One slightly confusing thing about the MRS is that it is typically a *negative* 
 
 ![Figure 3.11](../images/chapter03/fig3-11-mrs.png)
 
-*The marginal rate of substitution (MRS). The marginal rate of substitution measures the slope of the indifference curve.*
+*Figure 3.11 The marginal rate of substitution (MRS). The marginal rate of substitution measures the slope of the indifference curve.*
 
 The marginal rate of substitution measures an interesting aspect of the consumer’s behavior. Suppose that the consumer has well-behaved preferences, that is, preferences that are monotonic and convex, and that he is currently consuming some bundle $(x_1, x_2)$. We now will offer him a trade: he can exchange good 1 for 2, or good 2 for 1, in any amount at a “rate of exchange” of $E$.
 
@@ -226,7 +226,7 @@ We can now ask what would the rate of exchange have to be in order for the consu
 
 ![Figure 3.12](../images/chapter03/fig3-12-trading-exchange-rate.png)
 
-*Trading at an exchange rate. Here we are allowing the consumer to trade the goods at an exchange rate $E$, which implies that the consumer can move along a line with slope $-E$.*
+*Figure 3.12 Trading at an exchange rate. Here we are allowing the consumer to trade the goods at an exchange rate $E$, which implies that the consumer can move along a line with slope $-E$.*
 
 Thus the slope of the indifference curve, the marginal rate of substitution, measures the rate at which the consumer is just on the margin of trading or not trading. At any rate of exchange other than the MRS, the consumer would want to trade one good for the other. But if the rate of exchange equals the MRS, the consumer wants to stay put.
 

@@ -42,7 +42,7 @@ The market demand curve depends on consumers' behavior. The demand curve facing 
 
 ![Figure 23.1](../images/chapter23/fig23-1-demand-firm.png)
 
-*The demand curve facing a competitive firm. The firm's demand is horizontal at the market price. At higher prices, the firm sells nothing, and below the market price it faces the entire market demand curve.*
+*Figure 23.1 The demand curve facing a competitive firm. The firm's demand is horizontal at the market price. At higher prices, the firm sells nothing, and below the market price it faces the entire market demand curve.*
 
 ## 23.3 The Supply Decision of a Competitive Firm
 
@@ -92,7 +92,7 @@ Well . . . maybe not *precisely*. There are two troublesome cases. The first cas
 
 ![Figure 23.2](../images/chapter23/fig23-2-mc-supply.png)
 
-*Marginal cost and supply. Although there are two levels of output where price equals marginal cost, the profit-maximizing quantity supplied can lie only on the upward-sloping part of the marginal cost curve.*
+*Figure 23.2 Marginal cost and supply. Although there are two levels of output where price equals marginal cost, the profit-maximizing quantity supplied can lie only on the upward-sloping part of the marginal cost curve.*
 
 It is not hard to see the answer. Consider the first intersection, where the marginal cost curve is sloping down. Now if we increase output a little bit here, the costs of each additional unit of output will decrease. That's what it means to say that the marginal cost curve is decreasing. But the market price will stay the same. Thus profits must definitely go up.
 
@@ -120,7 +120,7 @@ We now have a picture for the supply curve like that in Figure 23.3. The competi
 
 ![Figure 23.3](../images/chapter23/fig23-3-avc-supply.png)
 
-*Average variable cost and supply. The supply curve is the upward-sloping part of the marginal cost curve that lies above the average variable cost curve. The firm will not operate on those points on the marginal cost curve below the average cost curve since it could have greater profits (less losses) by shutting down.*
+*Figure 23.3 Average variable cost and supply. The supply curve is the upward-sloping part of the marginal cost curve that lies above the average variable cost curve. The firm will not operate on those points on the marginal cost curve below the average cost curve since it could have greater profits (less losses) by shutting down.*
 
 ### EXAMPLE: Pricing Operating Systems
 
@@ -146,7 +146,7 @@ Profits are simply the difference between these two areas.
 
 ![Figure 23.4](../images/chapter23/fig23-4-profits.png)
 
-*Profits. Profits are the difference between total revenue and total costs, as shown by the colored rectangle.*
+*Figure 23.4 Profits. Profits are the difference between total revenue and total costs, as shown by the colored rectangle.*
 
 Recall our discussion of **producer's surplus** in Chapter 14. We defined producer's surplus to be the area to the left of the supply curve, in analogy to consumer's surplus, which was the area to the left of the demand curve. It turns out that producer's surplus is closely related to the profits of a firm. More precisely, producer's surplus is equal to revenues minus variable costs, or equivalently, profits plus the fixed costs:
 
@@ -158,7 +158,7 @@ The most direct way to measure producer's surplus is to look at the difference b
 
 ![Figure 23.5](../images/chapter23/fig23-5-producer-surplus.png)
 
-*Producer's surplus. Three equivalent ways to measure producer's surplus. Panel A depicts a box measuring revenue minus variable cost. Panel B depicts the area above the marginal cost curve. Panel C uses the box up until output $z$ (area $R$) and then uses the area above the marginal cost curve (area $T$).*
+*Figure 23.5 Producer's surplus. Three equivalent ways to measure producer's surplus. Panel A depicts a box measuring revenue minus variable cost. Panel B depicts the area above the marginal cost curve. Panel C uses the box up until output $z$ (area $R$) and then uses the area above the marginal cost curve (area $T$).*
 
 We know from Chapter 22 that the area under the marginal cost curve measures the total variable costs. This is true because the area under the marginal cost curve is the cost of producing the first unit plus the cost of producing the second unit, and so on. So to get producer's surplus, we can subtract the area under the marginal cost curve from the revenue box and get the area depicted in Figure 23.5B.
 
@@ -168,7 +168,7 @@ We are seldom interested in the *total* amount of producer's surplus; more often
 
 ![Figure 23.6](../images/chapter23/fig23-6-change-ps.png)
 
-*The change in producer's surplus. Since the supply curve coincides with the upward-sloping part of the marginal cost curve, the change in producer's surplus will typically have a roughly trapezoidal shape.*
+*Figure 23.6 The change in producer's surplus. Since the supply curve coincides with the upward-sloping part of the marginal cost curve, the change in producer's surplus will typically have a roughly trapezoidal shape.*
 
 Note that the change in producer's surplus in moving from $y^*$ to $y'$ is just the change in profits in moving from $y^*$ to $y'$, since by definition the fixed costs don't change. Thus we can measure the impact on profits of a change in output from the information contained in the marginal cost curve, without having to refer to the average cost curve at all.
 
@@ -186,7 +186,7 @@ as our formula for the supply curve. This is depicted in Figure 23.7.
 
 ![Figure 23.7](../images/chapter23/fig23-7-specific-example.png)
 
-*A specific example of a supply curve. The supply curve and producer's surplus for the cost function $c(y) = y^2 + 1$.*
+*Figure 23.7 A specific example of a supply curve. The supply curve and producer's surplus for the cost function $c(y) = y^2 + 1$.*
 
 If we substitute this supply function into the definition of profits, we can calculate the maximum profits for each price $p$. Performing the calculation we have:
 
@@ -214,7 +214,7 @@ Now, we know something about the relationship between short-run and long-run mar
 
 ![Figure 23.8](../images/chapter23/fig23-8-sr-lr.png)
 
-*The short-run and long-run supply curves. Typically the long-run supply curve will be more elastic than the short-run supply curve.*
+*Figure 23.8 The short-run and long-run supply curves. Typically the long-run supply curve will be more elastic than the short-run supply curve.*
 
 In the short run the firm has some factors in fixed supply; in the long run these factors are variable. Thus, when the price of output changes, the firm has more choices to adjust in the long run than in the short run. This suggests that the long-run supply curve will be more responsive to price—more elastic—than the short-run supply curve, as illustrated in Figure 23.8.
 
@@ -230,7 +230,7 @@ This says that in the long run price has to be at least as large as average cost
 
 ![Figure 23.9](../images/chapter23/fig23-9-lr-supply.png)
 
-*The long-run supply curve. The long-run supply curve will be the upward-sloping part of the long-run marginal cost curve that lies above the average cost curve.*
+*Figure 23.9 The long-run supply curve. The long-run supply curve will be the upward-sloping part of the long-run marginal cost curve that lies above the average cost curve.*
 
 This is completely consistent with the short-run story. In the long run all costs are variable costs, so the short-run condition of having price above average variable cost is equivalent to the long-run condition of having price above average cost.
 
@@ -240,7 +240,7 @@ One particular case of interest occurs when the long-run technology of the firm 
 
 ![Figure 23.10](../images/chapter23/fig23-10-constant-ac.png)
 
-*Constant average costs. In the case of constant average costs, the long-run supply curve will be a horizontal line.*
+*Figure 23.10 Constant average costs. In the case of constant average costs, the long-run supply curve will be a horizontal line.*
 
 This supply curve means that the firm is willing to supply any amount of output at $p = c_{\min}$, an arbitrarily large amount of output at $p > c_{\min}$, and zero output at $p < c_{\min}$. When we think about the replication argument for constant returns to scale this makes perfect sense. Constant returns to scale implies that if you can produce 1 unit for $c_{\min}$ dollars, you can produce $n$ units for $nc_{\min}$ dollars. Therefore you will be willing to supply any amount of output at a price equal to $c_{\min}$, and an arbitrarily large amount of output at any price greater than $c_{\min}$.
 

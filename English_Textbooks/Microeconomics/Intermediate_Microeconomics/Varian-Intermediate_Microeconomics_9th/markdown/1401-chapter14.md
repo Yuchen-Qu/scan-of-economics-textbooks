@@ -68,7 +68,7 @@ The term $v(n) - pn$ is called **consumer's surplus** or the **net consumer's su
 
 ![Figure 14.1](../images/chapter14/fig14-1-reservation-prices.png)
 
-*Reservation prices and consumer's surplus. The gross benefit in panel A is the area under the demand curve. This measures the utility from consuming the x-good. The consumer's surplus is depicted in panel B. It measures the utility from consuming both goods when the first good has to be purchased at a constant price $p$.*
+*Figure 14.1 Reservation prices and consumer's surplus. The gross benefit in panel A is the area under the demand curve. This measures the utility from consuming the x-good. The consumer's surplus is depicted in panel B. It measures the utility from consuming both goods when the first good has to be purchased at a constant price $p$.*
 
 ## 14.3 Other Interpretations of Consumer's Surplus
 
@@ -104,7 +104,7 @@ See Figure 14.2 for an example. In the Appendix to this chapter we show how to u
 
 ![Figure 14.2](../images/chapter14/fig14-2-continuous-demand.png)
 
-*Approximating a continuous demand. The consumer's surplus associated with a continuous demand curve can be approximated by the consumer's surplus associated with a discrete approximation to it.*
+*Figure 14.2 Approximating a continuous demand. The consumer's surplus associated with a continuous demand curve can be approximated by the consumer's surplus associated with a discrete approximation to it.*
 
 ## 14.6 Quasilinear Utility
 
@@ -122,7 +122,7 @@ In Figure 14.3 we have illustrated the change in consumer's surplus associated w
 
 ![Figure 14.3](../images/chapter14/fig14-3-change-cs.png)
 
-*Change in consumer's surplus. The change in consumer's surplus is sum of the square area $R$ and the roughly triangular area $T$, and thus has a roughly trapezoidal shape.*
+*Figure 14.3 Change in consumer's surplus. The change in consumer's surplus is sum of the square area $R$ and the roughly triangular area $T$, and thus has a roughly trapezoidal shape.*
 
 The rectangle measures the loss in surplus due to the fact that the consumer is now paying more for all the units he continues to consume. After the price increases the consumer continues to consume $x''$ units of the good, and each unit of the good is now more expensive by $p''-p'$. This means he has to spend $(p''-p')x''$ more money than he did before just to consume $x''$ units of the good.
 
@@ -150,7 +150,7 @@ Suppose that we consider the situation depicted in Figure 14.4. Here the consume
 
 ![Figure 14.4](../images/chapter14/fig14-4-cv-ev.png)
 
-*The compensating and the equivalent variations. Panel A shows the compensating variation (CV), and panel B shows the equivalent variation (EV).*
+*Figure 14.4 The compensating and the equivalent variations. Panel A shows the compensating variation (CV), and panel B shows the equivalent variation (EV).*
 
 One way to answer this question is to ask how much money we would have to give the consumer after the price change to make him just as well off as he was before the price change. In terms of the diagram, we ask how far up we would have to shift the new budget line to make it tangent to the indifference curve that passes through the original consumption point $(x_1^*,x_2^*)$. The change in income necessary to restore the consumer to his original indifference curve is called the **compensating variation** in income, since it is the change in income that will just compensate the consumer for the price change. The compensating variation measures how much extra money the government would have to give the consumer if it wanted to exactly compensate the consumer for the price change.
 
@@ -164,7 +164,7 @@ However, the compensating and equivalent variation are the same in one important
 
 ![Figure 14.5](../images/chapter14/fig14-5-quasilinear-preferences.png)
 
-*Quasilinear preferences. With quasilinear preferences, the distance between two indifference curves is independent of the slope of the budget lines.*
+*Figure 14.5 Quasilinear preferences. With quasilinear preferences, the distance between two indifference curves is independent of the slope of the budget lines.*
 
 ### EXAMPLE: Compensating and Equivalent Variations
 
@@ -238,7 +238,7 @@ It is most convenient to conduct the analysis in terms of the producer's *invers
 
 ![Figure 14.6](../images/chapter14/fig14-6-producer-surplus.png)
 
-*Producer's surplus. The net producer's surplus is the triangular area to the left of the supply curve in panel A, and the change in producer's surplus is the trapezoidal area in panel B.*
+*Figure 14.6 Producer's surplus. The net producer's surplus is the triangular area to the left of the supply curve in panel A, and the change in producer's surplus is the trapezoidal area in panel B.*
 
 Think about the inverse supply function for a discrete good. In this case the producer is willing to sell the first unit of the good at price $p_s(1)$, but she actually gets the market price $p^*$ for it. Similarly, she is willing to sell the second unit for $p_s(2)$, but she gets $p^*$ for it. Continuing in this way we see that the producer will be just willing to sell the last unit for $p_s(x^*)=p^*$.
 
@@ -262,7 +262,7 @@ One assumption is that the output will go to the consumers with the highest will
 
 ![Figure 14.7](../images/chapter14/fig14-7-price-ceiling.png)
 
-*A price ceiling. The price ceiling at $p_c$ reduces supply to $q_e$. It reduces consumer surplus to $CS$ and producer surplus to $PS$. The effective price of the good, $p_e$, is the price that would clear the market. The diagram also shows what happens with rationing, in which case the price of a ration coupon would be $p_e-p_c$.*
+*Figure 14.7 A price ceiling. The price ceiling at $p_c$ reduces supply to $q_e$. It reduces consumer surplus to $CS$ and producer surplus to $PS$. The effective price of the good, $p_e$, is the price that would clear the market. The diagram also shows what happens with rationing, in which case the price of a ration coupon would be $p_e-p_c$.*
 
 Note that the lost consumer and producer surplus is given by the trapezoidal area in the middle of the diagram. This is the difference between the consumer plus producer surplus in the competitive market and the difference in the market with the price ceiling.
 
@@ -344,15 +344,25 @@ $$v(x)=v(x)-v(0)=\int_0^x v'(t)\,dt=\int_0^x p(t)\,dt.$$
 
 Hence utility associated with the consumption of the x-good is just the area under the demand curve.
 
-**Comparison of CV, CS, and EV.**
+![Table 14.1](../images/chapter14/table14-1-cv-cs-ev.png)
 
-| $p_1$ | CV | CS | EV |
-| --- | --- | --- | --- |
-| 1 | 0.00 | 0.00 | 0.00 |
-| 2 | 7.18 | 6.93 | 6.70 |
-| 3 | 11.61 | 10.99 | 10.40 |
-| 4 | 14.87 | 13.86 | 12.94 |
-| 5 | 17.46 | 16.09 | 14.87 |
+<!--
+\caption{Comparison of CV, CS, and EV.}
+\label{tab:t14-1-cv-cs-ev}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$p_1$ & CV & CS & EV \\
+\hline
+1 & 0.00 & 0.00 & 0.00 \\
+2 & 7.18 & 6.93 & 6.70 \\
+3 & 11.61 & 10.99 & 10.40 \\
+4 & 14.87 & 13.86 & 12.94 \\
+5 & 17.46 & 16.09 & 14.87 \\
+\hline
+\end{tabular}
+-->
+
+*Table 14.1 Comparison of CV, CS, and EV.*
 
 ### EXAMPLE: A Few Demand Functions
 

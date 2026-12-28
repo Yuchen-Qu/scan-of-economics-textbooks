@@ -30,7 +30,7 @@ A producer who is able to perfectly price discriminate will sell each unit of th
 
 ![Figure 26.1](../images/chapter26/fig26-1-step-demand-first-degree.png)
 
-*First-degree price discrimination. Here are two consumers' demand curves for a good along with the constant marginal cost curve. The producer sells each unit of the good at the maximum price it will command, which yields it the maximum possible profit.*
+*Figure 26.1 First-degree price discrimination. Here are two consumers' demand curves for a good along with the constant marginal cost curve. The producer sells each unit of the good at the maximum price it will command, which yields it the maximum possible profit.*
 
 this market; all the surplus goes to the producer. In Figure 26.1 the colored areas indicate the producer's surplus accruing to the monopolist. In an ordinary competitive market setting these areas would represent consumers' surplus, but in the case of perfect price discrimination, the monopolist is able to appropriate this surplus for itself.
 
@@ -44,7 +44,7 @@ We have interpreted first-degree price discrimination as selling each unit at th
 
 ![Figure 26.2](../images/chapter26/fig26-2-smooth-demand-first-degree.png)
 
-*First-degree price discrimination with smooth demand curves. Here are two consumers' smoothed demand curves for a good along with the constant marginal cost curve. Here the producer maximizes profits by producing where price equals marginal cost, just as in the case of a competitive market.*
+*Figure 26.2 First-degree price discrimination with smooth demand curves. Here are two consumers' smoothed demand curves for a good along with the constant marginal cost curve. Here the producer maximizes profits by producing where price equals marginal cost, just as in the case of a competitive market.*
 
 case illustrated in Figure 26.2, the monopolist would offer to sell $x_1^0$ units of the good to person 1 at a price equal to the area under person 1's demand curve and offer to sell $x_2^0$ units of the good to person 2 at a price equal to the area under person 2's demand curve $B$. As before, each person would end up with zero consumer's surplus, and the entire surplus of $A+B$ would end up in the hands of the monopolist.
 
@@ -78,7 +78,7 @@ In order to see how this works, Figure 26.3 illustrates the same kind of demand 
 
 ![Figure 26.3](../images/chapter26/fig26-3-second-degree-self-selection.png)
 
-*Second-degree price discrimination. These are the demand curves of two consumers; the producer has zero marginal cost by assumption. Panel A illustrates the self-selection problem. Panel B shows what happens if the monpolist reduces the output targeted for consumer 1, and panel C illustrates the profit-maximizing solution.*
+*Figure 26.3 Second-degree price discrimination. These are the demand curves of two consumers; the producer has zero marginal cost by assumption. Panel A illustrates the self-selection problem. Panel B shows what happens if the monpolist reduces the output targeted for consumer 1, and panel C illustrates the profit-maximizing solution.*
 
 As before, the monopolist would like to offer $x_1^0$ at price $A$ and to offer $x_2^0$ at price $A+B+C$. This would capture all the surplus for the monopolist and generate the most possible profit. Unfortunately for the monopolist, these price-quantity combinations are not compatible with self-selection. The high-demand consumer would find it optimal to choose the quantity $x_1^0$ and pay price $A$; this would leave him with a surplus equal to area $B$, which is better than the zero surplus he would get if he chose $x_2^0$.
 
@@ -180,7 +180,7 @@ However, there is an important exception to this statement. We have assumed that
 
 ![Figure 26.4](../images/chapter26/fig26-4-third-degree-linear-demand.png)
 
-*Price discrimination with linear demands. If the monopolist can charge only one price, it will charge $p_1^*$, and sell only to market 1. But if price discrimination is allowed, it will also sell at price $p_2^*$ to market 2.*
+*Figure 26.4 Price discrimination with linear demands. If the monopolist can charge only one price, it will charge $p_1^*$, and sell only to market 1. But if price discrimination is allowed, it will also sell at price $p_2^*$ to market 2.*
 
 Here we have two linear demand curves; since marginal cost is assumed to be zero, the monopolist will want to operate at a point where the elasticity of demand is $-1$, which we know to be halfway down the market demand curve. Thus the price $p_1^*$ is a profit-maximizing price—lowering the price any further would reduce revenues in market 1. If the demand in market 2 is very small, the monopolist may not want to lower its price any further in order to sell to this market: it will end up selling only to the larger market.
 
@@ -248,10 +248,22 @@ Bundling can be due to cost savings: it is often less expensive to sell several 
 
 But there can also be reasons involving consumer behavior. Let's consider a simple example. Suppose that there are two classes of consumers and two different software programs, a word processor and a spreadsheet. Type A consumers are willing to pay \$120 for the word processor and \$100 for the spreadsheet. Type B consumers have the opposite preferences: they are willing to pay \$120 for the spreadsheet and \$100 for the word processor. This information is summarized in Table 26.1.
 
-| Type of consumer | Word processor | Spreadsheet |
-| --- | --- | --- |
-| Type A consumers | 120 | 100 |
-| Type B consumers | 100 | 120 |
+![Table 26.1](../images/chapter26/table26-1-willingness-pay-software.png)
+
+<!--
+\caption{Willingness to pay for software components.}
+\label{tab:t26-1-willingness-pay-software}
+\begin{tabular}{|c|c|c|}
+\hline
+Type of consumer & Word processor & Spreadsheet \\
+\hline
+Type A consumers & 120 & 100 \\
+Type B consumers & 100 & 120 \\
+\hline
+\end{tabular}
+-->
+
+*Table 26.1 Willingness to pay for software components.*
 
 Suppose that you are selling these products. For simplicity, let us assume that the marginal cost is negligible so that you only want to maximize revenue. Furthermore, make the conservative assumption that the willingess to pay for the bundle consisting of the word processor and the spreadsheet is just the sum of the willingesses to pay for each component.
 
@@ -287,7 +299,7 @@ The total willingness to pay for $x^*$ rides is measured by the consumers' surpl
 
 ![Figure 26.5](../images/chapter26/fig26-5-two-part-tariff.png)
 
-*Disneyland Dilemma. If the owners of the park set a price of $p^*$, then $x^*$ rides will be demanded. The consumers' surplus measures the price that they can charge for admission to the park. The total profits of the firm are maximized when the owners set price equal to marginal cost.*
+*Figure 26.5 Disneyland Dilemma. If the owners of the park set a price of $p^*$, then $x^*$ rides will be demanded. The consumers' surplus measures the price that they can charge for admission to the park. The total profits of the firm are maximized when the owners set price equal to marginal cost.*
 
 It is not hard to see that total profits are maximized when price equals marginal cost: we've seen before that this price gives the largest possible consumer plus producer surplus. Since the monopolist gets to charge people their consumers' surplus, setting price equal to marginal cost and the entry fee to the resulting consumer's surplus is the profit-maximizing policy.
 
@@ -331,7 +343,7 @@ There are two worthwhile observations about the monopolistically competitive equ
 
 ![Figure 26.6](../images/chapter26/fig26-6-monopolistic-competition.png)
 
-*Monopolistic competition. In a monopolistically competitive equilibrium with zero profits, the demand curve and the average cost curve must be tangent.*
+*Figure 26.6 Monopolistic competition. In a monopolistically competitive equilibrium with zero profits, the demand curve and the average cost curve must be tangent.*
 
 Second, it is clear that firms will typically be operating to the left of the level of output where average cost is minimized. This has sometimes been interpreted as saying that in monopolistic competition there is "excess capacity." If there were fewer firms, each could operate at a more efficient scale of operation, which would be better for consumers. However, if there were fewer firms there would also be less product variety, and this would tend to make consumers worse off. Which of these effects dominates is a difficult question to answer.
 
@@ -349,7 +361,7 @@ But do the ice cream vendors have an incentive to stay in these locations? Put y
 
 ![Figure 26.7](../images/chapter26/fig26-7-location-model.png)
 
-*Competition in location. Panel A shows the socially optimal location pattern; $L$ locates one-quarter of the way along the line and $R$ locates three-quarters of the way along. But each vendor will find it in its private interest to move toward the middle. The only equilibrium location is for both vendors to be in the middle, as shown in Panel B.*
+*Figure 26.7 Competition in location. Panel A shows the socially optimal location pattern; $L$ locates one-quarter of the way along the line and $R$ locates three-quarters of the way along. But each vendor will find it in its private interest to move toward the middle. The only equilibrium location is for both vendors to be in the middle, as shown in Panel B.*
 
 But vendor $R$ can reason the same way—by moving to the left, he will steal some of the other vendor's customers and not lose any of his own! This shows that the socially optimal location patterns are not an equilibrium. The only equilibrium is for both vendors to sell in the middle of the boardwalk, as shown in Figure 26.7B. In this case, competition for customers has resulted in an *inefficient* location pattern.
 
@@ -375,7 +387,7 @@ The next easiest case is that of three vendors. This case gives rise to a rather
 
 ![Figure 26.8](../images/chapter26/fig26-8-no-equilibrium.png)
 
-*No equilibrium. There is no pure strategy equilibrium in the Hotelling model with 3 firms since for any configuration, at least one firm wants to change location.*
+*Figure 26.8 No equilibrium. There is no pure strategy equilibrium in the Hotelling model with 3 firms since for any configuration, at least one firm wants to change location.*
 
 Luckily, this "perverse" result only holds in the case of three competitors. If there are four or more competitors, an equilibrium location pattern will generally emerge.
 

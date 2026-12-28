@@ -58,7 +58,7 @@ We can plot these reservation prices in a diagram as in Figure 1.1. Here the pri
 
 ![Figure 1.1](../images/chapter01/fig1-1-demand-step.png)
 
-*The demand curve for apartments. The vertical axis measures the market price and the horizontal axis measures how many apartments will be rented at each price.*
+*Figure 1.1 The demand curve for apartments. The vertical axis measures the market price and the horizontal axis measures how many apartments will be rented at each price.*
 
 Another way to view Figure 1.1 is to think of it as measuring how many people would want to rent apartments at any particular price. Such a curve is an example of a **demand curve**—a curve that relates the quantity demanded to price.
 
@@ -68,7 +68,7 @@ The demand curve for apartments slopes down: as the price of apartments decrease
 
 ![Figure 1.2](../images/chapter01/fig1-2-demand-smooth.png)
 
-*Demand curve for apartments with many demanders. Because of the large number of demanders, the jumps between prices will be small, and the demand curve will have the conventional smooth shape.*
+*Figure 1.2 Demand curve for apartments with many demanders. Because of the large number of demanders, the jumps between prices will be small, and the demand curve will have the conventional smooth shape.*
 
 ## 1.4 The Supply Curve
 
@@ -84,7 +84,7 @@ The **supply curve** in this market is depicted in Figure 1.3 as a vertical line
 
 ![Figure 1.3](../images/chapter01/fig1-3-short-run-supply.png)
 
-*Short-run supply curve. The supply of apartments is fixed in the short run.*
+*Figure 1.3 Short-run supply curve. The supply of apartments is fixed in the short run.*
 
 ## 1.5 Market Equilibrium
 
@@ -98,7 +98,7 @@ Similarly, suppose that the price of apartments is some $p$ greater than $p^*$.
 
 ![Figure 1.4](../images/chapter01/fig1-4-equilibrium.png)
 
-*Equilibrium in the apartment market. The equilibrium price, $p^*$, is determined by the intersection of the supply and demand curves.*
+*Figure 1.4 Equilibrium in the apartment market. The equilibrium price, $p^*$, is determined by the intersection of the supply and demand curves.*
 
 Then some of the apartments will be vacant: there are fewer people who are willing to pay $p$ than there are apartments. Some of the landlords are now in danger of getting no rent at all for their apartments. Thus they will have an incentive to lower their price in order to attract more renters.
 
@@ -118,7 +118,7 @@ Let’s start with a simple case. Suppose that the supply of apartments is incre
 
 ![Figure 1.5](../images/chapter01/fig1-5-increasing-supply.png)
 
-*Increasing the supply of apartments. As the supply of apartments increases, the equilibrium price decreases.*
+*Figure 1.5 Increasing the supply of apartments. As the supply of apartments increases, the equilibrium price decreases.*
 
 It is easy to see in this diagram that the equilibrium price of apartments will fall. Similarly, if the supply of apartments were reduced the equilibrium price would rise.
 
@@ -130,7 +130,7 @@ It is natural to assume that the condominium purchasers come from those who alre
 
 ![Figure 1.6](../images/chapter01/fig1-6-condominiums.png)
 
-*Effect of creating condominiums. If demand and supply both shift left by the same amount the equilibrium price is unchanged.*
+*Figure 1.6 Effect of creating condominiums. If demand and supply both shift left by the same amount the equilibrium price is unchanged.*
 
 Most people find this result surprising. They tend to see just the reduction in the supply of apartments and don’t think about the reduction in demand. The case we’ve considered is an extreme one: *all* of the condo purchasers were former apartment dwellers. But the other case—where none of the condo purchasers were apartment dwellers—is even more extreme.
 
@@ -168,7 +168,7 @@ Let us use $D(p)$ to represent the demand function—the number of apartments de
 
 ![Figure 1.7](../images/chapter01/fig1-7-revenue-box.png)
 
-*Revenue box. The revenue received by the monopolist is just the price times the quantity, which can be interpreted as the area of the box illustrated.*
+*Figure 1.7 Revenue box. The revenue received by the monopolist is just the price times the quantity, which can be interpreted as the area of the box illustrated.*
 
 If the monopolist has no costs associated with renting an apartment, he would want to choose a price that has the largest associated revenue box. The largest revenue box in Figure 1.7 occurs at the price $\hat p$. In this case the monopolist will find it in his interest *not to rent all of the apartments*. In fact this will generally be the case for a monopolist. The monopolist will want to restrict the output available in order to maximize his profit. This means that the monopolist will generally want to charge a price that is higher than the equilibrium price in a competitive market, $p^*$. In the case of the ordinary monopolist, fewer apartments will be rented, and each apartment will be rented at a higher price than in the competitive market.
 

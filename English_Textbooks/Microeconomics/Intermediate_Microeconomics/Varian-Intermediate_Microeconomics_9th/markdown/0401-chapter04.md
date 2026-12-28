@@ -16,13 +16,23 @@ The only property of a utility assignment that is important is how it *orders* t
 
 Consider for example Table 4.1, where we have illustrated several different ways of assigning utilities to three bundles of goods, all of which order the bundles in the same way. In this example, the consumer prefers A to B and B to C. All of the ways indicated are valid utility functions that describe the same preferences because they all have the property that A is assigned a higher number than B, which in turn is assigned a higher number than C.
 
-**Different ways to assign utilities.**
+![Table 4.1](../images/chapter04/table4-1-utilities.png)
 
-| Bundle | $U_1$ | $U_2$ | $U_3$ |
-| --- | --- | --- | --- |
-| A | 3 | 17 | −1 |
-| B | 2 | 10 | −2 |
-| C | 1 | .002 | −3 |
+<!--
+\caption{Different ways to assign utilities.}
+\label{tab:utilities}
+\begin{tabular}{c|c|c|c}
+\hline
+Bundle & $U_1$ & $U_2$ & $U_3$ \\
+\hline
+A & 3 & 17 & $-1$ \\
+B & 2 & 10 & $-2$ \\
+C & 1 & .002 & $-3$ \\
+\hline
+\end{tabular}
+-->
+
+*Table 4.1 Different ways to assign utilities.*
 
 Since only the ranking of the bundles matters, there can be no unique way to assign utilities to bundles of goods. If we can find one way to assign utility numbers to bundles of goods, we can find an infinite number of ways to do it. If $u(x_1, x_2)$ represents a way to assign utility numbers to the bundles $(x_1, x_2)$, then multiplying $u(x_1, x_2)$ by 2 (or any other positive number) is just as good a way to assign utilities.
 
@@ -40,7 +50,7 @@ For a monotonic transformation, $f(u_2) - f(u_1)$ always has the same sign as $u
 
 ![Figure 4.1](../images/chapter04/fig4-1-monotonic-transformation.png)
 
-*A positive monotonic transformation. Panel A illustrates a monotonic function—one that is always increasing. Panel B illustrates a function that is not monotonic, since it sometimes increases and sometimes decreases.*
+*Figure 4.1 A positive monotonic transformation. Panel A illustrates a monotonic function—one that is always increasing. Panel B illustrates a function that is not monotonic, since it sometimes increases and sometimes decreases.*
 
 > **[Note 1]**　What we are calling a “monotonic transformation” is, strictly speaking, called a “positive monotonic transformation,” in order to distinguish it from a “negative monotonic transformation,” which is one that *reverses* the order of the numbers. Monotonic transformations are sometimes called “monotonous transformations,” which seems unfair, since they can actually be quite interesting.
 
@@ -86,7 +96,7 @@ How do we know that this is a utility function? It is not hard to see that if pr
 
 ![Figure 4.2](../images/chapter04/fig4-2-labeling-from-indifference-curves.png)
 
-*Constructing a utility function from indifference curves. Draw a diagonal line and label each indifference curve with how far it is from the origin measured along the line.*
+*Figure 4.2 Constructing a utility function from indifference curves. Draw a diagonal line and label each indifference curve with how far it is from the origin measured along the line.*
 
 This gives us one way to find a labeling of indifference curves, at least as long as preferences are monotonic. This won’t always be the most natural way in any given case, but at least it shows that the idea of an ordinal utility function is pretty general: nearly any kind of “reasonable” preferences can be represented by a utility function.
 
@@ -106,7 +116,7 @@ This curve is depicted in Figure 4.3 for $k = 1, 2, 3 \cdots$.
 
 ![Figure 4.3](../images/chapter04/fig4-3-indifference-curves-x1x2.png)
 
-*Indifference curves. The indifference curves $k = x_1 x_2$ for different values of $k$.*
+*Figure 4.3 Indifference curves. The indifference curves $k = x_1 x_2$ for different values of $k$.*
 
 Let’s consider another example. Suppose that we were given a utility function $v(x_1, x_2) = x_1^2 x_2^2$. What do its indifference curves look like? By the standard rules of algebra we know that:
 
@@ -158,7 +168,7 @@ Here’s a shape of indifference curves that we haven’t seen before. Suppose t
 
 ![Figure 4.4](../images/chapter04/fig4-4-quasilinear-preferences.png)
 
-*Quasilinear preferences. Each indifference curve is a vertically shifted version of a single indifference curve.*
+*Figure 4.4 Quasilinear preferences. Each indifference curve is a vertically shifted version of a single indifference curve.*
 
 The natural way to label indifference curves here is with $k$—roughly speaking, the height of the indifference curve along the vertical axis. Solving for $k$ and setting it equal to utility, we have
 
@@ -178,7 +188,7 @@ The Cobb-Douglas utility function will be useful in several examples. The prefer
 
 ![Figure 4.5](../images/chapter04/fig4-5-cobb-douglas.png)
 
-*Cobb-Douglas indifference curves. Panel A shows the case where $c = 1/2$, $d = 1/2$ and panel B shows the case where $c = 1/5$, $d = 4/5$.*
+*Figure 4.5 Cobb-Douglas indifference curves. Panel A shows the case where $c = 1/2$, $d = 1/2$ and panel B shows the case where $c = 1/5$, $d = 4/5$.*
 
 Cobb-Douglas indifference curves look just like the nice convex monotonic indifference curves that we referred to as “well-behaved indifference curves” in Chapter 3. Cobb-Douglas preferences are the standard example of indifference curves that look well-behaved, and in fact the formula describing them is about the simplest algebraic expression that generates well-behaved preferences. We’ll find Cobb-Douglas preferences quite useful to present algebraic examples of the economic ideas we’ll study later.
 

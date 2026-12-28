@@ -32,7 +32,7 @@ Thus our cost-minimization problem can be rephrased as: find the point on the is
 
 ![Figure 21.1](../images/chapter21/fig21-1-cost-minimization.png)
 
-*Cost minimization. The choice of factors that minimize production costs can be determined by finding the point on the isoquant that has the lowest associated isocost curve.*
+*Figure 21.1 Cost minimization. The choice of factors that minimize production costs can be determined by finding the point on the isoquant that has the lowest associated isocost curve.*
 
 Note that if the optimal solution involves using some of each factor, and if the isoquant is a nice smooth curve, then the cost-minimizing point will be characterized by a tangency condition: the slope of the isoquant must be equal to the slope of the isocost curve. Or, using the terminology of Chapter 19, the *technical rate of substitution* must equal the *factor price ratio*:
 

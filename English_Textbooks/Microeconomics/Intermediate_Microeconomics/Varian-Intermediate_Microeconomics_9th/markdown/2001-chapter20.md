@@ -116,7 +116,7 @@ The profit-maximization problem is then to find the point on the production func
 
 ![Figure 20.1](../images/chapter20/fig20-1-isoprofit-tangency.png)
 
-*Profit maximization. The firm chooses the input and output combination that lies on the highest isoprofit line. In this case the profit-maximizing point is $(x_1^*, y^*)$.*
+*Figure 20.1 Profit maximization. The firm chooses the input and output combination that lies on the highest isoprofit line. In this case the profit-maximizing point is $(x_1^*, y^*)$.*
 
 As usual it is characterized by a tangency condition: the slope of the production function should equal the slope of the isoprofit line. Since the slope of the production function is the marginal product, and the slope of the isoprofit line is $w_1/p$, this condition can also be written as
 
@@ -134,7 +134,7 @@ Similarly, if the output price decreases the isoprofit line must become steeper,
 
 ![Figure 20.2](../images/chapter20/fig20-2-comparative-statics.png)
 
-*Comparative statics. Panel A shows that increasing $w_1$ will reduce the demand for factor 1. Panel B shows that increasing the price of output will increase the demand for factor 1 and therefore increase the supply of output.*
+*Figure 20.2 Comparative statics. Panel A shows that increasing $w_1$ will reduce the demand for factor 1. Panel B shows that increasing the price of output will increase the demand for factor 1 and therefore increase the supply of output.*
 
 By the same argument as given in the last paragraph the profit-maximizing choice of factor 1 will decrease. If the amount of factor 1 decreases and the level of factor 2 is fixed in the short run by assumption, then the supply of output must decrease. This gives us another comparative statics result: a reduction in the output price must decrease the supply of output. In other words, the supply function must slope upwards.
 
@@ -172,7 +172,7 @@ This curve will be downward sloping by the assumption of diminishing marginal pr
 
 ![Figure 20.3](../images/chapter20/fig20-3-inverse-factor-demand.png)
 
-*The inverse factor demand curve. This measures what the price of factor 1 must be to get $x_1$ units demanded if the level of the other factor is held fixed at $x_2^*$.*
+*Figure 20.3 The inverse factor demand curve. This measures what the price of factor 1 must be to get $x_1$ units demanded if the level of the other factor is held fixed at $x_2^*$.*
 
 ## 20.10 Profit Maximization and Returns to Scale
 
@@ -252,7 +252,7 @@ The simple inequality in WAPM, and its implication in equation (20.7), give us s
 
 ![Figure 20.4](../images/chapter20/fig20-4-technology-construction.png)
 
-*Construction of a possible technology. If the observed choices are maximal profit choices at each set of prices, then we can estimate the shape of the technology that generated those choices by using the isoprofit lines.*
+*Figure 20.4 Construction of a possible technology. If the observed choices are maximal profit choices at each set of prices, then we can estimate the shape of the technology that generated those choices by using the isoprofit lines.*
 
 In order to illustrate the argument graphically, we suppose that there is one input and one output. Suppose that we are given an observed choice in period $t$ and in period $s$, which we indicate by $(p^t, w_1^t, y^t, x_1^t)$ and $(p^s, w_1^s, y^s, x_1^s)$. In each period we can calculate the profits $\pi_s$ and $\pi_t$ and plot all the combinations of $y$ and $x_1$ that yield these profits.
 
@@ -276,7 +276,7 @@ This estimate of the production function can be used to forecast firm behavior i
 
 ![Figure 20.5](../images/chapter20/fig20-5-tight-estimate.png)
 
-*Estimating the technology. As we observe more choices we get a tighter estimate of the production function.*
+*Figure 20.5 Estimating the technology. As we observe more choices we get a tighter estimate of the production function.*
 
 ## 20.12 Cost Minimization
 

@@ -52,7 +52,7 @@ We have illustrated this in Figure 27.1. Since $MRP(x) < pMP(x)$, the point wher
 
 ![Figure 27.1](../images/chapter27/fig27-1-factor-demand-monopolist.png)
 
-*Factor demand by a monopolist. Since the marginal revenue product curve (MRP) lies beneath the curve measuring the value of the marginal product (pMP), the factor demand by a monopolist must be less than the factor demand by the same firm if it behaves competitively.*
+*Figure 27.1 Factor demand by a monopolist. Since the marginal revenue product curve (MRP) lies beneath the curve measuring the value of the marginal product (pMP), the factor demand by a monopolist must be less than the factor demand by the same firm if it behaves competitively.*
 
 ## 27.2 Monopsony
 
@@ -102,7 +102,7 @@ The construction of the monopsony solution is given in Figure 27.2. We find the 
 
 ![Figure 27.2](../images/chapter27/fig27-2-monopsony.png)
 
-*Monopsony. The firm operates where the marginal revenue from hiring an extra unit of the factor equals the marginal cost of that extra unit.*
+*Figure 27.2 Monopsony. The firm operates where the marginal revenue from hiring an extra unit of the factor equals the marginal cost of that extra unit.*
 
 Since the marginal cost of hiring an extra unit of the factor exceeds the factor price, the factor price will be lower than if the firm had faced a competitive factor market. Too little of the factor will be hired relative to the competitive market. Just as in the case of the monopoly, a monopsonist operates at a Pareto inefficient point. But the inefficiency now lies in the factor market rather than in the output market.
 
@@ -112,7 +112,7 @@ Suppose that the labor market is competitive and that the government sets a mini
 
 ![Figure 27.3](../images/chapter27/fig27-3-minimum-wage.png)
 
-*Minimum wage. Panel A shows the effect of a minimum wage in a competitive labor market. At the competitive wage, $w_c$, employment would be $L_c$. At the minimum wage, $\bar w$, employment is only $L_{mw}$. Panel B shows the effect of a minimum wage in a monopsonized labor market. Under monopsony, the wage is $w_m$ and employment is $L_m$, which is less than the employment in the competitive labor market. If the minimum wage is set to $w_c$, employment will increase to $L_c$.*
+*Figure 27.3 Minimum wage. Panel A shows the effect of a minimum wage in a competitive labor market. At the competitive wage, $w_c$, employment would be $L_c$. At the minimum wage, $\bar w$, employment is only $L_{mw}$. Panel B shows the effect of a minimum wage in a monopsonized labor market. Under monopsony, the wage is $w_m$ and employment is $L_m$, which is less than the employment in the competitive labor market. If the minimum wage is set to $w_c$, employment will increase to $L_c$.*
 
 Things are very different if the labor market is dominated by a monopsonist. In this case, it is possible that imposing a minimum wage may actually *increase* employment. This is depicted in Figure 27.3B. If the government sets the minimum wage equal to the wage that would prevail in a competitive market, the "monopsonist" now perceives that it can hire workers at a constant wage of $w_c$. Since the wage rate it faces is now independent of how many workers it hires, it will hire until the value of the marginal product equals $w_c$. That is, it will hire just as many workers as if it faced a competitive labor market.
 
@@ -180,7 +180,7 @@ This is depicted in Figure 27.4. The final demand curve facing the downstream mo
 
 ![Figure 27.4](../images/chapter27/fig27-4-upstream-downstream-monopoly.png)
 
-*Upstream and downstream monopoly. The downstream monopolist faces the (inverse) demand curve $p(y)$. The marginal revenue associated with this demand curve is $MR_D(y)$. This in turn is the demand curve facing the upstream monopolist, and the associated marginal revenue curve is $MR_U(y)$. The integrated monopolist produces at $y_i^*$; the nonintegrated monopolist produces at $y_m^*$.*
+*Figure 27.4 Upstream and downstream monopoly. The downstream monopolist faces the (inverse) demand curve $p(y)$. The marginal revenue associated with this demand curve is $MR_D(y)$. This in turn is the demand curve facing the upstream monopolist, and the associated marginal revenue curve is $MR_U(y)$. The integrated monopolist produces at $y_i^*$; the nonintegrated monopolist produces at $y_m^*$.*
 
 Of course the fact that the final marginal revenue curve is exactly four times as steep is particular to the linear demand case. However, it is not hard to see that an integrated monopolist will always produce more than an upstream-downstream pair of monopolists. In the latter case the upstream monopolist raises its price above its marginal cost and then the downstream monopolist raises its price above this already marked-up cost. There is a **double markup**. The price is not only too high from a social point of view, it is too high from the viewpoint of maximizing total monopoly profits! If the two monopolists merged, price would go down and profits would go up.
 

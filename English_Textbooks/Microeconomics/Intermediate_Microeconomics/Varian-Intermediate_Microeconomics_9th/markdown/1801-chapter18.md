@@ -263,7 +263,7 @@ Figure 18.1 depicts an example of what the expected revenue looks like if the va
 
 ![Figure 18.1](../images/chapter18/fig18-1-auction-revenue.png)
 
-*Auction revenue. This shows how auction revenue changes as the number of bidders changes.*
+*Figure 18.1 Auction revenue. This shows how auction revenue changes as the number of bidders changes.*
 
 ## 18.7 Problems with Auctions
 

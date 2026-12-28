@@ -46,7 +46,7 @@ Let’s describe the insurance purchase in terms of the indifference-curve analy
 
 ![Figure 12.1](../images/chapter12/fig12-1-insurance.png)
 
-*Insurance. The budget line associated with the purchase of insurance. The insurance premium γ allows us to give up some consumption in the good outcome (Cg) in order to have more consumption in the bad outcome (Cb).*
+*Figure 12.1 Insurance. The budget line associated with the purchase of insurance. The insurance premium γ allows us to give up some consumption in the good outcome (Cg) in order to have more consumption in the bad outcome (Cb).*
 
 Your endowment of contingent consumption is \$25,000 in the “bad” state—if the loss occurs—and \$35,000 in the “good” state—if it doesn’t occur. Insurance offers you a way to move away from this endowment point. If you purchase $K$ dollars’ worth of insurance, you give up $\gamma K$ dollars of consumption possibilities in the good state in exchange for $K - \gamma K$ dollars of consumption possibilities in the bad state. Thus the consumption you lose in the good state, divided by the extra consumption you gain in the bad state, is
 
@@ -164,7 +164,7 @@ $$u\left(\frac{1}{2}15 + \frac{1}{2}5\right) = u(10) > \frac{1}{2}u(15) + \frac{
 
 ![Figure 12.2](../images/chapter12/fig12-2-risk-aversion.png)
 
-*Risk aversion. For a risk-averse consumer the utility of the expected value of wealth, u(10), is greater than the expected utility of wealth, .5u(5) + .5u(15).*
+*Figure 12.2 Risk aversion. For a risk-averse consumer the utility of the expected value of wealth, u(10), is greater than the expected utility of wealth, .5u(5) + .5u(15).*
 
 In this case we say that the consumer is **risk averse** since he prefers to have the expected value of his wealth rather than face the gamble. Of course, it could happen that the preferences of the consumer were such that he prefers a random distribution of wealth to its expected value, in which case we say that the consumer is a **risk lover**. An example is given in Figure 12.3.
 
@@ -174,7 +174,7 @@ The intermediate case is that of a linear utility function. Here the consumer is
 
 ![Figure 12.3](../images/chapter12/fig12-3-risk-loving.png)
 
-*Risk loving. For a risk-loving consumer the expected utility of wealth, .5u(5) + .5u(15), is greater than the utility of the expected value of wealth, u(10).*
+*Figure 12.3 Risk loving. For a risk-loving consumer the expected utility of wealth, .5u(5) + .5u(15), is greater than the utility of the expected value of wealth, u(10).*
 
 ### EXAMPLE: The Demand for Insurance
 
@@ -321,7 +321,7 @@ Expected utility as a function of $x$ is illustrated in Figure 12.4. In Figure 1
 
 ![Figure 12.4](../images/chapter12/fig12-4-investment-risky-asset.png)
 
-*How much to invest in the risky asset. In panel A, the optimal investment is zero, but in panel B the consumer wants to invest a positive amount.*
+*Figure 12.4 How much to invest in the risky asset. In panel A, the optimal investment is zero, but in panel B the consumer wants to invest a positive amount.*
 
 The optimal amount for the consumer to invest will be determined by the condition that the derivative of expected utility with respect to $x$ be equal to zero. Since the second derivative of utility is automatically negative due to concavity, this will be a global maximum.
 

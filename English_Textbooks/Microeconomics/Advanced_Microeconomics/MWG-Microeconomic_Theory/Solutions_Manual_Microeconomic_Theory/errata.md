@@ -2628,8 +2628,8 @@
 - **页**：PDF p568 / 内页 20-6
 - **题号**：20.C.4
 - **位置**：(a) 第三句
-- **原册原文**：“Since $p_t\to0$, we have all$p_t$ll $	o0$ and hence $p_{t+1}\cdot y_{at}	o0$.”
-- **疑误说明**：范数竖线以字母 “l”“ll” 混排，读作 $\|p_t\|$ 才通；$p_t$ 收敛于零与 $\|p_t\|	o0$ 实为同一陈述，重复表述。
+- **原册原文**：“Since $p_t\to0$, we have all$p_t$ll $\to0$ and hence $p_{t+1}\cdot y_{at}\to0$.”
+- **疑误说明**：范数竖线以字母 “l”“ll” 混排，读作 $\|p_t\|$ 才通；$p_t$ 收敛于零与 $\|p_t\|\to0$ 实为同一陈述，重复表述。
 - **处置**：照印，正文按 $\|p_t\|$ 转录，在此说明
 
 #### 20.C.5(b)（“just in” 应为 “just as in”）　PDF p569（内页 20-7）
@@ -3939,8 +3939,8 @@
 - **页**：PDF 480 / 内页 17-46
 - **题号**：17.G.2
 - **位置**：末段「Thus $\partial p_1(\cdots)$ … Hence $\partial p(\cdots)>0$」
-- **原册原文**：Thus $\partial p_1(ar\omega_1)/\partial\omega_{il}=e\cdot(-\hat A\hat var p^{	op})e=-ar p_1e\cdot\hat A\hat v$. … Hence $\partial p(ar\omega_1)/\partial\omega_{1i}>0$.
-- **疑误说明**：同一结论里导数写法三处不一：分子一处带下标 $p_1$、一处不带；分母下标先印作 $\omega_{il}$、后印作 $\omega_{1i}$；被求导变量两处均印作 $ar\omega_1$（与同段上文 $\hat\omega_1$ 的帽子记号不符）。按上下文应统一为 $\partial p_1(\hat\omega_1)/\partial\omega_{1l}$，即消费者 1 在商品 $l$ 上禀赋增加使均衡价 $\hat p_1$ 上升。
+- **原册原文**：Thus $\partial p_1(\bar\omega_1)/\partial\omega_{il}=e\cdot(-\hat A\hat v\bar p^{\top})e=-\bar p_1e\cdot\hat A\hat v$. … Hence $\partial p(\bar\omega_1)/\partial\omega_{1i}>0$.
+- **疑误说明**：同一结论里导数写法三处不一：分子一处带下标 $p_1$、一处不带；分母下标先印作 $\omega_{il}$、后印作 $\omega_{1i}$；被求导变量两处均印作 $\bar\omega_1$（与同段上文 $\hat\omega_1$ 的帽子记号不符）。按上下文应统一为 $\partial p_1(\hat\omega_1)/\partial\omega_{1l}$，即消费者 1 在商品 $l$ 上禀赋增加使均衡价 $\hat p_1$ 上升。
 - **处置**：照印，正文按原样转录
 
 #### 17.H.1（分式分子末项疑脱因子）　PDF p481（内页 17-47）

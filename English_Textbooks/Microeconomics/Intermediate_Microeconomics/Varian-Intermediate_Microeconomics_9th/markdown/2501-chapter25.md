@@ -78,7 +78,7 @@ Note that the marginal revenue function has the same vertical intercept, $a$, as
 
 ![Figure 25.1](../images/chapter25/fig25-1-linear-demand-monopoly.png)
 
-*Monopoly with a linear demand curve. The monopolist's profit-maximizing output occurs where marginal revenue equals marginal cost.*
+*Figure 25.1 Monopoly with a linear demand curve. The monopolist's profit-maximizing output occurs where marginal revenue equals marginal cost.*
 
 The optimal output, $y^*$, is where the marginal revenue curve intersects the marginal cost curve. The monopolist will then charge the maximum price it can get at this output, $p(y^*)$. This gives the monopolist a revenue of $p(y^*)y^*$ from which we subtract the total cost $c(y^*) = AC(y^*)y^*$, leaving a profit area as illustrated.
 
@@ -98,7 +98,7 @@ In the case of a constant-elasticity demand curve, this formula is especially si
 
 ![Figure 25.2](../images/chapter25/fig25-2-constant-elasticity-demand.png)
 
-*Monopoly with constant elasticity demand. To locate the profit-maximizing output level we find the output level where the curve $MC/(1 - 1/|\epsilon|)$ crosses the demand curve.*
+*Figure 25.2 Monopoly with constant elasticity demand. To locate the profit-maximizing output level we find the output level where the curve $MC/(1 - 1/|\epsilon|)$ crosses the demand curve.*
 
 ### EXAMPLE: The Impact of Taxes on a Monopolist
 
@@ -108,7 +108,7 @@ Let's first consider the case of a linear demand curve, as depicted in Figure 25
 
 ![Figure 25.3](../images/chapter25/fig25-3-linear-demand-taxation.png)
 
-*Linear demand and taxation. Imposition of a tax on a monopolist facing a linear demand. Note that the price will rise by half the amount of the tax.*
+*Figure 25.3 Linear demand and taxation. Imposition of a tax on a monopolist facing a linear demand. Note that the price will rise by half the amount of the tax.*
 
 This is easy to see algebraically. The marginal revenue equals marginal cost plus the tax condition is
 
@@ -159,7 +159,7 @@ Consider a monopoly situation, as depicted in Figure 25.4. Suppose that we could
 
 ![Figure 25.4](../images/chapter25/fig25-4-inefficiency-monopoly.png)
 
-*Inefficiency of monopoly. A monopolist produces less than the competitive amount of output and is therefore Pareto inefficient.*
+*Figure 25.4 Inefficiency of monopoly. A monopolist produces less than the competitive amount of output and is therefore Pareto inefficient.*
 
 Recall that an economic arrangement is Pareto efficient if there is no way to make anyone better off without making somebody else worse off. Is the monopoly level of output Pareto efficient?
 
@@ -179,7 +179,7 @@ The changes in the producer's and consumers' surplus from a movement from monopo
 
 ![Figure 25.5](../images/chapter25/fig25-5-deadweight-loss-monopoly.png)
 
-*Deadweight loss of monopoly. The deadweight loss due to the monopoly is given by the area $B + C$.*
+*Figure 25.5 Deadweight loss of monopoly. The deadweight loss due to the monopoly is given by the area $B + C$.*
 
 The consumers' surplus goes up by $A$, since the consumers are now getting all the units they were buying before at a cheaper price; and it goes up by $B$, since they get some surplus on the extra units that are being sold. The area $A$ is just a transfer from the monopolist to the consumer; one side of the market is made better off and one side is made worse off, but the total surplus doesn't change. The area $B + C$ represents a true increase in surplus—this area measures the value that the consumers and the producers place on the extra output that has been produced.
 
@@ -237,7 +237,7 @@ An example of this is shown in Figure 25.6. Here the minimum point of the averag
 
 ![Figure 25.6](../images/chapter25/fig25-6-natural-monopoly.png)
 
-*A natural monopoly. If a natural monopolist operates where price equals marginal cost, then it will produce an efficient level of output, $y_{MC}$, but it will be unable to cover its costs. If it is required to produce an output where price equals average cost, $y_{AC}$, then it will cover its costs, but will produce too little output relative to the efficient amount.*
+*Figure 25.6 A natural monopoly. If a natural monopolist operates where price equals marginal cost, then it will produce an efficient level of output, $y_{MC}$, but it will be unable to cover its costs. If it is required to produce an output where price equals average cost, $y_{AC}$, then it will cover its costs, but will produce too little output relative to the efficient amount.*
 
 This kind of situation often arises with public utilities. Think of a gas company, for example. Here the technology involves very large fixed costs—creating and maintaining the gas delivery pipes—and a very small marginal cost to providing extra units of gas—once the pipe is laid, it costs very little to pump more gas down the pipe. Similarly, a local telephone company involves very large fixed costs for providing the wires and switching network, while the marginal costs of an extra unit of telephone service is very low. When there are large fixed costs and small marginal costs, you can easily get the kind of situation described in Figure 25.6. Such a situation is referred to as a **natural monopoly**.
 
@@ -263,7 +263,7 @@ Consider Figure 25.7 where we have illustrated the average cost curves and the m
 
 ![Figure 25.7](../images/chapter25/fig25-7-demand-minimum-efficient-scale.png)
 
-*Demand relative to minimum efficient scale. (A) If demand is large relative to the minimum efficient scale, a competitive market is likely to result. (B) If it is small, a monopolistic industry structure is possible.*
+*Figure 25.7 Demand relative to minimum efficient scale. (A) If demand is large relative to the minimum efficient scale, a competitive market is likely to result. (B) If it is small, a monopolistic industry structure is possible.*
 
 Thus the shape of the average cost curve, which in turn is determined by the underlying technology, is one important aspect that determines whether a market will operate competitively or monopolistically. If the minimum efficient scale of production—the level of output that minimizes average costs—is small relative to the size of the market, we might expect that competitive conditions will prevail.
 

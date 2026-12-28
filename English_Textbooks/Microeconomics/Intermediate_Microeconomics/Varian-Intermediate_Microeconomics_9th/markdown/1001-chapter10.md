@@ -10,7 +10,7 @@ Suppose initially that the only way the consumer has of transferring money from 
 
 ![Figure 10.1](../images/chapter10/fig10-1-budget-constraint.png)
 
-*Budget constraint. This is the budget constraint when the rate of interest is zero and no borrowing is allowed. The less the individual consumes in period 1, the more he can consume in period 2.*
+*Figure 10.1 Budget constraint. This is the budget constraint when the rate of interest is zero and no borrowing is allowed. The less the individual consumes in period 1, the more he can consume in period 2.*
 
 We see that there will be two possible kinds of choices. The consumer could choose to consume at $(m_1, m_2)$, which means that he just consumes his income each period, or he can choose to consume less than his income during the first period. In this latter case, the consumer is saving some of his first-period consumption for a later date.
 
@@ -50,7 +50,7 @@ The geometric interpretation of present value and future value is given in Figur
 
 ![Figure 10.2](../images/chapter10/fig10-2-present-future-value.png)
 
-*Present and future values. The vertical intercept of the budget line measures future value, and the horizontal intercept measures the present value.*
+*Figure 10.2 Present and future values. The vertical intercept of the budget line measures future value, and the horizontal intercept measures the present value.*
 
 Examining the budget constraint, this amount is $\bar c_1 = m_1 + m_2/(1 + r)$, which is the present value of the endowment.
 
@@ -76,7 +76,7 @@ Given a consumer’s budget constraint and his preferences for consumption in ea
 
 ![Figure 10.3](../images/chapter10/fig10-3-borrower-lender.png)
 
-*Borrower and lender. Panel A depicts a borrower, since $c_1 > m_1$, and panel B depicts a lender, since $c_1 < m_1$.*
+*Figure 10.3 Borrower and lender. Panel A depicts a borrower, since $c_1 > m_1$, and panel B depicts a lender, since $c_1 < m_1$.*
 
 Let us now consider how the consumer would react to a change in the interest rate. From equation (10.1) we see that increasing the rate of interest must tilt the budget line to a steeper position: for a given reduction in $c_1$ you will get more consumption in the second period if the interest rate is higher. Of course the endowment always remains affordable, so the tilt is really a pivot around the endowment.
 
@@ -88,7 +88,7 @@ No, because that would violate the principle of revealed preference: choices to 
 
 ![Figure 10.4](../images/chapter10/fig10-4-lender-rate-rise.png)
 
-*If a person is a lender and the interest rate rises, he or she will remain a lender. Increasing the interest rate pivots the budget line around the endowment to a steeper position; revealed preference implies that the new consumption bundle must lie to the left of the endowment.*
+*Figure 10.4 If a person is a lender and the interest rate rises, he or she will remain a lender. Increasing the interest rate pivots the budget line around the endowment to a steeper position; revealed preference implies that the new consumption bundle must lie to the left of the endowment.*
 
 There is a similar effect for borrowers: if the consumer is initially a borrower, and the interest rate declines, he or she will remain a borrower. (You might sketch a diagram similar to Figure 10.4 and see if you can spell out the argument.)
 
@@ -98,7 +98,7 @@ Revealed preference can also be used to make judgments about how the consumer’
 
 ![Figure 10.5](../images/chapter10/fig10-5-borrower-worse-off.png)
 
-*A borrower is made worse off by an increase in the interest rate. When the interest rate facing a borrower increases and the consumer chooses to remain a borrower, he or she is certainly worse off.*
+*Figure 10.5 A borrower is made worse off by an increase in the interest rate. When the interest rate facing a borrower increases and the consumer chooses to remain a borrower, he or she is certainly worse off.*
 
 ## 10.4 The Slutsky Equation and Intertemporal Choice
 
@@ -212,14 +212,24 @@ $$c_1 + \frac{c_2}{1 + r_1} + \frac{c_3}{(1 + r_1)(1 + r_2)} = m_1 + \frac{m_2}{
 
 This expression is not so hard to deal with, but we will typically be content to examine the case of constant interest rates.
 
-**Table 10.1**　The present value of \$1 $t$ years in the future.
+![Table 10.1](../images/chapter10/table10-1-present-value.png)
 
-| Rate | 1 | 2 | 5 | 10 | 15 | 20 | 25 | 30 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| .05 | .95 | .91 | .78 | .61 | .48 | .37 | .30 | .23 |
-| .10 | .91 | .83 | .62 | .39 | .24 | .15 | .09 | .06 |
-| .15 | .87 | .76 | .50 | .25 | .12 | .06 | .03 | .02 |
-| .20 | .83 | .69 | .40 | .16 | .06 | .03 | .01 | .00 |
+<!--
+\caption{The present value of \$1 $t$ years in the future.}
+\label{tab:t10-1-present-value}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+Rate & 1 & 2 & 5 & 10 & 15 & 20 & 25 & 30 \\
+\hline
+.05 & .95 & .91 & .78 & .61 & .48 & .37 & .30 & .23 \\
+.10 & .91 & .83 & .62 & .39 & .24 & .15 & .09 & .06 \\
+.15 & .87 & .76 & .50 & .25 & .12 & .06 & .03 & .02 \\
+.20 & .83 & .69 & .40 & .16 & .06 & .03 & .01 & .00 \\
+\hline
+\end{tabular}
+-->
+
+*Table 10.1 The present value of $1 t years in the future.*
 
 Table 10.1 contains some examples of the present value of \$1 $T$ years in the future at different interest rates. The notable fact about this table is how quickly the present value goes down for “reasonable” interest rates. For example, at an interest rate of 10 percent, the value of \$1 20 years from now is only 15 cents.
 
@@ -231,7 +241,7 @@ This argument is illustrated in Figure 10.6. In this figure, $(m_1', m_2')$ is a
 
 ![Figure 10.6](../images/chapter10/fig10-6-present-value.png)
 
-*Higher present value. An endowment with higher present value gives the consumer more consumption possibilities in each period if she can borrow and lend at the market interest rates.*
+*Figure 10.6 Higher present value. An endowment with higher present value gives the consumer more consumption possibilities in each period if she can borrow and lend at the market interest rates.*
 
 One very useful application of present value is in valuing the income streams offered by different kinds of investments. If you want to compare two different investments that yield different streams of payments to see which is better, you simply compute the two present values and choose the larger one. The investment with the larger present value always gives you more consumption possibilities.
 
