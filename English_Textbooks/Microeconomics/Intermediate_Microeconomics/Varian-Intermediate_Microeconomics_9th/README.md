@@ -22,18 +22,18 @@ Hal R. Varian, *Intermediate Microeconomics: A Modern Approach*, Ninth Edition�
 ```
 markdown/
   0000-preface.md            # Preface（PDF 20–26，罗马 XX–XXV；已完成）
-  0101-chapter01.md          # 第 1 章 The Market（PDF 28–46，书页 1–19；已完成）
-  0201-chapter02.md          # 第 2 章 Budget Constraint（PDF 47–59，书页 20–32；已完成）
-  0301-chapter03.md          # 第 3 章 Preferences（PDF 60–80，书页 33–53；已完成）
+  01-chapter01.md          # 第 1 章 The Market（PDF 28–46，书页 1–19；已完成）
+  02-chapter02.md          # 第 2 章 Budget Constraint（PDF 47–59，书页 20–32；已完成）
+  03-chapter03.md          # 第 3 章 Preferences（PDF 60–80，书页 33–53；已完成）
   …                          # 第 3–37 章，批号与区间见 agent.md §4
-  3801-chapter38.md          # 第 38 章 Asymmetric Information（PDF 764–785，书页 737–758）
+  38-chapter38.md          # 第 38 章 Asymmetric Information（PDF 764–785，书页 737–758）
   9000-math-appendix.md      # Mathematical Appendix（PDF 786–795，A1–A10）
 images/
   chapterNN/                 # 各章正文插图（图号与原书一一对应）
   math-appendix/             # 数学附录插图
 ```
 
-命名规则：无 PART 篇扉页，章正文 `NN01-chapterNN.md`（NN＝章号）；前言 `0000-`、书末附录 `9000-`。`images/chapterN/` 目录名与正文章号一致，正文 `../images/` 引用不受前缀影响。
+命名规则：无 PART 篇扉页，章正文 `NN-chapterNN.md`（NN＝章号）；前言 `0000-`、书末附录 `9000-`。`images/chapterN/` 目录名与正文章号一致，正文 `../images/` 引用不受前缀影响。
 
 ## 全书扫描进度总览
 
