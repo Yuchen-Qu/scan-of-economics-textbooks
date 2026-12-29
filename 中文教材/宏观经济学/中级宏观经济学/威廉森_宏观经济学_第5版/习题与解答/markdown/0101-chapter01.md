@@ -21,6 +21,40 @@ transcribed: "2026-12-28"
 
 ![表 1—1](../images/chapter01/tab1-1-macro-vs-micro.png)
 
+<!--
+\begin{table}[htbp]
+\caption{宏观经济学与微观经济学的区别与联系}
+\label{tab:tab1-1-macro-vs-micro}
+\begin{center}
+\begin{tabular}{|m{1.5cm}|m{1.8cm}|p{5.6cm}|p{5.6cm}|}
+\hline
+\multicolumn{2}{|c|}{\diagbox[width=4.0cm,height=0.9cm]{关系}{范畴}} & \multicolumn{1}{|c|}{宏观经济学} & \multicolumn{1}{c|}{微观经济学} \\
+\hline
+\multirow{5}{1.5cm}{\centering 区别} & \multirow{2}{1.8cm}{\centering 研究对象} & \multirow{2}{5.6cm}{社会总体的经济行为及其后果} & 个体经济活动参与者的行为及其 \\
+ &  &  & 后果 \\
+\cline{2-4}
+ & \centering 解决问题 & 资源利用问题 & 资源配置问题 \\
+\cline{2-4}
+ & \centering 研究方法 & 总量分析 & 个量分析 \\
+\cline{2-4}
+ & \centering 中心理论 & 国民收入决定理论 & 价格理论 \\
+\hline
+\multicolumn{2}{|m{3.3cm}|}{\multirow{10}{3.3cm}{\centering 联系}} & \multicolumn{2}{p{11.2cm}|}{①微观经济学和宏观经济学互为补充。微观经济学是在资源总量既} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{定的条件下，通过研究个体经济活动参与者的经济行为及其后果来} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{说明市场机制如何实现各种资源的最优配置；宏观经济学则是在资} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{源配置方式既定的条件下研究经济中各有关总量的决定及其变化。} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{②微观经济学是宏观经济学的基础。这是因为任何总体总是由个体} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{组成的，对总体行为的分析自然也离不开个体行为的分析。} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{③微观经济学和宏观经济学都采用了供求均衡分析的方法。微观经} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{济学通过需求曲线和供给曲线决定产品的均衡价格和产量，宏观经} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{济学通过总需求曲线和总供给曲线研究社会的一般价格水平和产出} \\
+\multicolumn{2}{|c|}{} & \multicolumn{2}{p{11.2cm}|}{水平} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 1—1　宏观经济学与微观经济学的区别与联系*
 
 ### 考点二：国内生产总值、经济增长与经济周期 ★★★
@@ -133,6 +167,40 @@ transcribed: "2026-12-28"
 
 ![表 1—2](../images/chapter01/tab1-2-inflation-and-interest.png)
 
+<!--
+\begin{table}[htbp]
+\caption{通货膨胀与利率}
+\label{tab:tab1-2-inflation-and-interest}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.4cm}|p{11.5cm}|}
+\hline
+\multicolumn{1}{|c|}{概念} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{2}{3.4cm}{\centering 实际利率与名义利率} & 名义利率是未剔除通货膨胀因素的利率。实际利率是剔除了通货膨胀 \\
+ & 因素的利率 \\
+\hline
+\multirow{5}{3.4cm}{\centering 费雪方程} & 费雪方程是反映名义利率和实际利率关系的方程，即名义利率等于实 \\
+ & 际利率与通货膨胀率之和。用 $i$ 表示名义利率，$r$ 表示实际利率，$\pi$ 表 \\
+ & 示通货膨胀率，则费雪方程可以写为： \\
+ & $i=r+\pi$，表明名义利率的变 \\
+ & 动是由实际利率变动或通货膨胀率变动引起的 \\
+\hline
+\multirow{3}{3.4cm}{\centering 费雪效应} & 费雪效应是指通货膨胀率和名义利率存在一一对应的关系，物价水平 \\
+ & 上升时，利率一般有增高的倾向；物价水平下降时，利率一般有下降 \\
+ & 的倾向 \\
+\hline
+\multirow{2}{3.4cm}{\centering 事前实际利率与事后实际利率} & 事前实际利率是债务人和债权人进行贷款时预期的实际利率，事后实 \\
+ & 际利率是最终实现的实际利率 \\
+\hline
+\multirow{3}{3.4cm}{\centering 货币铸造税} & 货币铸造税是政府发行货币得到的收入，实际上是对货币持有者征收 \\
+ & 的税。货币铸造税的存在增加货币供给，但货币供给的增加导致通货 \\
+ & 膨胀，即货币铸造税类似于通货膨胀税 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 1—2　通货膨胀与利率*
 
 **5．信贷市场与金融危机**
@@ -156,6 +224,28 @@ transcribed: "2026-12-28"
 （2）经常账户赤字与盈余变动的原因（见表1-3）
 
 ![表 1—3](../images/chapter01/tab1-3-current-account.png)
+
+<!--
+\begin{table}[htbp]
+\caption{经常账户赤字与盈余变动的原因}
+\label{tab:tab1-3-current-account}
+\begin{center}
+\begin{tabular}{|p{3.0cm}|p{9.5cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{3}{3.0cm}{\centering 经常账户赤字的原因} & ①一国通过经常账户赤字在短期内借款以使其长期总消 \\
+ & 费平稳。 \\
+ & ②通过国外借款能为本国的生产能力提高提供额外资金 \\
+\hline
+\multirow{3}{3.0cm}{\centering 经常账户盈余的原因} & ①政府支出变动。政府支出减少会导致经常账户盈余。 \\
+ & ②收入的增加。本国收入增加会增加进口，外国收入增加 \\
+ & 会增加出口 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 1—3　经常账户赤字与盈余变动的原因*
 
@@ -383,6 +473,37 @@ $$\text{职位空缺率}=\dfrac{A}{A+Q-U}$$
 
 <!-- 原书未印表号与标题，标题为转录拟写 -->
 
+<!--
+\begin{table}[htbp]
+\caption{美国实际人均 GDP（以 2005 年美元计）}
+\label{tab:tab1-q1-gdp-series}
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+年份 & 美国实际人均 GDP（以 2005 年美元计） \\
+\hline
+1950 & 13244 \\
+1960 & 15773 \\
+1970 & 20994 \\
+1980 & 25752 \\
+1990 & 32275 \\
+2000 & 39744 \\
+2002 & 40063 \\
+2003 & 40703 \\
+2004 & 41707 \\
+2005 & 42572 \\
+2006 & 43282 \\
+2007 & 43785 \\
+2008 & 43287 \\
+2009 & 41377 \\
+2010 & 42311 \\
+2011 & 42733 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *题1 附表　美国实际人均GDP（以2005年美元计）*
 
 （a）计算2003～2011年，每年实际人均GDP较上年的增长率。
@@ -395,11 +516,59 @@ $$\text{职位空缺率}=\dfrac{A}{A+Q-U}$$
 
 ![表 1—4](../images/chapter01/tab1-4-gdp-growth-actual.png)
 
+<!--
+\begin{table}[htbp]
+\caption{2003～2011 年人均 GDP 增长率}
+\label{tab:tab1-4-gdp-growth-actual}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+年份 & 实际人均 GDP & 增长率（\%） \\
+\hline
+2003 & \$40703 &  \\
+2004 & \$41707 & 2.47 \\
+2005 & \$42572 & 2.07 \\
+2006 & \$43282 & 1.67 \\
+2007 & \$43785 & 1.16 \\
+2008 & \$43287 & $-1.14$ \\
+2009 & \$41377 & $-4.41$ \\
+2010 & \$42311 & 2.26 \\
+2011 & \$42733 & 1.00 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 1—4　2003～2011年人均GDP增长率*
 
 （b）用近似估计法 $100\times(\ln y_t-\ln y_{t-1})$ 计算出的2003～2011年的年度增长率如表1-5所示。
 
 ![表 1—5](../images/chapter01/tab1-5-gdp-growth-approx.png)
+
+<!--
+\begin{table}[htbp]
+\caption{2003～2011 年人均 GDP 近似增长率}
+\label{tab:tab1-5-gdp-growth-approx}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+年份 & 实际人均 GDP & 增长率（\%） \\
+\hline
+2003 & \$40703 &  \\
+2004 & \$41707 & 2.44 \\
+2005 & \$42572 & 2.05 \\
+2006 & \$43282 & 1.65 \\
+2007 & \$43785 & 1.16 \\
+2008 & \$43287 & $-1.14$ \\
+2009 & \$41377 & $-4.51$ \\
+2010 & \$42311 & 2.23 \\
+2011 & \$42733 & 0.99 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 1—5　2003～2011年人均GDP近似增长率*
 
@@ -409,11 +578,53 @@ $$\text{职位空缺率}=\dfrac{A}{A+Q-U}$$
 
 ![表 1—6](../images/chapter01/tab1-6-decade-growth-actual.png)
 
+<!--
+\begin{table}[htbp]
+\caption{1950～2000 年人均 GDP 增长率}
+\label{tab:tab1-6-decade-growth-actual}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+年份 & 实际人均 GDP & 增长率（\%） \\
+\hline
+1950 & \$11{,}745 &  \\
+1960 & \$13{,}951 & 18.78 \\
+1970 & \$18{,}561 & 33.04 \\
+1980 & \$22{,}784 & 22.75 \\
+1990 & \$28{,}598 & 25.52 \\
+2000 & \$35{,}265 & 23.31 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 1—6　1950～2000年人均GDP增长率*
 
 近似增长率如表1-7所示。
 
 ![表 1—7](../images/chapter01/tab1-7-decade-growth-approx.png)
+
+<!--
+\begin{table}[htbp]
+\caption{1950～2000 年人均 GDP 近似增长率}
+\label{tab:tab1-7-decade-growth-approx}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+年份 & 实际人均 GDP & 增长率（\%） \\
+\hline
+1950 & \$11{,}745 &  \\
+1960 & \$13{,}951 & 17.21 \\
+1970 & \$18{,}561 & 28.55 \\
+1980 & \$22{,}784 & 20.50 \\
+1990 & \$28{,}598 & 22.73 \\
+2000 & \$35{,}265 & 20.96 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 1—7　1950～2000年人均GDP近似增长率*
 
