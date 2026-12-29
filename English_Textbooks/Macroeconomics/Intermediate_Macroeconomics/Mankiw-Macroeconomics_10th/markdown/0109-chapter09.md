@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 9 Economic Growth II: Technology, Empirics, and Policy
 
-![](../images/chapter9/fig9-0-chapter-opener.png)
-
 > Is there some action a government of India could take that would lead the Indian economy to grow like Indonesia's or Egypt's? If so, what, exactly? If not, what is it about the "nature of India" that makes it so? The consequences for human welfare involved in questions like these are simply staggering: Once one starts to think about them, it is hard to think about anything else.
 >
 > —Robert E. Lucas, Jr.
@@ -232,8 +230,6 @@ The debate over industrial policy will surely continue in the years to come. The
 
 As we discussed earlier, economists who study international differences in the standard of living attribute some of these differences to the inputs of physical and human capital and some to the productivity with which these inputs are used. One reason nations may have different levels of production efficiency is that they have different institutions guiding the allocation of scarce resources. Creating the right institutions is important for ensuring that resources are allocated to their best use.
 
-![](../images/chapter9/fig9-photo-korea-from-space.png)
-
 *Jason Reed/Reuters/Newscom*
 
 North and South Korea from space.
@@ -384,7 +380,6 @@ Long-run economic growth is the most important determinant of the economic well-
 
 Fortunately, economists know quite a lot about the forces that govern economic growth. The Solow growth model and the more recent endogenous growth models show how saving, population growth, and technological progress interact in determining the level and growth of a nation's standard of living. These theories offer no magic recipe to ensure that an economy achieves rapid growth, but they give much insight, and they provide the intellectual framework for much of the debate over public policy aimed at promoting long-run economic growth.
 
-
 ## QUICK QUIZ
 
 1. Suppose an economy is described by the Solow model. The rate of population growth is 1 percent, the rate of technological progress is 3 percent, the depreciation rate is 5 percent, and the saving rate is 10 percent. In steady state, output per person grows at rate of
@@ -465,7 +460,7 @@ $$Y=K^{1/2}(LE)^{1/2}.$$
    b. Use your answer to part (a) to solve for the steady-state value of $y$ as a function of $s$, $n$, $g$, and $\delta$.
    c. Two neighboring economies have the above production function, but they have different parameter values. Atlantis has a saving rate of 28 percent and a population growth rate of 1 percent per year. Xanadu has a saving rate of 10 percent and a population growth rate of 4 percent per year. In both countries, $g=0.02$ and $\delta=0.04$. Find the steady-state value of $y$ for each country.
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy has a Cobb–Douglas production function:
+2. **Work It Out** • An economy has a Cobb–Douglas production function:
 
 $$Y=K^{\alpha}(LE)^{1-\alpha}.$$
 
@@ -475,7 +470,7 @@ $$Y=K^{\alpha}(LE)^{1-\alpha}.$$
    c. Does the economy have more or less capital than at the Golden Rule steady state? How do you know? To achieve the Golden Rule steady state, does the saving rate need to increase or decrease?
    d. Suppose the change in the saving rate you described in part (c) occurs. During the transition to the Golden Rule steady state, will the growth rate of output per worker be higher or lower than the rate you derived in part (a)? After the economy reaches its new steady state, will the growth rate of output per worker be higher or lower than the rate you derived in part (a)? Explain your answers.
 
-3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • In the United States, the capital share of GDP is about 30 percent, the average growth in output is about 3 percent per year, the depreciation rate is about 4 percent per year, and the capital–output ratio is about 2.5. Suppose that the production function is Cobb–Douglas and that the United States has been in a steady state. (For a discussion of the Cobb–Douglas production function, see Chapter 3.)
+3. **Work It Out** • In the United States, the capital share of GDP is about 30 percent, the average growth in output is about 3 percent per year, the depreciation rate is about 4 percent per year, and the capital–output ratio is about 2.5. Suppose that the production function is Cobb–Douglas and that the United States has been in a steady state. (For a discussion of the Cobb–Douglas production function, see Chapter 3.)
    a. What must the saving rate be in the initial steady state? [*Hint:* Use the steady-state relationship, $sy=(\delta+n+g)k$.]
    b. What is the marginal product of capital in the initial steady state?
    c. Suppose that public policy alters the saving rate so that the economy reaches the Golden Rule level of capital. What will the marginal product of capital be at the Golden Rule steady state? Compare the marginal product at the Golden Rule steady state to the marginal product in the initial steady state. Explain.
@@ -510,7 +505,7 @@ $$Y=K^{\alpha}(LE)^{1-\alpha}.$$
 
 8. Choose two countries that interest you—one rich and one poor. What is the income per person in each country? Find some data on country characteristics that might help explain the difference in income: investment rates, population growth rates, educational attainment, and so on. (*Hint:* The website of the World Bank, [http://www.worldbank.org](http://www.worldbank.org), is one place to find such data.) How might you figure out which of these factors is most responsible for the observed income difference? In your judgment, how useful is the Solow model as an analytic tool for understanding the difference between the two countries you chose?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

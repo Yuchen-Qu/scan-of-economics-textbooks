@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 1 The Science of Macroeconomics
 
-![](../images/chapter1/fig1-0-chapter-opener.png)
-
 > The whole of science is nothing more than a refinement of everyday thinking.
 >
 > —Albert Einstein

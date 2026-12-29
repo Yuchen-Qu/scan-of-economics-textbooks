@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 10 Introduction to Economic Fluctuations
 
-![](../images/chapter10/fig10-0-chapter-opener.png)
-
 > The modern world regards business cycles much as the ancient Egyptians regarded the overflowing of the Nile. The phenomenon recurs at intervals, it is of great importance to everyone, and natural causes of it are not in sight.
 >
 > —John Bates Clark, 1898
@@ -397,7 +395,6 @@ The model also highlights the role of monetary policy. On the one hand, poor mon
 
 In the chapters that follow, we refine our understanding of this model and our analysis of stabilization policy. Chapters 11 through 13 go beyond the quantity equation to refine our theory of aggregate demand. Chapter 14 examines aggregate supply in more detail. The rest of the book then uses this model as the platform from which to dive into more advanced topics in macroeconomic theory and policy.
 
-
 ## QUICK QUIZ
 
 1. In a typical recession, consumption ______. Investment moves in the same direction but proportionately ______.
@@ -490,7 +487,7 @@ In the chapters that follow, we refine our understanding of this model and our a
 
 4. The official arbiter of when recessions begin and end is the National Bureau of Economic Research, a nonprofit economics research group. Go to the NBER's website ([http://www.nber.org](http://www.nber.org)) and find the latest turning point in the business cycle. When did it occur? Was this a switch from expansion to contraction or the other way around? List all the recessions (contractions) that have occurred during your lifetime and the dates when they began and ended.
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

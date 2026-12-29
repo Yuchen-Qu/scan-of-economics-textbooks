@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 12 Aggregate Demand II: Applying the IS–LM Model
 
-![](../images/chapter12/fig12-0-chapter-opener.png)
-
 > Science is a parasite: the greater the patient population the better the advance in physiology and pathology; and out of pathology arises therapy. The year 1932 was the trough of the Great Depression, and from its rotten soil was belatedly begot a new subject that today we call macroeconomics.
 >
 > —Paul Samuelson
@@ -88,8 +86,6 @@ From this example we can see that the impact of fiscal policy depends on the pol
 ### Shocks in the IS–LM Model
 
 Because the *IS–LM* model shows how national income is determined in the short run, we can use the model to examine how various economic disturbances affect income. So far we have seen how changes in fiscal policy shift the *IS* curve and how changes in monetary policy shift the *LM* curve. Similarly, we can group other disturbances into two categories: shocks to the *IS* curve and shocks to the *LM* curve.
-
-![Cartoon: Calvin and Hobbes, by Bill Watterson](../images/chapter12/fig12-cartoon-calvin-hobbes.png)
 
 Shocks to the *IS* curve are exogenous changes in the demand for goods and services. Some economists, including Keynes, have emphasized that such changes in demand can arise from investors' animal spirits—exogenous and perhaps self-fulfilling waves of optimism and pessimism. For example, suppose firms become pessimistic about the future and react by building fewer new factories. This reduction in the demand for investment goods causes a contractionary shift in the investment function: at every interest rate, firms want to invest less. The fall in investment reduces planned expenditure and shifts the *IS* curve to the left, reducing income and employment. This fall in equilibrium income in part validates the firms' initial pessimism.
 
@@ -348,7 +344,6 @@ The purpose of this chapter and the previous one has been to deepen our understa
 
 The model in this and the previous chapter provides the basic framework for analyzing the economy in the short run, but it is not the whole story. In Chapter 13 we examine how international interactions affect the theory of aggregate demand. In Chapter 14 we examine the theory behind short-run aggregate supply. Subsequent chapters further refine the theory and examine various issues that arise as the theory is applied to formulate macroeconomic policy. The *IS–LM* model presented in this and the previous chapter provides the starting point for this further analysis.
 
-
 ## QUICK QUIZ
 
 1. In the IS–LM model, which of the following causes income to decline and the interest rate to rise?
@@ -429,7 +424,7 @@ The model in this and the previous chapter provides the basic framework for anal
    c. A best seller titled *Retire Rich* convinces the public to increase the percentage of their income devoted to saving.
    d. The appointment of a new "dovish" Fed chair increases expected inflation.
 
-3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider the economy of Hicksonia.
+3. **Work It Out** • Consider the economy of Hicksonia.
    a. The consumption function is given by
 
       $$C=300+0.6(Y-T).$$
@@ -450,7 +445,7 @@ The model in this and the previous chapter provides the basic framework for anal
    f. With the initial values for monetary and fiscal policy, suppose the price level rises from 3 to 5. What happens? What are the new equilibrium interest rate and income?
    g. For the initial value of monetary and fiscal policy, derive and graph an equation for the aggregate demand curve. What happens to this aggregate demand curve if fiscal or monetary policy changes, as in parts (d) and (e)?
 
-4. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy is initially described by the following equations:
+4. **Work It Out** • An economy is initially described by the following equations:
 
    $$C=500+0.75(Y-T)$$
 
@@ -534,7 +529,7 @@ The model in this and the previous chapter provides the basic framework for anal
 
     How does this result change if the parameter $f$, the interest sensitivity of money demand, equals zero? Explain the intuition for your result.
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

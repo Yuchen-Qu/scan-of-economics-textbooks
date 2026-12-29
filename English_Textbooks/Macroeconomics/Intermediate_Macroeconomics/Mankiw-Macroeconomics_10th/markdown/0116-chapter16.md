@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 16 Alternative Perspectives on Stabilization Policy
 
-![Figure 16-0](../images/chapter16/fig16-0-chapter-opener.png)
-
 > The Federal Reserve's job is to take away the punch bowl just when the party gets going.
 >
 > —William McChesney Martin
@@ -58,8 +56,6 @@ Some policies, called *automatic stabilizers*, are designed to reduce the lags a
 ### The Difficult Job of Economic Forecasting
 
 Because policy influences the economy only after a long lag, successful stabilization policy requires the ability to accurately predict future economic conditions. If we cannot predict whether the economy will be in a boom or a recession in six months or a year, we cannot evaluate whether monetary and fiscal policy should now be trying to expand or contract aggregate demand. Unfortunately, economic developments are often unpredictable.
-
-![Cartoon: Dana Fradon, The New Yorker / The Cartoon Bank](../images/chapter16/fig16-cartoon-forecasting.png)
 
 "It's true, Caesar. Rome is declining, but I expect it to pick up in the next quarter."
 
@@ -251,7 +247,6 @@ Researchers have also found that there is no relationship between central-bank i
 ## 16-3 Conclusion
 
 In this chapter we examined whether policy should take an active or a passive role in responding to economic fluctuations and whether policy should be conducted by rule or by discretion. There are many arguments on both sides of these questions. Perhaps the only clear conclusion is that there is no simple and compelling case for any particular view of macroeconomic policy. In the end, you must weigh the arguments, both economic and political, and decide for yourself what role the government should play in trying to stabilize the economy.
-
 
 ## QUICK QUIZ
 

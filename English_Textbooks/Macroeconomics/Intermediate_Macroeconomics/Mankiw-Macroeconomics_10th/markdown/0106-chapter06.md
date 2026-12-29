@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 6 The Open Economy
 
-![](../images/chapter6/fig6-0-chapter-opener.png)
-
 > No nation was ever ruined by trade.
 >
 > —Benjamin Franklin
@@ -331,8 +329,6 @@ The real exchange rate between two countries is computed from the nominal exchan
 
 ### The Real Exchange Rate and the Trade Balance
 
-![](../images/chapter6/fig6-cartoon-nebraska.png)
-
 "How about Nebraska? The dollar's still strong in Nebraska."
 
 What macroeconomic influence does the real exchange rate exert? To answer this question, remember that the real exchange rate is nothing more than a relative price. Just as the relative price of hamburgers and pizza determines which you choose for lunch, the relative price of domestic and foreign goods affects the demand for these goods.
@@ -632,7 +628,7 @@ Consider, for example, a reduction in national saving due to a fiscal expansion.
    d. The central bank doubles the money supply.
    e. New regulations restricting the use of credit cards increase the demand for money.
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Consider an economy described by the following equations:
+2. Consider an economy described by the following equations:
 
 $$\begin{aligned}Y &= C+I+G+NX,\\ Y &= 8{,}000,\\ G &= 2{,}500,\\ T &= 2{,}000,\\ C &= 500+\tfrac{2}{3}(Y-T),\\ I &= 900-50r,\\ NX &= 1{,}500-250\varepsilon,\\ r &= r^* = 8.\end{aligned}$$
 
@@ -657,7 +653,7 @@ $$\begin{aligned}Y &= C+I+G+NX,\\ Y &= 8{,}000,\\ G &= 2{,}500,\\ T &= 2{,}000,\
 
 6. The president is considering placing a tariff on the import of Japanese luxury cars. Using the model presented in this chapter, discuss the economics and politics of such a policy. In particular, how would the policy affect the U.S. trade deficit? How would it affect the exchange rate? Who would be hurt by such a policy? Who would benefit?
 
-7. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Here is a table similar to Table 6-2 (but in alphabetical order) for the currencies of four imaginary nations. Use the theory of purchasing-power parity to fill in the blanks with a number or “NA” if the figure is not ascertainable from the information given. Explain your answers.
+7. Here is a table similar to Table 6-2 (but in alphabetical order) for the currencies of four imaginary nations. Use the theory of purchasing-power parity to fill in the blanks with a number or “NA” if the figure is not ascertainable from the information given. Explain your answers.
 
 | Country | Currency | Price of Butterbeer | Exchange Rate Predicted | Exchange Rate Actual |
 | --- | --- | --- | --- | --- |
@@ -684,15 +680,13 @@ $$\begin{aligned}Y &= C+I+G+NX,\\ Y &= 8{,}000,\\ G &= 2{,}500,\\ T &= 2{,}000,\
    b. What can you infer about the expected change in the exchange rate between the Canadian dollar and the U.S. dollar?
    c. A friend proposes a get-rich-quick scheme: borrow from a U.S. bank at 8 percent, deposit the money in a Canadian bank at 12 percent, and make a 4 percent profit. What’s wrong with this scheme?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 
 1. a　2. c　3. b　4. c　5. d　6. c
 
 ## Appendix: The Large Open Economy
-
-![](../images/chapter6/fig6-appendix-opener.png)
 
 When analyzing policy for a country such as the United States, we need to combine the closed-economy logic of Chapter 3 and the small-open-economy logic of this chapter. This appendix presents a model of an economy between these two extremes, called the *large open economy*.
 

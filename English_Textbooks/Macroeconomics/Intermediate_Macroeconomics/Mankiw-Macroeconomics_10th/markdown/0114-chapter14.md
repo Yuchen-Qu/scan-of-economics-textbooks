@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 14 Aggregate Supply and the Short-Run Tradeoff Between Inflation and Unemployment
 
-![Figure 14-0](../images/chapter14/fig14-0-chapter-opener.png)
-
 > Probably the single most important macroeconomic relationship is the Phillips curve.
 >
 > —George Akerlof
@@ -375,7 +373,6 @@ We began this chapter by discussing two models of aggregate supply, each of whic
 
 Not all economists endorse every idea discussed here. There is disagreement, for instance, about the practical relevance of rational expectations and hysteresis. If you find it hard to fit all the pieces together, you are not alone. The study of aggregate supply remains one of the most unsettled—and therefore one of the most exciting—research areas in macroeconomics.
 
-
 ## QUICK QUIZ
 
 1. The sticky-price model of aggregate supply explains why
@@ -461,7 +458,7 @@ Not all economists endorse every idea discussed here. There is disagreement, for
    c. How much cyclical unemployment is necessary to reduce inflation by 4 percentage points? Using Okun's law, compute the sacrifice ratio.
    d. Inflation is running at 6 percent. The central bank wants to reduce it to 2 percent. Give two scenarios that will achieve that goal.
 
-3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • An economy has the following equation for the Phillips curve:
+3. **Work It Out** • An economy has the following equation for the Phillips curve:
 
    $$\pi=E\pi-0.5(u-6).$$
 
@@ -513,7 +510,7 @@ Not all economists endorse every idea discussed here. There is disagreement, for
 
 9. Go to the website of the Bureau of Labor Statistics ([http://www.bls.gov](http://www.bls.gov)). For each of the past five years, find the inflation rate as measured by the consumer price index for all items (sometimes called *headline inflation*) and as measured by the CPI excluding food and energy (sometimes called *core inflation*). Compare these two measures of inflation. Why might they be different? What might the difference reveal about shifts in the aggregate supply curve and shifts in the short-run Phillips curve?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

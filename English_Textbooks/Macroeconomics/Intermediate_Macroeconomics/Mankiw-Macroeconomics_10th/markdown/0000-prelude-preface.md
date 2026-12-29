@@ -161,7 +161,7 @@ Students are asked to test their understanding of a chapter’s basic lessons in
 
 ### Problems and Applications
 
-Every chapter includes Problems and Applications designed for homework assignments. Some are numerical applications of the theory in the chapter. Others encourage students to go beyond the material in the chapter by addressing new issues that are closely related to the chapter topics. In most of the core chapters, a few problems are identified with this icon: ![](../images/chapter0/fig0-1-work-it-out-badge.png). For each of these problems, students can find a Work It Out tutorial on SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+Every chapter includes Problems and Applications designed for homework assignments. Some are numerical applications of the theory in the chapter. Others encourage students to go beyond the material in the chapter by addressing new issues that are closely related to the chapter topics. In most of the core chapters, a few problems are identified as Work It Out problems. For each of these problems, students can find a Work It Out tutorial on SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ### Chapter Appendices
 
@@ -222,7 +222,5 @@ The people at Worth Publishers have continued to be congenial and dedicated. I w
 Many other people have made valuable contributions as well. Most important, Jane Tufts, freelance developmental editor, worked her magic on this book once again, confirming that she’s the best in the business. Alexandra Nickerson did a great job preparing the index. Deborah Mankiw, my wife and in-house editor, continued to be the first reader of new material, providing the right mix of criticism and encouragement.
 
 Finally, I would like to thank my three children, Catherine, Nicholas, and Peter. They helped immensely with this revision—both by providing a pleasant distraction and by reminding me that textbooks are written for the next generation.
-
-![](../images/chapter0/fig0-2-mankiw-signature.png)
 
 May 2018

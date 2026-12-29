@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 18 The Financial System: Opportunities and Dangers
 
-![Figure 18-0](../images/chapter18/fig18-0-chapter-opener.png)
-
 > When written in Chinese, the word "crisis" is composed of two characters—one represents danger and one represents opportunity.
 >
 > —John F. Kennedy
@@ -415,4 +413,3 @@ After a crisis, it is easy to lament the problems caused by the financial system
 ## ANSWERS TO QUICK QUIZ
 
 1. d　2. d　3. b　4. c　5. a　6. b
-

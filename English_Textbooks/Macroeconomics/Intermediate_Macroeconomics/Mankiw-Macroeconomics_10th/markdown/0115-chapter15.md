@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 15 A Dynamic Model of Economic Fluctuations
 
-![Figure 15-0](../images/chapter15/fig15-0-chapter-opener.png)
-
 > The important thing in science is not so much to obtain new facts as to discover new ways of thinking about them.
 >
 > —William Bragg
@@ -575,4 +573,3 @@ The dynamic AD–AS model also yields some important lessons. It shows how vario
 ## ANSWERS TO QUICK QUIZ
 
 1. c　2. d　3. c　4. a　5. b　6. b
-

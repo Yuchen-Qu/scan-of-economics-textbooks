@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 7 Unemployment and the Labor Market
 
-![](../images/chapter7/fig7-0-chapter-opener.png)
-
 > A man willing to work, and unable to find work, is perhaps the saddest sight that fortune's inequality exhibits under this sun.
 >
 > —Thomas Carlyle
@@ -404,7 +402,6 @@ Unfortunately, neither frictional unemployment nor structural unemployment can b
 
 Yet public policy is not powerless in the fight to reduce unemployment. Job-training programs, the unemployment-insurance system, the minimum wage, and the laws governing collective bargaining are often topics of political debate. The policies we choose are likely to have important effects on the economy's natural rate of unemployment.
 
-
 ## QUICK QUIZ
 
 1. The main goal of the unemployment insurance system is to reduce
@@ -485,13 +482,13 @@ Yet public policy is not powerless in the fight to reduce unemployment. Job-trai
    b. From your estimates, calculate (in a rate per week) your rate of job finding, $f$, and your rate of job separation, $s$. (*Hint:* If $f$ is the rate of job finding, then the average spell of unemployment is $1/f$.)
    c. What is the natural rate of unemployment for the population you represent?
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • The residents of a certain dormitory have collected the following data: people who live in the dorm can be classified as either involved in a relationship or uninvolved. Among involved people, 10 percent experience a breakup of their relationship every month. Among uninvolved people, 5 percent enter into a relationship every month. What is the steady-state fraction of residents who are uninvolved?
+2. **Work It Out** • The residents of a certain dormitory have collected the following data: people who live in the dorm can be classified as either involved in a relationship or uninvolved. Among involved people, 10 percent experience a breakup of their relationship every month. Among uninvolved people, 5 percent enter into a relationship every month. What is the steady-state fraction of residents who are uninvolved?
 
 3. In this chapter we saw that the steady-state rate of unemployment is $U/L=s/(s+f)$. Suppose that the unemployment rate does not begin at this level. Show that unemployment will evolve over time and reach this steady state. (*Hint:* Express the change in the number of unemployed as a function of $s$, $f$, and $U$. Then show that if unemployment is above the natural rate, unemployment falls, and if unemployment is below the natural rate, unemployment rises.)
 
 4. Suppose that Congress passes legislation making it more difficult for firms to fire workers. (An example is a law requiring severance pay for fired workers.) If this legislation reduces the rate of job separation without affecting the rate of job finding, how would the natural rate of unemployment change? Do you think it is plausible that the legislation would not affect the rate of job finding? Why or why not?
 
-5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider an economy with the following Cobb-Douglas production function:
+5. **Work It Out** • Consider an economy with the following Cobb-Douglas production function:
 
 $$Y=5K^{1/3}L^{2/3}.$$
 
@@ -506,7 +503,7 @@ $$Y=5K^{1/3}L^{2/3}.$$
    b. How would this change in productivity affect the labor market—that is, employment, unemployment, and real wages—if the labor market is always in equilibrium?
    c. How would this change in productivity affect the labor market if unions prevent real wages from falling?
 
-7. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider an economy with two sectors: manufacturing and services. Demand for labor in manufacturing and services are described by these equations:
+7. **Work It Out** • Consider an economy with two sectors: manufacturing and services. Demand for labor in manufacturing and services are described by these equations:
 
 $$L_m=200-6W_m$$
 
@@ -523,7 +520,7 @@ $$L_s=100-4W_s$$
 
 9. In any city at any time, some of the stock of usable office space is vacant. This vacant office space is unemployed capital. How would you explain this phenomenon? In particular, which approach to explaining unemployed labor applies best to unemployed capital? Do you think unemployed capital is a social problem? Explain your answer.
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

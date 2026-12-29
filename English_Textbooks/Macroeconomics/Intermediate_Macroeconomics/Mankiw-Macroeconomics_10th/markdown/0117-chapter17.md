@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 17 Government Debt and Budget Deficits
 
-![Figure 17-0](../images/chapter17/fig17-0-chapter-opener.png)
-
 > Blessed are the young, for they shall inherit the national debt.
 >
 > —Herbert Hoover
@@ -266,8 +264,6 @@ Gauging the actual effects of this policy is difficult with aggregate data becau
 
 Besides myopia and borrowing constraints, a third argument for the traditional view of government debt is that consumers expect the implied future taxes to fall not on them but on future generations. Suppose, for example, the government cuts taxes today, issues 30-year bonds to finance the budget deficit, and then raises taxes in 30 years to repay the loan. In this case, the government debt represents a transfer of wealth from the next generation of taxpayers (who face the tax hike) to the current generation of taxpayers (who receive the tax cut). This transfer raises the lifetime resources of the current generation, increasing their consumption. In essence, a debt-financed tax cut stimulates consumption because it gives the current generation the opportunity to consume at the expense of the next generation.
 
-![Cartoon: Dave Carpenter, The Wall Street Journal/Cartoon Features Syndicate](../images/chapter17/fig17-cartoon-mortgaging-future.png)
-
 "What's this I hear about you adults mortgaging my future?"
 
 Economist Robert Barro has provided a clever rejoinder to this argument to support the Ricardian view. Barro argues that because future generations are the children and grandchildren of the current generation, we should not view these various generations as independent economic actors. Instead, he claims, the appropriate assumption is that current generations care about future generations. This altruism between generations is evidenced by the gifts that people give their children, often in the form of bequests at the time of their deaths. The existence of bequests suggests that many people are not eager to take advantage of the opportunity to consume at their children's expense.
@@ -463,4 +459,3 @@ Fiscal policy and government debt are central in the political and economic deba
 ## ANSWERS TO QUICK QUIZ
 
 1. c　2. a　3. c　4. b　5. d　6. b
-

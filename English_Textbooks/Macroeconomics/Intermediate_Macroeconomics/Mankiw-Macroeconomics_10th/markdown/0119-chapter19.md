@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 19 The Microfoundations of Consumption and Investment
 
-![Figure 19-0](../images/chapter19/fig19-0-chapter-opener.png)
-
 > Consumption is the sole end and purpose of all production.
 >
 > —Adam Smith
@@ -659,4 +657,3 @@ where $a$ is a parameter between zero and one that measures the influence of nat
 ## ANSWERS TO QUICK QUIZ
 
 1. b　2. c　3. b　4. c　5. d　6. a
-

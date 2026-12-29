@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Epilogue: What We Know, What We Don't
 
-![Figure 20-0](../images/chapter20/fig20-0-chapter-opener.png)
-
 > If all the economists were laid end to end, they would not reach a conclusion.
 >
 > —George Bernard Shaw
@@ -48,8 +46,6 @@ In addition to GDP, inflation and unemployment are among the most closely watche
 The long-run analysis of Chapter 5 stresses that growth in the money supply is the ultimate determinant of inflation. That is, in the long run, a currency loses real value over time if and only if the central bank prints more and more of it. This lesson can explain the decade-to-decade variation in inflation observed in the United States, as well as the more dramatic hyperinflations that various countries have experienced from time to time.
 
 We have also discussed many of the long-run effects of high inflation. In Chapter 5 we saw that, according to the Fisher effect, high inflation raises the nominal interest rate (so that the real interest rate remains unaffected). In Chapter 6 we saw that, high inflation causes the currency to depreciate in foreign exchange markets.
-
-![Cartoon: Warren Miller, The New Yorker Collection / The Cartoon Bank](../images/chapter20/fig20-cartoon-powell-prayer.png)
 
 "And please let Jay Powell accept the things he cannot change, give him the courage to change the things he can, and the wisdom to know the difference."
 

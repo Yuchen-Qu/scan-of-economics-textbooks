@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 4 The Monetary System: What It Is and How It Works
 
-![](../images/chapter4/fig4-0-chapter-opener.png)
-
 > There have been three great inventions since the beginning of time: fire, the wheel, and central banking.
 >
 > —Will Rogers
@@ -42,8 +40,6 @@ Money makes more complex transactions possible. A professor uses his salary to b
 ### The Types of Money
 
 Money takes many forms. In the U.S. economy, we make transactions with an item whose sole function is to act as money: dollar bills. These pieces of green paper with small portraits of famous Americans would have little value if they were not widely accepted as money. Money without intrinsic value is called **fiat money** because it is established as money by government decree, or fiat.
-
-![](../images/chapter4/fig4-cartoon-funny-money.png)
 
 Fiat money is the norm in most economies today, but many societies in the past have used a commodity with some intrinsic value for money. This type of money is called **commodity money**. The most widespread example is gold. When people use gold as money (or use paper money redeemable for gold), the economy is said to be on a **gold standard**. Gold is a form of commodity money because it can be used for various purposes—jewelry, dental fillings, and so on—as well as for transactions. The gold standard was common throughout the world during the late nineteenth century.
 
@@ -380,7 +376,6 @@ Since the 1930s, many policies have been enacted that make such a large and sudd
 
 You should now understand what money is and how central banks affect its supply. Yet this accomplishment, valuable as it is, is only the first step toward understanding monetary policy. The next and more interesting step is to see how changes in the money supply influence the economy. We begin our study of that question in the next chapter. As we examine the effects of monetary policy, we move toward an appreciation of what central bankers can do to improve the functioning of the economy and, just as important, an appreciation of what they cannot do. But be forewarned: you will have to wait until the end of the book to see all the pieces of the puzzle fall into place.
 
-
 ## QUICK QUIZ
 
 1. Which of the following is *not* part of the money supply?
@@ -490,13 +485,13 @@ You should now understand what money is and how central banks affect its supply.
    d. People hold equal amounts of currency and demand deposits. Banks hold 20 percent of deposits as reserves.
    e. The central bank decides to increase the money supply by 10 percent. In each of the above four scenarios, how much should it increase the monetary base?
 
-4. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the nation of Wiknam, people hold \$1,000 of currency and \$4,000 of demand deposits in the only bank, Wikbank. The reserve–deposit ratio is 0.25.
+4. In the nation of Wiknam, people hold \$1,000 of currency and \$4,000 of demand deposits in the only bank, Wikbank. The reserve–deposit ratio is 0.25.
 
    a. What are the money supply, the monetary base, and the money multiplier?
    b. Assume that Wikbank is a simple bank: it takes in deposits, makes loans, and has no capital. Show Wikbank’s balance sheet. What value of loans does the bank have outstanding?
    c. Wiknam’s central bank wants to increase the money supply by 10 percent. Should it buy or sell government bonds in open-market operations? Assuming no change in the money multiplier, calculate, in dollars, how much central bank needs to transact.
 
-5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the economy of Panicia, the monetary base is \$1,000. People hold a third of their money in the form of currency (and thus two-thirds as bank deposits). Banks hold a third of their deposits in reserve.
+5. In the economy of Panicia, the monetary base is \$1,000. People hold a third of their money in the form of currency (and thus two-thirds as bank deposits). Banks hold a third of their deposits in reserve.
 
    a. What are the reserve–deposit ratio, the currency–deposit ratio, the money multiplier, and the money supply?
    b. One day, fear about the banking system strikes the population, and people now want to hold half their money in the form of currency. If the central bank does nothing, what is the new money supply?
@@ -516,12 +511,12 @@ You should now understand what money is and how central banks affect its supply.
 
 8. Give an example of a bank balance sheet with a leverage ratio of 20. If the value of the bank’s assets rises by 2 percent, what happens to the value of the owners’ equity in this bank? How large a decline in the value of bank assets would it take to reduce this bank’s capital to zero?
 
-9. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Jimmy Paul Miller starts his own bank, called JPM. As owner, Jimmy puts in \$2,000 of his own money. JPM then borrows \$4,000 in a long-term loan from Jimmy’s uncle, accepts \$14,000 in demand deposits from his neighbors, buys \$7,000 of U.S. Treasury bonds, lends \$10,000 to local businesses to finance new investments, and keeps the remainder of the bank’s assets as reserves at the Fed.
+9. Jimmy Paul Miller starts his own bank, called JPM. As owner, Jimmy puts in \$2,000 of his own money. JPM then borrows \$4,000 in a long-term loan from Jimmy’s uncle, accepts \$14,000 in demand deposits from his neighbors, buys \$7,000 of U.S. Treasury bonds, lends \$10,000 to local businesses to finance new investments, and keeps the remainder of the bank’s assets as reserves at the Fed.
 
    a. Show JPM’s balance sheet. What is JPM’s leverage ratio?
    b. An economic downturn causes 5 percent of the local businesses to declare bankruptcy and default on their loans. Show JPM’s new balance sheet. By what percentage does the value of JPM’s assets fall? By what percentage does JPM’s capital fall?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

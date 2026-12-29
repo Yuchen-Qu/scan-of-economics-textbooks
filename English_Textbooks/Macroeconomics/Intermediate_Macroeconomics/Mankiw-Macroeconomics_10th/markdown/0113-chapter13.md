@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 13 The Open Economy Revisited: The Mundell–Fleming Model and the Exchange-Rate Regime
 
-![Figure 13-0](../images/chapter13/fig13-0-chapter-opener.png)
-
 > The world is still a closed economy, but its regions and countries are becoming increasingly open. . . . The international economic climate has changed in the direction of financial integration, and this has important implications for economic policy.
 >
 > —Robert Mundell, 1963
@@ -336,8 +334,6 @@ Having seen how an economy works under floating and fixed exchange rates, let's 
 
 ### Pros and Cons of Different Exchange-Rate Systems
 
-![](../images/chapter13/fig13-cartoon-clamshell.png)
-
 "Then it's agreed. Until the dollar firms up, we let the clamshell float."
 
 The main argument for a floating exchange rate is that it allows a nation to use its monetary policy for other purposes. Under fixed rates, monetary policy is committed to the single goal of maintaining the exchange rate at its announced level. Yet the exchange rate is only one of many economic variables that monetary policy can influence. A system of floating exchange rates lets monetary policymakers pursue other goals, such as stabilizing employment or prices.
@@ -438,7 +434,6 @@ To see how we can draw on the logic of both the closed and small open economies 
 
 The U.S. economy has elements of both cases. Because the United States is large enough to affect the world interest rate and because capital is not perfectly mobile across countries, a monetary contraction raises the interest rate and depresses investment. At the same time, a monetary contraction also raises the value of the dollar, thereby depressing net exports. Hence, although the Mundell–Fleming model does not precisely describe an economy like that of the United States, it correctly predicts what happens to international variables such as the exchange rate, and it shows how international interactions alter the effects of monetary and fiscal policies.
 
-
 ## QUICK QUIZ
 
 1. In the Mundell–Fleming model with a floating exchange rate, which of the following increases income?
@@ -514,7 +509,7 @@ The U.S. economy has elements of both cases. Because the United States is large 
    b. The introduction of a stylish line of Toyotas makes some consumers prefer foreign cars over domestic cars.
    c. The introduction of automatic teller machines reduces the demand for money.
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • A small open economy is described by the following equations:
+2. **Work It Out** • A small open economy is described by the following equations:
 
    $$C=50+0.75(Y-T)$$
 
@@ -585,7 +580,7 @@ The U.S. economy has elements of both cases. Because the United States is large 
    c. If California prohibited the import of wines from the state of Washington, what would happen to income, the exchange rate, and the trade balance? Consider both the short-run and the long-run impacts.
    d. Can you think of any important features of the Californian economy that are different from, say, the Canadian economy, making the Mundell–Fleming model less useful when applied to California than to Canada?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

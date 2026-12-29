@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 3 National Income: Where It Comes From and Where It Goes
 
-![](../images/chapter3/fig3-0-chapter-opener.png)
-
 > A large income is the best recipe for happiness I ever heard of.
 >
 > —Jane Austen
@@ -541,7 +539,6 @@ At this point it is useful to review some of the simplifying assumptions we have
 
 Before going on to these chapters, return to the beginning of this one and make sure you can answer the questions about national income that we started with.
 
-
 ## QUICK QUIZ
 
 1. A manager of a perfectly competitive firm observes that the marginal product of labor is 5 units per hour, the marginal product of capital is 40 units per machine, the wage is \$20 per hour, the rental price of capital is \$120 per machine, and the price of output is \$5 per unit. To maximize profit, the manager should hire ________ labor and rent ________ capital.
@@ -636,7 +633,7 @@ Before going on to these chapters, return to the beginning of this one and make 
    c. A technological advance improves the production function.
    d. High inflation doubles the prices of all factors and outputs in the economy.
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Suppose the production function in medieval Europe is $Y = K^{0.5}L^{0.5}$, where $K$ is the amount of land and $L$ is the amount of labor. The economy begins with 100 units of land and 100 units of labor. Use a calculator and equations in the chapter to find a numerical answer to each of the following questions.
+2. Suppose the production function in medieval Europe is $Y = K^{0.5}L^{0.5}$, where $K$ is the amount of land and $L$ is the amount of labor. The economy begins with 100 units of land and 100 units of labor. Use a calculator and equations in the chapter to find a numerical answer to each of the following questions.
 
    a. How much output does the economy produce?
    b. What are the wage and the rental price of land?
@@ -684,7 +681,7 @@ $$Y = K^{1/3}L^{1/3}H^{1/3}.$$
 
 9. Suppose that an increase in consumer confidence raises consumers’ expectations about their future income and thus increases the amount they want to consume today. This might be interpreted as an upward shift in the consumption function. How does this shift affect investment and the interest rate?
 
-10. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Consider an economy described as follows:
+10. Consider an economy described as follows:
 
 $$\begin{aligned}Y &= C+I+G.\\ Y &= 8{,}000.\\ G &= 2{,}500.\\ T &= 2{,}000.\\ C &= 1{,}000+\tfrac{2}{3}(Y-T).\\ I &= 1{,}200-100r.\end{aligned}$$
 
@@ -710,7 +707,7 @@ $$\begin{aligned}Y &= C+I+G.\\ Y &= 8{,}000.\\ G &= 2{,}500.\\ T &= 2{,}000.\\ C
     c. Suppose that both supply and demand in this market fluctuate over time. If you were to construct a scatterplot of investment and the interest rate, what would you find?
     d. Which of the above three cases seems most empirically realistic to you? Why?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

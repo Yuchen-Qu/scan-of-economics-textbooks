@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 8 Economic Growth I: Capital Accumulation and Population Growth
 
-![](../images/chapter8/fig8-0-chapter-opener.png)
-
 > The question of growth is nothing new but a new disguise for an age-old issue, one which has always intrigued and preoccupied economics: the present versus the future.
 >
 > —James Tobin
@@ -527,7 +525,6 @@ This chapter has started building the Solow growth model. The model as developed
 
 The model cannot, however, explain the persistent growth in living standards we observe in most countries. In the model as it is now, output per worker stops growing when the economy reaches its steady state. To explain persistent growth, we need to introduce technological progress into the model. That is our first job in the next chapter.
 
-
 ## QUICK QUIZ
 
 1. An economy has the production function $y=20k^{1/2}$. The current capital stock is 100, the depreciation rate is 10 percent, and the population growth rate is 2 percent. For income per person to grow, the saving rate must exceed
@@ -593,7 +590,7 @@ The model cannot, however, explain the persistent growth in living standards we 
 
 ## PROBLEMS AND APPLICATIONS
 
-1. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Country A and country B both have the production function
+1. **Work It Out** • Country A and country B both have the production function
 
 $$Y=F(K,L)=K^{1/3}L^{2/3}.$$
 
@@ -607,7 +604,7 @@ $$Y=F(K,L)=K^{1/3}L^{2/3}.$$
    a. What is the immediate impact of the war on total output and on output per person?
    b. What happens subsequently to output per worker in the postwar economy? Is the growth rate of output per worker after the war smaller or greater than it was before the war?
 
-3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Consider an economy described by the production function $Y=F(K,L)=K^{0.4}L^{0.6}$.
+3. **Work It Out** • Consider an economy described by the production function $Y=F(K,L)=K^{0.4}L^{0.6}$.
    a. What is the per-worker production function?
    b. Assuming no population growth or technological progress, find the steady-state capital stock per worker, output per worker, and consumption per worker as a function of the saving rate and the depreciation rate.
    c. Assume that the depreciation rate is 15 percent per year. Make a table showing steady-state capital per worker, output per worker, and consumption per worker for saving rates of 0 percent, 10 percent, 20 percent, 30 percent, and so on. (You might find it easiest to use a computer spreadsheet.) What saving rate maximizes output per worker? What saving rate maximizes consumption per worker?
@@ -630,7 +627,7 @@ $$Y=F(K,L)=K^{1/3}L^{2/3}.$$
    b. Write an equation that describes the steady state of this economy. Illustrate the steady state graphically, as we did in this chapter for the standard Solow model.
    c. Suppose that some change in government policy reduces the natural rate of unemployment. Using the graph you drew in part (b), describe how this change affects output both immediately and over time. Is the steady-state effect on output larger or smaller than the immediate effect? Explain.
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

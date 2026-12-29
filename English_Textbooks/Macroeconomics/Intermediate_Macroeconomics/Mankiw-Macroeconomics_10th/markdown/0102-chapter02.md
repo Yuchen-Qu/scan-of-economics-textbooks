@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 2 The Data of Macroeconomics
 
-![](../images/chapter2/fig2-0-chapter-opener.png)
-
 > It is a capital mistake to theorize before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts.
 >
 > —Sherlock Holmes
@@ -569,7 +567,7 @@ In the chapters that follow, we examine some of these theories. That is, we buil
 
    Do you see any stable relationships in the data? Do you see any trends? (Hint: You can find the data at [https://www.bea.gov](https://www.bea.gov), which is the website of the Bureau of Economic Analysis.)
 
-6. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Tina is the sole owner of Tina’s Lawn Mowing, Incorporated (TLM). In one year, TLM collects \$1,000,000 from customers to mow their lawns. TLM’s equipment depreciates in value by \$125,000. TLM pays \$600,000 to its workers, who pay \$140,000 in taxes on this income. TLM pays \$50,000 in corporate income taxes and pays Tina a dividend of \$150,000. Tina pays taxes of \$60,000 on this dividend income. TLM retains \$75,000 of earnings in the business to finance future expansion. How much does this economic activity contribute to each of the following?
+6. Tina is the sole owner of Tina’s Lawn Mowing, Incorporated (TLM). In one year, TLM collects \$1,000,000 from customers to mow their lawns. TLM’s equipment depreciates in value by \$125,000. TLM pays \$600,000 to its workers, who pay \$140,000 in taxes on this income. TLM pays \$50,000 in corporate income taxes and pays Tina a dividend of \$150,000. Tina pays taxes of \$60,000 on this dividend income. TLM retains \$75,000 of earnings in the business to finance future expansion. How much does this economic activity contribute to each of the following?
 
    a. GDP
    b. NNP
@@ -580,7 +578,7 @@ In the chapters that follow, we examine some of these theories. That is, we buil
    g. Personal income
    h. Disposable personal income
 
-7. ![](../images/chapter0/fig0-1-work-it-out-badge.png) Consider an economy that produces and consumes hot dogs and hamburgers. In the following table are data for two different years.
+7. Consider an economy that produces and consumes hot dogs and hamburgers. In the following table are data for two different years.
 
    | Good | 2010 Quantity | 2010 Price | 2018 Quantity | 2018 Price |
    | --- | --- | --- | --- | --- |
@@ -599,7 +597,7 @@ In the chapters that follow, we examine some of these theories. That is, we buil
    d. Defining the implicit price deflator as nominal spending divided by real spending, compute the deflator for each year. How does the deflator change from year 1 to year 2?
    e. Suppose that Abby is equally happy eating red or green apples. How much has the true cost of living increased for Abby? Compare this answer to your answers to parts (a) and (d). What does this example tell you about Laspeyres and Paasche price indexes?
 
-9. ![](../images/chapter0/fig0-1-work-it-out-badge.png) An economy has 100 people divided among the following groups: 25 have full-time jobs, 20 have one part-time job, 5 have two part-time jobs, 10 would like to work and are looking for jobs, 10 would like to work but are so discouraged they have given up looking, 10 are running their own businesses, 10 are retired, and 10 are small children.
+9. An economy has 100 people divided among the following groups: 25 have full-time jobs, 20 have one part-time job, 5 have two part-time jobs, 10 would like to work and are looking for jobs, 10 would like to work but are so discouraged they have given up looking, 10 are running their own businesses, 10 are retired, and 10 are small children.
 
    a. Calculate the labor force and the labor-force participation rate.
    b. Calculate the number of unemployed and the unemployment rate.
@@ -621,7 +619,7 @@ In the chapters that follow, we examine some of these theories. That is, we buil
     f. More high school students drop out of school to take jobs mowing lawns.
     g. Fathers around the country reduce their workweeks to spend more time with their children.
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

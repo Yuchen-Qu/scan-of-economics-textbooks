@@ -9,8 +9,6 @@ transcribed: 2026-12-23
 
 # Chapter 5 Inflation: Its Causes, Effects, and Social Costs
 
-![](../images/chapter5/fig5-0-chapter-opener.png)
-
 > Lenin is said to have declared that the best way to destroy the Capitalist System was to debauch the currency. . . . Lenin was certainly right. There is no subtler, no surer means of overturning the existing basis of society than to debauch the currency. The process engages all the hidden forces of economic law on the side of destruction, and does it in a manner which not one man in a million is able to diagnose.
 >
 > —John Maynard Keynes
@@ -387,8 +385,6 @@ Eventually, these costs of hyperinflation become intolerable. Over time, money l
 
 ### The Causes of Hyperinflation
 
-![](../images/chapter5/fig5-cartoon-hot-dogs.png)
-
 Why do hyperinflations start, and how do they end? This question can be answered at different levels.
 
 The most obvious answer is that hyperinflations are due to excessive growth in the supply of money. When the central bank prints money, the price level rises. When it prints money rapidly enough, the result is hyperinflation. To stop the hyperinflation, the central bank must reduce the rate of money growth.
@@ -444,7 +440,6 @@ At first, it may seem surprising that we could explain real variables without in
 Economists call this theoretical separation of real and nominal variables the **classical dichotomy**. It is the hallmark of classical macroeconomic theory. The classical dichotomy is an important insight because it simplifies economic theory. It allows us to examine real variables, as we have done, while ignoring nominal variables. The classical dichotomy arises because, in classical economic theory, changes in the money supply do not influence real variables. This irrelevance of money in the determination of real variables is called **monetary neutrality**. For many purposes-in particular for studying long-run issues-monetary neutrality is approximately correct.
 
 Yet monetary neutrality does not fully describe the world in which we live. Beginning in Chapter 10, we discuss departures from the classical model and monetary neutrality. These departures are crucial for understanding many macroeconomic phenomena, such as short-run economic fluctuations.
-
 
 ## QUICK QUIZ
 
@@ -534,7 +529,7 @@ Yet monetary neutrality does not fully describe the world in which we live. Begi
 
 ## PROBLEMS AND APPLICATIONS
 
-1. ![](../images/chapter0/fig0-1-work-it-out-badge.png) In the country of Wiknam, the velocity of money is constant. Real GDP grows by 3 percent per year, the money stock grows by 8 percent per year, and the nominal interest rate is 9 percent. What is
+1. In the country of Wiknam, the velocity of money is constant. Real GDP grows by 3 percent per year, the money stock grows by 8 percent per year, and the nominal interest rate is 9 percent. What is
 
    a. the growth rate of nominal GDP?
    b. the inflation rate?
@@ -547,7 +542,7 @@ Yet monetary neutrality does not fully describe the world in which we live. Begi
    c. How do you interpret the parameter $k$? What is its relationship to the velocity of money?
    d. Suppose, instead of a constant money demand function, the velocity of money in this economy was growing steadily because of financial innovation. How would that affect the inflation rate? Explain.
 
-3. ![](../images/chapter0/fig0-1-work-it-out-badge.png) An economy has the following money demand function: $(M/P)^d = 0.2Y/i^{1/2}$.
+3. An economy has the following money demand function: $(M/P)^d = 0.2Y/i^{1/2}$.
 
    a. Derive an expression for the velocity of money. What does velocity depend on? Explain why this dependency may occur.
    b. Calculate velocity if the nominal interest rate $i$ is 4 percent.
@@ -584,7 +579,7 @@ $$(M/P)^d = L(i, Y) = Y/(5i)$$
 
 8. Some economic historians have noted that during the period of the gold standard, gold discoveries were most likely to occur after a long deflation. (The discoveries of 1896 are an example.) Why might this be true?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 

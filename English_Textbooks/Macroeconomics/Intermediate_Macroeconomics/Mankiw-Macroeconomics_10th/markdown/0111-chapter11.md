@@ -9,8 +9,6 @@ transcribed: 2026-12-24
 
 # Chapter 11 Aggregate Demand I: Building the IS–LM Model
 
-![](../images/chapter11/fig11-0-chapter-opener.png)
-
 > I shall argue that the postulates of the classical theory are applicable to a special case only and not to the general case. . . . Moreover, the characteristics of the special case assumed by the classical theory happen not to be those of the economic society in which we actually live, with the result that its teaching is misleading and disastrous if we attempt to apply it to the facts of experience.
 >
 > —John Maynard Keynes, *The General Theory*
@@ -166,8 +164,6 @@ Congress passed major tax cuts in 2001 and 2003. After the second tax cut, the w
 When President Bush signed the 2003 tax bill, he explained the measure using the logic of aggregate demand: "When people have more money, they can spend it on goods and services. And in our society, when they demand an additional good or a service, somebody will produce the good or a service. And when somebody produces that good or a service, it means somebody is more likely to be able to find a job." The explanation could have come from an exam in Economics 101.
 
 ### Case Study: Increasing Government Purchases to Stimulate the Economy: The Obama Stimulus
-
-![Cartoon: Your Majesty, my voyage will not only forge a new route to the spices of the East but also create over three thousand new jobs.](../images/chapter11/fig11-cartoon-jobs.png)
 
 *"Your Majesty, my voyage will not only forge a new route to the spices of the East but also create over three thousand new jobs."*
 
@@ -331,7 +327,6 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
 
 **Figure 11-14 The Theory of Short-Run Fluctuations** This schematic diagram shows how the different pieces of the theory of short-run fluctuations fit together. The Keynesian cross explains the *IS* curve, and the theory of liquidity preference explains the *LM* curve. The *IS* and *LM* curves together yield the *IS–LM* model, which explains the aggregate demand curve. The aggregate demand curve is part of the model of aggregate supply and aggregate demand. Economists use this model to explain short-run fluctuations in economic activity.
 
-
 ## QUICK QUIZ
 
 1. According to the Keynesian cross model, if the marginal propensity to consume is 2/3, an increase in government purchases of \$120 billion increases equilibrium income by
@@ -406,7 +401,7 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
    b. An increase in taxes
    c. Equal-sized increases in both government purchases and taxes
 
-2. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • In the Keynesian cross model, assume that the consumption function is given by
+2. **Work It Out** • In the Keynesian cross model, assume that the consumption function is given by
 
    $$C=120+0.8(Y-T).$$
 
@@ -436,7 +431,7 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
    c. Why do you suppose this result is called the paradox of thrift?
    d. Does this paradox arise in the classical model of Chapter 3? Why or why not?
 
-5. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • Suppose the money demand function is
+5. **Work It Out** • Suppose the money demand function is
 
    $$(M/P)^{d}=800-50r,$$
 
@@ -446,7 +441,7 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
    c. What happens to the equilibrium interest rate if the supply of money is reduced from 2,000 to 1,500?
    d. If the central bank wants the interest rate to be 4 percent, what money supply should it set?
 
-6. ![](../images/chapter0/fig0-1-work-it-out-badge.png) **Work It Out** • The following equations describe an economy.
+6. **Work It Out** • The following equations describe an economy.
 
    $$Y=C+I+G.$$
 
@@ -469,7 +464,7 @@ In this chapter we developed the Keynesian cross and the theory of liquidity pre
    c. From the above list, use the relevant set of equations to derive the LM curve. Graph the LM curve on the same graph you used in part (b).
    d. What are the equilibrium level of income and the equilibrium interest rate?
 
-> For any problem marked with this icon ![](../images/chapter0/fig0-1-work-it-out-badge.png), there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
+> For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
 ## ANSWERS TO QUICK QUIZ
 
