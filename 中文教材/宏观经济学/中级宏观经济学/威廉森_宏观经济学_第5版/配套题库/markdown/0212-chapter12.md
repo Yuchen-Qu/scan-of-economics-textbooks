@@ -327,6 +327,29 @@ $$r=\frac{i-\pi}{1+\pi}$$
 
 ![表12-1　货币的交易需求和投机需求](../images/chapter12/table12-1-money-demand.png)
 
+<!-- 原书未印表标题，标题为转录拟写 -->
+<!--
+\begin{table}[htbp]
+\caption{货币的交易需求和投机需求}
+\label{tab:table12-1-money-demand}
+\begin{center}
+\begin{tabular}{c|c|c|c}
+\hline
+\multicolumn{2}{c|}{对货币的交易需求} & \multicolumn{2}{c}{对货币的投机需求} \\
+\hline
+收入（美元） & 货币需求量（美元） & 利率（%） & 货币需求量（美元） \\
+\hline
+500 & 100 & 12 & 30 \\
+600 & 120 & 10 & 50 \\
+700 & 140 & 8 & 70 \\
+800 & 160 & 6 & 90 \\
+900 & 180 & 4 & 110 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 （1）求收入为700美元，利率为8%和10%时的货币需求；
 
 （2）求600、700和800美元的收入在各种利率水平上的货币需求；

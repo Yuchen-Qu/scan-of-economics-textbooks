@@ -136,6 +136,31 @@ $$M^s=M^d=P\cdot L(Y,i)$$
 ![表17-1　反通货膨胀路径预设表](../images/chapter17/table17-1-path-table.png)
 
 <!-- 原书此表无表题编号，为计算1 反通胀路径预设空表 -->
+<!--
+\begin{table}[htbp]
+\caption{反通货膨胀路径预设表}
+\label{tab:table17-1-path-table}
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+\multirow{3}{*}{} & \multirow{2}{*}{之前} & \multicolumn{5}{c|}{年份} & \multicolumn{3}{c|}{\multirow{2}{*}{之后}} \\
+\cline{3-7}
+&  & \multicolumn{5}{c|}{反通货膨胀} & \multicolumn{3}{c|}{} \\
+\cline{2-10}
+& 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
+\hline
+通货膨胀率（\%） & 15.0 &  &  &  &  &  &  &  &  \\
+\hline
+失业率（\%） & 7.5 &  &  &  &  &  &  &  &  \\
+\hline
+产出增长（\%） & 4 &  &  &  &  &  &  &  &  \\
+\hline
+名义货币增长（\%） & 19.0 &  &  &  &  &  &  &  &  \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 解：在第0年，即反通货膨胀之前，产出运行在4%的正常增长率的水平上。失业处于自然失业状态，自然失业率为7.5%；通货膨胀为15%，名义货币增长为19%，实际货币增长等于19%－15%＝4%，与产出增长相同。
 
@@ -154,6 +179,31 @@ $$M^s=M^d=P\cdot L(Y,i)$$
 ![表17-2　反通货膨胀各年路径数据](../images/chapter17/table17-2-answer-table.png)
 
 <!-- 原书此表无表题编号，为计算1 反通胀各年路径数据完成表 -->
+<!--
+\begin{table}[htbp]
+\caption{反通货膨胀各年路径数据}
+\label{tab:table17-2-answer-table}
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+\multirow{3}{*}{} & \multirow{2}{*}{之前} & \multicolumn{5}{c|}{年份} & \multicolumn{3}{c|}{\multirow{2}{*}{之后}} \\
+\cline{3-7}
+&  & \multicolumn{5}{c|}{反通货膨胀} & \multicolumn{3}{c|}{} \\
+\cline{2-10}
+& 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
+\hline
+通货膨胀率（\%） & 15.0 & 13 & 11 & 9 & 7 & 5 & 5 & 5 & 5 \\
+\hline
+失业率（\%） & 7.5 & 9.5 & 9.5 & 9.5 & 9.5 & 9.5 & 7.5 & 7.5 & 7.5 \\
+\hline
+产出增长（\%） & 4 & $-1$ & 4 & 4 & 4 & 4 & 9 & 4 & 4 \\
+\hline
+名义货币增长（\%） & 19.0 & 12 & 15 & 13 & 11 & 9 & 14 & 9 & 9 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 ## 五、论述题
 

@@ -383,6 +383,28 @@ $M/P=L(r^{*}+\theta,\ Y)$
 ![稳态增长率表](../images/part1/fig33b-table.png)
 
 <!-- 原书此表无图注编号，为题12 稳态增长率表 -->
+<!-- 原书未印表标题，标题为转录拟写 -->
+<!--
+\begin{table}[htbp]
+\caption{稳态增长率表}
+\label{tab:q12-growth-rate}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+变量 & 表达式 & 稳态增长率 \\
+\hline
+有效工人人均资本 & $k=K/(L\times E)$ & $0$ \\
+\hline
+有效工人人均产出 & $y=Y/(L\times E)$ & $0$ \\
+\hline
+人均产出 & $(Y/L)=y\times E$ & $g$ \\
+\hline
+总产出 & $Y=y\times E\times L$ & $n+g$ \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 从上表可见，稳定状态的总产出增长率与技术进步率正相关，当资本用来促进技术进步，提高技术进步率时，总产出增长率也将提高，从而带来长期经济增长。
 

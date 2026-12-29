@@ -355,6 +355,27 @@ GDP平减指数可作为衡量通货膨胀率的一种重要指标。
 
 ![计算1 国民收入核算统计资料表](../images/chapter02/table-calc1-stats.png)
 
+<!-- 原书未印表标题，标题为转录拟写 -->
+<!--
+\begin{table}[htbp]
+\caption{国民收入核算统计资料表}
+\label{tab:calc1-stats}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+折旧 & 20 & 间接税 & 15 & 红利 & 100 \\
+\hline
+公司利润 & 250 & 个人租金收入 & 140 & 社会保险金 & 10 \\
+\hline
+雇员报酬 & 500 & 非公司企业主收入 & 200 & 政府转移支付 & 50 \\
+\hline
+企业支付的利息 & 25 & & & & \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 解：（1）国民收入（NI）$=\text{雇员报酬}+\text{企业支付的利息}+\text{个人租金收入}+\text{公司利润}+\text{非公司企业主收入}=500+25+140+250+200=1115$（亿美元）。
 
 （2）国内生产净值（NDP）$=NI+\text{间接税}=1115+15=1130$（亿美元）。
@@ -372,6 +393,31 @@ GDP平减指数可作为衡量通货膨胀率的一种重要指标。
 （3）计算2010年的国内生产总值价格指数，2010年价格比2008年价格上升了多少？
 
 ![表2-1　一经济社会各产品在2008年和2010年的产量和价格](../images/chapter02/table-calc2-products.png)
+
+<!-- 原书表号：表2-1 -->
+<!--
+\begin{table}[htbp]
+\caption{一经济社会各产品在2008年和2010年的产量和价格}
+\label{tab:calc2-products}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+产品 & 2008年产量 & 2008年价格（美元） & 2010年产量 & 2010年价格（美元） \\
+\hline
+A & 25 & 3.00 & 30 & 3.20 \\
+\hline
+B & 50 & 15.00 & 60 & 16.00 \\
+\hline
+C & 40 & 12.00 & 50 & 14.00 \\
+\hline
+D & 30 & 10.00 & 35 & 11.00 \\
+\hline
+E & 60 & 4.00 & 70 & 5.00 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 解：（1）2008年名义GDP$=\sum\text{产品当期价格}\times\text{当期数量}$，即：
 
@@ -450,6 +496,27 @@ $S=DPI-C=4100-400=3700$（亿元）
 **5．假设在一个简单的经济体里，消费者只购买三种产品：大米、水和衣服。居民消费价格指数（CPI）篮子里有50斤大米，20件衣服和80桶水，2010年设为基期年。**
 
 ![计算5 CPI篮子价格表](../images/chapter02/table-calc5-cpi-basket.png)
+
+<!-- 原书未印表标题，标题为转录拟写 -->
+<!--
+\begin{table}[htbp]
+\caption{CPI篮子价格表}
+\label{tab:calc5-cpi-basket}
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+ & 大米 & 衣服 & 水 \\
+\hline
+2010 价格 & 4 元/斤 & 100 元/件 & 2 元/桶 \\
+\hline
+2011 价格 & 5 元/斤 & 150 元/件 & 3 元/桶 \\
+\hline
+2012 价格 & 6 元/斤 & 300 元/件 & 2 元/桶 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 （1）2010年、2011年、2012年三年的居民消费价格指数各是多少？
 

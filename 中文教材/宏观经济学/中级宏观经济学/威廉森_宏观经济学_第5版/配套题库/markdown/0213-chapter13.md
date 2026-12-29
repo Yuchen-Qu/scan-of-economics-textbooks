@@ -111,6 +111,25 @@ transcribed: "2026-12-29"
 
 ![图13-1　价格制定与协调失灵](../images/chapter13/table13-1-price-coordination.png)
 
+<!-- 原书图号：图13-1 -->
+<!--
+\begin{table}[htbp]
+\caption{价格制定与协调失灵}
+\label{tab:table13-1-price-coordination}
+\begin{center}
+\begin{tabular}{cc|c|c|}
+& \multicolumn{3}{c}{企业 2} \\
+& \multicolumn{1}{c}{} & \multicolumn{1}{c}{降价} & \multicolumn{1}{c}{保持高价} \\
+\cline{3-4}
+\multirow{2}{*}{企业 1} & 降价 & \shortstack{企业1 赚 30 美元 \\ 企业2 赚 30 美元} & \shortstack{企业1 赚 5 美元 \\ 企业2 赚 15 美元} \\
+\cline{3-4}
+& 保持高价 & \shortstack{企业1 赚 15 美元 \\ 企业2 赚 5 美元} & \shortstack{企业1 赚 15 美元 \\ 企业2 赚 15 美元} \\
+\cline{3-4}
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 （2）安迪与本喜爱什么结果？
 
 （3）如果每个人都预期他的伙伴会努力工作，将出现什么结果？
@@ -122,6 +141,25 @@ transcribed: "2026-12-29"
 答：（1）扣除掉努力成本20美元，安迪和本的支付矩阵如图13-2所示。
 
 ![图13-2　安迪和本的博弈](../images/chapter13/table13-2-andy-ben-game.png)
+
+<!-- 原书图号：图13-2 -->
+<!--
+\begin{table}[htbp]
+\caption{安迪和本的博弈}
+\label{tab:table13-2-andy-ben-game}
+\begin{center}
+\begin{tabular}{cc|c|c|}
+& \multicolumn{3}{c}{本} \\
+& \multicolumn{1}{c}{} & \multicolumn{1}{c}{努力} & \multicolumn{1}{c}{不努力} \\
+\cline{3-4}
+\multirow{2}{*}{安迪} & 努力 & \shortstack{安迪赚 80 美元 \\ 本赚 80 美元} & \shortstack{安迪赚 50 美元 \\ 本赚 70 美元} \\
+\cline{3-4}
+& 不努力 & \shortstack{安迪赚 70 美元 \\ 本赚 50 美元} & \shortstack{安迪赚 60 美元 \\ 本赚 60 美元} \\
+\cline{3-4}
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 （2）安迪与本喜爱的结果是两人都努力工作，这样他们获得最大的利润80美元。
 

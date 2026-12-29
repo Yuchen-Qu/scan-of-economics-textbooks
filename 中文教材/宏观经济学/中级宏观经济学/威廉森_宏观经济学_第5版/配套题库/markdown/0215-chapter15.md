@@ -187,6 +187,29 @@ $$S=I+NCO$$
 
 ![表15-1　比较优势理论示例](../images/chapter15/table15-1-comparative-advantage.png)
 
+<!-- 原书图号：表15-1 -->
+<!--
+\begin{table}[htbp]
+\caption{比较优势理论示例}
+\label{tab:table15-1-comparative-advantage}
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\multirow{2}{*}{} & \multicolumn{2}{c|}{分工前} & \multicolumn{2}{c|}{分工后} \\
+\hline
+& 呢绒 & 酒 & 呢绒 & 酒 \\
+\hline
+英国的劳动投入 & 100 & 120 & $100+120=220$ &  \\
+\hline
+葡萄牙的劳动投入 & 90 & 80 &  & $80+90=170$ \\
+\hline
+总产量 & 2 单位 & 2 单位 & 2.2 单位 & 2.125 单位 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 如表15-1所示，虽然英国生产两种产品的投入都高于葡萄牙（都处于绝对劣势），但其生产呢绒的效率相对酒要高一些。也可以说，英国在生产呢绒方面具有比较优势，葡萄牙在生产酒方面具有比较优势。让英国和葡萄牙进行分工，分工生产的结果是两种产品的产量都高于分工以前。
 
 **6．决定比较优势的因素是什么？**

@@ -314,6 +314,21 @@ T＋7 年的通货膨胀率为 $\pi_7=\pi_6+0.1-2\times0.03=16\%$。
 ![表18-1　各年通货膨胀率路径](../images/chapter18/table18-1-inflation-path.png)
 
 <!-- 原书此表无表题编号，为计算3 各年通货膨胀率路径表（年份 T～T+7，π_i 依次 4%、4%、4%、4%、4%、8%、12%、16%） -->
+<!--
+\begin{table}[htbp]
+\caption{各年通货膨胀率路径}
+\label{tab:table18-1-inflation-path}
+\begin{center}
+\begin{tabular}{ccccccccc}
+\hline
+年份 & $T$ & $T+1$ & $T+2$ & $T+3$ & $T+4$ & $T+5$ & $T+6$ & $T+7$ \\
+\hline
+$\pi_i$ & 4\% & 4\% & 4\% & 4\% & 4\% & 8\% & 12\% & 16\% \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 **4．设供给曲线为：**
 
