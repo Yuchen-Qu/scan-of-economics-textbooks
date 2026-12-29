@@ -145,26 +145,39 @@ A second cause of wage rigidity is the market power of unions. Table 7-1 shows t
 
 **TABLE 7-1 Percent of Workers Covered by Collective Bargaining**
 
-|  |  |
-|---|---|
-| Turkey | 7% |
-| South Korea | 12 |
-| United States | 12 |
-| Poland | 15 |
-| Japan | 17 |
-| Israel | 26 |
-| Canada | 29 |
-| United Kingdom | 30 |
-| Greece | 42 |
-| Switzerland | 49 |
-| Germany | 58 |
-| Australia | 60 |
-| Spain | 78 |
-| Italy | 80 |
-| Netherlands | 85 |
-| Sweden | 89 |
-| Belgium | 96 |
-| France | 98 |
+![Table 7-1](../images/chapter7/table7-1a-collective-bargaining.png)
+
+<!-- No column header row in the source; the banner is followed directly by the data rows. -->
+
+<!--
+\caption{Percent of Workers Covered by Collective Bargaining}
+\label{tab:collective-bargaining}
+\begin{tabular}{lr}
+\hline
+Turkey & 7\% \\
+South Korea & 12 \\
+United States & 12 \\
+Poland & 15 \\
+Japan & 17 \\
+Israel & 26 \\
+Canada & 29 \\
+United Kingdom & 30 \\
+Greece & 42 \\
+Switzerland & 49 \\
+Germany & 58 \\
+Australia & 60 \\
+Spain & 78 \\
+Italy & 80 \\
+Netherlands & 85 \\
+Sweden & 89 \\
+Belgium & 96 \\
+France & 98 \\
+\hline
+\end{tabular}
+-->
+
+![Table 7-1 (continued)](../images/chapter7/table7-1b-collective-bargaining.png)
+<!-- (continued; draft above) -->
 
 *Data from: Economic Policy Reforms 2017: Going for Growth*, OECD, 2017.
 
@@ -256,11 +269,21 @@ The rate of unemployment varies substantially across groups within the populatio
 
 **TABLE 7-2 Unemployment Rate by Demographic Group, 2016**
 
-| Age | White Men | White Women | Black Men | Black Women |
-|---|---|---|---|---|
-| 16–19 | 14.9 | 13.2 | 30.9 | 22.8 |
-| 20–24 | 8.0 | 6.3 | 17.0 | 12.3 |
-| 25–54 | 3.6 | 3.7 | 7.3 | 7.0 |
+![Table 7-2](../images/chapter7/table7-2-demographic-unemployment.png)
+
+<!--
+\caption{Unemployment Rate by Demographic Group, 2016}
+\label{tab:demographic-unemployment}
+\begin{tabular}{lcccc}
+\hline
+Age & White Men & White Women & Black Men & Black Women \\
+\hline
+16–19 & 14.9 & 13.2 & 30.9 & 22.8 \\
+20–24 & 8.0 & 6.3 & 17.0 & 12.3 \\
+25–54 & 3.6 & 3.7 & 7.3 & 7.0 \\
+\hline
+\end{tabular}
+-->
 
 *Data from:* Bureau of Labor Statistics.
 
@@ -282,14 +305,24 @@ Because of these and many other issues that complicate the interpretation of the
 
 **TABLE 7-3 Alternative Measures of Labor Underutilization**
 
-| Variable | Description | Rate |
-|---|---|---|
-| U-1 | Persons unemployed 15 weeks or longer, as a percent of the civilian labor force (includes only very long-term unemployed) | 1.7% |
-| U-2 | Job losers and persons who have completed temporary jobs, as a percent of the civilian labor force (excludes job leavers) | 2.1 |
-| U-3 | Total unemployed, as a percent of the civilian labor force (official unemployment rate) | 4.3 |
-| U-4 | Total unemployed, plus discouraged workers, as a percent of the civilian labor force plus discouraged workers | 4.7 |
-| U-5 | Total unemployed plus all marginally attached workers, as a percent of the civilian labor force plus all marginally attached workers | 5.3 |
-| U-6 | Total unemployed, plus all marginally attached workers, plus total employed part time for economic reasons, as a percent of the civilian labor force plus all marginally attached workers | 8.6 |
+![Table 7-3](../images/chapter7/table7-3-labor-underutilization.png)
+
+<!--
+\caption{Alternative Measures of Labor Underutilization}
+\label{tab:labor-underutilization}
+\begin{tabular}{lp{10.2cm}r}
+\hline
+Variable & \multicolumn{1}{c}{Description} & Rate \\
+\hline
+U-1 & Persons unemployed 15 weeks or longer, as a percent of the civilian labor force (includes only very long-term unemployed) & 1.7\% \\
+U-2 & Job losers and persons who have completed temporary jobs, as a percent of the civilian labor force (excludes job leavers) & 2.1 \\
+U-3 & Total unemployed, as a percent of the civilian labor force (official unemployment rate) & 4.3 \\
+U-4 & Total unemployed, plus discouraged workers, as a percent of the civilian labor force plus discouraged workers & 4.7 \\
+U-5 & Total unemployed plus all marginally attached workers, as a percent of the civilian labor force plus all marginally attached workers & 5.3 \\
+U-6 & Total unemployed, plus all marginally attached workers, plus total employed part time for economic reasons, as a percent of the civilian labor force plus all marginally attached workers & 8.6 \\
+\hline
+\end{tabular}
+-->
 
 *Note: Marginally attached workers* are persons who currently are neither working nor looking for work but indicate that they want and are available for a job and have looked for work sometime in the recent past. *Discouraged workers*, a subset of the marginally attached, have given a job-market-related reason for not currently looking for a job. *Persons employed part time for economic reasons* are those who want and are available for full-time work but have had to settle for a part-time schedule.
 
@@ -317,12 +350,25 @@ His findings, summarized in Table 7-4, allocate the 3.3 percentage points among 
 
 **TABLE 7-4 Decomposing the Change in Labor-Force Participation**
 
-| Quarter | Nonparticipation | By Reason for Nonparticipation | | | | |
-|---|---|---|---|---|---|---|
-|  |  | Retired | Disabled | Discouraged | In School | Other |
-| 2007: Q4 | 33.9% | 15.5% | 4.9% | 1.9% | 4.6% | 7.1% |
-| 2017: Q1 | 37.2 | 17.7 | 5.5 | 2.0 | 4.9 | 6.9 |
-| Change | +3.3 | +2.2 | +0.6 | +0.1 | +0.3 | −0.2 |
+![Table 7-4](../images/chapter7/table7-4a-labor-force-participation.png)
+
+<!--
+\caption{Decomposing the Change in Labor-Force Participation}
+\label{tab:labor-force-participation}
+\begin{tabular}{lcccccc}
+\multicolumn{7}{c}{By Reason for Nonparticipation} \\
+\hline
+Quarter & Nonparticipation & Retired & Disabled & Discouraged & In School & Other \\
+\hline
+2007: Q4 & 33.9\% & 15.5\% & 4.9\% & 1.9\% & 4.6\% & 7.1\% \\
+2017: Q1 & 37.2 & 17.7 & 5.5 & 2.0 & 4.9 & 6.9 \\
+Change & +3.3 & +2.2 & +0.6 & +0.1 & +0.3 & -0.2 \\
+\hline
+\end{tabular}
+-->
+
+![Table 7-4 (continued)](../images/chapter7/table7-4b-labor-force-participation.png)
+<!-- (continued; draft above) -->
 
 *Data from:* Shigeru Fugita, "On the Causes of Declines in the Labor Force Participation Rate," Federal Reserve Bank of Philadelphia, 2014, and online updates. Parts may not add to total because of rounding.
 

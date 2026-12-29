@@ -111,11 +111,21 @@ Because it is hard to judge which assets should be included in the money stock, 
 
 **TABLE 4-1 The Measures of Money**
 
-| Symbol | Assets Included | Amount in July 2017 (billions of dollars) |
-|---|---|---|
-| $C$ | Currency | \$ 1,486 |
-| $M1$ | Currency plus demand deposits, traveler’s checks, and other checkable deposits | 3,528 |
-| $M2$ | $M1$ plus retail money market mutual fund balances, saving deposits (including money market deposit accounts), and small time deposits | 13,602 |
+![Table 4-1](../images/chapter4/table4-1.png)
+
+<!--
+\caption{The Measures of Money}
+\label{tab:measures-of-money}
+\begin{tabular}{cp{7.2cm}r}
+\hline
+Symbol & Assets Included & Amount in July 2017 (billions of dollars) \\
+\hline
+$C$ & Currency & 1,486 \\
+$M1$ & Currency plus demand deposits, traveler's checks, and other checkable deposits & 3,528 \\
+$M2$ & $M1$ plus retail money market mutual fund balances, saving deposits (including money market deposit accounts), and small time deposits & 13,602 \\
+\hline
+\end{tabular}
+-->
 
 *Data from:* Federal Reserve.
 
@@ -151,9 +161,19 @@ Suppose that households deposit the economy’s entire \$1,000 in Firstbank. Fir
 
 **Firstbank’s Balance Sheet**
 
-| Assets |  | Liabilities |  |
-|---|---|---|---|
-| Reserves | \$1,000 | Deposits | \$1,000 |
+![Firstbank Balance Sheet (100-Percent Reserve)](../images/chapter4/table4-2.png)
+
+<!--
+\caption{Firstbank’s Balance Sheet (100-Percent Reserve)}
+\label{tab:firstbank-100}
+\begin{tabular}{ll|ll}
+\hline
+\multicolumn{2}{c|}{Assets} & \multicolumn{2}{c}{Liabilities} \\
+\hline
+Reserves & \$1{,}000 & Deposits & \$1{,}000 \\
+\hline
+\end{tabular}
+-->
 
 The bank’s assets are the \$1,000 it holds as reserves; the bank’s liabilities are the \$1,000 it owes to depositors. Unlike banks in our economy, this bank is not making loans, so it will not earn profit from its assets. The bank presumably charges depositors a small fee to cover its costs.
 
@@ -167,10 +187,20 @@ Here is Firstbank’s balance sheet after it makes a loan:
 
 **Firstbank’s Balance Sheet**
 
-| Assets |  | Liabilities |  |
-|---|---|---|---|
-| Reserves | \$200 | Deposits | \$1,000 |
-| Loans | \$800 |  |  |
+![Firstbank Balance Sheet (After Making a Loan)](../images/chapter4/table4-3.png)
+
+<!--
+\caption{Firstbank’s Balance Sheet (After Making a Loan)}
+\label{tab:firstbank-loan}
+\begin{tabular}{ll|ll}
+\hline
+\multicolumn{2}{c|}{Assets} & \multicolumn{2}{c}{Liabilities} \\
+\hline
+Reserves & \$200 & Deposits & \$1{,}000 \\
+Loans & \$800 &  &  \\
+\hline
+\end{tabular}
+-->
 
 This balance sheet assumes that the *reserve–deposit ratio*—the fraction of deposits kept in reserve—is 20 percent. Firstbank keeps \$200 of the \$1,000 in deposits in reserve and lends out the remaining \$800.
 
@@ -180,19 +210,39 @@ The creation of money does not stop with Firstbank. If the borrower deposits the
 
 **Secondbank’s Balance Sheet**
 
-| Assets |  | Liabilities |  |
-|---|---|---|---|
-| Reserves | \$160 | Deposits | \$800 |
-| Loans | \$640 |  |  |
+![Secondbank Balance Sheet](../images/chapter4/table4-4.png)
+
+<!--
+\caption{Secondbank’s Balance Sheet}
+\label{tab:secondbank}
+\begin{tabular}{ll|ll}
+\hline
+\multicolumn{2}{c|}{Assets} & \multicolumn{2}{c}{Liabilities} \\
+\hline
+Reserves & \$160 & Deposits & \$800 \\
+Loans & \$640 &  &  \\
+\hline
+\end{tabular}
+-->
 
 Secondbank receives the \$800 in deposits, keeps 20 percent, or \$160, in reserve and then lends \$640. Thus, Secondbank creates \$640 of money. If this \$640 is eventually deposited in Thirdbank, this bank keeps 20 percent, or \$128, in reserve and lends \$512, resulting in this balance sheet:
 
 **Thirdbank’s Balance Sheet**
 
-| Assets |  | Liabilities |  |
-|---|---|---|---|
-| Reserves | \$128 | Deposits | \$640 |
-| Loans | \$512 |  |  |
+![Thirdbank Balance Sheet](../images/chapter4/table4-5.png)
+
+<!--
+\caption{Thirdbank’s Balance Sheet}
+\label{tab:thirdbank}
+\begin{tabular}{ll|ll}
+\hline
+\multicolumn{2}{c|}{Assets} & \multicolumn{2}{c}{Liabilities} \\
+\hline
+Reserves & \$128 & Deposits & \$640 \\
+Loans & \$512 &  &  \\
+\hline
+\end{tabular}
+-->
 
 The process goes on and on. With each deposit and loan, more money is created.
 
@@ -216,11 +266,21 @@ Here is what a more realistic balance sheet for a bank would look like:
 
 **Realbank’s Balance Sheet**
 
-| Assets |  | Liabilities and Owners’ Equity |  |
-|---|---|---|---|
-| Reserves | \$200 | Deposits | \$750 |
-| Loans | \$500 | Debt | \$200 |
-| Securities | \$300 | Capital (owners’ equity) | \$50 |
+![Realbank Balance Sheet](../images/chapter4/table4-6.png)
+
+<!--
+\caption{Realbank’s Balance Sheet}
+\label{tab:realbank}
+\begin{tabular}{ll|ll}
+\hline
+\multicolumn{2}{c|}{Assets} & \multicolumn{2}{c}{Liabilities and Owners’ Equity} \\
+\hline
+Reserves & \$200 & Deposits & \$750 \\
+Loans & \$500 & Debt & \$200 \\
+Securities & \$300 & Capital (owners’ equity) & \$50 \\
+\hline
+\end{tabular}
+-->
 
 The bank obtains resources from its owners who provide capital, from customers by taking in deposits, and from investors by issuing debt. It uses these resources in three ways. Some funds are held as reserves; some are used to make bank loans; and some are used to buy financial securities, such as government or corporate bonds. The bank allocates its resources among these asset classes, considering the risk and return that each offers and any regulations that restrict its choices. The reserves, loans, and securities on the left side of the balance sheet must equal, in total, the deposits, debt, and capital on the right side of the balance sheet.
 
@@ -318,7 +378,7 @@ In October 2008, the Fed started paying **interest on reserves**. That is, when 
 
 Figure 4-1 shows the monetary base from 1960 to 2017. You can see that something extraordinary happened after 2007. From 1960 to 2007, the monetary base grew gradually over time. But then from 2007 to 2014 it spiked up substantially, increasing about 5-fold over just a few years.
 
-![](../images/chapter4/fig4-1-monetary-base.png)
+![Figure 4-1 The Monetary Base](../images/chapter4/fig4-1-monetary-base.png)
 
 **Figure 4-1 The Monetary Base** The monetary base has historically grown relatively smoothly over time, but from 2007 to 2014 it increased approximately 5-fold. The huge expansion in the monetary base, however, was not accompanied by similar increases in $M1$ and $M2$.
 
@@ -348,17 +408,27 @@ The three variables that determine the money supply—the monetary base, the res
 
 **TABLE 4-2 The Money Supply and Its Determinants: 1929 and 1933**[6]
 
-|  | August 1929 | March 1933 |
-|---|---|---|
-| **Money Supply** | **26.5** | **19.0** |
-| Currency | 3.9 | 5.5 |
-| Demand deposits | 22.6 | 13.5 |
-| **Monetary Base** | **7.1** | **8.4** |
-| Currency | 3.9 | 5.5 |
-| Reserves | 3.2 | 2.9 |
-| **Money Multiplier** | **3.7** | **2.3** |
-| Reserve–deposit ratio | 0.14 | 0.21 |
-| Currency–deposit ratio | 0.17 | 0.41 |
+![Table 4-2](../images/chapter4/table4-7.png)
+
+<!--
+\caption{The Money Supply and Its Determinants: 1929 and 1933}
+\label{tab:money-supply-determinants}
+\begin{tabular}{lrr}
+\hline
+ & August 1929 & March 1933 \\
+\hline
+\textbf{Money Supply} & \textbf{26.5} & \textbf{19.0} \\
+Currency & 3.9 & 5.5 \\
+Demand deposits & 22.6 & 13.5 \\
+\textbf{Monetary Base} & \textbf{7.1} & \textbf{8.4} \\
+Currency & 3.9 & 5.5 \\
+Reserves & 3.2 & 2.9 \\
+\textbf{Money Multiplier} & \textbf{3.7} & \textbf{2.3} \\
+Reserve–deposit ratio & 0.14 & 0.21 \\
+Currency–deposit ratio & 0.17 & 0.41 \\
+\hline
+\end{tabular}
+-->
 
 *Data from:* Milton Friedman and Anna Schwartz, *A Monetary History of the United States, 1867–1960* (Princeton, NJ: Princeton University Press, 1963), Appendix A.
 

@@ -87,15 +87,23 @@ If $S-I$ and $NX$ are positive, a country has a **trade surplus**. In this case,
 
 **TABLE 6-1 International Flows of Goods and Capital: Summary**
 
-*This table shows the three outcomes that an open economy can experience.*
+![Table 6-1](../images/chapter6/table6-1.png)
 
-| Trade Surplus | Balanced Trade | Trade Deficit |
-|---|---|---|
-| Exports > Imports | Exports = Imports | Exports < Imports |
-| Net Exports>0 | Net Exports=0 | Net Exports<0 |
-| $Y>C+I+G$ | $Y=C+I+G$ | $Y<C+I+G$ |
-| Saving > Investment | Saving = Investment | Saving < Investment |
-| Net Capital Outflow>0 | Net Capital Outflow=0 | Net Capital Outflow<0 |
+<!--
+\caption{International Flows of Goods and Capital: Summary}
+\label{tab:trade-surplus-balanced-deficit}
+\begin{tabular}{ccc}
+\hline
+\textbf{Trade Surplus} & \textbf{Balanced Trade} & \textbf{Trade Deficit} \\
+\hline
+$\text{Exports} > \text{Imports}$ & $\text{Exports} = \text{Imports}$ & $\text{Exports} < \text{Imports}$ \\
+$\text{Net Exports}>0$ & $\text{Net Exports}=0$ & $\text{Net Exports}<0$ \\
+$Y>C+I+G$ & $Y=C+I+G$ & $Y<C+I+G$ \\
+$\text{Saving} > \text{Investment}$ & $\text{Saving} = \text{Investment}$ & $\text{Saving} < \text{Investment}$ \\
+$\text{Net Capital Outflow}>0$ & $\text{Net Capital Outflow}=0$ & $\text{Net Capital Outflow}<0$ \\
+\hline
+\end{tabular}
+-->
 
 The international flow of capital can take many forms. It is easiest to assume-as we have done so far-that when a country runs a trade deficit, foreigners lend to it. This happens, for example, when the Chinese buy the debt issued by U.S. corporations or the U.S. government. But the flow of capital can also take the form of foreigners buying domestic assets, such as when a German buys stock from an American on the New York Stock Exchange. Whether foreigners buy domestically issued debt or domestically owned assets, they obtain a claim to the future returns to domestic capital. In both cases, foreigners end up owning some of the domestic capital stock.
 
@@ -479,46 +487,65 @@ Table 6-2 presents the international prices in 2017, when a Big Mac sold for \$5
 
 **TABLE 6-2 Big Mac Prices and the Exchange Rate: An Application of Purchasing-Power Parity**
 
-| Country | Currency | Price of a Big Mac | Exchange Rate (per U.S. dollar) | |
-|---|---|---|---|---|
-| | | | Predicted | Actual |
-| Indonesia | Rupiah | 32126.00 | 6062 | 13370 |
-| Colombia | Peso | 9900.00 | 1868 | 3052 |
-| South Korea | Won | 4400.00 | 830 | 1145 |
-| Chile | Peso | 2550.00 | 481 | 663 |
-| Hungary | Forint | 862.00 | 163 | 269 |
-| Japan | Yen | 380.00 | 71.7 | 113.1 |
-| Pakistan | Rupee | 375.00 | 70.8 | 105.2 |
-| India | Rupee | 178.00 | 33.6 | 64.6 |
-| Russia | Rouble | 137.00 | 25.8 | 60.1 |
-| Philippines | Peso | 134.00 | 25.3 | 50.6 |
-| Thailand | Baht | 119.00 | 22.5 | 34.0 |
-| Czech Republic | Koruna | 75.00 | 14.2 | 22.9 |
-| Argentina | Peso | 70.00 | 13.2 | 17.0 |
-| Taiwan | NT Dollar | 69.00 | 13.0 | 30.5 |
-| Norway | Kroner | 49.00 | 9.25 | 8.29 |
-| Mexico | Peso | 49.00 | 9.25 | 17.79 |
-| Sweden | Krona | 48.97 | 9.24 | 8.42 |
-| Egypt | Pound | 31.37 | 5.92 | 17.89 |
-| Denmark | D. Krone | 30.00 | 5.66 | 6.51 |
-| South Africa | Rand | 30.00 | 5.66 | 13.27 |
-| China | Yuan | 19.80 | 3.74 | 6.79 |
-| Hong Kong | HK Dollar | 19.20 | 3.62 | 7.81 |
-| Israel | Shekel | 16.90 | 3.19 | 3.54 |
-| Brazil | Real | 16.50 | 3.11 | 3.23 |
-| Saudi Arabia | Riyal | 12.00 | 2.26 | 3.75 |
-| Turkey | Lira | 10.75 | 2.03 | 3.58 |
-| Peru | Sol | 10.50 | 1.98 | 3.25 |
-| Poland | Zloty | 10.10 | 1.91 | 3.71 |
-| Malaysia | Ringgit | 8.60 | 1.62 | 4.29 |
-| Switzerland | S. Franc | 6.50 | 1.23 | 0.96 |
-| New Zealand | NZ Dollar | 6.10 | 1.15 | 1.38 |
-| Canada | C. Dollar | 5.97 | 1.13 | 1.28 |
-| Australia | A. Dollar | 5.90 | 1.11 | 1.30 |
-| Singapore | S. Dollar | 5.60 | 1.06 | 1.38 |
-| United States | Dollar | 5.30 | 1.00 | 1.00 |
-| Euro area | Euro | 3.91 | 0.74 | 0.88 |
-| Britain | Pound | 3.19 | 0.60 | 0.78 |
+![Table 6-2](../images/chapter6/table6-2a.png)
+
+<!--
+\caption{Big Mac Prices and the Exchange Rate: An Application of Purchasing-Power Parity}
+\label{tab:big-mac-ppp}
+\begin{tabular}{llcrr}
+\hline
+Country & Currency & Price of a Big Mac & \multicolumn{2}{c}{Exchange Rate (per U.S. dollar)} \\
+\cline{4-5}
+ &  &  & Predicted & Actual \\
+\hline
+Indonesia & Rupiah & 32126.00 & 6062 & 13370 \\
+Colombia & Peso & 9900.00 & 1868 & 3052 \\
+South Korea & Won & 4400.00 & 830 & 1145 \\
+Chile & Peso & 2550.00 & 481 & 663 \\
+Hungary & Forint & 862.00 & 163 & 269 \\
+Japan & Yen & 380.00 & 71.7 & 113.1 \\
+Pakistan & Rupee & 375.00 & 70.8 & 105.2 \\
+India & Rupee & 178.00 & 33.6 & 64.6 \\
+Russia & Rouble & 137.00 & 25.8 & 60.1 \\
+Philippines & Peso & 134.00 & 25.3 & 50.6 \\
+Thailand & Baht & 119.00 & 22.5 & 34.0 \\
+Czech Republic & Koruna & 75.00 & 14.2 & 22.9 \\
+Argentina & Peso & 70.00 & 13.2 & 17.0 \\
+Taiwan & NT Dollar & 69.00 & 13.0 & 30.5 \\
+Norway & Kroner & 49.00 & 9.25 & 8.29 \\
+Mexico & Peso & 49.00 & 9.25 & 17.79 \\
+Sweden & Krona & 48.97 & 9.24 & 8.42 \\
+Egypt & Pound & 31.37 & 5.92 & 17.89 \\
+Denmark & D. Krone & 30.00 & 5.66 & 6.51 \\
+South Africa & Rand & 30.00 & 5.66 & 13.27 \\
+China & Yuan & 19.80 & 3.74 & 6.79 \\
+Hong Kong & HK Dollar & 19.20 & 3.62 & 7.81 \\
+Israel & Shekel & 16.90 & 3.19 & 3.54 \\
+Brazil & Real & 16.50 & 3.11 & 3.23 \\
+Saudi Arabia & Riyal & 12.00 & 2.26 & 3.75 \\
+Turkey & Lira & 10.75 & 2.03 & 3.58 \\
+Peru & Sol & 10.50 & 1.98 & 3.25 \\
+Poland & Zloty & 10.10 & 1.91 & 3.71 \\
+Malaysia & Ringgit & 8.60 & 1.62 & 4.29 \\
+Switzerland & S. Franc & 6.50 & 1.23 & 0.96 \\
+New Zealand & NZ Dollar & 6.10 & 1.15 & 1.38 \\
+Canada & C. Dollar & 5.97 & 1.13 & 1.28 \\
+Australia & A. Dollar & 5.90 & 1.11 & 1.30 \\
+Singapore & S. Dollar & 5.60 & 1.06 & 1.38 \\
+United States & Dollar & 5.30 & 1.00 & 1.00 \\
+Euro area & Euro & 3.91 & 0.74 & 0.88 \\
+Britain & Pound & 3.19 & 0.60 & 0.78 \\
+\hline
+\end{tabular}
+-->
+
+![Table 6-2 (continued)](../images/chapter6/table6-2b.png)
+
+<!-- (continued; draft above) -->
+
+![Table 6-2 (continued)](../images/chapter6/table6-2c.png)
+
+<!-- (continued; draft above) -->
 
 *Note:* The predicted exchange rate is the exchange rate that would make the price of a Big Mac in that country equal to its price in the United States.
 
@@ -655,12 +682,26 @@ $$\begin{aligned}Y &= C+I+G+NX,\\ Y &= 8{,}000,\\ G &= 2{,}500,\\ T &= 2{,}000,\
 
 7. Here is a table similar to Table 6-2 (but in alphabetical order) for the currencies of four imaginary nations. Use the theory of purchasing-power parity to fill in the blanks with a number or “NA” if the figure is not ascertainable from the information given. Explain your answers.
 
-| Country | Currency | Price of Butterbeer | Exchange Rate Predicted | Exchange Rate Actual |
-| --- | --- | --- | --- | --- |
-| Hagrid | Fluffy | 5 | | |
-| Hermionia | Galleon | | 80 | 70 |
-| Potterstan | Sickle | 60 | | 10 |
-| Ronland | Knut | 100 | 20 | |
+![Problem 7 data table](../images/chapter6/table6-ex7-butterbeer-ppp.png)
+
+<!--
+\caption{Problem 7: Butterbeer Prices and PPP Exchange Rates}
+\label{tab:ex7-butterbeer-ppp}
+\begin{tabular}{llccc}
+\hline
+ & & & \multicolumn{2}{c}{Exchange Rate} \\
+ & & Price of & \multicolumn{2}{c}{(per Hagrid fluffy)} \\
+Country & Currency & Butterbeer & Predicted & Actual \\
+\hline
+Hagrid & Fluffy & 5 & & \\
+Hermionia & Galleon & & 80 & 70 \\
+Potterstan & Sickle & 60 & & 10 \\
+Ronland & Knut & 100 & 20 & \\
+\hline
+\end{tabular}
+-->
+
+<!-- No table title printed in the source; the title is transcribed. -->
 
 8. Suppose China exports TVs and uses the yuan as its currency, whereas Russia exports vodka and uses the ruble. China has a stable money supply and slow, steady technological progress in TV production, while Russia has very rapid growth in the money supply and no technological progress in vodka production. On the basis of this information, what would you predict for the real exchange rate (measured as bottles of vodka per TV) and the nominal exchange rate (measured as rubles per yuan)? Explain your reasoning. (*Hint:* For the real exchange rate, think about the link between scarcity and relative prices.)
 

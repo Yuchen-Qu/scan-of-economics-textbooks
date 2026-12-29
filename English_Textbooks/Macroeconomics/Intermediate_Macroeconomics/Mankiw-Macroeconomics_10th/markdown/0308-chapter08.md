@@ -19,22 +19,35 @@ To measure economic growth, economists use data on gross domestic product, which
 
 **TABLE 8-1 International Differences in the Standard of Living**
 
-| Country | Income per Person (2016) |
-|---|---|
-| United States | \$57,467 |
-| Japan | 41,470 |
-| Russia | 23,163 |
-| Mexico | 17,862 |
-| China | 15,535 |
-| Brazil | 15,128 |
-| Indonesia | 11,612 |
-| Egypt | 11,132 |
-| Philippines | 7,806 |
-| India | 6,572 |
-| Nigeria | 5,867 |
-| Pakistan | 5,249 |
-| Bangladesh | 3,581 |
-| Ethiopia | 1,735 |
+![Table 8-1](../images/chapter8/table8-1a-international-standard-of-living.png)
+
+<!--
+\caption{International Differences in the Standard of Living}
+\label{tab:international-standard-of-living}
+\begin{tabular}{lr}
+\hline
+Country & Income per Person (2016) \\
+\hline
+United States & \$57{,}467 \\
+Japan & 41{,}470 \\
+Russia & 23{,}163 \\
+Mexico & 17{,}862 \\
+China & 15{,}535 \\
+Brazil & 15{,}128 \\
+Indonesia & 11{,}612 \\
+Egypt & 11{,}132 \\
+Philippines & 7{,}806 \\
+India & 6{,}572 \\
+Nigeria & 5{,}867 \\
+Pakistan & 5{,}249 \\
+Bangladesh & 3{,}581 \\
+Ethiopia & 1{,}735 \\
+\hline
+\end{tabular}
+-->
+
+![Table 8-1 (continued)](../images/chapter8/table8-1b-international-standard-of-living.png)
+<!-- (continued; draft above) -->
 
 *Data from: The World Bank.* Data are PPP-adjusted—that is, the income figures account for differences in the cost of living among countries.
 
@@ -193,21 +206,34 @@ We can do the same calculations for each subsequent year. Table 8-2 shows how th
 
 Assumptions: $y=\sqrt{k}$; $s=0.3$; $\delta=0.1$; initial $k=4.0$
 
-| Year | $k$ | $y$ | $c$ | $i$ | $\delta k$ | $\Delta k$ |
-|---|---|---|---|---|---|---|
-| 1 | 4.000 | 2.000 | 1.400 | 0.600 | 0.400 | 0.200 |
-| 2 | 4.200 | 2.049 | 1.435 | 0.615 | 0.420 | 0.195 |
-| 3 | 4.395 | 2.096 | 1.467 | 0.629 | 0.440 | 0.189 |
-| 4 | 4.584 | 2.141 | 1.499 | 0.642 | 0.458 | 0.184 |
-| 5 | 4.768 | 2.184 | 1.529 | 0.655 | 0.477 | 0.178 |
-| ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ |
-| 10 | 5.602 | 2.367 | 1.657 | 0.710 | 0.560 | 0.150 |
-| ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ |
-| 25 | 7.321 | 2.706 | 1.894 | 0.812 | 0.732 | 0.080 |
-| ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ |
-| 100 | 8.962 | 2.994 | 2.096 | 0.898 | 0.896 | 0.002 |
-| ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ |
-| $\infty$ | 9.000 | 3.000 | 2.100 | 0.900 | 0.900 | 0.000 |
+![Table 8-2](../images/chapter8/table8-2a-approaching-steady-state.png)
+
+<!--
+\caption{Approaching the Steady State: A Numerical Example}
+\label{tab:approaching-steady-state}
+\begin{tabular}{lrrrrrr}
+\hline
+Year & $k$ & $y$ & $c$ & $i$ & $\delta k$ & $\Delta k$ \\
+\hline
+1 & 4.000 & 2.000 & 1.400 & 0.600 & 0.400 & 0.200 \\
+2 & 4.200 & 2.049 & 1.435 & 0.615 & 0.420 & 0.195 \\
+3 & 4.395 & 2.096 & 1.467 & 0.629 & 0.440 & 0.189 \\
+4 & 4.584 & 2.141 & 1.499 & 0.642 & 0.458 & 0.184 \\
+5 & 4.768 & 2.184 & 1.529 & 0.655 & 0.477 & 0.178 \\
+\vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \vdots \\
+10 & 5.602 & 2.367 & 1.657 & 0.710 & 0.560 & 0.150 \\
+\vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \vdots \\
+25 & 7.321 & 2.706 & 1.894 & 0.812 & 0.732 & 0.080 \\
+\vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \vdots \\
+100 & 8.962 & 2.994 & 2.096 & 0.898 & 0.896 & 0.002 \\
+\vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \vdots \\
+$\infty$ & 9.000 & 3.000 & 2.100 & 0.900 & 0.900 & 0.000 \\
+\hline
+\end{tabular}
+-->
+
+![Table 8-2 (continued)](../images/chapter8/table8-2b-approaching-steady-state.png)
+<!-- (continued; draft above) -->
 
 Following the progress of the economy for many years is one way to find the steady-state capital stock, but there is another way that requires fewer calculations. Recall that
 
@@ -339,19 +365,32 @@ Table 8-3 presents calculations showing the steady states that result from vario
 
 Assumptions: $y=\sqrt{k}$; $\delta=0.1$
 
-| $s$ | $k^*$ | $y^*$ | $\delta k^*$ | $c^*$ | $MPK$ | $MPK-\delta$ |
-|---|---|---|---|---|---|---|
-| 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | $\infty$ | $\infty$ |
-| 0.1 | 1.0 | 1.0 | 0.1 | 0.9 | 0.500 | 0.400 |
-| 0.2 | 4.0 | 2.0 | 0.4 | 1.6 | 0.250 | 0.150 |
-| 0.3 | 9.0 | 3.0 | 0.9 | 2.1 | 0.167 | 0.067 |
-| 0.4 | 16.0 | 4.0 | 1.6 | 2.4 | 0.125 | 0.025 |
-| **0.5** | **25.0** | **5.0** | **2.5** | **2.5** | **0.100** | **0.000** |
-| 0.6 | 36.0 | 6.0 | 3.6 | 2.4 | 0.083 | −0.017 |
-| 0.7 | 49.0 | 7.0 | 4.9 | 2.1 | 0.071 | −0.029 |
-| 0.8 | 64.0 | 8.0 | 6.4 | 1.6 | 0.062 | −0.038 |
-| 0.9 | 81.0 | 9.0 | 8.1 | 0.9 | 0.056 | −0.044 |
-| 1.0 | 100.0 | 10.0 | 10.0 | 0.0 | 0.050 | −0.050 |
+![Table 8-3](../images/chapter8/table8-3a-golden-rule-steady-state.png)
+
+<!--
+\caption{Finding the Golden Rule Steady State: A Numerical Example}
+\label{tab:golden-rule-steady-state}
+\begin{tabular}{lrrrrrr}
+\hline
+$s$ & $k^*$ & $y^*$ & $\delta k^*$ & $c^*$ & $MPK$ & $MPK-\delta$ \\
+\hline
+0.0 & 0.0 & 0.0 & 0.0 & 0.0 & $\infty$ & $\infty$ \\
+0.1 & 1.0 & 1.0 & 0.1 & 0.9 & 0.500 & 0.400 \\
+0.2 & 4.0 & 2.0 & 0.4 & 1.6 & 0.250 & 0.150 \\
+0.3 & 9.0 & 3.0 & 0.9 & 2.1 & 0.167 & 0.067 \\
+0.4 & 16.0 & 4.0 & 1.6 & 2.4 & 0.125 & 0.025 \\
+\textbf{0.5} & \textbf{25.0} & \textbf{5.0} & \textbf{2.5} & \textbf{2.5} & \textbf{0.100} & \textbf{0.000} \\
+0.6 & 36.0 & 6.0 & 3.6 & 2.4 & 0.083 & -0.017 \\
+0.7 & 49.0 & 7.0 & 4.9 & 2.1 & 0.071 & -0.029 \\
+0.8 & 64.0 & 8.0 & 6.4 & 1.6 & 0.062 & -0.038 \\
+0.9 & 81.0 & 9.0 & 8.1 & 0.9 & 0.056 & -0.044 \\
+1.0 & 100.0 & 10.0 & 10.0 & 0.0 & 0.050 & -0.050 \\
+\hline
+\end{tabular}
+-->
+
+![Table 8-3 (continued)](../images/chapter8/table8-3b-golden-rule-steady-state.png)
+<!-- (continued; draft above) -->
 
 Recall that another way to identify the Golden Rule steady state is to find the capital stock at which the net marginal product of capital ($MPK-\delta$) equals zero. For this production function, the marginal product is[4]
 

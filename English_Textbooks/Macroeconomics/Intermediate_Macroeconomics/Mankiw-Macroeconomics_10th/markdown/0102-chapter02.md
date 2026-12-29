@@ -247,25 +247,39 @@ How did this GDP get used? Table 2-1 shows that about two-thirds of it, or \$39,
 
 **TABLE 2-1 GDP and the Components of Expenditure: 2016**
 
-| | Total (billions of dollars) | Per Person (dollars) |
-|---|---|---|
-| **Gross Domestic Product** | 18,624 | 57,638 |
-| **Consumption** | 12,821 | 39,677 |
-| 　Nondurable goods | 2,710 | 8,388 |
-| 　Durable goods | 1,411 | 4,367 |
-| 　Services | 8,699 | 26,922 |
-| **Investment** | 3,057 | 9,461 |
-| 　Nonresidential fixed investment | 2,316 | 7,168 |
-| 　Residential fixed investment | 706 | 2,185 |
-| 　Inventory investment | 35 | 109 |
-| **Government Purchases** | 3,268 | 10,113 |
-| 　Federal | 1,231 | 3,811 |
-| 　　Defense | 729 | 2,256 |
-| 　　Nondefense | 503 | 1,555 |
-| 　State and local | 2,036 | 6,302 |
-| **Net Exports** | −521 | −1,613 |
-| 　Exports | 2,215 | 6,854 |
-| 　Imports | 2,736 | 8,467 |
+![Table 2-1](../images/chapter2/table2-1a.png)
+
+<!--
+\caption{GDP and the Components of Expenditure: 2016}
+\label{tab:gdp-components-expenditure}
+\begin{tabular}{lrr}
+\hline
+ & Total (billions of dollars) & Per Person (dollars) \\
+\hline
+\textbf{Gross Domestic Product} & 18,624 & 57,638 \\
+\textbf{Consumption} & 12,821 & 39,677 \\
+\hspace{1em}Nondurable goods & 2,710 & 8,388 \\
+\hspace{1em}Durable goods & 1,411 & 4,367 \\
+\hspace{1em}Services & 8,699 & 26,922 \\
+\textbf{Investment} & 3,057 & 9,461 \\
+\hspace{1em}Nonresidential fixed investment & 2,316 & 7,168 \\
+\hspace{1em}Residential fixed investment & 706 & 2,185 \\
+\hspace{1em}Inventory investment & 35 & 109 \\
+\textbf{Government Purchases} & 3,268 & 10,113 \\
+\hspace{1em}Federal & 1,231 & 3,811 \\
+\hspace{2em}Defense & 729 & 2,256 \\
+\hspace{2em}Nondefense & 503 & 1,555 \\
+\hspace{1em}State and local & 2,036 & 6,302 \\
+\textbf{Net Exports} & $-521$ & $-1,613$ \\
+\hspace{1em}Exports & 2,215 & 6,854 \\
+\hspace{1em}Imports & 2,736 & 8,467 \\
+\hline
+\end{tabular}
+-->
+
+![Table 2-1 (continued)](../images/chapter2/table2-1b.png)
+
+<!-- (continued; draft above) -->
 
 *Data from:* U.S. Department of Commerce, U.S. Census Bureau.
 
@@ -580,10 +594,23 @@ In the chapters that follow, we examine some of these theories. That is, we buil
 
 7. Consider an economy that produces and consumes hot dogs and hamburgers. In the following table are data for two different years.
 
-   | Good | 2010 Quantity | 2010 Price | 2018 Quantity | 2018 Price |
-   | --- | --- | --- | --- | --- |
-   | Hot dogs | 200 | \$2 | 250 | \$4 |
-   | Hamburgers | 200 | \$3 | 500 | \$4 |
+   ![Problem 7 data table](../images/chapter2/table2-ex7-hotdog-hamburger.png)
+
+   <!--
+   \caption{Problem 7: Hot Dogs and Hamburgers, Quantities and Prices}
+   \label{tab:ex7-hotdog-hamburger}
+   \begin{tabular}{lcccc}
+   \hline
+    & \multicolumn{2}{c}{2010} & \multicolumn{2}{c}{2018} \\
+   Good & Quantity & Price & Quantity & Price \\
+   \hline
+   Hot dogs & 200 & \$2 & 250 & \$4 \\
+   Hamburgers & 200 & \$3 & 500 & \$4 \\
+   \hline
+   \end{tabular}
+   -->
+
+   <!-- No table title printed in the source; the title is transcribed. -->
 
    a. Using 2010 as the base year, compute the following statistics for each year: nominal GDP, real GDP, the implicit price deflator for GDP, and the CPI.
 

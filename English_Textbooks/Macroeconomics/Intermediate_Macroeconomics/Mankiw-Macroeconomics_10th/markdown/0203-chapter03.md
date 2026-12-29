@@ -284,13 +284,23 @@ Table 3-1 presents some data on growth in productivity and real wages for the U.
 
 **TABLE 3-1 Growth in Labor Productivity and Real Wages: The U.S. Experience**
 
-| Time Period | Growth Rate of Labor Productivity | Growth Rate of Real Wages |
-|---|---|---|
-| 1960–2016 | 2.0% | 1.8% |
-| 1960–1973 | 3.0 | 2.7 |
-| 1973–1995 | 1.5 | 1.2 |
-| 1995–2010 | 2.6 | 2.2 |
-| 2010–2016 | 0.5 | 0.9 |
+![Table 3-1](../images/chapter3/table3-1.png)
+
+<!--
+\caption{Growth in Labor Productivity and Real Wages: The U.S. Experience}
+\label{tab:labor-productivity-real-wages}
+\begin{tabular}{lrr}
+\hline
+Time Period & Growth Rate of Labor Productivity & Growth Rate of Real Wages \\
+\hline
+1960–2016 & 2.0\% & 1.8\% \\
+1960–1973 & 3.0 & 2.7 \\
+1973–1995 & 1.5 & 1.2 \\
+1995–2010 & 2.6 & 2.2 \\
+2010–2016 & 0.5 & 0.9 \\
+\hline
+\end{tabular}
+-->
 
 *Data from:* U.S. Department of Labor. Growth in labor productivity is measured here as the annualized rate of change in output per hour in the nonfarm business sector. Growth in real wages is measured as the annualized change in compensation per hour in the nonfarm business sector divided by the implicit price deflator for that sector.
 
