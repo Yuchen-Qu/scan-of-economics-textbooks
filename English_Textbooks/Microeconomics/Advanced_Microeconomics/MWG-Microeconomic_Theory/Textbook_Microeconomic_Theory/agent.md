@@ -39,28 +39,28 @@
 
 | 条目 | 批 | PDF 页 | 状态 | 实测细节 |
 | --- | --- | --- | --- | --- |
-| Preface | 0000 | 15–19 | 已录（2026-11-18） | 全书 5 页全文；脚注 1–3；符号约定表 5 行 |
+| Preface | 0000 | 15–19 | 已录（2026-11-18） | 全书 5 页全文；脚注 1–3；符号约定表 1 张整框截图（`images/preface/tab-symbol-notation.png`，原表无编号无表题）＋LaTeX 底稿（`tab:symbol-notation`，md 注释块内） |
 | PART ONE 扉页 | 0100 | 23–24 | 已录（2026-11-10） | 扉页导言；扉页徽标无理解价值，不收录 |
 | 第 1 章 Preference and Choice | 0101 | 25–36 | 已录（2026-11-10） | 1.A–1.D + References + Exercises；无编号插图 |
-| 第 2 章 Consumer Choice | 0102 | 37–59 | 已录（2026-11-10） | 19 个图号裁成 18 张（2.C.3 与 2.C.4 合并）；脚注 1–11；习题 2.B.1–2.F.3 |
+| 第 2 章 Consumer Choice | 0102 | 37–59 | 已录（2026-11-10） | 19 个图号裁成 19 张 PNG（2.C.3/2.C.4 同页并排分裁，各带图注）；脚注 1–11；习题 2.B.1–2.F.3；习题 2.F.3 两期数量—价格表已整框截图 `tbl-2f3-quantity-price.png`＋LaTeX 底稿 `tab:2f3-quantity-price` |
 | 第 3 章 Classical Demand Theory | 0103 | 60–124 | 已录（2026-11-10） | 图 3.B.1–3.AA.1；脚注 1–33；习题 69 题 |
 | 第 4 章 Aggregate Demand | 0104 | 125–146 | 已录（2026-11-10） | 图 5 张；脚注 1–20；习题 26 题 |
-| 第 5 章 Production | 0105 | 147–186 | 已录（2026-11-10） | 图 28 张；脚注 1–14；习题 36 题 |
+| 第 5 章 Production | 0105 | 147–186 | 已录（2026-11-10） | 图 28 张＋习题 5.C.8 数据表 1 张；脚注 1–14；习题 36 题 |
 | 第 6 章 Choice Under Uncertainty | 0106 | 187–235 | 已录（2026-11-10） | 图 19 张；脚注 1–27；习题 36 题 |
 | PART TWO 扉页 | 0200 | 237–238 | 已录（2026-11-10） | 扉页导言；黑框图徽不收录 |
 | 第 7 章 Basic Elements of Noncooperative Games | 0207 | 239–254 | 已录（2026-11-10） | 图 9 张（含习题 Figure 7.Ex.1）；脚注 1–2 |
-| 第 8 章 Simultaneous-Move Games | 0208 | 255–286 | 已录（2026-11-10） | 图 12 张 |
-| 第 9 章 Dynamic Games | 0209 | 287–326 | 已录（2026-11-11） | 图 21 张（含习题 Figure 9.Ex.1–9.Ex.2）；9.A–9.D + Appendix A/B + Exercises |
+| 第 8 章 Simultaneous-Move Games | 0208 | 255–286 | 已录（2026-11-10） | 图 12 张；习题支付矩阵表 5 张（8.C.4 / 8.D.6 / 8.D.9 / 8.F.2 B1/B2），均整框裁图；5 份 LaTeX 底稿已补 |
+| 第 9 章 Dynamic Games | 0209 | 287–326 | 已录（2026-11-11） | 图 21 张（含习题 Figure 9.Ex.1–9.Ex.2）＋习题支付表 2 张（9.B.9 / 9.B.10）；9.A–9.D + Appendix A/B + Exercises |
 | PART THREE 扉页 | 0300 | 327–329 | 已录（2026-11-11） | 扉页导言 |
 | 第 10 章 Competitive Markets | 0310 | 331–369 | 已录（2026-11-11） | 图 18 张 |
 | 第 11 章 Externalities and Public Goods | 0311 | 370–402 | 已录（2026-11-11） | 图 11 张；脚注至 25 |
 | 第 12 章 Market Power | 0312 | 403–455 | 已录（2026-11-11） | 图 25 张；脚注 1–37（**21、22 为合并式 `[21,22]`**） |
-| 第 13 章 Adverse Selection, Signaling, and Screening | 0313 | 456–496 | 已录（2026-11-11→12） | 图 26 张 |
+| 第 13 章 Adverse Selection, Signaling, and Screening | 0313 | 456–496 | 已录（2026-11-11→12） | 图 26 张；脚注 1–29 |
 | 第 14 章 The Principal-Agent Problem | 0314 | 497–530 | 已录（2026-11-12） | 图 10 张；脚注 1–22（**18、19 为合并式 `[18,19]`**，原书 p519） |
 | PART FOUR 扉页 | 0400 | 531–534 | 已录（2026-11-13） | 扉页导言；p534 为空白页 |
-| 第 15 章 General Equilibrium Theory: Some Examples | 0415 | 535–564 | 已录（2026-11-13） | 图 24 张；15.A–15.E + References + Exercises |
-| 第 16 章 Equilibrium and Its Basic Welfare Properties | 0416 | 565–597 | 已录（2026-11-14） | 图 15 张 |
-| 第 17 章 The Positive Theory of Equilibrium | 0417 | 598–671 | 已录（2026-11-15） | 图 26 张；17.A–17.I + 附录 A/B；**17.I 边界页曾漏 2 段**（见风险 1） |
+| 第 15 章 General Equilibrium Theory: Some Examples | 0415 | 535–564 | 已录（2026-11-13） | 图 24 张；脚注 1–18；15.A–15.E + References + Exercises |
+| 第 16 章 Equilibrium and Its Basic Welfare Properties | 0416 | 565–597 | 已录（2026-11-14） | 图 15 张；脚注 1–27 |
+| 第 17 章 The Positive Theory of Equilibrium | 0417 | 598–671 | 已录（2026-11-15） | 图 26 张；脚注 1–88；17.A–17.I + 附录 A/B；**17.I 边界页曾漏 2 段**（见风险 1）；**17.G.1 待核**（见变更记录 2026-12-29） |
 | 第 18 章 Some Foundations for Competitive Equilibria | 0418 | 672–706 | 已录（2026-11-15） | 图 22 张；脚注 1–33；习题 20 题；**18.E 边界页曾漏 5 段** |
 | 第 19 章 General Equilibrium Under Uncertainty | 0419 | 707–751 | 已录（2026-11-16） | 图 8 张；脚注 1–49；习题 31 题 |
 | 第 20 章 Equilibrium and Time | 0420 | 752–806 | 已录（2026-11-17） | 图 21 张；脚注 1–44；习题 42 题 |
@@ -184,6 +184,30 @@
 
 ## 8. 变更记录
 
+- **2026-12-29**：第 8 章整章图表预览（PDF 255–286，书页 235–266，Part II）：回源逐页核对 12 图号 12 张 PNG、0 缺失 0 孤儿；图边哨兵 0 切字 0 灰带，audit `[fig]` 解析失败 0；12 张成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。习题区 5 处遗留 GFM 管道表按铁律 58 直接整框裁图替换：8.C.4 三人博弈表（`tbl-8c4-three-player-payoffs.png`）、8.D.6 字母支付矩阵（`tbl-8d6-arbitrary-payoffs.png`）、8.D.9 Kreps 博弈 2×4 表（`tbl-8d9-kreps-game.png`）、8.F.2 三人博弈 B1/B2 两盒（`tbl-8f2-B1/B2-three-player.png`），均 300dpi、无表号无表题、英文 HTML 注释；习题表暂不启用 LaTeX 底稿，待点名。替换后 md 引用 17 = 成品 17，0 缺失 0 孤儿，哨兵 17 张切字 0 灰带 0。
+- **2026-12-29**：第 8 章 5 张习题表按点名补 LaTeX 底稿：8.C.4 三人博弈表（`tab:8c4-three-player-payoffs`，Player 2 跨行、Player 3 跨列，三元组含 π/ε/η 与 η/2 分数）、8.D.6 字母支付矩阵（`tab:8d6-arbitrary-payoffs`）、8.D.9 Kreps 博弈 2×4 表（`tab:8d9-kreps-game`）、8.F.2 B1/B2 两盒（`tab:8f2-B1/B2-three-player`，格内三元组保留原书圆括号，无侧边 Player 名、盒号在顶行）。底稿写在各 md 图行下方 HTML 注释块内，caption 拟写、英文注释；五份均编译出成品 vs 渲染对照表，audit `[table]` 5 份结构校验通过；本次改动仅限 5 个注释块，正文未动，哨兵 17 张切字 0 灰带 0。
+- **2026-12-29**：第 9 章整章图表预览（PDF 287–326，书页 267–306，Part II）：回源核对 21 图号 21 张 PNG、0 缺失 0 孤儿；图边哨兵 0 切字 0 灰带，audit `[fig]` 23 张解析失败 0；21 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。习题区 2 处遗留 GFM 管道表按铁律 58 直接整框裁图替换：9.B.9 重复博弈 3×3 表（`tbl-9b9-repeated-3x3-payoffs.png`）、9.B.10 进入后博弈 2×2 表（`tbl-9b10-post-entry-payoffs.png`），均 300dpi、无表号无表题、英文 HTML 注释；习题表暂不启用 LaTeX 底稿，待点名。替换后 md 引用 23 = 成品 23，0 缺失 0 孤儿，哨兵 23 张切字 0 灰带 0。
+- **2026-12-29**：第 9 章 2 张习题表按点名补 LaTeX 底稿：9.B.9 重复博弈 3×3 表（`tab:9b9-repeated-3x3-payoffs`，Player 1 multirow 跨行、Player 2 multicolumn 跨 3 列，行头 a1/a2/a3、列头 b1/b2/b3）、9.B.10 进入后博弈 2×2 表（`tab:9b10-post-entry-payoffs`，Firm I/E 斜体，列头 ℓ/r、行头 U/D，格内 $x$ 为变量）。底稿写在各 md 图行下方 HTML 注释块内，caption 拟写、英文注释；两份均编译出成品 vs 渲染对照表，audit `[table]` 2 份结构校验通过；本次改动仅限 2 个注释块，正文未动，哨兵 23 张切字 0 灰带 0。
+- **2026-12-29**：第 10 章整章图表预览（PDF 331–369，书页 311–349，Part III）：回源核对 18 图号 18 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0，1 张 BAND 告警（10.E.2 右缘，回源核对为浅灰底贴近边缘、曲线标签完整，非残留边框）；audit `[fig]` 18 张解析失败 0，`[note]` 32 对平；18 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无习题图、无 LaTeX 底稿；md 引用 18 = 成品 18，0 缺失 0 孤儿。
+- **2026-12-29**：第 11 章整章图表预览（PDF 370–402，书页 350–382，Part III）：回源核对 11 图号 11 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0、BAND 0（11 张均为图版自身浅灰底 grayBG，原书版式）；audit `[fig]` 11 张解析失败 0，`[note]` 26 对平；11 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无习题图、无 LaTeX 底稿；md 引用 11 = 成品 11，0 缺失 0 孤儿。
+- **2026-12-29**：第 12 章整章图表预览（PDF 403–455，书页 383–435，Part III）：回源核对 25 图号 25 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0、BAND 0（25 张均为图版自身浅灰底 grayBG，原书版式）；audit `[fig]` 25 张解析失败 0，`[note]` 37 对平；25 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；BB.2/3、BB.5/6、BB.7/8 为左右并排两幅各自独立成图；md 引用 25 = 成品 25，0 缺失 0 孤儿。
+- **2026-12-29**：第 12 章 12.G.1 符号矩阵按点名补 LaTeX 底稿：战略替代/互补 2×2 符号矩阵（`tab:12g1-sign-matrix`，行头 $\partial b_1(\cdot)/\partial k>0$、$<0$，列头 $db_2(\cdot)/ds_1<0$、$>0$，格内 $ds_2^*(k)/dk$ 符号 <0/>0、>0/<0；框线只围右侧 2×2 数据子矩阵，左侧行头列、上方列头在框外无竖线，`\cline{2-3}` 画数据子矩阵顶边/行间/底边）。底稿写在 md 图注下方 HTML 注释块内，caption 照原书图注、英文注释；已编译出成品 vs 渲染对照表，audit `[table]` 1 份结构校验通过；本次改动仅限 1 个注释块，正文未动。
+- **2026-12-29**：第 13 章整章图表预览（PDF 456–496，书页 436–476，Part III）：回源核对 26 图号 26 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0、BAND 0（26 张均为图版自身浅灰底 grayBG，原书版式）；audit `[fig]` 26 张解析失败 0，`[note]` 29 对平，`[math]` 60 成对；26 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；13.B.2/B.3、13.C.2/C.3、13.C.4/C.5、13.C.6/C.7、13.C.9/C.10、13.D.1/D.2、13.D.3/D.4、13.D.5/D.6、13.AA.1/AA.2 为 left/right 两幅各自独立成图；md 引用 26 = 成品 26，0 缺失 0 孤儿。
+- **2026-12-29**：13.D.5（`fig13D5-low-ability-contract-theta-zero.png`）按点名收紧右边距：列投影定位右括号 “)” 最右列 941、t 轴箭头尖 905，裁窗 L29/T27/R963/B793（右留白 21px，与上下 23/27 协调），裁后 934×766、保留 300dpi；备份在 `preview-dpi/backup/chapter13/`，裁前后对照目视确认括号/箭头/标注无切字，哨兵复核切字 0、BAND 0。
+- **2026-12-29**：第 14 章整章图表预览（PDF 497–530，书页 477–510，Part III）：回源核对 10 图号 10 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0、BAND 0（10 张均为图版自身浅灰底 grayBG，原书版式）；audit `[fig]` 10 张解析失败 0，`[note]` 1–22 对平，`[math]` 102 成对；10 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；14.C.4/C.5、14.C.6/C.7 为 left/right 两幅各自独立成图；md 引用 10 = 成品 10，0 缺失 0 孤儿。14.C.6 左幅左下 $v^{-1}(\bar u)$ 标签的首字母 v 被扫描页左缘裁掉（回源 300dpi 渲染核实负号左侧无残留笔画，本页无法补回）；按拍板保留现状，在 md 该图上方加英文 HTML 注释说明。
+- **2026-12-29**：第 15 章整章图表预览（PDF 535–564，书页 515–544，Part IV）：回源核对 24 图号 24 张 PNG、0 缺失 0 孤儿；图边哨兵切字 0、BAND 仅 15.D.2 右侧报警，1:1 目检为图版浅灰底＋横轴箭头尖触发的误报，无残留灰带（其余 23 张 grayBG）；audit `[fig]` 24 张解析失败 0，`[note]` 1–18 对平，`[math]` 98 成对；24 张旧成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；15.B.7/B.10/B.11/B.13、15.C.1/C.3、15.D.1/D.2/D.6 为两联/三联整块裁成一张；md 引用 24 = 成品 24，0 缺失 0 孤儿。
+- **2026-12-29**：15.B.9（`fig15B9-multiple-equilibria.png`）两次按点名收紧左边距：首轮回源列投影误把左侧孤立纸斑墨点（y433–441、x19–29）当成箭头尖，裁窗 L20/T0/R1456/B951，左边距仍被墨点撑到 19；二次复核确认有效最左内容为左向横轴箭头尖 x320（OC₂ 标签 x321），裁窗 L300/T0/R1436/B951，墨点团随裁窗去除，裁后 1136×951、保留 300dpi；备份在 `preview-dpi/backup/chapter15/`（含 `.before-trim2.png`），裁后四界 L20/R14/T21/B19 协调，箭头尖、OC₂、O₁/O₂/ω 标注无切字，哨兵复核切字 0、四界 grayBG 无 BAND。
+- **2026-12-29**：15.D.6（`fig15D6-stolper-samuelson.png`）按点名收紧顶部：图顶 y10–30 有一条横贯全宽的残留横线，y47–51、y81 为纸纹噪点；图内最上有效内容为左幅 c₁(w)=p₁ 标签 y100，裁窗 L0/T80/R2735/B1088，裁后 2735×1008、保留 300dpi，顶部单点噪点局部涂白（纸白 240）；备份在 `preview-dpi/backup/chapter15/`，裁后四界 T20/B22/L73/R106，横线与噪点已去除，c₁ 标签、w₂ 箭头、右幅纵轴箭头与 O₂/Pareto Set 标注无切字，哨兵复核切字 0、四界 grayBG 无 BAND。
+- **2026-12-29**：第 16 章整章图表预览（PDF 565–597，书页 545–577，Part IV）：回源抽查 p570/573/579/591/594 图号与成品一致、无张冠李戴；md 引用 15 = 成品 15，0 缺失 0 孤儿；audit `[fig]` 15 张解析失败 0，`[note]` 1–27 对平，`[math]` 98 成对（FAIL 仅来自既定三行式 `$$` 98 处遗留 + 1 处 YAML source_pdf 路径括号误报 `\(`）；哨兵切字 0、BAND 0，四界全 grayBG；15 张成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；16.E.1/16.E.2 原书为左右并排两幅，成品拆为两张单幅；其余 13 张均单幅。
+- **2026-12-29**：第 17 章整章图表预览（PDF 598–671，书页 578–651，Part IV）：回源抽查 p605/611/642/643/655 图号与成品一致、无张冠李戴；md 引用 26 = 成品 26，0 缺失 0 孤儿；audit `[fig]` 26 张解析失败 0，`[note]` 1–88 对平，`[math]` 170 成对（FAIL 仅来自既定三行式 `$$` 170 处遗留 + 1 处 YAML source_pdf 路径括号误报 `\(`）；哨兵切字 0、BAND 0，四界全 grayBG（17.F.2 L/B 0.99 属正常灰度）；26 张成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。本章无遗留 GFM 管道表、无 LaTeX 底稿；17.D.2/D.3 原书左右并排已分别裁出；17.I.2 为 (a)(b) 双联整块裁一张；17.G.1 为 (a)(b)(c) 三联整块裁一张；17.AA.1/AA.2 原书左右并排已分别裁出。
+- **2026-12-29**：17.G.1（`images/chapter17/fig17G1-comparative-statics-in-the-large.png`，PDF p640 / 书页 p620）登记为**待核**：三联 (a)(b)(c)、轴标签、t' 虚线与分叉点待回源复核；成品图暂未改动、未返工，md 图上方已加英文 HTML 注释标记；待点名后回源重裁/复核。
+- **2026-12-29**：第 7 章整章图表预览（PDF 239–254，书页 219–234，Part II）：回源逐页核对 9 图号 9 张 PNG（含习题 Figure 7.Ex.1）、0 缺失 0 孤儿；图边哨兵 0 切字 0 灰带，audit `[fig]` 9 张解析失败 0；9 张成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。Part Two 扉页（PDF 237–238）左上黑色节点连线方块为纯装饰徽标，非教学图，未转录；扉页无表。本章无遗留 GFM 管道表。Figure 7.D.1 标准式 2×4 支付矩阵已按点名启用 LaTeX 底稿（md 注释块内 `\begin{tabular}{cc|cccc}`，Player 1 用 multirow 跨行、Player 2 用 multicolumn 跨 4 列，支付对置于数学模式；caption 拟写、`\label{tab:7d1-normal-form-mp-b}`），已出成品 vs 渲染对照表，audit `[table]` 校验通过。
+- **2026-12-29**：第 6 章整章图表预览（PDF 187–235，书页 167–215，Part One）：回源逐页核对 19 图号 19 张 PNG、0 缺失 0 孤儿；图边哨兵 0 切字 0 灰带，audit `[fig]` 19 张解析失败 0；本章无 Part 扉页并入（Part Two 扉页 PDF 237 属第 7 章段）；19 张成品图 dpi 补写 300（落盘前后 tobytes 哈希一致，像素零改动）。Example 6.B.2 Allais paradox 三奖项说明表（原书无框线三列文字排布）已由 GFM 管道表改为整框截图 `images/chapter6/tbl-6b2-allais-prizes.png`（300dpi，无表号无表题，英文注释）；并按点名启用 LaTeX 底稿（md 注释块内 `\begin{tabular}{c c c}`，表头 \textit 斜体，无 \hline，caption 拟写、`\label{tab:6b2-allais-prizes}`），已出成品 vs 渲染对照表，audit `[table]` 校验通过；md 引用 20 = 成品 20，0 缺失 0 孤儿。
+- **2026-12-29**：第 5 章整章图表预览（PDF 147–186）：回源逐页核对 28 图号 28 张 PNG、0 缺失 0 孤儿；图边哨兵 0 切字 0 灰带，audit `[fig]` 28 张解析失败 0；本章属 Part One，无 Part 扉页并入；28 张成品图 dpi 补写 300。
+- **2026-12-29**：习题 5.C.8 月度观测表由 GFM 管道表改为整框截图（`images/chapter5/tbl-5c8-monthly-observations.png`，300dpi，原表无编号无表题）；按点名启用 LaTeX 底稿（md 注释块内 `\begin{tabular}{l c c c c c c}`，第一行分组表头 Input prices/Input levels 用 multicolumn 跨 2 列，Output price/Output level 与分组表头同行、首列留空；Month 与 w₁…q 同在列名行，无 multirow；caption 拟写、`\label{tab:5c8-monthly-observations}`），已出成品 vs 渲染对照表，audit `[table]` 校验通过。
+- **2026-12-29**：习题 2.F.3 两期数量—价格表由 GFM 管道表改为整框截图（`images/chapter2/tbl-2f3-quantity-price.png`，300dpi，原表无编号无表题）；按点名启用 LaTeX 底稿（md 注释块内 `\begin{tabular}{l c c c c}`，caption 拟写、`\label{tab:2f3-quantity-price}`），已出成品 vs 渲染对照表，audit `[table]` 校验通过。
+- **2026-12-29**：第 2 章整章图表预览（PDF 37–59）：回源逐页核对 19 图号 19 张 PNG、0 缺失 0 孤儿；订正本节批次表图数口径（18→19 张）。
+- **2026-12-29**：序言符号约定表由 GFM 管道表改为整框截图（`images/preface/tab-symbol-notation.png`，300dpi，原表无编号无表题，md 内嵌图片 + 注释备注）；同日按点名启用该表 LaTeX 底稿（md 注释块内 `\begin{tabular}{l p}`，caption 标题转录拟写、`\label{tab:symbol-notation}`），已出「成品 vs 渲染」对照表，audit `[table]` 校验通过；按新口径「英文书注释用英语」把该表 HTML 注释与图注说明改为英文；其余章节 GFM 表暂未统一，按点名再返工。
 - **2026-12-01**：清掉 23 个 md 的 front matter `progress` 字段（前言、第 3–23 章、数学附录），回到六键固定口径；进度本就记在 `README.md` 的进度总览与各章小节进度、本文件 §2 批次表，而 `progress` 里还夹着「待提交」这类一次性状态，不该留进成品。
 - **2026-11-18**：前言（PDF 15–19）首次成篇 `0000-preface.md`；同日修复 4 个 md 的 front matter 路径转义（前言、ch22、ch23、附录），Gitee 渲染恢复；README 补前言行与总览行。
 - **2026-11-20**：按 skill 第 0.1 步把原 README（进度表 + 转录约定混在一起）拆成三份：`README.md`（进度看板）、本文件 `scan-plan.md`（施工图 + 批次记录 + 照印疑误）、`CONVENTIONS.md`（成品规范）。README 的小节进度表补齐第 1、2 章与数学附录；删除 README 中的测量性描述（幅面/DPI 移入本文件）。

@@ -393,9 +393,17 @@ As a descriptive theory, however, the expected utility theorem (and, by implicat
 
 **Example 6.B.2:** *The Allais Paradox.* This example, known as the Allais paradox [from Allais (1953)], constitutes the oldest and most famous challenge to the expected utility theorem. It is a thought experiment. There are three possible monetary prizes (so the number of outcomes is $N = 3$):
 
-| First Prize | Second Prize | Third Prize |
-|---|---|---|
-| 2 500 000 dollars | 500 000 dollars | 0 dollars |
+<!-- No table number or title printed in the source; the three possible prizes are set in three columns (Example 6.B.2, The Allais Paradox). -->
+![Table 6.B.2](../images/chapter6/tbl-6b2-allais-prizes.png)
+
+<!--
+\caption{Three possible prizes in the Allais paradox example (Example 6.B.2; no table number or title in the source)}
+\label{tab:6b2-allais-prizes}
+\begin{tabular}{c c c}
+\textit{First Prize} & \textit{Second Prize} & \textit{Third Prize} \\
+2\,500\,000 dollars & 500\,000 dollars & 0 dollars \\
+\end{tabular}
+-->
 
 The decision maker is subjected to two choice tests. The first consists of a choice between the lotteries $L_1$ and $L_1'$:
 

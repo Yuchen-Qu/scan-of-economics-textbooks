@@ -636,24 +636,36 @@ $$
 
 **9.B.9**$^{\mathrm{B}}$　Consider a game in which the following simultaneous-move game is played twice:
 
-*Player 2*
+![Exercise 9.B.9 payoff table](../images/chapter9/tbl-9b9-repeated-3x3-payoffs.png)
 
-| Player 1 | $b_1$ | $b_2$ | $b_3$ |
-|---|---|---|---|
-| $a_1$ | $10,\ 10$ | $2,\ 12$ | $0,\ 13$ |
-| $a_2$ | $12,\ 2$ | $5,\ 5$ | $0,\ 0$ |
-| $a_3$ | $13,\ 0$ | $0,\ 0$ | $1,\ 1$ |
+<!--
+\caption{Payoff table for Exercise 9.B.9 (repeated 3x3 game; no table number or title in the source)}
+\label{tab:9b9-repeated-3x3-payoffs}
+\begin{tabular}{cc|c|c|c|}
+ & \multicolumn{4}{c}{Player 2} \\
+ & \multicolumn{1}{c}{} & \multicolumn{1}{c}{$b_1$} & \multicolumn{1}{c}{$b_2$} & \multicolumn{1}{c}{$b_3$} \\ \cline{3-5}
+\multirow{3}{*}{Player 1} & $a_1$ & $10,10$ & $2,12$ & $0,13$ \\ \cline{3-5}
+ & $a_2$ & $12,2$ & $5,5$ & $0,0$ \\ \cline{3-5}
+ & $a_3$ & $13,0$ & $0,0$ & $1,1$ \\ \cline{3-5}
+\end{tabular}
+-->
 
 The players observe the actions chosen in the first play of the game prior to the second play. What are the pure strategy subgame perfect Nash equilibria of this game?
 
 **9.B.10**$^{\mathrm{B}}$　Reconsider the game in Example 9.B.3, but now change the post-entry game so that when both players choose "accommodate", instead of receiving the payoffs $(u_E,u_I)=(3,1)$, the players now must play the following simultaneous-move game:
 
-*Firm I*
+![Exercise 9.B.10 payoff table](../images/chapter9/tbl-9b10-post-entry-payoffs.png)
 
-| Firm E | $\ell$ | $r$ |
-|---|---|---|
-| $U$ | $3,\ 1$ | $0,\ 0$ |
-| $D$ | $0,\ 0$ | $x,\ 3$ |
+<!--
+\caption{Payoff table for Exercise 9.B.10 (post-entry game; no table number or title in the source)}
+\label{tab:9b10-post-entry-payoffs}
+\begin{tabular}{cc|c|c|}
+ & \multicolumn{3}{c}{\textit{Firm} $I$} \\
+ & \multicolumn{1}{c}{} & \multicolumn{1}{c}{$\ell$} & \multicolumn{1}{c}{$r$} \\ \cline{3-4}
+\multirow{2}{*}{\textit{Firm} $E$} & $U$ & $3,1$ & $0,0$ \\ \cline{3-4}
+ & $D$ & $0,0$ & $x,3$ \\ \cline{3-4}
+\end{tabular}
+-->
 
 What are the SPNEs of this game when $x\geq 0$? When $x<0$?
 

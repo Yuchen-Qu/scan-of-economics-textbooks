@@ -20,7 +20,7 @@ Mas-Colell, Whinston & Green, *Microeconomic Theory*（Oxford University Press�
 
 ```
 markdown/
-  0000-preface.md         # Preface（PDF 15–19，书页 xiii–xvii；已完成：5 页全文、脚注 1–3、符号约定表）
+  0000-preface.md         # Preface（PDF 15–19，书页 xiii–xvii；已完成：5 页全文、脚注 1–3、符号约定表整框截图＋LaTeX 底稿）
   0100-part1-opening.md   # PART ONE 扉页导言（PDF 23–24，书页 3–4）
   0101-chapter01.md       # 第 1 章 Preference and Choice（PDF 25–36，书页 5–16）
   0102-chapter02.md       # 第 2 章 Consumer Choice（PDF 37–59，书页 17–39）
@@ -51,14 +51,15 @@ markdown/
  0523-chapter23.md       # 第 23 章 Incentives and Mechanism Design（PDF 877–945，书页 857–925；已完成：23.A–23.F、Appendix A/B、REFERENCES、EXERCISES，共 43 题、8 图、脚注 1–62）
   0600-math-appendix.md   # MATHEMATICAL APPENDIX（PDF 946–990，书页 926–970；已完成：扉页与导言、M.A–M.N + REFERENCES，PDF 946–990）
 images/
+  preface/              # 前言符号约定表（1 张整框截图，无编号无表题）
   chapter2/             # 第 2 章正文插图（19 个 PNG，与原书 19 个图号一一对应）
   chapter3/             # 第 3 章正文插图
   chapter4/             # 第 4 章正文插图（5 张）
-  chapter5/             # 第 5 章正文插图（28 张）
-  chapter6/             # 第 6 章正文插图（19 张）
+  chapter5/             # 第 5 章正文插图（28 张）＋1 张习题 5.C.8 数据表整框截图
+  chapter6/             # 第 6 章正文插图（19 张）＋1 张 Example 6.B.2 Allais 奖项表整框截图
   chapter7/             # 第 7 章正文插图（9 张，含习题 Figure 7.Ex.1）
-  chapter8/             # 第 8 章正文插图（12 张）
-  chapter9/             # 第 9 章正文插图（21 张，含习题 Figure 9.Ex.1–9.Ex.2）
+  chapter8/             # 第 8 章正文插图（12 张）＋5 张习题支付矩阵表整框截图（8.C.4 / 8.D.6 / 8.D.9 / 8.F.2 B1/B2）
+  chapter9/             # 第 9 章正文插图（21 张，含习题 Figure 9.Ex.1–9.Ex.2）＋2 张习题支付矩阵表（9.B.9 / 9.B.10）
   chapter10/            # 第 10 章正文插图（18 张）
   chapter11/            # 第 11 章正文插图（11 张）
   chapter12/            # 第 12 章正文插图（已完成，25 张：12.B.1–12.B.2、12.C.1–12.C.8、12.E.1–12.E.3、12.G.1–12.G.2、12.AA.1–12.AA.2、12.BB.1–12.BB.8）
@@ -90,7 +91,7 @@ images/
 
 | 条目 | PDF 页 | 部分 | 状态 |
 | --- | --- | --- | --- |
-| Preface（书页 xiii–xvii） | 15–19 | 前置 | 已完成（`0000-preface.md`：全文、脚注 1–3、符号约定表） |
+| Preface（书页 xiii–xvii） | 15–19 | 前置 | 已完成（`0000-preface.md`：全文、脚注 1–3、符号约定表整框截图＋LaTeX 底稿） |
 | Contents（目录） | 9–14 | 前置 | 不转录（原书目录） |
 | 书名 / 版权 / 题献 / 空白页 | 1–8、20–22 | 前置 | 不转录（无正文） |
 
@@ -186,9 +187,9 @@ images/
 | 2.E Demand Functions and Comparative Statics | 43–48 | 23–28 | 已完成（图 2.E.1–2.E.4） |
 | 2.F The Weak Axiom of Revealed Preference and the Law of Demand | 48–56 | 28–36 | 已完成（图 2.F.1 五面板整张；Note 7–11） |
 | References | 56 | 36 | 已完成（书目照印） |
-| Exercises（2.D.1–2.F.17，共 29 题；含 2.F.3 两期数量—价格表） | 56–59 | 36–39 | 已完成 |
+| Exercises（2.D.1–2.F.17，共 29 题；含 2.F.3 两期数量—价格表，已整框截图＋LaTeX 底稿 `tab:2f3-quantity-price`） | 56–59 | 36–39 | 已完成 |
 
-`images/chapter2/` 共 19 个 PNG，与原书 19 个图号一一对应（2.C.1–2.C.6、2.D.1–2.D.4、2.E.1–2.E.4、2.F.1–2.F.5）；2.C.3 与 2.C.4 在原书同页并排，已按图号分裁为两张，各带图注。
+`images/chapter2/` 共 20 个 PNG：19 张插图与原书 19 个图号一一对应（2.C.1–2.C.6、2.D.1–2.D.4、2.E.1–2.E.4、2.F.1–2.F.5），外加 1 张习题 2.F.3 数量—价格表整框截图；2.C.3 与 2.C.4 在原书同页并排，已按图号分裁为两张，各带图注。
 
 ### 第 3 章　Classical Demand Theory（小节进度）
 
@@ -232,7 +233,7 @@ images/
 | 5.G Remarks on the Objectives of the Firm | 172–174 | 152–154 | 已完成（3 条假设评论 (i)–(iii)；Exercise 5.G.1 引用；脚注 14） |
 | Appendix A The Linear Activity Model | 174–180 | 154–160 | 已完成（定义 5.AA.x 系列；Prop 5.AA.1–5.AA.2 + Proof；Example 5.AA.1；4 张插图） |
 | References | 180 | 160 | 已完成（7 条文献） |
-| Exercises | 180–186 | 160–166 | 已完成（5.B.1–5.AA.5 共 36 题，含 5.C.8 数据表） |
+| Exercises | 180–186 | 160–166 | 已完成（5.B.1–5.AA.5 共 36 题；5.C.8 数据表已整框截图＋LaTeX 底稿 `tab:5c8-monthly-observations`） |
 
 ### 第 6 章　Choice Under Uncertainty（小节进度）
 
@@ -651,7 +652,7 @@ images/
 
 - **PDF 页**：545–549
 - **书页**：525–529
-- **状态**：已完成（式 (15.C.1)–(15.C.4)；3 张插图（15.C.1 两联、15.C.3 两联）；脚注 5–8；代表消费者/代表厂商讨论）
+- **状态**：已完成（式 (15.C.1)–(15.C.4)；3 张插图（15.C.1 两联、15.C.2 单图、15.C.3 两联）；脚注 5–8；代表消费者/代表厂商讨论）
 
 #### 15.D The 2 × 2 Production Model
 
@@ -725,7 +726,7 @@ images/
 
 - **PDF 页**：593–594
 - **书页**：573–574
-- **状态**：已完成（1 张插图 16.AA.1，命题 16.AA.1–16.AA.2）
+- **状态**：已完成（1 张插图 16.AA.1，命题 16.AA.1–16.AA.2；脚注 27）
 
 #### REFERENCES
 

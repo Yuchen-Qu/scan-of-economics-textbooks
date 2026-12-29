@@ -629,12 +629,18 @@ van Damme, E. (1983). *Refinements of the Nash Equilibrium Concept*. Berlin: Spr
 
 **8.C.4**$^{\mathrm{B}}$　Consider a game $\Gamma_N$ with players 1, 2, and 3 in which $S_1=\{L,M,R\}$, $S_2=\{U,D\}$, and $S_3=\{\ell,r\}$. Player 1's payoffs from each of his three strategies conditional on the strategy choices of players 2 and 3 are depicted as $(u_L,u_M,u_R)$ in each of the four boxes shown below, where $(\pi,\varepsilon,\eta)\gg0$. Assume that $\eta<4\varepsilon$.
 
-*Player 3's Strategy*
+![Exercise 8.C.4 payoff table](../images/chapter8/tbl-8c4-three-player-payoffs.png)
 
-| Player 2's Strategy | $\ell$ | $r$ |
-|---|---|---|
-| *U* | $\pi+4\varepsilon,\ \pi-\eta,\ \pi-4\varepsilon$ | $\pi-4\varepsilon,\ \pi+\frac{\eta}{2},\ \pi+4\varepsilon$ |
-| *D* | $\eta+4\varepsilon,\ \pi+\frac{\eta}{2},\ \pi-4\varepsilon$ | $\pi-4\varepsilon,\ \pi-\eta,\ \pi+4\varepsilon$ |
+<!--
+\caption{Payoff table for Exercise 8.C.4 (three-player game; no table number or title in the source)}
+\label{tab:8c4-three-player-payoffs}
+\begin{tabular}{cc|c|c|}
+ & \multicolumn{3}{c}{Player 3's Strategy} \\
+ & \multicolumn{2}{c}{$\ell$} & \multicolumn{1}{c}{$r$} \\ \cline{3-4}
+\multirow{2}{*}{Player 2's Strategy} & U & $\pi+4\varepsilon,\ \pi-\eta,\ \pi-4\varepsilon$ & $\pi-4\varepsilon,\ \pi+\frac{\eta}{2},\ \pi+4\varepsilon$ \\ \cline{3-4}
+ & D & $\eta+4\varepsilon,\ \pi+\frac{\eta}{2},\ \pi-4\varepsilon$ & $\pi-4\varepsilon,\ \pi-\eta,\ \pi+4\varepsilon$ \\ \cline{3-4}
+\end{tabular}
+-->
 
 　(a) Argue that (pure) strategy $M$ is never a best response for player 1 to any independent randomizations by players 2 and 3.
 
@@ -670,12 +676,18 @@ van Damme, E. (1983). *Refinements of the Nash Equilibrium Concept*. Berlin: Spr
 
 **8.D.6**$^{\mathrm{B}}$　Consider any two-player game of the following form (where letters indicate arbitrary payoffs):
 
-*Player 2*
+![Exercise 8.D.6 payoff table](../images/chapter8/tbl-8d6-arbitrary-payoffs.png)
 
-| Player 1 | $b_1$ | $b_2$ |
-|---|---|---|
-| $a_1$ | $u,\ v$ | $\ell,\ m$ |
-| $a_2$ | $w,\ x$ | $y,\ z$ |
+<!--
+\caption{Payoff table for Exercise 8.D.6 (arbitrary letter payoffs; no table number or title in the source)}
+\label{tab:8d6-arbitrary-payoffs}
+\begin{tabular}{cc|c|c|}
+ & \multicolumn{3}{c}{Player 2} \\
+ & \multicolumn{2}{c}{$b_1$} & \multicolumn{1}{c}{$b_2$} \\ \cline{3-4}
+\multirow{2}{*}{Player 1} & $a_1$ & $u,v$ & $\ell,m$ \\ \cline{3-4}
+ & $a_2$ & $w,x$ & $y,z$ \\ \cline{3-4}
+\end{tabular}
+-->
 
 Show that a mixed strategy Nash equilibrium always exists in this game. [*Hint:* Define player 1's strategy to be his probability of choosing action $a_1$ and player 2's to be his probability of choosing $b_1$, then examine the best-response correspondences of the two players.]
 
@@ -703,12 +715,18 @@ $$
 
 **8.D.9**$^{\mathrm{B}}$　Consider the following game [based on an example from Kreps (1990)]:
 
-*Player 2*
+![Exercise 8.D.9 payoff table](../images/chapter8/tbl-8d9-kreps-game.png)
 
-| Player 1 | $LL$ | $L$ | $M$ | $R$ |
-|---|---|---|---|---|
-| $U$ | $100,\ 2$ | $-100,\ 1$ | $0,\ 0$ | $-100,\ -100$ |
-| $D$ | $-100,\ -100$ | $100,\ -49$ | $1,\ 0$ | $100,\ 2$ |
+<!--
+\caption{Payoff table for Exercise 8.D.9 (Kreps game; no table number or title in the source)}
+\label{tab:8d9-kreps-game}
+\begin{tabular}{cc|c|c|c|c|}
+ & \multicolumn{5}{c}{Player 2} \\
+ & \multicolumn{2}{c}{$LL$} & \multicolumn{1}{c}{$L$} & \multicolumn{1}{c}{$M$} & \multicolumn{1}{c}{$R$} \\ \cline{3-6}
+\multirow{2}{*}{Player 1} & U & $100,2$ & $-100,1$ & $0,0$ & $-100,-100$ \\ \cline{3-6}
+ & D & $-100,-100$ & $100,-49$ & $1,0$ & $100,2$ \\ \cline{3-6}
+\end{tabular}
+-->
 
 　(a) If you were player 2 in this game and you were playing it once without the ability to engage in preplay communication with player 1, what strategy would you choose?
 
@@ -734,19 +752,31 @@ $$
 
 **8.F.2**$^{\mathrm{B}}$　Consider the following three-player game [taken from van Damme (1983)], in which player 1 chooses rows ($S_1=\{U,D\}$), player 2 chooses columns ($S_2=\{L,R\}$), and player 3 chooses boxes ($S_3=\{B_1,B_2\}$):
 
-*$B_1$*
+![Exercise 8.F.2, box B1](../images/chapter8/tbl-8f2-B1-three-player.png)
 
-| | $L$ | $R$ |
-|---|---|---|
-| $U$ | $1,\ 1,\ 1$ | $1,\ 0,\ 1$ |
-| $D$ | $1,\ 1,\ 1$ | $0,\ 0,\ 1$ |
+<!--
+\caption{Payoff table, box $B_1$, for Exercise 8.F.2 (three-player game; no table number or title in the source)}
+\label{tab:8f2-B1-three-player}
+\begin{tabular}{cc|c|c|}
+ & \multicolumn{3}{c}{$B_1$} \\
+ & \multicolumn{2}{c}{$L$} & \multicolumn{1}{c}{$R$} \\ \cline{3-4}
+ & U & $(1,1,1)$ & $(1,0,1)$ \\ \cline{3-4}
+ & D & $(1,1,1)$ & $(0,0,1)$ \\ \cline{3-4}
+\end{tabular}
+-->
 
-*$B_2$*
+![Exercise 8.F.2, box B2](../images/chapter8/tbl-8f2-B2-three-player.png)
 
-| | $L$ | $R$ |
-|---|---|---|
-| $U$ | $1,\ 1,\ 0$ | $0,\ 0,\ 0$ |
-| $D$ | $0,\ 1,\ 0$ | $1,\ 0,\ 0$ |
+<!--
+\caption{Payoff table, box $B_2$, for Exercise 8.F.2 (three-player game; no table number or title in the source)}
+\label{tab:8f2-B2-three-player}
+\begin{tabular}{cc|c|c|}
+ & \multicolumn{3}{c}{$B_2$} \\
+ & \multicolumn{2}{c}{$L$} & \multicolumn{1}{c}{$R$} \\ \cline{3-4}
+ & U & $(1,1,0)$ & $(0,0,0)$ \\ \cline{3-4}
+ & D & $(0,1,0)$ & $(1,0,0)$ \\ \cline{3-4}
+\end{tabular}
+-->
 
 　Each cell describes the payoffs to the three players $(u_1,u_2,u_3)$ from that strategy combination. Both $(D,L,B_1)$ and $(U,L,B_1)$ are pure strategy Nash equilibria. Show that $(D,L,B_1)$ is not (normal form) trembling-hand perfect even though none of these three strategies is weakly dominated.
 

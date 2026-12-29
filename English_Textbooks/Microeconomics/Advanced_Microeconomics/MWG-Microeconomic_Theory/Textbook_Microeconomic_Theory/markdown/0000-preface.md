@@ -57,13 +57,22 @@ $$
 
 　Also described below are the meanings we attach to a few mathematical symbols whose use is somewhat less uniform in the literature [in this list, $x = (x_1,\ldots,x_N)$ and $y = (y_1,\ldots,y_N)$ are (column) vectors, while $X$ and $Y$ are sets]:
 
-| Symbol | Meaning |
-|---|---|
-| $x \ge y$ | $x_n \ge y_n$ for all $n = 1,\ldots,N$. |
-| $x \gg y$ | $x_n > y_n$ for all $n = 1,\ldots,N$. |
-| $X \subset Y$ | *weak* set inclusion ($x \in X$ implies $x \in Y$). |
-| $X \setminus Y$ | The set $\{x : x \in X \text{ but } x \notin Y\}$. |
-| $E_x[f(x,y)]$ | The expected value of the function $f(\cdot)$ over realizations of the random variable $x$. (When the expectation is over all of the arguments of the function we simply write $E[f(x,y)]$.) |
+<!-- No number or title printed in the source; symbol-notation table from the Preface "On Mathematical Notation" section, cropped from PDF p18. The caption title below is transcribed (no title in the source). -->
+![Symbol and Meaning](../images/preface/tab-symbol-notation.png)
+*Symbol and Meaning (symbol-notation table; no number or title in the source).*
+
+<!--
+\caption{Symbol and Meaning}
+\label{tab:symbol-notation}
+\begin{tabular}{l p}
+\textit{Symbol} & \textit{Meaning} \\
+$x \ge y$ & $x_n \ge y_n$ for all $n = 1,\ldots,N$. \\
+$x \gg y$ & $x_n > y_n$ for all $n = 1,\ldots,N$. \\
+$X \subset Y$ & \textit{weak} set inclusion ($x \in X$ implies $x \in Y$). \\
+$X \setminus Y$ & The set $\{x : x \in X~\text{but}~x \notin Y\}$. \\
+$E_x[f(x,y)]$ & The expected value of the function $f(\cdot)$ over realizations of the random variable $x$. (When the expectation is over all of the arguments of the function we simply write $E[f(x,y)]$.) \\
+\end{tabular}
+-->
 
 *Acknowledgments*
 

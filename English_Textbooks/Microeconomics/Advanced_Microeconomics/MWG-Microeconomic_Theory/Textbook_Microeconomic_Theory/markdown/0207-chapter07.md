@@ -233,6 +233,17 @@ and $u_2(s_1,s_2) = -u_1(s_1,s_2)$. A convenient way to summarize this informati
 
 *Figure 7.D.1　The normal form of Matching Pennies Version B.*
 
+<!--
+\caption{Normal form of Matching Pennies Version B (Figure 7.D.1)}
+\label{tab:7d1-normal-form-mp-b}
+\begin{tabular}{cc|c|c|c|c|}
+ & \multicolumn{5}{c}{Player 2} \\
+ & \multicolumn{2}{c}{$S_1$} & \multicolumn{1}{c}{$S_2$} & \multicolumn{1}{c}{$S_3$} & \multicolumn{1}{c}{$S_4$} \\ \cline{3-6}
+\multirow{2}{*}{Player 1} & H & $-1,+1$ & $-1,+1$ & $+1,-1$ & $+1,-1$ \\ \cline{3-6}
+ & T & $+1,-1$ & $-1,+1$ & $+1,-1$ & $-1,+1$ \\ \cline{3-6}
+\end{tabular}
+-->
+
 **Exercise 7.D.2:** Depict the normal forms for Matching Pennies Version C and the standard version of Matching Pennies.
 
 The idea behind using the normal form representation to study behavior in a game is that a player's decision problem can be thought of as one of choosing her strategy (her contingent plan of action) given the strategies that she thinks her rivals will be adopting. Because each player is faced with this problem, we can think of the players as simultaneously choosing their strategies from the sets $\{S_i\}$. It is as if the players each simultaneously write down their strategies on slips of paper and hand them to a referee, who then computes the outcome of the game from the players' submitted strategies.

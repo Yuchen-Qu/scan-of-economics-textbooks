@@ -601,11 +601,21 @@ Samuelson, P. (1947). *Foundations of Economic Analysis*. Cambridge, Mass.: Harv
 
 **2.F.3**$^{\mathrm{B}}$　You are given the following partial information about a consumer's purchases. He consumes only two goods.
 
-|        | Year 1   | Year 1 | Year 2   | Year 2 |
-| ------ | -------- | ------ | -------- | ------ |
-|        | Quantity | Price  | Quantity | Price  |
-| Good 1 | 100      | 100    | 120      | 100    |
-| Good 2 | 100      | 100    | ?        | 80     |
+<!-- No table number or title printed in the source; the caption below is transcribed (Exercise 2.F.3). -->
+![Table 2.F.3](../images/chapter2/tbl-2f3-quantity-price.png)
+
+*Quantity and price in Year 1 and Year 2 (Exercise 2.F.3; no table number or title in the source).*
+
+<!--
+\caption{Quantity and price in Year 1 and Year 2}
+\label{tab:2f3-quantity-price}
+\begin{tabular}{l c c c c}
+ & \multicolumn{2}{c}{Year 1} & \multicolumn{2}{c}{Year 2} \\ \hline
+ & Quantity & Price & Quantity & Price \\ \hline
+Good 1 & 100 & 100 & 120 & 100 \\
+Good 2 & 100 & 100 & $?$ & 80 \\
+\end{tabular}
+-->
 
 Over what range of quantities of good 2 consumed in year 2 would you conclude:
 

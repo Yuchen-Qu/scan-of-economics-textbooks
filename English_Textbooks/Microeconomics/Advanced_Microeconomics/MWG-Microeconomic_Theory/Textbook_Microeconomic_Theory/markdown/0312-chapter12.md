@@ -788,6 +788,17 @@ The denominator of the second term on the right-hand side of (12.G.1) being nonn
 
 *Figure 12.G.1　Determinants of the sign of $ds_2^*(k)/dk$.*
 
+<!--
+\caption{Determinants of the sign of $ds_2^*(k)/dk$ (source Figure 12.G.1; caption text reproduced, figure number left to auto-numbering)}
+\label{tab:12g1-sign-matrix}
+\begin{tabular}{c|c|c|}
+\multicolumn{1}{c}{} & \multicolumn{1}{c}{Strategic Substitutes:} & \multicolumn{1}{c}{Strategic Complements} \\
+\multicolumn{1}{c}{} & \multicolumn{1}{c}{$\frac{db_2(\cdot)}{ds_1}<0$} & \multicolumn{1}{c}{$\frac{db_2(\cdot)}{ds_1}>0$} \\ \cline{2-3}
+$\frac{\partial b_1(\cdot)}{\partial k}>0$ & $\frac{ds_2^*(k)}{dk}<0$ & $\frac{ds_2^*(k)}{dk}>0$ \\ \cline{2-3}
+$\frac{\partial b_1(\cdot)}{\partial k}<0$ & $\frac{ds_2^*(k)}{dk}>0$ & $\frac{ds_2^*(k)}{dk}<0$ \\ \cline{2-3}
+\end{tabular}
+-->
+
 ![Figure 12.G.2](../images/chapter12/fig12G2-strategic-effects.png)
 
 *Figure 12.G.2　Strategic effects of a reduction in marginal cost from $c(k')$ to $c(k'')<c(k')$. (a) Quantity model. (b) Price model.*

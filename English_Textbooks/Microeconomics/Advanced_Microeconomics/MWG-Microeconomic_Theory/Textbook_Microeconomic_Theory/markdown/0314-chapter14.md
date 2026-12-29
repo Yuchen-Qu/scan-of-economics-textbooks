@@ -485,6 +485,7 @@ As can be seen in the figure, the owner can raise his profit level in state $\th
 
 Now consider part (ii). Given any wage–effort pair $(\hat w_L,\hat e_L)$ with $\hat e_L\le e^*_L$, such as that shown in Figure 14.C.6, the owner's problem is to find the location for $(w_H,e_H)$ in the shaded region that maximizes his profit in state $\theta_H$. The solution occurs at a point of tangency between the manager's state $\theta_H$ indifference curve through point $(\hat w_L,\hat e_L)$ and an isoprofit curve for the owner. This tangency occurs at point $(\tilde w_H,\tilde e^*_H)$ in the figure, and necessarily involves effort level $e^*_H$ because all points of tangency between the manager's state $\theta_H$ indifference curves and the owner's isoprofit curves occur at effort level $e^*_H$ [they are characterized by condition (14.C.7) for $i=H$]. Note that this point of tangency occurs strictly to the right of effort level $\hat e_L$ because $\hat e_L\le e^*_L<e^*_H$. $\blacksquare$
 
+<!-- In the source scan, the leading "v" of the v^{-1}(\bar u) label at the lower left of the left panel is clipped by the page's left edge; no residual stroke remains, so the figure is kept as scanned. -->
 ![Figure 14.C.6 (left)](../images/chapter14/fig14C6-eH-firstbest.png)
 
 *Figure 14.C.6 (left)　An optimal contract has $e_H=e^*_H$.*

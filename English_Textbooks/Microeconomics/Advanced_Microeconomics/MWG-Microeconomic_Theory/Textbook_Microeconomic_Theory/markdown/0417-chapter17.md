@@ -1019,6 +1019,7 @@ Denote the solution set by $E=\{(t,p):\hat z(p,t)=0\}$. Then we may attempt to d
 
 > **[Note 55]**　Moreover, if the shock is sufficiently small, the $\bar p$ so obtained is independent of the particular homotopy used.
 
+<!-- Figure 17.G.1: pending verification — to be re-checked against source PDF p640 (book p620). Panels (a)(b)(c), axis labels, the t' dashed lines and the bifurcation points still to be confirmed against the source scan. -->
 ![Figure 17.G.1](../images/chapter17/fig17G1-comparative-statics-in-the-large.png)
 *Figure 17.G.1　Comparative statics in the large: the general case.*
 

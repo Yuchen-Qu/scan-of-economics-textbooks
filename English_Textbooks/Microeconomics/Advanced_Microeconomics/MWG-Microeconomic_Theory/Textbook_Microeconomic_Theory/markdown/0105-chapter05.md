@@ -849,11 +849,21 @@ Samuelson, P. (1951). Abstract of a theorem concerning substitutability in open 
 
 **5.C.8**$^{\mathrm{B}}$　Alpha Incorporated (AI) produces a single output $q$ from two inputs $z_1$ and $z_2$. You are assigned to determine AI's technology. You are given 100 monthly observations. Two of these monthly observations are shown in the following table:
 
-| Month | Input prices |  | Input levels |  | Output price | Output level |
-|---|---|---|---|---|---|---|
-|  | $w_1$ | $w_2$ | $z_1$ | $z_2$ | $p$ | $q$ |
-| 3 | 3 | 1 | 10 | 50 | 4 | 60 |
-| 95 | 2 | 2 | 55 | 40 | 4 | 60 |
+<!-- No table number or title printed in the source; the caption below is transcribed (Exercise 5.C.8). -->
+![Table 5.C.8](../images/chapter5/tbl-5c8-monthly-observations.png)
+
+*Monthly observations of input prices, input levels, and output (Exercise 5.C.8; no table number or title in the source).*
+
+<!--
+\caption{Monthly observations of input prices, input levels, and output}
+\label{tab:5c8-monthly-observations}
+\begin{tabular}{l c c c c c c}
+ & \multicolumn{2}{c}{Input prices} & \multicolumn{2}{c}{Input levels} & Output price & Output level \\ \hline
+Month & $w_1$ & $w_2$ & $z_1$ & $z_2$ & $p$ & $q$ \\ \hline
+3 & 3 & 1 & 10 & 50 & 4 & 60 \\
+95 & 2 & 2 & 55 & 40 & 4 & 60 \\
+\end{tabular}
+-->
 
 In light of these two monthly observations, what problem will you encounter in trying to accomplish your task?
 
