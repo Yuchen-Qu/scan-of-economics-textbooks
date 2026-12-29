@@ -776,6 +776,16 @@ a. Suppose the farmer must choose between two crops that promise the following i
 
 ![Crop income prospects](../images/chapter7/table7-8-crop-income-prospects.png)
 
+<!-- 原书该表为习题 7.8 内嵌小表，截图无标题横幅、仅表头下一条横线（Corn 行下无底线，回源确认非裁切遗漏）；下列 caption/label 为底稿补写。
+\caption{Crop income prospects}
+\label{tab:crop-income-prospects}
+\begin{tabular}{lcc}
+Crop & $Y_{NR}$ & $Y_R$ \\ \hline
+Wheat & \$28,000 & \$10,000 \\
+Corn & \$19,000 & \$15,000 \\
+\end{tabular}
+-->
+
 Which of the crops will he plant?
 
 b. Suppose the farmer can plant half his field with each crop. Would he choose to do so? Explain your result.

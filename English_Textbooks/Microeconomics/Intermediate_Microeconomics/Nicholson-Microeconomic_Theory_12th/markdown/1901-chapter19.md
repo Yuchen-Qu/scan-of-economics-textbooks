@@ -291,6 +291,18 @@ The concepts of nonexclusion and nonrivalry are in some ways related. Many nonex
 
 ![Table 19.1](../images/chapter19/table19-1-typology-public-private-goods.png)
 
+<!--
+\caption{Examples Showing the Typology of Public and Private Goods}
+\label{tab:typology-public-private-goods}
+\begin{tabular}{c c >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{3.6cm}}
+\hline
+& & \multicolumn{2}{c}{Exclusive} \\ \cline{3-4}
+& & \multicolumn{1}{c}{Yes} & \multicolumn{1}{c}{No} \\ \hline
+Rival & \makebox[3em][c]{Yes} & Hot dogs, automobiles, houses & Fishing grounds, public grazing land, clean air \\ \hline
+& \makebox[3em][c]{No} & Bridges, swimming pools, satellite television transmission (scrambled) & National defense, mosquito control, justice \\ \hline
+\end{tabular}
+-->
+
 *Table 19.1　Examples Showing the Typology of Public and Private Goods*
 
 ## 19.6 PUBLIC GOODS AND RESOURCE ALLOCATION
@@ -470,6 +482,21 @@ Because so many elections are conducted on a majority rule basis, we often tend 
 In the 1780s, the French social theorist M. de Condorcet observed an important peculiarity of majority rule voting systems—they may not arrive at an equilibrium but instead may cycle among alternative options. Condorcet’s paradox is illustrated for a simple case in Table 19.2. Suppose there are three voters (Smith, Jones, and Fudd) choosing among three policy options. For our subsequent analysis we will assume the policy options represent three levels of spending (A low, B medium, or C high) on a particular public good, but Condorcet’s paradox would arise even if the options being considered did not have this type of ordering associated with them. Preferences of Smith, Jones, and Fudd among the three policy options are indicated in Table 19.2. These preferences give rise to Condorcet’s paradox.
 
 ![Table 19.2](../images/chapter19/table19-2-preferences-paradox-voting.png)
+
+<!--
+\caption{Preferences That Produce the Paradox of Voting}
+\label{tab:preferences-paradox-voting}
+\begin{tabular}{c c c c}
+\hline
+\multicolumn{4}{c}{Choices: A—Low Spending} \\
+\multicolumn{4}{c}{B—Medium Spending} \\
+\multicolumn{4}{c}{C—High Spending} \\ \hline
+Preferences & Smith & Jones & Fudd \\ \hline
+& A & B & C \\
+& B & C & A \\
+& C & A & B \\ \hline
+\end{tabular}
+-->
 
 *Table 19.2　Preferences That Produce the Paradox of Voting*
 

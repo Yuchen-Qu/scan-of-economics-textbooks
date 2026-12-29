@@ -451,6 +451,7 @@ For different values of the parameter $a$, this function represents a family of 
 \caption{Optimal Values of $y$ and $x$ for Alternative Values of $a$ in $y = -x^2 + ax$}
 \label{tab:optimal-values-y-and-x}
 \begin{tabular}{ccc}
+\hline
 Value of $a$ & Value of $x^*$ & Value of $y^*$ \\ \hline
 0 & 0 & 0 \\ \hline
 1 & $\frac{1}{2}$ & $\frac{1}{4}$ \\ \hline
@@ -458,7 +459,7 @@ Value of $a$ & Value of $x^*$ & Value of $y^*$ \\ \hline
 3 & $\frac{3}{2}$ & $\frac{9}{4}$ \\ \hline
 4 & 2 & 4 \\ \hline
 5 & $\frac{5}{2}$ & $\frac{25}{4}$ \\ \hline
-6 & 3 & 9
+6 & 3 & 9 \\ \hline
 \end{tabular}
 -->
 

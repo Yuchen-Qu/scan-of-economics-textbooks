@@ -785,6 +785,18 @@ Over a 3-year period, an individual exhibits the following consumption behavior:
 
 ![Consumption behavior over three years](../images/chapter5/table5-6-consumption-revealed-preference.png)
 
+<!-- 原书该表为习题 5.6 内嵌小表，截图无标题横幅；下列 caption/label 为底稿补写。
+\caption{Consumption behavior over three years}
+\label{tab:consumption-revealed-preference}
+\begin{tabular}{lcccc}
+ & $p_x$ & $p_y$ & $x$ & $y$ \\ \hline
+Year 1 & 3 & 3 & 7 & 4 \\
+Year 2 & 4 & 2 & 6 & 6 \\
+Year 3 & 5 & 1 & 7 & 3 \\
+\hline
+\end{tabular}
+-->
+
 Is this behavior consistent with the principles of revealed preference theory?
 
 **5.7**

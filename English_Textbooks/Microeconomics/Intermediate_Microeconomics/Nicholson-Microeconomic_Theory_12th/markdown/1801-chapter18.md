@@ -47,6 +47,23 @@ As indicated by Table 18.1, the hidden-type and hidden-action models cover a wid
 
 ![Table 18.1](../images/chapter18/table18-1-applications-principal-agent-model.png)
 
+<!--
+\caption{Applications of the Principal–Agent Model}
+\label{tab:applications-principal-agent-model}
+\begin{tabular}{llll}
+\hline
+& & \multicolumn{2}{c}{Agent's Private Information} \\ \cline{3-4}
+Principal & Agent & Hidden Type & Hidden Action \\ \hline
+Shareholders & Manager & Managerial skill & Effort, executive decisions \\ \hline
+Manager & Employee & Job skill & Effort \\ \hline
+Homeowner & Appliance repairer & Skill, severity of appliance malfunction & Effort, unnecessary repairs \\ \hline
+Student & Tutor & Subject knowledge & Preparation, patience \\ \hline
+Monopoly & Customer & Value for good & Care to avoid breakage \\ \hline
+Health insurer & Insurance purchaser & Preexisting condition & Risky activity \\ \hline
+Parent & Child & Moral fiber & Delinquency \\ \hline
+\end{tabular}
+-->
+
 ### 18.2.2 First, second, and third best
 
 In a full-information environment, the principal could propose a contract to the agent that maximizes their joint surplus and captures all of this surplus for herself, leaving the agent with just enough surplus to make him indifferent between signing the contract or not. This outcome is called the *first best*, and the contract implementing this outcome is called the *first-best contract*. The first best is a theoretical benchmark that is unlikely to be achieved in practice because the principal is rarely fully informed. The outcome that maximizes the principal’s surplus subject to the constraint that the principal is less well informed than the agent is called the *second best*, and the contract that implements this outcome is called the *second-best contract*. Adding further constraints to the principal’s problem besides the informational constraint—for example, restricting contracts to some simple form such as constant per-unit prices—leads to the third best, the fourth best, and so on, depending on how many constraints are added.
@@ -1073,6 +1090,19 @@ The Manning et al. (1987) article reports the results from the study; some of th
 
 ![Table 18.2](../images/chapter18/table18-2-rand-health-insurance-experiment.png)
 
+<!--
+\caption{Key Results from Rand Health Insurance Experiment}
+\label{tab:rand-health-insurance-experiment}
+\begin{tabular}{ccc}
+\hline
+Assigned Copayment (\%) & Adjusted Annual Expenditure (1984 \$) & Individuals \\ \hline
+0 & 750 & 1{,}893 \\ \hline
+25 & 617 & 1{,}137 \\ \hline
+50 & 573 & 383 \\ \hline
+95 & 540 & 1{,}120 \\ \hline
+\end{tabular}
+-->
+
 ![Figure E18.1](../images/chapter18/fig18-e1-welfare-loss-moral-hazard-rand.png)
 
 *Figure E18.1　Welfare Loss from Moral Hazard in Rand Health Insurance Experiment*
@@ -1116,6 +1146,20 @@ $$AC(Q) = 585 - 198Q. \tag{v}$$
 **Table 18.3　Key Results from Alcoa Experiment**
 
 ![Table 18.3](../images/chapter18/table18-3-alcoa-experiment.png)
+
+<!--
+\caption{Key Results from Alcoa Experiment}
+\label{tab:alcoa-experiment}
+\begin{tabular}{cccc}
+\hline
+Premium Difference (2004 \$) & Fraction Choosing “Gold” Contract & Average Cost (2004 \$) & Individuals \\ \hline
+384 & 0.67 & 451 & 2{,}939 \\ \hline
+466 & 0.66 & 499 & 67 \\ \hline
+495 & 0.64 & 459 & 526 \\ \hline
+570 & 0.46 & 493 & 199 \\ \hline
+659 & 0.49 & 489 & 41 \\ \hline
+\end{tabular}
+-->
 
 ![Figure E18.2](../images/chapter18/fig18-e2-welfare-loss-adverse-selection-alcoa.png)
 
