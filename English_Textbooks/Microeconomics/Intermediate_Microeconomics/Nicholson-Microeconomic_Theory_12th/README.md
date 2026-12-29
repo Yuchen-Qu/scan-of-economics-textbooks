@@ -34,20 +34,25 @@ markdown/
   0205-chapter05.md            # 第 5 章 Income and Substitution Effects（PDF 165–206，书页 141–182）
   0206-chapter06.md            # 第 6 章 Demand Relationships among Goods（PDF 207–227，书页 183–203）
   0300-part3-opening.md        # 第 3 篇 Uncertainty and Strategy（PDF 229–230，书页 205–206）
-  0701-chapter07.md            # 第 7 章 Uncertainty（PDF 231–270，书页 207–246，已完成）
-  0801-chapter08.md            # 第 8 章 Game Theory（PDF 271–318，书页 247–294，已完成）
-  0400-part4-opening.md        # 第 4 篇 Production And Supply（PDF 319–320，书页 295–296，已完成）
-  0901-chapter09.md            # 第 9 章 Production Functions（PDF 321–348，书页 297–324，已完成）
-  1001-chapter10.md            # 第 10 章 Cost Functions（PDF 349–386，书页 325–362，已完成）
-  1101-chapter11.md            # 第 11 章 Profit Maximization（PDF 387–421，书页 363–397，已完成；p422 装饰照片页不录）
-  0500-part5-opening.md        # 第 5 篇 Competitive Markets（PDF 423–424，书页 399–400，已完成；p424 装饰背页不录正文）
-  1201-chapter12.md            # 第 12 章 The Partial Equilibrium Competitive Model（PDF 425–471，书页 401–447，5/5；p472 装饰背景页不录）
-  1301-chapter13.md            # 第 13 章 General Equilibrium and Welfare（PDF 473–512，书页 449–488，4/4）
-  0600-part6-opening.md        # 第 6 篇 Market Power（PDF 513–514，书页 489–490，已完成；p514 装饰背页不录正文）
-  1401-chapter14.md           # 第 14 章 Monopoly（PDF 515–548，书页 491–524，已完成）
-  …                            # 第 3–19 章，批号与区间见 agent.md §4
+  0307-chapter07.md            # 第 7 章 Uncertainty（PDF 231–270，书页 207–246）
+  0308-chapter08.md            # 第 8 章 Game Theory（PDF 271–318，书页 247–294）
+  0400-part4-opening.md        # 第 4 篇 Production And Supply（PDF 319–320，书页 295–296）
+  0409-chapter09.md            # 第 9 章 Production Functions（PDF 321–348，书页 297–324）
+  0410-chapter10.md            # 第 10 章 Cost Functions（PDF 349–386，书页 325–362）
+  0411-chapter11.md            # 第 11 章 Profit Maximization（PDF 387–421，书页 363–397）
+  0500-part5-opening.md        # 第 5 篇 Competitive Markets（PDF 423–424，书页 399–400）
+  0512-chapter12.md            # 第 12 章 The Partial Equilibrium Competitive Model（PDF 425–472，书页 401–448）
+  0513-chapter13.md            # 第 13 章 General Equilibrium and Welfare（PDF 473–512，书页 449–488）
+  0600-part6-opening.md        # 第 6 篇 Market Power（PDF 513–514，书页 489–490）
+  0614-chapter14.md           # 第 14 章 Monopoly（PDF 515–548，书页 491–524）
+  0615-chapter15.md           # 第 15 章 Imperfect Competition（PDF 549–595，书页 525–571）
+  0700-part7-opening.md        # 第 7 篇 Pricing In Input Markets（PDF 597–598，书页 573–574）
+  0716-chapter16.md            # 第 16 章 Labor Markets（PDF 599–622，书页 575–598）
+  0717-chapter17.md            # 第 17 章 Capital And Time（PDF 623–654，书页 599–630）
+  0800-part8-opening.md        # 第 8 篇 Market Failure（PDF 655–656，书页 631–632）
+  0818-chapter18.md            # 第 18 章 Asymmetric Information（PDF 657–705，书页 633–681）
   0819-chapter19.md            # 第 19 章 Externalities and Public Goods（PDF 707–740，书页 683–716）
-  9000-glossary.md             # Glossary of Frequently Used Terms（PDF 765–772，书页 741–748，已完成）
+  9000-glossary.md             # Glossary of Frequently Used Terms（PDF 765–772，书页 741–748）
 images/
   chapterNN/                   # 各章正文插图（图号与原书一一对应）
 ```
