@@ -4,6 +4,8 @@ Walter Nicholson、Christopher M. Snyder，*Microeconomic Theory: Basic Principl
 
 **进度：全书 89/89 批已录；正文 19 章＋篇扉页＋术语表 Glossary＋Preface 前言全部闭环。**（2026-12-27）
 
+**审核状态（2026-12-29）：全书图/表已审核核对完毕**——157 fig / 21 table 0 缺失 0 孤儿，audit 与切字自查通过，文件名前缀按篇号/章号归位；commit `56752a4` 已推送。唯一挂起项：部分 300dpi 历史档位是否升档，待拍板。
+
 **文档分工**（接手先读这三份，职责不重叠）：
 
 - **本文件 `README.md`**：交付说明 ＋ 进度看板（全书总览表、各章状态、下一批指针）
