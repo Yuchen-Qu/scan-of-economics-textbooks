@@ -6,7 +6,7 @@
 
 经济学教材与习题集的**逐页扫描转录工程**：把没有文字层的扫描版 PDF，一页一页读成结构完整的 Markdown，插图按原书图号裁回原位，公式用 LaTeX 排，习题只录题干不做解答。
 
-仓库现有 **46 册**（微观 24、宏观 20、真题 2），按「学科 → 层级」组织：微观经济学与宏观经济学各分初级、中级、高级三档，同一层级的教材与配套习题集放在一起；考研真题单独成册。每本书一个目录，书目导览见下，逐书进度以各分册台账（README.md）为准。截至 2026-12-23，多数分册正文已转录完毕，剩余工作以人工逐批复核与收尾核对为主；杰里·瑞尼、克雷普斯两册中文高级微观，Ljungqvist–Sargent 高级宏观与曼昆英文原版中级宏观四册仍在逐批转录中。
+仓库现有 **52 册**（微观 26、宏观 24、真题 2），按「学科 → 层级」组织：微观经济学与宏观经济学各分初级、中级、高级三档，同一层级的教材与配套习题集放在一起；考研真题单独成册。每本书一个目录，书目导览见下，逐书进度以各分册台账（README.md）为准。截至 2026-12-29，各册正文转录基本收口，剩余工作以人工逐批复核与收尾核对为主；此前逐批转录中的杰里·瑞尼、克雷普斯、Ljungqvist–Sargent、曼昆英文原版四册已全书收官，威廉森第 5 版（教材＋习题详解＋配套题库）、巴罗第 5 版（教材＋习题详解）两套中文中级宏观及其英文原版 Varian 第 9 版、Nicholson 第 12 版已入库。
 
 ## 书目地图
 
@@ -19,13 +19,13 @@
 **微观经济学**
 
 - 初级：[高鸿业《西方经济学（微观部分）》第 8 版](中文教材/微观经济学/初级微观经济学/高鸿业_西方经济学_微观部分_第08版/README.md)、[高鸿业第 4 版](中文教材/微观经济学/初级微观经济学/高鸿业_西方经济学_微观部分_第04版/README.md)、[马工程《西方经济学》第 2 版·微观](中文教材/微观经济学/初级微观经济学/马工程_西方经济学_第02版_微观经济学/README.md)、[张顺《微观经济学习题集》第 3 版](中文教材/微观经济学/初级微观经济学/张顺_微观经济学习题集_第03版/README.md)、[尹伯成第 7 版单项选择题详解](中文教材/微观经济学/初级微观经济学/尹伯成_现代西方经济学习题指南_微观经济学_第07版_单项选择题详解/README.md)、[尹伯成第 9 版](中文教材/微观经济学/初级微观经济学/尹伯成_现代西方经济学习题指南_微观经济学_第09版/README.md)、[可乐《基础通关 1000 题》微观（题目册＋解析册）](中文教材/微观经济学/初级微观经济学/可乐经济学_西方经济学考研基础通关1000题/README.md)、[可乐《考研强化 220 题》微观（题目册＋解析册）](中文教材/微观经济学/初级微观经济学/可乐经济学_西方经济学考研强化220题/README.md)、[郑炳《经济学考研必刷题库 500 道单选题》微观分册](中文教材/微观经济学/初级微观经济学/郑炳_2025版经济学考研必刷题库500道单选题_微观分册/README.md)
-- 中级：[范里安《微观经济学：现代观点》第 9 版](中文教材/微观经济学/中级微观经济学/范里安_微观经济学现代观点_第09版/README.md)、[平狄克《微观经济学》第 9 版](中文教材/微观经济学/中级微观经济学/平狄克_微观经济学_第09版/README.md)、[内契巴《中级微观经济学》](中文教材/微观经济学/中级微观经济学/内契巴_中级微观经济学直觉思维与数理方法/README.md)、[欧瑞秋、王则柯《图解微观经济学》修订版](中文教材/微观经济学/中级微观经济学/欧瑞秋_王则柯_图解微观经济学_修订版/README.md)、[尼科尔森《微观经济理论》第 12 版（教材＋章节题库）](中文教材/微观经济学/中级微观经济学/尼科尔森_微观经济理论基本原理与扩展_第12版_微观经济学/README.md)、[钟根元《中级微观经济学学习指南》第 4 版（学习指南＋练习题详解）](中文教材/微观经济学/中级微观经济学/钟根元_中级微观经济学学习指南_第04版/README.md)
+- 中级：[范里安《微观经济学：现代观点》第 9 版（中文译本）](中文教材/微观经济学/中级微观经济学/范里安_微观经济学现代观点_第09版/README.md)、[平狄克《微观经济学》第 9 版](中文教材/微观经济学/中级微观经济学/平狄克_微观经济学_第09版/README.md)、[内契巴《中级微观经济学》](中文教材/微观经济学/中级微观经济学/内契巴_中级微观经济学直觉思维与数理方法/README.md)、[欧瑞秋、王则柯《图解微观经济学》修订版](中文教材/微观经济学/中级微观经济学/欧瑞秋_王则柯_图解微观经济学_修订版/README.md)、[尼科尔森《微观经济理论》第 12 版中文译本（教材＋章节题库）](中文教材/微观经济学/中级微观经济学/尼科尔森_微观经济理论基本原理与扩展_第12版_微观经济学/README.md)、[钟根元《中级微观经济学学习指南》第 4 版（学习指南＋练习题详解）](中文教材/微观经济学/中级微观经济学/钟根元_中级微观经济学学习指南_第04版/README.md)、[Varian《Intermediate Microeconomics》第 9 版（英文原版）](English_Textbooks/Microeconomics/Intermediate_Microeconomics/Varian-Intermediate_Microeconomics_9th/README.md)、[Nicholson《Microeconomic Theory》第 12 版（英文原版）](English_Textbooks/Microeconomics/Intermediate_Microeconomics/Nicholson-Microeconomic_Theory_12th/README.md)
 - 高级：[杰里、瑞尼《高级微观经济理论》第 3 版](中文教材/微观经济学/高级微观经济学/杰里_瑞尼_高级微观经济理论_第03版/README.md)、[克雷普斯《高级微观经济学：选择与竞争性市场》](中文教材/微观经济学/高级微观经济学/克雷普斯_高级微观经济学_选择与竞争性市场/README.md)、[MWG《Microeconomic Theory》（教材＋解答册）](English_Textbooks/Microeconomics/Advanced_Microeconomics/MWG-Microeconomic_Theory/README.md)
 
 **宏观经济学**
 
 - 初级：[高鸿业《西方经济学（宏观部分）》第 8 版](中文教材/宏观经济学/初级宏观经济学/高鸿业_西方经济学_宏观分册_第08版/README.md)、[高鸿业第 4 版](中文教材/宏观经济学/初级宏观经济学/高鸿业_西方经济学_宏观部分_第04版/README.md)、[马工程《西方经济学》第 2 版·宏观](中文教材/宏观经济学/初级宏观经济学/马工程_西方经济学_第02版_宏观经济学/README.md)、[张顺《宏观经济学习题集》第 3 版](中文教材/宏观经济学/初级宏观经济学/张顺_宏观经济学习题集_第03版_配套高鸿业08版/README.md)、[尹伯成第 7 版单项选择题详解](中文教材/宏观经济学/初级宏观经济学/尹伯成_现代西方经济学习题指南_第07版_宏观经济学_单项选择题详解/README.md)、[尹伯成第 9 版](中文教材/宏观经济学/初级宏观经济学/尹伯成_现代西方经济学习题指南_第09版_宏观经济学/README.md)、[可乐《基础通关 1000 题》宏观（题目册＋解析册）](中文教材/宏观经济学/初级宏观经济学/可乐经济学_西方经济学考研基础通关1000题_宏观经济学/README.md)、[可乐《考研强化 220 题》宏观（题目册＋解析册）](中文教材/宏观经济学/初级宏观经济学/可乐经济学_西方经济学考研强化220题/README.md)、[郑炳《经济学考研必刷题库 500 道单选题》宏观分册](中文教材/宏观经济学/初级宏观经济学/郑炳_2025版经济学考研必刷题库500道单选题_宏观分册/README.md)
-- 中级：[多恩布什《宏观经济学》第 12 版](中文教材/宏观经济学/中级宏观经济学/多恩布什_宏观经济学_第12版/README.md)、[曼昆《宏观经济学》第 10 版（中文译本）](中文教材/宏观经济学/中级宏观经济学/曼昆_宏观经济学_第10版/README.md)、[曼昆《Macroeconomics》第 10 版（英文原版）](English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/Mankiw-Macroeconomics_10th/README.md)、[徐现祥《图解宏观经济学》](中文教材/宏观经济学/中级宏观经济学/徐现祥_图解宏观经济学/README.md)、[张延《中级宏观经济学》](中文教材/宏观经济学/中级宏观经济学/张延_中级宏观经济学/README.md)
+- 中级：[多恩布什《宏观经济学》第 12 版](中文教材/宏观经济学/中级宏观经济学/多恩布什_宏观经济学_第12版/README.md)、[曼昆《宏观经济学》第 10 版（中文译本）](中文教材/宏观经济学/中级宏观经济学/曼昆_宏观经济学_第10版/README.md)、[曼昆《Macroeconomics》第 10 版（英文原版）](English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/Mankiw-Macroeconomics_10th/README.md)、[徐现祥《图解宏观经济学》](中文教材/宏观经济学/中级宏观经济学/徐现祥_图解宏观经济学/README.md)、[张延《中级宏观经济学》](中文教材/宏观经济学/中级宏观经济学/张延_中级宏观经济学/README.md)、[威廉森《宏观经济学》第 5 版（教材＋习题详解＋配套题库）](中文教材/宏观经济学/中级宏观经济学/威廉森_宏观经济学_第5版/README.md)、[巴罗《中级宏观经济学》第 5 版（教材＋习题详解）](中文教材/宏观经济学/中级宏观经济学/巴罗_宏观经济学_第05版/README.md)
 - 高级：[罗默《Advanced Macroeconomics》第 5 版（教材＋解答册）](English_Textbooks/Macroeconomics/Advanced_Macroeconomics/Romer-Advanced_Macroeconomics_5th/README.md)、[Ljungqvist & Sargent《Recursive Macroeconomic Theory》第 4 版](English_Textbooks/Macroeconomics/Advanced_Macroeconomics/Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/README.md)
 
 **真题**：[对外经济贸易大学 815 经济学综合 2014–2024](真题/外经贸考研真题/README.md)、[同校 815 真题 2008–2023（研师亦友版）](真题/外经贸考研真题（2008-2023）_研师亦友版本/README.md)
@@ -62,7 +62,7 @@
 
 ### 中级：本科高年级与考研核心
 
-这一层以五本教材为主干，写法各不相同：体系重构、应用导向、数理与直觉并重、图解式中文教材、数理体系教材；另有两套配套练习册（尼科尔森章节题库、钟根元学习指南与练习题详解）。
+这一层以多本教材为主干，写法各不相同：体系重构、应用导向、数理与直觉并重、图解式中文教材、数理体系教材；另有两套配套练习册（尼科尔森章节题库、钟根元学习指南与练习题详解），并收 Varian、Nicholson 两种英文原版。
 
 | 分册 | 底本 | 结构 | 进度 | 插图 | 交付形态 |
 |---|---|---|---|---|---|
@@ -70,10 +70,12 @@
 | 平狄克·微观经济学 | 第 9 版 | 19 章 + 书末附录「回归的基础知识」 | **全部完成** | 272 | Markdown |
 | 内契巴·中级微观经济学 | 中国人民大学出版社 2016 年，两卷 1219 页 | 6 篇 30 章 + 篇扉页／前言 | **全部完成**（139 批） | 284 | Markdown |
 | 欧瑞秋、王则柯·图解微观经济学 | 修订版 | 15 章 106 节 + 主要参考文献（索引不录） | **全部完成**，各章待审核 | 321 | Markdown |
-| 尼科尔森·微观经济理论（教材册） | 第 12 版 中文版 | 8 篇 19 章 + 答案与术语表 | **全部完成**（170 批） | 153 | Markdown |
+| 尼科尔森·微观经济理论（教材册，中文译本） | 第 12 版 中文版 | 8 篇 19 章 + 答案与术语表 | **全部完成**（170 批） | 153 | Markdown |
 | 尼科尔森·章节题库 | 同版配套题库，206 页 | 21 章 | **全部完成**（29 批） | 72 | Markdown |
 | 钟根元·学习指南（甲册） | 第 4 版，251 页 | 前言 + 36 章 + 后记 | **全部完成**（39 批），待审核 | 115 | Markdown |
 | 钟根元·练习题详解（乙册） | 同版配套，229 页 | 37 章 | **全部完成**（39 批），待审核 | 90 | Markdown |
+| Varian·Intermediate Microeconomics（英文原版） | 第 9 版，W. W. Norton，825 页 | 38 章 + 19 个章末附录 + 数学附录 | **全部完成**（86 批） | 276 | Markdown |
+| Nicholson·Microeconomic Theory（英文原版） | 第 12 版，Cengage 2017，786 页 | 8 篇 19 章 + 篇扉页 + 术语表 | **全部完成**（89 批，图/表已审核） | 178 | Markdown |
 
 范里安用 38 个短章重排中级微观的知识顺序，先讲需求、供给与市场，再进入策略、垄断与信息，几乎每章配一个章末附录，适合按「模型为什么这样设」来读。平狄克章数少而章体量大，案例、新闻导读和图表密度高，272 张插图也是这一层最多的，适合用现实情形反推模型。内契巴是两卷本，书名即方法论：直觉解释与数理推导并列展开，30 章分 6 篇，篇幅和推导强度都明显高于范里安、平狄克两本，适合作为中级到高级之间的过渡。
 
@@ -83,8 +85,8 @@
 
 | 分册 | 底本 | 结构 | 进度 | 插图 | 交付形态 |
 |---|---|---|---|---|---|
-| 杰里、瑞尼·高级微观经济理论 | 第 3 版，Jehle & Reny，Pearson 2011；人大社 2012 简体中文版 | 三部分 9 章 ＋ 数学附录 A1/A2 ＋ 提示与答案 ＋ 译后记 | **进行中**（第 1–6 章已完成，第 7 章部分已录，第 8–9 章未扫） | 72 | Markdown |
-| 克雷普斯·高级微观经济学：选择与竞争性市场 | David M. Kreps，Princeton 2013；人大社 2017 简体中文版 | 前言 ＋ 16 章 ＋ 附录 1–8 ＋ 参考文献 | **进行中**（前言＋第 1–9 章已完成，第 10–16 章未扫） | 24 | Markdown |
+| 杰里、瑞尼·高级微观经济理论 | 第 3 版，Jehle & Reny，Pearson 2011；人大社 2012 简体中文版 | 三部分 9 章 ＋ 数学附录 A1/A2 ＋ 提示与答案 ＋ 译后记 | **全部完成**（77 批） | 196 | Markdown |
+| 克雷普斯·高级微观经济学：选择与竞争性市场 | David M. Kreps，Princeton 2013；人大社 2017 简体中文版 | 前言 ＋ 16 章 ＋ 附录 1–8 ＋ 参考文献 | **全部完成** | 46 | Markdown |
 | MWG·Microeconomic Theory（教材册） | Mas-Colell, Whinston & Green，Oxford University Press | 5 篇 23 章 + 数学附录（M.A–M.N） | **全部完成** | 434 | Markdown |
 | MWG·解答册（Solutions Manual） | Hara、Segal、Tadelis 编 | 23 章 714 题（229 批） | **全部完成**，待逐批复核 | 180 | Markdown |
 
@@ -98,16 +100,16 @@
 
 | 分册 | 底本 | 结构 | 进度 | 插图 | 交付形态 |
 |---|---|---|---|---|---|
-| 高鸿业·西方经济学（宏观部分） | 第 8 版 | 11 章（第 12–22 章）+ 前置 | **全部完成** | 142 | Markdown |
-| 高鸿业·西方经济学（宏观部分） | 第 4 版 | 12 章（第 12–23 章）+ 附录一～三 | **全部完成**（2026-11-30 收口） | 118 | Markdown |
+| 高鸿业·西方经济学（宏观部分） | 第 8 版 | 11 章（第 12–22 章）+ 前置 | **全部完成** | 174 | Markdown |
+| 高鸿业·西方经济学（宏观部分） | 第 4 版 | 12 章（第 12–23 章）+ 附录一～三 | **全部完成**（2026-11-30 收口） | 129 | Markdown |
 | 马工程·西方经济学（宏观） | 第 2 版，下册 326 页 + 配套《习题与解答》260 页 | 下篇 8 章（第 9–16 章）+ 阅读文献／人名对照／术语表／后记；习题三部分 | **全部完成**（下册全章 + 习题宏观段 19 批） | 129 | Markdown |
 | 张顺·宏观经济学习题集 | 第 3 版，配套高鸿业第 8 版 | 11 章 × 3 部分 | **全部完成** | 65 | Markdown + LaTeX |
 | 尹伯成·宏观习题指南（单选详解） | 第 7 版（圣才版） | 12 单元 + 前置，342 道单项选择题 | **全部完成** | 6 | Markdown |
 | 尹伯成·宏观习题指南 | 第 9 版 | 11 单元 · 44 小节 | **全部完成** | 51 | Markdown |
-| 可乐·基础通关 1000 题（题目册·宏观） | 99 页扫描件 | 前言 + 第 12–21 章（10 章） | **全部完成**（31 批，印刷 1–94） | 10 | Markdown |
-| 可乐·基础通关 1000 题（解析册·宏观） | 225 页扫描件 | 第 12–21 章考点解析，与题目册逐题对应 | **全部完成**（32 批，印刷 1–223） | 91 | Markdown |
-| 可乐·考研强化 220 题（题目册·宏观篇） | 全册 139 页，本册印刷 72–136 | 篇扉页 + 专题 1–6 + 真题索引 | **全部完成**（8 批） | 30 | Markdown |
-| 可乐·考研强化 220 题（解析册·宏观篇） | 全册 300 页，本册印刷 150–295 | 篇首 + 专题 1–6（考点 1–24 + 附加题） | **全部完成**（15 批） | 76 | Markdown |
+| 可乐·基础通关 1000 题（题目册·宏观） | 99 页扫描件 | 前言 + 第 12–21 章（10 章） | **全部完成**（31 批，印刷 1–94） | 12 | Markdown |
+| 可乐·基础通关 1000 题（解析册·宏观） | 225 页扫描件 | 第 12–21 章考点解析，与题目册逐题对应 | **全部完成**（32 批，印刷 1–223） | 94 | Markdown |
+| 可乐·考研强化 220 题（题目册·宏观篇） | 全册 139 页，本册印刷 72–136 | 篇扉页 + 专题 1–6 + 真题索引 | **全部完成**（8 批） | 54 | Markdown |
+| 可乐·考研强化 220 题（解析册·宏观篇） | 全册 300 页，本册印刷 150–295 | 篇首 + 专题 1–6（考点 1–24 + 附加题） | **全部完成**（15 批） | 82 | Markdown |
 | 郑炳·必刷题库 500 题（宏观分册） | 全册 128 页，本册 PDF p67–p127（印刷 63–123） | 10 讲，248 道单选题 | **全部完成**（11 批，2026-12-11 收口） | 4 | Markdown |
 
 马工程宏观的收尾单元值得单拎出来说：下册除 8 章正文，还附阅读文献 44 条、人名译名对照表 129 条、重要术语中英文对照表 521 条与两版后记，这部分是检索性材料，但本次照样逐条转录，与多恩布什「术语汇编不录」的取舍不同——因为马工程的术语表带完整中英对照，本身就是可用的译名工具。
@@ -120,15 +122,20 @@
 
 ### 中级：本科高年级与考研核心
 
-这一层五册（曼昆第 10 版中文译本与英文原版并列）分别代表欧美主流教科书、案例型教科书、图解型中文教材与国内专题型教材。
+这一层多册并列（曼昆第 10 版中文译本与英文原版并列），分别代表欧美主流教科书、案例型教科书、图解型中文教材与国内专题型教材，另收威廉森、巴罗两套中文译本及其配套习题、题库。
 
 | 分册 | 底本 | 结构 | 进度 | 插图 | 交付形态 |
 |---|---|---|---|---|---|
 | 多恩布什·宏观经济学 | 第 12 版 | 24 章 | **全部完成**（术语汇编与索引按约定不录） | 190 | Markdown |
 | 曼昆·宏观经济学（中文译本） | 第 10 版，人大社卢远瞩译 | 5 篇 19 章 + 结束语 | **全部完成**（术语表与译后记按约定不录） | 171 | Markdown |
-| 曼昆·Macroeconomics（英文原版） | 第 10 版，Mankiw，719 页原生电子版 | 5 篇 19 章 | **进行中**（前置＋第 1–10 章已录，第 11 章进行中，第 12–19 章未扫） | 115 | Markdown |
+| 曼昆·Macroeconomics（英文原版） | 第 10 版，Mankiw，719 页原生电子版 | 5 篇 19 章 | **全部完成** | 165 | Markdown |
 | 徐现祥·图解宏观经济学 | 修订版，402 页扫描件 | 4 篇 10 章 50 节 + 参考文献 54 条 | **全部完成** | 268 | Markdown |
 | 张延·中级宏观经济学 | 北京大学出版社 2010 年第 1 版，432 页 | 4 篇 9 章 + 总序/前言/后记 | **全部完成** | 198 | Markdown |
+| 威廉森·宏观经济学（教材正文） | 第 5 版，中文译本 | 7 篇 18 章 + 数学附录 + 符号含义 | **全部完成** | 294 | Markdown |
+| 威廉森·习题与解答 | 同版配套，18 章 | 18 章题解 | **全部完成**（60 批） | 519 | Markdown |
+| 威廉森·配套题库 | 同版配套，真题精选 + 18 章 | 18 章 + 真题精选 | **全部完成** | 127 | Markdown |
+| 巴罗·中级宏观经济学（教材正文） | 第 5 版，中文译本 | 16 章 + 前置 + 术语表 | **全部完成** | 161 | Markdown |
+| 巴罗·习题与解答 | 同版配套，七部分 18 章 | 18 章题解 | **全部完成** | 76 | Markdown |
 
 多恩布什按 24 章线性推进，从国民收入核算一路铺到开放经济与增长，体例最接近欧美中级课的讲授顺序，适合系统通读。曼昆把内容压成 5 篇 19 章，靠案例、新闻导读与「章末六块」（快速测验、内容提要、关键概念、复习题、问题与应用、答案）维持可读性，单章信息密度低于多恩布什但更适合自学。徐现祥是中文语境下的图解教材，10 章 50 节、268 张图，用图形和本土案例讲机制，适合作为多恩布什的对照读物。张延是北大中级教材，4 篇 9 章，结构更紧凑，偏重国内宏观运行与政策讨论，适合考研复习时补中文表述。
 
@@ -138,9 +145,9 @@
 |---|---|---|---|---|---|
 | 罗默·高级宏观经济学（教材册） | 第 5 版，英文原版 | 13 章 111 节 + Problems + References | **全部完成**（127 批） | 109 | Markdown |
 | 罗默·解答册（Solutions Manual） | 第 5 版配套 | 13 章 210 题（58 批） | **全部完成**，待逐批复核 | 122 | Markdown |
-| Ljungqvist–Sargent·Recursive Macroeconomic Theory | 第 4 版，MIT Press 2018，英文原版 | 7 篇 31 章 + 附录 A–B | **进行中**（第 I、II 篇完成，第 III 篇 14/23，第 IV、V 篇未开始） | 51 | Markdown |
+| Ljungqvist–Sargent·Recursive Macroeconomic Theory | 第 4 版，MIT Press 2018，英文原版 | 7 篇 31 章 + 附录 A–B | **全部完成** | 131 | Markdown |
 
-罗默第 5 版是研究生宏观的标准参考书，按「增长—波动—政策」三段推进，正文推导密度高、参考文献极多。本仓库教材与解答册分两册落盘：教材册含 13 章正文、Problems 与 References；解答册按章收题解，13 章 210 题中册内无解的题留了标记。英文原版与中文译本的术语差异在 `errata.md` 里逐条登记。Ljungqvist–Sargent 第 4 版以递归方法（动态规划、递归合同、Bewley 模型）重述宏观理论，7 篇 31 章，是研究生层次递归宏观的标准参考书，目前逐批转录中。
+罗默第 5 版是研究生宏观的标准参考书，按「增长—波动—政策」三段推进，正文推导密度高、参考文献极多。本仓库教材与解答册分两册落盘：教材册含 13 章正文、Problems 与 References；解答册按章收题解，13 章 210 题中册内无解的题留了标记。英文原版与中文译本的术语差异在 `errata.md` 里逐条登记。Ljungqvist–Sargent 第 4 版以递归方法（动态规划、递归合同、Bewley 模型）重述宏观理论，7 篇 31 章，是研究生层次递归宏观的标准参考书。
 
 ## 真题
 
@@ -157,13 +164,13 @@
 
 ## 统计与口径
 
-- **分册**：46 个（微观 24、宏观 20、真题 2）；
-- **正文 Markdown**：`markdown/` 下共 778 篇（含篇扉页、前言、答案、参考文献与术语表，不含各分册台账（README.md）、agent.md、errata、appendix 等书级维护文档）；
-- **插图**：5 292 张（PNG 5 290、JPG 2）；
+- **分册**：52 个（微观 26、宏观 24、真题 2）；
+- **正文 Markdown**：`markdown/` 下共 1047 篇（含篇扉页、前言、答案、参考文献与术语表，不含各分册台账（README.md）、agent.md、errata、appendix 等书级维护文档）；
+- **插图**：7 286 张（PNG 7 284、JPG 2）；
 - **LaTeX**：26 个 `.tex`，仅张顺两本习题集；
 - **原卷 PDF**：1 份（真题分册）。
 
-进度状态只用三档：**全部完成**、**进行中**（注明已到哪一章、哪一节）、**未扫描**。当前进行中四册：杰里、瑞尼第 3 版（第 1–6 章完成，第 7 章部分已录）、克雷普斯（前言＋第 1–9 章完成）、Ljungqvist–Sargent 第 4 版（第 I、II 篇完成，第 III 篇进行中）、曼昆英文原版第 10 版（第 1–10 章已录，第 11 章进行中）；其余分册正文均已到「全部完成」，其中欧瑞秋、钟根元两册、罗默两册、MWG 解答册另标「待审核」；可乐四册、研师亦友真题册与郑炳两册已完成转录，册内尚未标复核状态，复核后再补标——这是人工逐批复核的进度，不是扫描缺口；判断依据是各分册台账的章级进度表，本页只做摘要，不重复维护逐节状态；既有成品统计时间为 2026-12-23。
+进度状态只用三档：**全部完成**、**进行中**（注明已到哪一章、哪一节）、**未扫描**。目前各分册正文均已到「全部完成」，无逐批转录中的在册分册；其中欧瑞秋、钟根元两册、罗默两册、MWG 解答册另标「待审核」，可乐四册、研师亦友真题册与郑炳两册已完成转录、册内尚未标复核状态，复核后再补标——这是人工逐批复核的进度，不是扫描缺口；判断依据是各分册台账的章级进度表，本页只做摘要，不重复维护逐节状态；既有成品统计时间为 2026-12-29。
 
 ## 目录结构
 
@@ -172,18 +179,21 @@ scan-of-economics-textbooks/
 ├─ 中文教材/
 │  ├─ 微观经济学/
 │  │  ├─ 初级微观经济学/        # 高鸿业08、高鸿业04、马工程02（上册＋习题）、张顺03、尹伯成07单选、尹伯成09、可乐1000题（题目＋解析）、可乐220题（题目＋解析）、郑炳500题（微观分册）
-│  │  ├─ 中级微观经济学/        # 范里安09、平狄克09、内契巴、欧瑞秋、尼科尔森12（教材＋题库）、钟根元04（指南＋详解）
+│  │  ├─ 中级微观经济学/        # 范里安09、平狄克09、内契巴、欧瑞秋、尼科尔森12（教材＋题库）、钟根元04（指南＋详解）、Varian9 英文、Nicholson12 英文
 │  │  └─ 高级微观经济学/        # 杰里·瑞尼03、克雷普斯
 │  └─ 宏观经济学/
 │     ├─ 初级宏观经济学/        # 高鸿业08、高鸿业04、马工程02（下册＋习题）、张顺03、尹伯成07单选、尹伯成09、可乐1000题（题目＋解析）、可乐220题（题目＋解析）、郑炳500题（宏观分册）
-│     └─ 中级宏观经济学/        # 多恩布什12、曼昆10（中文译本＋英文原版）、徐现祥、张延
+│     └─ 中级宏观经济学/        # 多恩布什12、曼昆10（中文译本＋英文原版）、徐现祥、张延、威廉森05（教材＋习题＋题库）、巴罗05（教材＋习题）
 ├─ English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/
-│  └─ Mankiw-Macroeconomics_10th/                   # 曼昆第 10 版英文原版：5 篇 19 章（进行中）
+│  └─ Mankiw-Macroeconomics_10th/                   # 曼昆第 10 版英文原版：5 篇 19 章
 ├─ English_Textbooks/Macroeconomics/Advanced_Macroeconomics/
 │  ├─ Romer-Advanced_Macroeconomics_5th/            # 书本级（两册的台账）
 │  │  ├─ Textbook_Advanced_Macroeconomics/          # 教材：13 章 111 节 + Problems + References
 │  │  └─ Solutions_Manual_Advanced_Macroeconomics/  # 解答册：13 章 210 题题解 + 题号索引
-│  └─ Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/  # 第 4 版英文原版：7 篇 31 章 + 附录 A–B（进行中）
+│  └─ Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/  # 第 4 版英文原版：7 篇 31 章 + 附录 A–B
+├─ English_Textbooks/Microeconomics/Intermediate_Microeconomics/
+│  ├─ Varian-Intermediate_Microeconomics_9th/       # Varian 第 9 版英文原版：38 章 + 章末附录 + 数学附录
+│  └─ Nicholson-Microeconomic_Theory_12th/         # Nicholson 第 12 版英文原版：8 篇 19 章 + 术语表
 ├─ English_Textbooks/Microeconomics/Advanced_Microeconomics/
 │  └─ MWG-Microeconomic_Theory/ # 书本级（教材 + 解答册台账）
 │     ├─ Textbook_Microeconomic_Theory/          # 教材：5 篇 23 章 + 数学附录
@@ -194,9 +204,9 @@ scan-of-economics-textbooks/
 ├─ .gitattributes   .gitignore   README.md
 ```
 
-「书本级目录」目前有 10 处：罗默、MWG 两处英文书（`English_Textbooks/` 下），尼科尔森、钟根元、马工程微观、马工程宏观、可乐 1000 题微观/宏观、可乐 220 题微观/宏观八处中文书（`中文教材/` 下，马工程见下条）。这类目录只放子书台账（`README.md`）与两册的入口链接，不存正文。
+「书本级目录」目前有 12 处：罗默、MWG 两处英文书（`English_Textbooks/` 下），尼科尔森、钟根元、马工程微观、马工程宏观、可乐 1000 题微观/宏观、可乐 220 题微观/宏观、威廉森、巴罗十处中文书（`中文教材/` 下，马工程见下条）。这类目录只放子书台账（`README.md`）与两册的入口链接，不存正文。
 
-凡是「一本书拆成两册」的书目都按三层摆：书本级目录放台账与链接，子书目录各自带 `markdown/`、`images/` 与书级维护文档，不跨册共用。马工程按「上册／习题与解答」「下册／习题与解答」拆；尼科尔森按「教材册／章节题库」拆；钟根元按「学习指南／练习题详解」拆；罗默、MWG 两套英文书按「教材册／解答册」拆；可乐 1000 题、220 题按「题目册／解析册」拆，且 220 题再按学科把微观篇、宏观篇分置两处，各建各的账。郑炳 500 题按学科拆，两个子书直接分置在初级微观、初级宏观两处，不另设书本级目录，两册 README 互相指认。
+凡是「一本书拆成两册」的书目都按三层摆：书本级目录放台账与链接，子书目录各自带 `markdown/`、`images/` 与书级维护文档，不跨册共用。马工程按「上册／习题与解答」「下册／习题与解答」拆；尼科尔森按「教材册／章节题库」拆；钟根元按「学习指南／练习题详解」拆；罗默、MWG 两套英文书按「教材册／解答册」拆；可乐 1000 题、220 题按「题目册／解析册」拆，且 220 题再按学科把微观篇、宏观篇分置两处，各建各的账；威廉森按「教材正文／习题与解答／配套题库」拆成三册，巴罗按「教材正文／习题与解答」拆。郑炳 500 题按学科拆，两个子书直接分置在初级微观、初级宏观两处，不另设书本级目录，两册 README 互相指认。
 
 每册的目录按需包含：
 
@@ -218,7 +228,7 @@ scan-of-economics-textbooks/
 - `errata.md` —— 照印疑误台账；
 - `appendix-batches.md` / `appendix-page-map.md` / `appendix-changelog.md` —— 批次、页码映射与变更记录。
 
-40 册书目已统一为新布局（`README.md` + `agent.md` + `errata.md`，需要时加 `appendix-*`）；10 处书本级目录只放一份 `README.md`（书本级台账），不写 `agent.md`。旧 `scan-plan.md` / `扫描计划.md` 已按书迁入 `agent.md`，疑误表拆到 `errata.md`，字样只留在各书变更记录里作历史说明。少数早期书仍保留 `CONVENTIONS.md`（旧规范抄件，只作历史参考，冲突时以 skill 为准）。书级维护文档随对应产物一并提交（2026-12-02 起不再强制单独成一次提交）。
+52 册书目已统一为新布局（`README.md` + `agent.md` + `errata.md`，需要时加 `appendix-*`）；12 处书本级目录只放一份 `README.md`（书本级台账），不写 `agent.md`。旧 `scan-plan.md` / `扫描计划.md` 已按书迁入 `agent.md`，疑误表拆到 `errata.md`，字样只留在各书变更记录里作历史说明。少数早期书仍保留 `CONVENTIONS.md`（旧规范抄件，只作历史参考，冲突时以 skill 为准）。书级维护文档随对应产物一并提交（2026-12-02 起不再强制单独成一次提交）。
 
 ## 文件命名
 
@@ -261,7 +271,7 @@ xelatex main.tex        # 第二遍生成目录页码
 
 ## 待补清单
 
-正文层面已无可扫页：40 个分册的正文、篇扉页、前言、答案与后置材料均已落盘。剩下的是复核与收尾类事项：
+正文层面已无可扫页：52 个分册的正文、篇扉页、前言、答案与后置材料均已落盘。剩下的是复核与收尾类事项：
 
 - **人工逐批复核（当前最大的缺口）**：欧瑞秋（106 节、321 图）、钟根元甲册与乙册（各 39 批）、罗默教材册（127 批）、罗默解答册（58 批）、MWG 解答册（229 批、714 题）、可乐 1000 题四册（题目 33＋31 批、解析 31＋32 批）、可乐 220 题四册（题目 9＋8 批、解析 12＋15 批）、研师亦友真题册（16 批、32 篇）都只完成转录、尚未逐批复核；其中可乐四册与研师亦友真题册的 README 还没标「待审核」，复核后补标，其余各册状态栏一律记「待审核」；复核按各册 `agent.md` 的批次表对照 PDF 走，`errata.md` 里的疑误逐条判定改字或照印；
 - **研师亦友真题册**：16 年已全部落盘，册内备注提示部分年份的答案段起页曾按估值排定，复核时需逐年把答案起页与印刷页码对齐；2023 年用怡课版 46 页，p1「写在前面」与手写批注按约定不录；
@@ -278,6 +288,7 @@ xelatex main.tex        # 第二遍生成目录页码
 
 ## 更新记录
 
+- **2026-12-29**：杰里、瑞尼、克雷普斯、Ljungqvist–Sargent、曼昆英文原版五册由「进行中」转为「全部完成」；新增威廉森第 5 版（教材正文＋习题与解答＋配套题库三册）、巴罗第 5 版（教材正文＋习题与解答两册）两套中文中级宏观，以及英文原版 Varian《Intermediate Microeconomics》第 9 版、Nicholson《Microeconomic Theory》第 12 版两册。分册由 46 刷新为 **52**（微观 26、宏观 24、真题 2），正文 1 047 篇、插图 7 286 张（PNG 7 284、JPG 2）；各册图数按文件系统实测复核，书本级目录由 10 处增至 12 处。
 - **2026-12-23**：迁入新仓库并补登四册新成品台账——杰里、瑞尼《高级微观经济理论》第 3 版、克雷普斯《高级微观经济学》（两册中文高级微观，进行中），Ljungqvist & Sargent《Recursive Macroeconomic Theory》第 4 版（英文高级宏观，进行中），曼昆《Macroeconomics》第 10 版英文原版（中级宏观，进行中）；原曼昆第 10 版条目标注为中文译本。分册由 43 刷新为 **46**（微观 24、宏观 20、真题 2），正文 778 篇、插图 5 292 张（PNG 5 290、JPG 2）；克雷普斯状态由「未扫描/立项」改为「进行中」（前言＋第 1–9 章已完成）。
 - **2026-12-09**：新增可乐经济学两套四册——「基础通关 1000 题」微观/宏观、「考研强化 220 题」微观/宏观，均按「题目册＋解析册」拆册，合计 8 个子书级；新增外经贸 815 真题 2008–2023（研师亦友版，16 批、32 篇）；分册由 31 增至 **40**（微观 21、宏观 17、真题 2），书本级目录由 6 处增至 10 处；统计刷新为 703 篇正文 Markdown、5 025 张插图（PNG 5 023、JPG 2）；顺带修正两处旧口径——习题集由「三本」改为张顺、尹伯成与可乐两路并述，公式约定由「一律三段式」改为「单行 `$$…\tag{}$$` 为主、早期分册保留三段式」。
 - **2026-12-05**：目录改造后（`英文教材/` → `English_Textbooks/`，MWG、罗默各拆「教材册／解答册」）全面刷新根 README：新增高鸿业微观/宏观第 4 版、欧瑞秋图解微观、尼科尔森（教材册＋章节题库）、钟根元（学习指南＋练习题详解）、罗默（教材册＋解答册）、MWG 解答册，分册由 19 增至 **31**；高级宏观由「暂未收录」改为罗默两册；统计刷新为 595 篇正文 Markdown、4 472 张插图；待补清单改为以「人工逐批复核」为主项。
@@ -292,7 +303,7 @@ xelatex main.tex        # 第二遍生成目录页码
 
 A page-by-page scanning and transcription project for economics textbooks and problem sets: scanned PDFs without a text layer are read page by page into fully structured Markdown; figures are cropped back in place by their original book numbers, formulas are set in LaTeX, and exercises keep the questions only.
 
-The repository holds **46 volumes** (24 microeconomics, 20 macroeconomics, 2 past-exam sets), organized by subject and level: microeconomics and macroeconomics each split into introductory, intermediate, and advanced levels, with textbooks and companion exercise books grouped together at the same level; past exam papers form their own volumes. One folder per book; the per-book guide is listed below, and per-book progress follows each volume's own README. As of 2026-12-23, most volumes' body text has been transcribed; the remaining work is mainly manual batch-by-batch review and final checks. Four volumes are still being transcribed batch by batch: the two Chinese advanced-microeconomics books (Jehle & Reny, Kreps), the advanced-macroeconomics book by Ljungqvist & Sargent, and the English-original intermediate-macroeconomics book by Mankiw.
+The repository holds **52 volumes** (26 microeconomics, 24 macroeconomics, 2 past-exam sets), organized by subject and level: microeconomics and macroeconomics each split into introductory, intermediate, and advanced levels, with textbooks and companion exercise books grouped together at the same level; past exam papers form their own volumes. One folder per book; the per-book guide is listed below, and per-book progress follows each volume's own README. As of 2026-12-29, the body text of the volumes is largely closed; the remaining work is mainly manual batch-by-batch review and final checks. The volumes formerly transcribed batch by batch (Jehle & Reny, Kreps, Ljungqvist & Sargent, and the Mankiw English original) have all closed; newly added are the Williamson 5th edition (textbook + solutions + companion question bank) and the Barro 5th edition (textbook + solutions), two Chinese intermediate-macro sets, plus the English-original Varian 9th and Nicholson 12th.
 
 ## Book map
 
@@ -305,13 +316,13 @@ Levels follow the reader's starting point and training goal, not publication dat
 **Microeconomics**
 
 - Introductory: [高鸿业《西方经济学（微观部分）》第 8 版](中文教材/微观经济学/初级微观经济学/高鸿业_西方经济学_微观部分_第08版/README.md), [高鸿业第 4 版](中文教材/微观经济学/初级微观经济学/高鸿业_西方经济学_微观部分_第04版/README.md), [马工程《西方经济学》第 2 版·微观](中文教材/微观经济学/初级微观经济学/马工程_西方经济学_第02版_微观经济学/README.md), [张顺《微观经济学习题集》第 3 版](中文教材/微观经济学/初级微观经济学/张顺_微观经济学习题集_第03版/README.md), [尹伯成第 7 版单项选择题详解](中文教材/微观经济学/初级微观经济学/尹伯成_现代西方经济学习题指南_微观经济学_第07版_单项选择题详解/README.md), [尹伯成第 9 版](中文教材/微观经济学/初级微观经济学/尹伯成_现代西方经济学习题指南_微观经济学_第09版/README.md), [可乐《基础通关 1000 题》微观（题目册＋解析册）](中文教材/微观经济学/初级微观经济学/可乐经济学_西方经济学考研基础通关1000题/README.md), [可乐《考研强化 220 题》微观（题目册＋解析册）](中文教材/微观经济学/初级微观经济学/可乐经济学_西方经济学考研强化220题/README.md), [郑炳《经济学考研必刷题库 500 道单选题》微观分册](中文教材/微观经济学/初级微观经济学/郑炳_2025版经济学考研必刷题库500道单选题_微观分册/README.md)
-- Intermediate: [范里安《微观经济学：现代观点》第 9 版](中文教材/微观经济学/中级微观经济学/范里安_微观经济学现代观点_第09版/README.md), [平狄克《微观经济学》第 9 版](中文教材/微观经济学/中级微观经济学/平狄克_微观经济学_第09版/README.md), [内契巴《中级微观经济学》](中文教材/微观经济学/中级微观经济学/内契巴_中级微观经济学直觉思维与数理方法/README.md), [欧瑞秋、王则柯《图解微观经济学》修订版](中文教材/微观经济学/中级微观经济学/欧瑞秋_王则柯_图解微观经济学_修订版/README.md), [尼科尔森《微观经济理论》第 12 版（教材＋章节题库）](中文教材/微观经济学/中级微观经济学/尼科尔森_微观经济理论基本原理与扩展_第12版_微观经济学/README.md), [钟根元《中级微观经济学学习指南》第 4 版（学习指南＋练习题详解）](中文教材/微观经济学/中级微观经济学/钟根元_中级微观经济学学习指南_第04版/README.md)
+- Intermediate: [范里安《微观经济学：现代观点》第 9 版（中文译本）](中文教材/微观经济学/中级微观经济学/范里安_微观经济学现代观点_第09版/README.md), [平狄克《微观经济学》第 9 版](中文教材/微观经济学/中级微观经济学/平狄克_微观经济学_第09版/README.md), [内契巴《中级微观经济学》](中文教材/微观经济学/中级微观经济学/内契巴_中级微观经济学直觉思维与数理方法/README.md), [欧瑞秋、王则柯《图解微观经济学》修订版](中文教材/微观经济学/中级微观经济学/欧瑞秋_王则柯_图解微观经济学_修订版/README.md), [尼科尔森《微观经济理论》第 12 版（教材＋章节题库）](中文教材/微观经济学/中级微观经济学/尼科尔森_微观经济理论基本原理与扩展_第12版_微观经济学/README.md), [钟根元《中级微观经济学学习指南》第 4 版（学习指南＋练习题详解）](中文教材/微观经济学/中级微观经济学/钟根元_中级微观经济学学习指南_第04版/README.md), [Hal R. Varian, *Intermediate Microeconomics*, 9th ed. (English original)](English_Textbooks/Microeconomics/Intermediate_Microeconomics/Varian-Intermediate_Microeconomics_9th/README.md), [Walter Nicholson & Christopher Snyder, *Microeconomic Theory*, 12th ed. (English original)](English_Textbooks/Microeconomics/Intermediate_Microeconomics/Nicholson-Microeconomic_Theory_12th/README.md)
 - Advanced: [杰里、瑞尼《高级微观经济理论》第 3 版](中文教材/微观经济学/高级微观经济学/杰里_瑞尼_高级微观经济理论_第03版/README.md), [克雷普斯《高级微观经济学：选择与竞争性市场》](中文教材/微观经济学/高级微观经济学/克雷普斯_高级微观经济学_选择与竞争性市场/README.md), [Andreu Mas-Colell, Michael D. Whinston & Jerry R. Green, *Microeconomic Theory* (textbook + solutions manual)](English_Textbooks/Microeconomics/Advanced_Microeconomics/MWG-Microeconomic_Theory/README.md)
 
 **Macroeconomics**
 
 - Introductory: [高鸿业《西方经济学（宏观部分）》第 8 版](中文教材/宏观经济学/初级宏观经济学/高鸿业_西方经济学_宏观分册_第08版/README.md), [高鸿业第 4 版](中文教材/宏观经济学/初级宏观经济学/高鸿业_西方经济学_宏观部分_第04版/README.md), [马工程《西方经济学》第 2 版·宏观](中文教材/宏观经济学/初级宏观经济学/马工程_西方经济学_第02版_宏观经济学/README.md), [张顺《宏观经济学习题集》第 3 版](中文教材/宏观经济学/初级宏观经济学/张顺_宏观经济学习题集_第03版_配套高鸿业08版/README.md), [尹伯成第 7 版单项选择题详解](中文教材/宏观经济学/初级宏观经济学/尹伯成_现代西方经济学习题指南_第07版_宏观经济学_单项选择题详解/README.md), [尹伯成第 9 版](中文教材/宏观经济学/初级宏观经济学/尹伯成_现代西方经济学习题指南_第09版_宏观经济学/README.md), [可乐《基础通关 1000 题》宏观（题目册＋解析册）](中文教材/宏观经济学/初级宏观经济学/可乐经济学_西方经济学考研基础通关1000题_宏观经济学/README.md), [可乐《考研强化 220 题》宏观（题目册＋解析册）](中文教材/宏观经济学/初级宏观经济学/可乐经济学_西方经济学考研强化220题/README.md), [郑炳《经济学考研必刷题库 500 道单选题》宏观分册](中文教材/宏观经济学/初级宏观经济学/郑炳_2025版经济学考研必刷题库500道单选题_宏观分册/README.md)
-- Intermediate: [多恩布什《宏观经济学》第 12 版](中文教材/宏观经济学/中级宏观经济学/多恩布什_宏观经济学_第12版/README.md), [曼昆《宏观经济学》第 10 版（中文译本）](中文教材/宏观经济学/中级宏观经济学/曼昆_宏观经济学_第10版/README.md), [N. Gregory Mankiw, *Macroeconomics*, 10th ed. (English original)](English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/Mankiw-Macroeconomics_10th/README.md), [徐现祥《图解宏观经济学》](中文教材/宏观经济学/中级宏观经济学/徐现祥_图解宏观经济学/README.md), [张延《中级宏观经济学》](中文教材/宏观经济学/中级宏观经济学/张延_中级宏观经济学/README.md)
+- Intermediate: [多恩布什《宏观经济学》第 12 版](中文教材/宏观经济学/中级宏观经济学/多恩布什_宏观经济学_第12版/README.md), [曼昆《宏观经济学》第 10 版（中文译本）](中文教材/宏观经济学/中级宏观经济学/曼昆_宏观经济学_第10版/README.md), [N. Gregory Mankiw, *Macroeconomics*, 10th ed. (English original)](English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/Mankiw-Macroeconomics_10th/README.md), [徐现祥《图解宏观经济学》](中文教材/宏观经济学/中级宏观经济学/徐现祥_图解宏观经济学/README.md), [张延《中级宏观经济学》](中文教材/宏观经济学/中级宏观经济学/张延_中级宏观经济学/README.md), [威廉森《宏观经济学》第 5 版（教材＋习题详解＋配套题库）](中文教材/宏观经济学/中级宏观经济学/威廉森_宏观经济学_第5版/README.md), [巴罗《中级宏观经济学》第 5 版（教材＋习题详解）](中文教材/宏观经济学/中级宏观经济学/巴罗_宏观经济学_第05版/README.md)
 - Advanced: [David Romer, *Advanced Macroeconomics*, 5th ed. (textbook + solutions manual)](English_Textbooks/Macroeconomics/Advanced_Macroeconomics/Romer-Advanced_Macroeconomics_5th/README.md), [Lars Ljungqvist & Thomas J. Sargent, *Recursive Macroeconomic Theory*, 4th ed.](English_Textbooks/Macroeconomics/Advanced_Macroeconomics/Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/README.md)
 
 **Past exams**: [UIBE 815 Economics Comprehensive, 2014–2024](真题/外经贸考研真题/README.md), [UIBE 815, 2008–2023 (Yanshi Yiyou edition)](真题/外经贸考研真题（2008-2023）_研师亦友版本/README.md)
@@ -348,7 +359,7 @@ The Zheng Bing set is a cross-discipline multiple-choice question bank: one PDF 
 
 ### Intermediate: upper-division undergraduate and core exam material
 
-This level is built on five textbooks, each written differently: a restructured system, an applications-oriented text, one balancing mathematics and intuition, a diagram-based Chinese textbook, and a formal-system textbook; plus two companion practice books (the Nicholson chapter question bank and the Zhong Genyuan study guide and exercise solutions).
+This level is built on several textbooks, each written differently: a restructured system, an applications-oriented text, one balancing mathematics and intuition, a diagram-based Chinese textbook, and a formal-system textbook; plus two companion practice books (the Nicholson chapter question bank and the Zhong Genyuan study guide and exercise solutions), and the two English-original Varian and Nicholson editions.
 
 | Volume | Source | Structure | Status | Figures | Format |
 |---|---|---|---|---|---|
@@ -356,10 +367,12 @@ This level is built on five textbooks, each written differently: a restructured 
 | 平狄克·微观经济学 | 9th ed. | 19 chapters + book-end appendix "Basics of Regression" | **Complete** | 272 | Markdown |
 | 内契巴·中级微观经济学 | Renmin University Press 2016, two volumes, 1219 pp. | 6 parts, 30 chapters + part openers/preface | **Complete** (139 batches) | 284 | Markdown |
 | 欧瑞秋、王则柯·图解微观经济学 | Revised ed. | 15 chapters, 106 sections + main references (index omitted) | **Complete**, chapters pending review | 321 | Markdown |
-| 尼科尔森·微观经济理论（教材册） | 12th ed., Chinese translation | 8 parts, 19 chapters + answers and glossary | **Complete** (170 batches) | 153 | Markdown |
+| 尼科尔森·微观经济理论（教材册，中文译本） | 12th ed., Chinese translation | 8 parts, 19 chapters + answers and glossary | **Complete** (170 batches) | 153 | Markdown |
 | 尼科尔森·章节题库 | Companion question bank of the same edition, 206 pp. | 21 chapters | **Complete** (29 batches) | 72 | Markdown |
 | 钟根元·学习指南（甲册） | 4th ed., 251 pp. | Preface + 36 chapters + afterword | **Complete** (39 batches), pending review | 115 | Markdown |
 | 钟根元·练习题详解（乙册） | Companion of the same edition, 229 pp. | 37 chapters | **Complete** (39 batches), pending review | 90 | Markdown |
+| Varian·Intermediate Microeconomics (English original) | 9th ed., W. W. Norton, 825 pp. | 38 chapters + 19 chapter-end appendices + math appendix | **Complete** (86 batches) | 276 | Markdown |
+| Nicholson·Microeconomic Theory (English original) | 12th ed., Cengage 2017, 786 pp. | 8 parts, 19 chapters + part openers + glossary | **Complete** (89 batches, figures/tables reviewed) | 178 | Markdown |
 
 Varian rearranges the order of intermediate micro knowledge in 38 short chapters, starting with demand, supply, and markets, then moving to strategy, monopoly, and information; almost every chapter carries a chapter-end appendix, suited to reading "why the model is set up this way". Pindyck has fewer but larger chapters, with dense cases, news readings, and charts; its 272 figures are the most at this level, suited to reverse-engineering models from real situations. Nechyba is a two-volume book whose title states its method: intuitive explanation runs alongside mathematical derivation; 30 chapters in 6 parts, noticeably longer and more derivation-heavy than Varian and Pindyck, serving as a bridge between intermediate and advanced.
 
@@ -369,8 +382,8 @@ The Ou Qiuqiu book is a Chinese diagram-based textbook: 15 chapters, 106 section
 
 | Volume | Source | Structure | Status | Figures | Format |
 |---|---|---|---|---|---|
-| 杰里、瑞尼·高级微观经济理论 | 3rd ed., Jehle & Reny, Pearson 2011; Renmin University Press 2012 Chinese edition | Three parts, 9 chapters + math appendices A1/A2 + hints and answers + translator's afterword | **In progress** (chs. 1–6 done, ch. 7 partial, chs. 8–9 not scanned) | 72 | Markdown |
-| 克雷普斯·高级微观经济学：选择与竞争性市场 | David M. Kreps, Princeton 2013; Renmin University Press 2017 Chinese edition | Preface + 16 chapters + appendices 1–8 + references | **In progress** (preface + chs. 1–9 done, chs. 10–16 not scanned) | 24 | Markdown |
+| 杰里、瑞尼·高级微观经济理论 | 3rd ed., Jehle & Reny, Pearson 2011; Renmin University Press 2012 Chinese edition | Three parts, 9 chapters + math appendices A1/A2 + hints and answers + translator's afterword | **Complete** (77 batches) | 196 | Markdown |
+| 克雷普斯·高级微观经济学：选择与竞争性市场 | David M. Kreps, Princeton 2013; Renmin University Press 2017 Chinese edition | Preface + 16 chapters + appendices 1–8 + references | **Complete** | 46 | Markdown |
 | MWG·Microeconomic Theory (textbook) | Mas-Colell, Whinston & Green, Oxford University Press | 5 parts, 23 chapters + math appendices (M.A–M.N) | **Complete** | 434 | Markdown |
 | MWG·Solutions Manual | eds. Hara, Segal, Tadelis | 23 chapters, 714 problems (229 batches) | **Complete**, pending batch-by-batch review | 180 | Markdown |
 
@@ -384,16 +397,16 @@ The same set as microeconomics: Gao Hongye 8th and 4th editions and the Ma Gongc
 
 | Volume | Source | Structure | Status | Figures | Format |
 |---|---|---|---|---|---|
-| 高鸿业·西方经济学（宏观部分） | 8th ed. | 11 chapters (chs. 12–22) + front matter | **Complete** | 142 | Markdown |
-| 高鸿业·西方经济学（宏观部分） | 4th ed. | 12 chapters (chs. 12–23) + appendices 1–3 | **Complete** (closed 2026-11-30) | 118 | Markdown |
+| 高鸿业·西方经济学（宏观部分） | 8th ed. | 11 chapters (chs. 12–22) + front matter | **Complete** | 174 | Markdown |
+| 高鸿业·西方经济学（宏观部分） | 4th ed. | 12 chapters (chs. 12–23) + appendices 1–3 | **Complete** (closed 2026-11-30) | 129 | Markdown |
 | 马工程·西方经济学（宏观） | 2nd ed., lower volume 326 pp. + companion *Exercises and Solutions* 260 pp. | Lower part 8 chapters (chs. 9–16) + reading references / name concordance / glossary / afterword; solutions in three parts | **Complete** (lower volume all chapters + macro section of exercises, 19 batches) | 129 | Markdown |
 | 张顺·宏观经济学习题集 | 3rd ed., companion to Gao Hongye 8th ed. | 11 chapters × 3 parts | **Complete** | 65 | Markdown + LaTeX |
 | 尹伯成·宏观习题指南（单选详解） | 7th ed. (Shengcai) | 12 units + front matter, 342 multiple-choice questions | **Complete** | 6 | Markdown |
 | 尹伯成·宏观习题指南 | 9th ed. | 11 units · 44 sections | **Complete** | 51 | Markdown |
-| 可乐·基础通关 1000 题（题目册·宏观） | 99-page scan | Preface + chs. 12–21 (10 chapters) | **Complete** (31 batches, printed pp. 1–94) | 10 | Markdown |
-| 可乐·基础通关 1000 题（解析册·宏观） | 225-page scan | Point analysis for chs. 12–21, matched to the question book item by item | **Complete** (32 batches, printed pp. 1–223) | 91 | Markdown |
-| 可乐·考研强化 220 题（题目册·宏观篇） | 139 pp. total; this book printed pp. 72–136 | Part opener + Topics 1–6 + exam index | **Complete** (8 batches) | 30 | Markdown |
-| 可乐·考研强化 220 题（解析册·宏观篇） | 300 pp. total; this book printed pp. 150–295 | Part opener + Topics 1–6 (points 1–24 + extra questions) | **Complete** (15 batches) | 76 | Markdown |
+| 可乐·基础通关 1000 题（题目册·宏观） | 99-page scan | Preface + chs. 12–21 (10 chapters) | **Complete** (31 batches, printed pp. 1–94) | 12 | Markdown |
+| 可乐·基础通关 1000 题（解析册·宏观） | 225-page scan | Point analysis for chs. 12–21, matched to the question book item by item | **Complete** (32 batches, printed pp. 1–223) | 94 | Markdown |
+| 可乐·考研强化 220 题（题目册·宏观篇） | 139 pp. total; this book printed pp. 72–136 | Part opener + Topics 1–6 + exam index | **Complete** (8 batches) | 54 | Markdown |
+| 可乐·考研强化 220 题（解析册·宏观篇） | 300 pp. total; this book printed pp. 150–295 | Part opener + Topics 1–6 (points 1–24 + extra questions) | **Complete** (15 batches) | 82 | Markdown |
 | 郑炳·必刷题库 500 题（宏观分册） | 128 pp. total; this book PDF p67–p127 (printed 63–123) | 10 lectures, 248 multiple-choice questions | **Complete** (11 batches, closed 2026-12-11) | 4 | Markdown |
 
 The closing units of the Ma Gongcheng macro book deserve separate mention: besides its 8 body chapters, the lower volume appends 44 reading references, a 129-entry translated-name concordance, a 521-entry Chinese-English glossary of key terms, and afterwords to both editions. This is reference material, but it was still transcribed item by item here—unlike Dornbusch, where the glossary was omitted—because Ma Gongcheng's glossary carries a full Chinese-English pairing and is itself usable as a translation tool.
@@ -406,15 +419,20 @@ The Zheng Bing macro book shares the same base as its micro counterpart, continu
 
 ### Intermediate: upper-division undergraduate and core exam material
 
-The five volumes here (Mankiw 10th ed. in both Chinese translation and English original) represent respectively a mainstream European/American textbook, a case-based textbook, a diagram-based Chinese textbook, and a domestic topic-based textbook.
+The several volumes here (Mankiw 10th ed. in both Chinese translation and English original) represent respectively a mainstream European/American textbook, a case-based textbook, a diagram-based Chinese textbook, and a domestic topic-based textbook; the Williamson and Barro Chinese translations and their companion exercises and question banks are also included.
 
 | Volume | Source | Structure | Status | Figures | Format |
 |---|---|---|---|---|---|
 | 多恩布什·宏观经济学 | 12th ed. | 24 chapters | **Complete** (glossary and index omitted by convention) | 190 | Markdown |
 | 曼昆·宏观经济学（中文译本） | 10th ed., translated by Lu Yuanzhu, Renmin University Press | 5 parts, 19 chapters + epilogue | **Complete** (glossary and translator's afterword omitted by convention) | 171 | Markdown |
-| N. Gregory Mankiw, *Macroeconomics*, 10th ed. (English original) | 719-page native electronic version | 5 parts, 19 chapters | **In progress** (front matter + chs. 1–10 recorded, ch. 11 in progress, chs. 12–19 not scanned) | 115 | Markdown |
+| N. Gregory Mankiw, *Macroeconomics*, 10th ed. (English original) | 719-page native electronic version | 5 parts, 19 chapters | **Complete** | 165 | Markdown |
 | 徐现祥·图解宏观经济学 | Revised ed., 402-page scan | 4 parts, 10 chapters, 50 sections + 54 references | **Complete** | 268 | Markdown |
 | 张延·中级宏观经济学 | Peking University Press, 2010 1st ed., 432 pp. | 4 parts, 9 chapters + general preface/preface/afterword | **Complete** | 198 | Markdown |
+| 威廉森·宏观经济学（教材正文） | 5th ed., Chinese translation | 7 parts, 18 chapters + math appendix + symbol list | **Complete** | 294 | Markdown |
+| 威廉森·习题与解答 | Companion of the same edition, 18 chapters | 18 chapters of solutions | **Complete** (60 batches) | 519 | Markdown |
+| 威廉森·配套题库 | Companion of the same edition, selected past papers + 18 chapters | 18 chapters + selected past papers | **Complete** | 127 | Markdown |
+| 巴罗·中级宏观经济学（教材正文） | 5th ed., Chinese translation | 16 chapters + front matter + glossary | **Complete** | 161 | Markdown |
+| 巴罗·习题与解答 | Companion of the same edition, seven parts, 18 chapters | 18 chapters of solutions | **Complete** | 76 | Markdown |
 
 Dornbusch proceeds linearly through 24 chapters, from national income accounting to the open economy and growth, with the scheme closest to the teaching order of European/American intermediate courses, suited to a systematic read-through. Mankiw compresses the material into 5 parts and 19 chapters, relying on cases, news readings, and "six chapter-end blocks" (quick quiz, chapter summary, key concepts, review questions, problems and applications, answers) to stay readable; per-chapter information density is lower than Dornbusch's but it suits self-study better. Xu Xianxiang is a diagram-based textbook in a Chinese setting: 10 chapters, 50 sections, 268 figures, explaining mechanisms through graphics and local cases, suited as a companion to Dornbusch. Zhang Yan is a Peking University intermediate textbook: 4 parts, 9 chapters, a tighter structure emphasizing domestic macro performance and policy discussion, suited to filling in Chinese terminology during exam review.
 
@@ -424,9 +442,9 @@ Dornbusch proceeds linearly through 24 chapters, from national income accounting
 |---|---|---|---|---|---|
 | David Romer, *Advanced Macroeconomics* (textbook) | 5th ed., English original | 13 chapters, 111 sections + Problems + References | **Complete** (127 batches) | 109 | Markdown |
 | David Romer, *Advanced Macroeconomics* (Solutions Manual) | 5th-edition companion | 13 chapters, 210 problems (58 batches) | **Complete**, pending batch-by-batch review | 122 | Markdown |
-| Ljungqvist–Sargent·Recursive Macroeconomic Theory | 4th ed., MIT Press 2018, English original | 7 parts, 31 chapters + appendices A–B | **In progress** (Parts I–II done, Part III 14/23, Parts IV–V not started) | 51 | Markdown |
+| Ljungqvist–Sargent·Recursive Macroeconomic Theory | 4th ed., MIT Press 2018, English original | 7 parts, 31 chapters + appendices A–B | **Complete** | 131 | Markdown |
 
-Romer 5th ed. is the standard graduate macroeconomics reference, organized as three blocks—growth, fluctuations, policy—with dense body derivation and a very large reference list. The textbook and solutions manual are kept as two volumes: the textbook holds 13 body chapters, Problems, and References; the manual collects solutions by chapter, and problems with no solution in the manual are marked among the 13 chapters' 210 problems. Terminology differences between the English original and the Chinese translation are registered item by item in `errata.md`. Ljungqvist & Sargent 4th ed. restates macro theory with recursive methods (dynamic programming, recursive contracts, Bewley models): 7 parts, 31 chapters, the standard graduate-level reference for recursive macroeconomics, currently transcribed in batches.
+Romer 5th ed. is the standard graduate macroeconomics reference, organized as three blocks—growth, fluctuations, policy—with dense body derivation and a very large reference list. The textbook and solutions manual are kept as two volumes: the textbook holds 13 body chapters, Problems, and References; the manual collects solutions by chapter, and problems with no solution in the manual are marked among the 13 chapters' 210 problems. Terminology differences between the English original and the Chinese translation are registered item by item in `errata.md`. Ljungqvist & Sargent 4th ed. restates macro theory with recursive methods (dynamic programming, recursive contracts, Bewley models): 7 parts, 31 chapters, the standard graduate-level reference for recursive macroeconomics.
 
 ## Past exams
 
@@ -443,13 +461,13 @@ The past exams serve a calibration role in this repository—checking whether ea
 
 ## Statistics and conventions
 
-- **Volumes**: 46 (24 microeconomics, 20 macroeconomics, 2 exam sets);
-- **Body Markdown**: 778 files under `markdown/` (including part openers, prefaces, answers, references, and glossaries; excluding per-volume READMEs, `agent.md`, `errata`, appendix maintenance docs);
-- **Figures**: 5,292 (5,290 PNG, 2 JPG);
+- **Volumes**: 52 (26 microeconomics, 24 macroeconomics, 2 exam sets);
+- **Body Markdown**: 1,047 files under `markdown/` (including part openers, prefaces, answers, references, and glossaries; excluding per-volume READMEs, `agent.md`, `errata`, appendix maintenance docs);
+- **Figures**: 7,286 (7,284 PNG, 2 JPG);
 - **LaTeX**: 26 `.tex` files, only the two Zhang Shun exercise books;
 - **Original exam PDFs**: 1 (exam volume).
 
-Status uses three labels only: **Complete**, **In progress** (with the chapter/section noted), **Not scanned**. Four volumes are in progress: Jehle & Reny 3rd ed. (chs. 1–6 done, ch. 7 partial), Kreps (preface + chs. 1–9 done), Ljungqvist–Sargent 4th ed. (Parts I–II done, Part III in progress), Mankiw English-original 10th ed. (chs. 1–10 recorded, ch. 11 in progress). All other volumes' body text is Complete; among them, the Ou Qiuqiu and Zhong Genyuan books, the two Romer books, and the MWG solutions manual are additionally marked pending review. The four Kele books, the Yanshi Yiyou exam book, and the two Zheng Bing books have finished transcription but not yet had a review status marked; that will be added after review—this reflects manual batch-by-batch review progress, not a scanning gap. The judgment basis is the chapter-level progress table in each volume's README; this page is a summary only and does not maintain section-level status separately. Statistics are as of 2026-12-23.
+Status uses three labels only: **Complete**, **In progress** (with the chapter/section noted), **Not scanned**. All volumes' body text is now Complete; there are no in-batch transcribed volumes in the registry. Among them, the Ou Qiuqiu and Zhong Genyuan books, the two Romer books, and the MWG solutions manual are additionally marked pending review. The four Kele books, the Yanshi Yiyou exam book, and the two Zheng Bing books have finished transcription but not yet had a review status marked; that will be added after review—this reflects manual batch-by-batch review progress, not a scanning gap. The judgment basis is the chapter-level progress table in each volume's README; this page is a summary only and does not maintain section-level status separately. Statistics are as of 2026-12-29.
 
 ## Directory structure
 
@@ -458,18 +476,21 @@ scan-of-economics-textbooks/
 ├─ 中文教材/
 │  ├─ 微观经济学/
 │  │  ├─ 初级微观经济学/        # Gao Hongye 08, Gao Hongye 04, Ma Gongcheng 02 (vol.1 + exercises), Zhang Shun 03, Yin Bocheng 07 MC, Yin Bocheng 09, Kele 1000 (questions + solutions), Kele 220 (questions + solutions), Zheng Bing 500 (micro)
-│  │  ├─ 中级微观经济学/        # Varian 09, Pindyck 09, Nechyba, Ou Qiuqiu, Nicholson 12 (textbook + bank), Zhong Genyuan 04 (guide + solutions)
+│  │  ├─ 中级微观经济学/        # Varian 09, Pindyck 09, Nechyba, Ou Qiuqiu, Nicholson 12 (textbook + bank), Zhong Genyuan 04 (guide + solutions), Varian 9 English, Nicholson 12 English
 │  │  └─ 高级微观经济学/        # Jehle & Reny 03, Kreps
 │  └─ 宏观经济学/
 │     ├─ 初级宏观经济学/        # Gao Hongye 08, Gao Hongye 04, Ma Gongcheng 02 (vol.2 + exercises), Zhang Shun 03, Yin Bocheng 07 MC, Yin Bocheng 09, Kele 1000 (questions + solutions), Kele 220 (questions + solutions), Zheng Bing 500 (macro)
-│     └─ 中级宏观经济学/        # Dornbusch 12, Mankiw 10 (Chinese translation + English original), Xu Xianxiang, Zhang Yan
+│     └─ 中级宏观经济学/        # Dornbusch 12, Mankiw 10 (Chinese translation + English original), Xu Xianxiang, Zhang Yan, Williamson 05 (textbook + solutions + bank), Barro 05 (textbook + solutions)
 ├─ English_Textbooks/Macroeconomics/Intermediate_Macroeconomics/
-│  └─ Mankiw-Macroeconomics_10th/                   # Mankiw 10th ed. English original: 5 parts, 19 chapters (in progress)
+│  └─ Mankiw-Macroeconomics_10th/                   # Mankiw 10th ed. English original: 5 parts, 19 chapters
 ├─ English_Textbooks/Macroeconomics/Advanced_Macroeconomics/
 │  ├─ Romer-Advanced_Macroeconomics_5th/            # Book-level (README for the two volumes)
 │  │  ├─ Textbook_Advanced_Macroeconomics/          # Textbook: 13 chapters, 111 sections + Problems + References
 │  │  └─ Solutions_Manual_Advanced_Macroeconomics/  # Solutions: 13 chapters, 210 problems + problem index
-│  └─ Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/  # 4th ed. English original: 7 parts, 31 chapters + appendices A–B (in progress)
+│  └─ Ljungqvist_Sargent-Recursive_Macroeconomic_Theory_4th/  # 4th ed. English original: 7 parts, 31 chapters + appendices A–B
+├─ English_Textbooks/Microeconomics/Intermediate_Microeconomics/
+│  ├─ Varian-Intermediate_Microeconomics_9th/       # Varian 9th ed. English original: 38 chapters + chapter-end appendices + math appendix
+│  └─ Nicholson-Microeconomic_Theory_12th/         # Nicholson 12th ed. English original: 8 parts, 19 chapters + glossary
 ├─ English_Textbooks/Microeconomics/Advanced_Microeconomics/
 │  └─ MWG-Microeconomic_Theory/ # Book-level (README for textbook + solutions manual)
 │     ├─ Textbook_Microeconomic_Theory/          # Textbook: 5 parts, 23 chapters + math appendix
@@ -480,9 +501,9 @@ scan-of-economics-textbooks/
 ├─ .gitattributes   .gitignore   README.md
 ```
 
-There are currently 10 book-level directories: the two English books (Romer, MWG) under `English_Textbooks/`, and eight Chinese books under `中文教材/`—Nicholson, Zhong Genyuan, Ma Gongcheng micro, Ma Gongcheng macro, Kele 1000 micro/macro, Kele 220 micro/macro (Ma Gongcheng see the note below). These directories hold only the sub-book READMEs and entry links for the two volumes, no body text.
+There are currently 12 book-level directories: the two English books (Romer, MWG) under `English_Textbooks/`, and ten Chinese books under `中文教材/`—Nicholson, Zhong Genyuan, Ma Gongcheng micro, Ma Gongcheng macro, Kele 1000 micro/macro, Kele 220 micro/macro, Williamson, Barro (Ma Gongcheng see the note below). These directories hold only the sub-book READMEs and entry links for the volumes, no body text.
 
-Every book split into two volumes follows a three-layer layout: the book-level directory holds the README and links; each sub-book directory carries its own `markdown/`, `images/`, and book-level maintenance docs, not shared across volumes. Ma Gongcheng splits into "vol. 1 / exercises and solutions" and "vol. 2 / exercises and solutions"; Nicholson into "textbook / chapter bank"; Zhong Genyuan into "study guide / exercise solutions"; the two English books Romer and MWG into "textbook / solutions manual"; the Kele 1000 and 220 into "question book / solutions book", with the 220 further split by subject into micro and macro parts, each keeping its own record. The Zheng Bing 500 splits by subject: the two sub-books sit directly under introductory micro and introductory macro, with no separate book-level directory; the two READMEs refer to each other.
+Every book split into multiple volumes follows a three-layer layout: the book-level directory holds the README and links; each sub-book directory carries its own `markdown/`, `images/`, and book-level maintenance docs, not shared across volumes. Ma Gongcheng splits into "vol. 1 / exercises and solutions" and "vol. 2 / exercises and solutions"; Nicholson into "textbook / chapter bank"; Zhong Genyuan into "study guide / exercise solutions"; the two English books Romer and MWG into "textbook / solutions manual"; the Kele 1000 and 220 into "question book / solutions book", with the 220 further split by subject into micro and macro parts, each keeping its own record. Williamson splits into "textbook body / solutions / companion question bank" (three volumes); Barro into "textbook body / solutions". The Zheng Bing 500 splits by subject: the two sub-books sit directly under introductory micro and introductory macro, with no separate book-level directory; the two READMEs refer to each other.
 
 Each volume's directory contains, as needed:
 
@@ -504,7 +525,7 @@ Other book-level maintenance docs:
 - `errata.md` — ledger of suspected misprints kept as printed;
 - `appendix-batches.md` / `appendix-page-map.md` / `appendix-changelog.md` — batches, page mapping, and change log.
 
-40 volumes now follow the new layout (`README.md` + `agent.md` + `errata.md`, plus `appendix-*` when needed); the 10 book-level directories hold only one `README.md` (book-level ledger), no `agent.md`. The old `scan-plan.md` / `扫描计划.md` have been moved into each book's `agent.md`, and the misprint table split into `errata.md`; the old wording survives only as a historical note in each book's changelog. A few early books still keep `CONVENTIONS.md` (an old-spec copy, historical reference only; when in conflict, the skill prevails). Book-level maintenance docs are committed together with the corresponding product (since 2026-12-02 they no longer require a separate commit).
+52 volumes now follow the new layout (`README.md` + `agent.md` + `errata.md`, plus `appendix-*` when needed); the 12 book-level directories hold only one `README.md` (book-level ledger), no `agent.md`. The old `scan-plan.md` / `扫描计划.md` have been moved into each book's `agent.md`, and the misprint table split into `errata.md`; the old wording survives only as a historical note in each book's changelog. A few early books still keep `CONVENTIONS.md` (an old-spec copy, historical reference only; when in conflict, the skill prevails). Book-level maintenance docs are committed together with the corresponding product (since 2026-12-02 they no longer require a separate commit).
 
 ## File naming
 
@@ -547,7 +568,7 @@ xelatex main.tex        # second pass to generate TOC page numbers
 
 ## Backlog
 
-No scannable body pages remain: the 40 volumes' body text, part openers, prefaces, answers, and back matter are all recorded. What remains is review and finishing work:
+No scannable body pages remain: the 52 volumes' body text, part openers, prefaces, answers, and back matter are all recorded. What remains is review and finishing work:
 
 - **Manual batch-by-batch review (largest current gap)**: Ou Qiuqiu (106 sections, 321 figures), Zhong Genyuan books A and B (39 batches each), Romer textbook (127 batches), Romer manual (58 batches), MWG manual (229 batches, 714 problems), Kele 1000 four books (questions 33+31, solutions 31+32), Kele 220 four books (questions 9+8, solutions 12+15), and the Yanshi Yiyou exam book (16 batches, 32 files) are transcribed but not yet batch-reviewed. The four Kele books and the Yanshi Yiyou exam book READMEs are not yet marked pending review; that will be added after review, and all other volumes are marked pending review. Review follows each book's `agent.md` batch table against the PDF; suspected misprints in `errata.md` are judged one by one as correction or keep-as-printed.
 - **Yanshi Yiyou exam book**: all 16 years recorded; the in-book note flags that some years' answer-section start pages were scheduled by estimate; review must align answer start pages with printed page numbers year by year. The 2023 book uses the Yike 46-page edition; p1 "写在前面" and handwritten annotations are omitted by convention.
@@ -564,6 +585,7 @@ No scannable body pages remain: the 40 volumes' body text, part openers, preface
 
 ## Change log
 
+- **2026-12-29**: Jehle & Reny, Kreps, Ljungqvist–Sargent, and the Mankiw English original moved from "in progress" to "Complete"; added the Williamson 5th edition (textbook body + solutions + companion question bank, three volumes) and the Barro 5th edition (textbook body + solutions, two volumes), two Chinese intermediate-macro sets, plus the English originals Varian *Intermediate Microeconomics* 9th ed. and Nicholson *Microeconomic Theory* 12th ed. Volumes refreshed from 46 to **52** (26 micro, 24 macro, 2 exams); 1,047 body Markdown files, 7,286 figures (7,284 PNG, 2 JPG); per-volume figure counts re-verified against the filesystem; book-level directories grew from 10 to 12.
 - **2026-12-23**: migrated to the new repository and added four new volume ledgers—Jehle & Reny *Advanced Microeconomic Theory* 3rd ed., Kreps *Advanced Microeconomics* (two Chinese advanced-micro books, in progress), Ljungqvist & Sargent *Recursive Macroeconomic Theory* 4th ed. (English advanced macro, in progress), and Mankiw *Macroeconomics* 10th ed. English original (intermediate macro, in progress); the original Mankiw 10th-edition entry is marked as the Chinese translation. Volumes refreshed from 43 to **46** (24 micro, 20 macro, 2 exams); 778 body Markdown files, 5,292 figures (5,290 PNG, 2 JPG); Kreps status changed from "not scanned/planned" to "in progress" (preface + chs. 1–9 done).
 - **2026-12-09**: added the two Kele economics sets, four books each—"Basic 1000 Questions" micro/macro and "Intensive 220 Questions" micro/macro—each split into "question book + solutions book", 8 sub-book levels in total; added UIBE 815 exams 2008–2023 (Yanshi Yiyou edition, 16 batches, 32 files). Volumes grew from 31 to **40** (21 micro, 17 macro, 2 exams); book-level directories from 6 to 10; statistics refreshed to 703 body Markdown files and 5,025 figures (5,023 PNG, 2 JPG). Two old accounts were corrected: exercise books described as "three books" now cover Zhang Shun, Yin Bocheng, and the two Kele tracks; the formula convention changed from "uniformly three-line" to "single-line `$$…\tag{}$$` primary, early volumes keep three-line".
 - **2026-12-05**: after the directory reorganization (`英文教材/` → `English_Textbooks/`; MWG and Romer each split into "textbook / solutions manual"), the root README was fully refreshed: added Gao Hongye micro/macro 4th eds., Ou Qiuqiu diagram micro, Nicholson (textbook + bank), Zhong Genyuan (guide + solutions), Romer (textbook + manual), MWG manual; volumes grew from 19 to **31**; advanced macro changed from "not included" to the two Romer books; statistics refreshed to 595 body Markdown files and 4,472 figures; the backlog now centers on "manual batch-by-batch review".
