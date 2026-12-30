@@ -424,55 +424,79 @@ In the chapters that follow, we refine our understanding of this model and our a
 
 ## QUICK QUIZ
 
-1. In a typical recession, consumption ______. Investment moves in the same direction but proportionately ______.
-   a. rises, more
-   b. rises, less
-   c. falls, more
-   d. falls, less
+1\. In a typical recession, consumption ______. Investment moves in the same direction but proportionately ______.
 
-2. Which of the following changes would contribute to a decline in the index of leading indicators, suggesting that a recession is more likely?
-   a. a rise in stock prices
-   b. a rise in building permits
-   c. a decline in initial claims for unemployment insurance
-   d. a decline in the slope of the yield curve
+a. rises, more
 
-3. If a computer glitch at credit card companies makes stores start accepting only cash payments, the demand for money will ______. If the money supply is held constant, the aggregate demand curve will shift to the ______.
-   a. increase, right
-   b. increase, left
-   c. decrease, right
-   d. decrease, left
+b. rises, less
 
-4. An expansion in aggregate demand increases ______ in the short run. In the long run, however, it increases only the ______.
-   a. real GDP, price level
-   b. real GDP, velocity of money
-   c. the unemployment rate, price level
-   d. the unemployment rate, velocity of money
+c. falls, more
 
-5. Stagflation—lower output and higher prices—is caused by
-   a. an expansion in aggregate demand.
-   b. a contraction in aggregate demand.
-   c. a favorable shock to aggregate supply.
-   d. an adverse shock to aggregate supply.
+d. falls, less
 
-6. If the Fed responds to an adverse supply shock by expanding the money supply, it will
-   a. stabilize aggregate demand at its previous level.
-   b. make the resulting recession deeper than it otherwise would be.
-   c. keep the economy closer to its natural levels of output and employment.
-   d. allow the price level to return to the level that prevailed before the shock.
+2\. Which of the following changes would contribute to a decline in the index of leading indicators, suggesting that a recession is more likely?
+
+a. a rise in stock prices
+
+b. a rise in building permits
+
+c. a decline in initial claims for unemployment insurance
+
+d. a decline in the slope of the yield curve
+
+3\. If a computer glitch at credit card companies makes stores start accepting only cash payments, the demand for money will ______. If the money supply is held constant, the aggregate demand curve will shift to the ______.
+
+a. increase, right
+
+b. increase, left
+
+c. decrease, right
+
+d. decrease, left
+
+4\. An expansion in aggregate demand increases ______ in the short run. In the long run, however, it increases only the ______.
+
+a. real GDP, price level
+
+b. real GDP, velocity of money
+
+c. the unemployment rate, price level
+
+d. the unemployment rate, velocity of money
+
+5\. Stagflation—lower output and higher prices—is caused by
+
+a. an expansion in aggregate demand.
+
+b. a contraction in aggregate demand.
+
+c. a favorable shock to aggregate supply.
+
+d. an adverse shock to aggregate supply.
+
+6\. If the Fed responds to an adverse supply shock by expanding the money supply, it will
+
+a. stabilize aggregate demand at its previous level.
+
+b. make the resulting recession deeper than it otherwise would be.
+
+c. keep the economy closer to its natural levels of output and employment.
+
+d. allow the price level to return to the level that prevailed before the shock.
 
 ## SUMMARY
 
-1. Economies experience short-run fluctuations in economic activity, measured most broadly by real GDP. These fluctuations are associated with movement in many macroeconomic variables. In particular, when GDP growth declines, consumption growth falls (typically by a smaller amount), investment growth falls (typically by a larger amount), and unemployment rises. Although economists look at various leading indicators to forecast movements in the economy, these short-run fluctuations are largely unpredictable.
+1\. Economies experience short-run fluctuations in economic activity, measured most broadly by real GDP. These fluctuations are associated with movement in many macroeconomic variables. In particular, when GDP growth declines, consumption growth falls (typically by a smaller amount), investment growth falls (typically by a larger amount), and unemployment rises. Although economists look at various leading indicators to forecast movements in the economy, these short-run fluctuations are largely unpredictable.
 
-2. The crucial difference between how the economy works in the long run and how it works in the short run is that prices are flexible in the long run but sticky in the short run. The model of aggregate supply and aggregate demand provides a framework to analyze economic fluctuations and see how the impact of policies and events varies over different time horizons.
+2\. The crucial difference between how the economy works in the long run and how it works in the short run is that prices are flexible in the long run but sticky in the short run. The model of aggregate supply and aggregate demand provides a framework to analyze economic fluctuations and see how the impact of policies and events varies over different time horizons.
 
-3. The aggregate demand curve slopes downward. It tells us that the lower the price level, the greater the aggregate quantity of goods and services demanded.
+3\. The aggregate demand curve slopes downward. It tells us that the lower the price level, the greater the aggregate quantity of goods and services demanded.
 
-4. In the long run, the aggregate supply curve is vertical because output is determined by the amounts of capital and labor and by the available technology but not by the level of prices. Therefore, shifts in aggregate demand affect the price level but not output or employment.
+4\. In the long run, the aggregate supply curve is vertical because output is determined by the amounts of capital and labor and by the available technology but not by the level of prices. Therefore, shifts in aggregate demand affect the price level but not output or employment.
 
-5. In the short run, the aggregate supply curve is horizontal because wages and prices are sticky at predetermined levels. Therefore, shifts in aggregate demand affect output and employment.
+5\. In the short run, the aggregate supply curve is horizontal because wages and prices are sticky at predetermined levels. Therefore, shifts in aggregate demand affect output and employment.
 
-6. Shocks to aggregate demand and aggregate supply cause economic fluctuations. Because the Fed can shift the aggregate demand curve, it can attempt to offset these shocks to maintain output and employment at their natural levels.
+6\. Shocks to aggregate demand and aggregate supply cause economic fluctuations. Because the Fed can shift the aggregate demand curve, it can attempt to offset these shocks to maintain output and employment at their natural levels.
 
 ## KEY CONCEPTS
 
@@ -483,36 +507,47 @@ In the chapters that follow, we refine our understanding of this model and our a
 
 ## QUESTIONS FOR REVIEW
 
-1. When real GDP declines during a recession, what typically happens to consumption, investment, and the unemployment rate?
+1\. When real GDP declines during a recession, what typically happens to consumption, investment, and the unemployment rate?
 
-2. Give an example of a price that is sticky in the short run but flexible in the long run.
+2\. Give an example of a price that is sticky in the short run but flexible in the long run.
 
-3. Why does the aggregate demand curve slope downward?
+3\. Why does the aggregate demand curve slope downward?
 
-4. Explain the impact of an increase in the money supply in the short run and in the long run.
+4\. Explain the impact of an increase in the money supply in the short run and in the long run.
 
-5. Why is it easier for the Fed to deal with demand shocks than with supply shocks?
+5\. Why is it easier for the Fed to deal with demand shocks than with supply shocks?
 
 ## PROBLEMS AND APPLICATIONS
 
-1. An economy begins in long-run equilibrium, and then a change in government regulations allows banks to start paying interest on checking accounts. Recall that the money stock is the sum of currency and demand deposits, including checking accounts, so this regulatory change makes holding money more attractive.
-   a. How does this change affect the demand for money?
-   b. What happens to the velocity of money?
-   c. If the Fed keeps the money supply constant, what will happen to output and prices in the short run and in the long run?
-   d. If the goal of the Fed is to stabilize the price level, should the Fed keep the money supply constant in response to this regulatory change? If not, what should it do? Why?
-   e. If the goal of the Fed is to stabilize output, how would your answer to part (d) change?
+1\. An economy begins in long-run equilibrium, and then a change in government regulations allows banks to start paying interest on checking accounts. Recall that the money stock is the sum of currency and demand deposits, including checking accounts, so this regulatory change makes holding money more attractive.
 
-2. Suppose the Fed reduces the money supply by 5 percent. Assume the velocity of money is constant.
-   a. What happens to the aggregate demand curve?
-   b. What happens to output and the price level in the short run and in the long run? Give a precise numerical answer.
-   c. In light of your answer to part (b), what happens to unemployment in the short run and in the long run according to Okun's law? Again, give a precise numerical answer.
-   d. In what direction does the real interest rate move in the short run and in the long run? (Hint: Use the model of the real interest rate in Chapter 3 to see what happens when output changes.)
+a. How does this change affect the demand for money?
 
-3. Let's examine how the goals of the Fed influence its response to shocks. Suppose that in scenario A the Fed cares only about keeping the price level stable and in scenario B the Fed cares only about keeping output and employment at their natural levels. Explain how in each scenario the Fed would respond to the following.
-   a. An exogenous decrease in the velocity of money.
-   b. An exogenous increase in the price of oil.
+b. What happens to the velocity of money?
 
-4. The official arbiter of when recessions begin and end is the National Bureau of Economic Research, a nonprofit economics research group. Go to the NBER's website ([http://www.nber.org](http://www.nber.org)) and find the latest turning point in the business cycle. When did it occur? Was this a switch from expansion to contraction or the other way around? List all the recessions (contractions) that have occurred during your lifetime and the dates when they began and ended.
+c. If the Fed keeps the money supply constant, what will happen to output and prices in the short run and in the long run?
+
+d. If the goal of the Fed is to stabilize the price level, should the Fed keep the money supply constant in response to this regulatory change? If not, what should it do? Why?
+
+e. If the goal of the Fed is to stabilize output, how would your answer to part (d) change?
+
+2\. Suppose the Fed reduces the money supply by 5 percent. Assume the velocity of money is constant.
+
+a. What happens to the aggregate demand curve?
+
+b. What happens to output and the price level in the short run and in the long run? Give a precise numerical answer.
+
+c. In light of your answer to part (b), what happens to unemployment in the short run and in the long run according to Okun's law? Again, give a precise numerical answer.
+
+d. In what direction does the real interest rate move in the short run and in the long run? (Hint: Use the model of the real interest rate in Chapter 3 to see what happens when output changes.)
+
+3\. Let's examine how the goals of the Fed influence its response to shocks. Suppose that in scenario A the Fed cares only about keeping the price level stable and in scenario B the Fed cares only about keeping output and employment at their natural levels. Explain how in each scenario the Fed would respond to the following.
+
+a. An exogenous decrease in the velocity of money.
+
+b. An exogenous increase in the price of oil.
+
+4\. The official arbiter of when recessions begin and end is the National Bureau of Economic Research, a nonprofit economics research group. Go to the NBER's website ([http://www.nber.org](http://www.nber.org)) and find the latest turning point in the business cycle. When did it occur? Was this a switch from expansion to contraction or the other way around? List all the recessions (contractions) that have occurred during your lifetime and the dates when they began and ended.
 
 > For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 

@@ -569,61 +569,79 @@ Consider, for example, a reduction in national saving due to a fiscal expansion.
 
 ## QUICK QUIZ
 
-1. When a nation runs a trade deficit,
+1\. When a nation runs a trade deficit,
 
-   a. it experiences a capital inflow.
-   b. its saving exceeds its domestic investment.
-   c. its output exceeds the sum of its consumption, investment, and government purchases.
-   d. all of the above
+a. it experiences a capital inflow.
 
-2. Other things equal, an increase in government purchases of goods and services pushes the trade balance toward ________ and causes the currency to ________.
+b. its saving exceeds its domestic investment.
 
-   a. surplus, appreciate
-   b. surplus, depreciate
-   c. deficit, appreciate
-   d. deficit, depreciate
+c. its output exceeds the sum of its consumption, investment, and government purchases.
 
-3. Other things equal, an increase in the world interest rate pushes the trade balance toward ________ and causes the currency to ________.
+d. all of the above
 
-   a. surplus, appreciate
-   b. surplus, depreciate
-   c. deficit, appreciate
-   d. deficit, depreciate
+2\. Other things equal, an increase in government purchases of goods and services pushes the trade balance toward ________ and causes the currency to ________.
 
-4. If an import restriction does not influence domestic investment or saving, it causes a country’s currency to
+a. surplus, appreciate
 
-   a. appreciate, resulting in unchanged imports.
-   b. depreciate, resulting in unchanged imports.
-   c. appreciate, resulting in an unchanged trade balance.
-   d. depreciate, resulting in an unchanged trade balance.
+b. surplus, depreciate
 
-5. Which of the following events would cause a currency to depreciate?
+c. deficit, appreciate
 
-   a. a tax cut
-   b. an investment boom
-   c. a tax increase abroad
-   d. a rise in the price level
+d. deficit, depreciate
 
-6. Suppose the price of a cup of coffee is \$3 in Boston and 6 euros in Berlin. According to the theory of purchasing power parity, the exchange rate is
+3\. Other things equal, an increase in the world interest rate pushes the trade balance toward ________ and causes the currency to ________.
 
-   a. 1/3 euros per dollar
-   b. 1/2 euros per dollar
-   c. 2 euros per dollar
-   d. 3 euros per dollar
+a. surplus, appreciate
+
+b. surplus, depreciate
+
+c. deficit, appreciate
+
+d. deficit, depreciate
+
+4\. If an import restriction does not influence domestic investment or saving, it causes a country’s currency to
+
+a. appreciate, resulting in unchanged imports.
+
+b. depreciate, resulting in unchanged imports.
+
+c. appreciate, resulting in an unchanged trade balance.
+
+d. depreciate, resulting in an unchanged trade balance.
+
+5\. Which of the following events would cause a currency to depreciate?
+
+a. a tax cut
+
+b. an investment boom
+
+c. a tax increase abroad
+
+d. a rise in the price level
+
+6\. Suppose the price of a cup of coffee is \$3 in Boston and 6 euros in Berlin. According to the theory of purchasing power parity, the exchange rate is
+
+a. 1/3 euros per dollar
+
+b. 1/2 euros per dollar
+
+c. 2 euros per dollar
+
+d. 3 euros per dollar
 
 ## SUMMARY
 
-1. Net exports are the difference between a country’s exports and imports. Net exports equal the difference between what a country produces and what it demands for consumption, investment, and government purchases.
+1\. Net exports are the difference between a country’s exports and imports. Net exports equal the difference between what a country produces and what it demands for consumption, investment, and government purchases.
 
-2. The net capital outflow is the excess of domestic saving over domestic investment. The trade balance is the amount received for a country’s net exports of goods and services. The national income accounts identity shows that the net capital outflow always equals the trade balance.
+2\. The net capital outflow is the excess of domestic saving over domestic investment. The trade balance is the amount received for a country’s net exports of goods and services. The national income accounts identity shows that the net capital outflow always equals the trade balance.
 
-3. The impact of any policy on the trade balance can be determined by examining its impact on saving and investment. Policies that raise saving or lower investment lead to a trade surplus, and policies that lower saving or raise investment lead to a trade deficit.
+3\. The impact of any policy on the trade balance can be determined by examining its impact on saving and investment. Policies that raise saving or lower investment lead to a trade surplus, and policies that lower saving or raise investment lead to a trade deficit.
 
-4. The nominal exchange rate is the rate at which people trade the currency of one country for the currency of another country. The real exchange rate is the rate at which people trade the goods produced by the two countries. The real exchange rate equals the nominal exchange rate multiplied by the ratio of the price levels in the two countries.
+4\. The nominal exchange rate is the rate at which people trade the currency of one country for the currency of another country. The real exchange rate is the rate at which people trade the goods produced by the two countries. The real exchange rate equals the nominal exchange rate multiplied by the ratio of the price levels in the two countries.
 
-5. Because the real exchange rate is the price of domestic goods relative to foreign goods, an appreciation of the real exchange rate tends to reduce net exports. The equilibrium real exchange rate is the rate at which the quantity of net exports demanded equals the net capital outflow.
+5\. Because the real exchange rate is the price of domestic goods relative to foreign goods, an appreciation of the real exchange rate tends to reduce net exports. The equilibrium real exchange rate is the rate at which the quantity of net exports demanded equals the net capital outflow.
 
-6. The nominal exchange rate is determined by the real exchange rate and the price levels in the two countries. Other things equal, a high rate of inflation leads to a depreciating currency.
+6\. The nominal exchange rate is determined by the real exchange rate and the price levels in the two countries. Other things equal, a high rate of inflation leads to a depreciating currency.
 
 ## KEY CONCEPTS
 
@@ -635,52 +653,63 @@ Consider, for example, a reduction in national saving due to a fiscal expansion.
 
 ## QUESTIONS FOR REVIEW
 
-1. Define net capital outflow and trade balance. Explain how they are related.
+1\. Define net capital outflow and trade balance. Explain how they are related.
 
-2. Define the nominal exchange rate and the real exchange rate.
+2\. Define the nominal exchange rate and the real exchange rate.
 
-3. If a small open economy cuts defense spending, what happens to saving, investment, the trade balance, the interest rate, and the exchange rate?
+3\. If a small open economy cuts defense spending, what happens to saving, investment, the trade balance, the interest rate, and the exchange rate?
 
-4. If a small open economy bans the import of Japanese video game systems, what happens to saving, investment, the trade balance, the interest rate, and the exchange rate?
+4\. If a small open economy bans the import of Japanese video game systems, what happens to saving, investment, the trade balance, the interest rate, and the exchange rate?
 
-5. According to the theory of purchasing-power parity, if Japan has low inflation and Mexico has high inflation, what will happen to the exchange rate between the Japanese yen and the Mexican peso?
+5\. According to the theory of purchasing-power parity, if Japan has low inflation and Mexico has high inflation, what will happen to the exchange rate between the Japanese yen and the Mexican peso?
 
 ## PROBLEMS AND APPLICATIONS
 
-1. Use the model of the small open economy to predict what would happen to the trade balance, the real exchange rate, and the nominal exchange rate in response to each of the following events.
+1\. Use the model of the small open economy to predict what would happen to the trade balance, the real exchange rate, and the nominal exchange rate in response to each of the following events.
 
-   a. A fall in consumer confidence about the future induces consumers to spend less and save more.
-   b. A tax reform increases the incentive for businesses to build new factories.
-   c. The introduction of a stylish line of Toyotas makes some consumers prefer foreign cars over domestic cars.
-   d. The central bank doubles the money supply.
-   e. New regulations restricting the use of credit cards increase the demand for money.
+a. A fall in consumer confidence about the future induces consumers to spend less and save more.
 
-2. Consider an economy described by the following equations:
+b. A tax reform increases the incentive for businesses to build new factories.
+
+c. The introduction of a stylish line of Toyotas makes some consumers prefer foreign cars over domestic cars.
+
+d. The central bank doubles the money supply.
+
+e. New regulations restricting the use of credit cards increase the demand for money.
+
+2\. Consider an economy described by the following equations:
 
 $$\begin{aligned}Y &= C+I+G+NX,\\ Y &= 8{,}000,\\ G &= 2{,}500,\\ T &= 2{,}000,\\ C &= 500+\tfrac{2}{3}(Y-T),\\ I &= 900-50r,\\ NX &= 1{,}500-250\varepsilon,\\ r &= r^* = 8.\end{aligned}$$
 
-   a. In this economy, solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate.
-   b. Suppose now that $G$ is cut to 2,000. Solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate. Explain what you find.
-   c. Now suppose that the world interest rate falls from 8 to 3 percent. ($G$ is again 2,500.) Solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate. Explain what you find.
+a. In this economy, solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate.
 
-3. The country of Leverett is a small open economy. Suddenly, a change in world fashions makes the exports of Leverett unpopular.
+b. Suppose now that $G$ is cut to 2,000. Solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate. Explain what you find.
 
-   a. What happens in Leverett to saving, investment, net exports, the interest rate, and the exchange rate?
-   b. The citizens of Leverett like to travel abroad. How will this change in the exchange rate affect them?
-   c. The fiscal policymakers of Leverett want to adjust taxes to maintain the exchange rate at its previous level. What should they do? If they do this, what are the overall effects on saving, investment, net exports, and the interest rate?
+c. Now suppose that the world interest rate falls from 8 to 3 percent. ($G$ is again 2,500.) Solve for private saving, public saving, national saving, investment, the trade balance, and the equilibrium exchange rate. Explain what you find.
 
-4. What will happen to the trade balance and the real exchange rate of a small open economy when government purchases increase, such as during a war? Does your answer depend on whether this is a local war or a world war?
+3\. The country of Leverett is a small open economy. Suddenly, a change in world fashions makes the exports of Leverett unpopular.
 
-5. A Case Study in this chapter concludes that if poor nations offered better production efficiency and legal protections, the trade balance in rich nations such as the United States would move toward surplus. Let’s consider why this might be the case.
+a. What happens in Leverett to saving, investment, net exports, the interest rate, and the exchange rate?
 
-   a. If the world’s poor nations offer better production efficiency and legal protection, what would happen to the investment demand function in those countries?
-   b. How would the change you describe in part (a) affect the demand for loanable funds in world financial markets?
-   c. How would the change you describe in part (b) affect the world interest rate?
-   d. How would the change you describe in part (c) affect the trade balance in rich nations?
+b. The citizens of Leverett like to travel abroad. How will this change in the exchange rate affect them?
 
-6. The president is considering placing a tariff on the import of Japanese luxury cars. Using the model presented in this chapter, discuss the economics and politics of such a policy. In particular, how would the policy affect the U.S. trade deficit? How would it affect the exchange rate? Who would be hurt by such a policy? Who would benefit?
+c. The fiscal policymakers of Leverett want to adjust taxes to maintain the exchange rate at its previous level. What should they do? If they do this, what are the overall effects on saving, investment, net exports, and the interest rate?
 
-7. Here is a table similar to Table 6-2 (but in alphabetical order) for the currencies of four imaginary nations. Use the theory of purchasing-power parity to fill in the blanks with a number or “NA” if the figure is not ascertainable from the information given. Explain your answers.
+4\. What will happen to the trade balance and the real exchange rate of a small open economy when government purchases increase, such as during a war? Does your answer depend on whether this is a local war or a world war?
+
+5\. A Case Study in this chapter concludes that if poor nations offered better production efficiency and legal protections, the trade balance in rich nations such as the United States would move toward surplus. Let’s consider why this might be the case.
+
+a. If the world’s poor nations offer better production efficiency and legal protection, what would happen to the investment demand function in those countries?
+
+b. How would the change you describe in part (a) affect the demand for loanable funds in world financial markets?
+
+c. How would the change you describe in part (b) affect the world interest rate?
+
+d. How would the change you describe in part (c) affect the trade balance in rich nations?
+
+6\. The president is considering placing a tariff on the import of Japanese luxury cars. Using the model presented in this chapter, discuss the economics and politics of such a policy. In particular, how would the policy affect the U.S. trade deficit? How would it affect the exchange rate? Who would be hurt by such a policy? Who would benefit?
+
+7\. Here is a table similar to Table 6-2 (but in alphabetical order) for the currencies of four imaginary nations. Use the theory of purchasing-power parity to fill in the blanks with a number or “NA” if the figure is not ascertainable from the information given. Explain your answers.
 
 ![Problem 7 data table](../images/chapter6/table6-ex7-butterbeer-ppp.png)
 
@@ -703,23 +732,29 @@ Ronland & Knut & 100 & 20 & \\
 
 <!-- No table title printed in the source; the title is transcribed. -->
 
-8. Suppose China exports TVs and uses the yuan as its currency, whereas Russia exports vodka and uses the ruble. China has a stable money supply and slow, steady technological progress in TV production, while Russia has very rapid growth in the money supply and no technological progress in vodka production. On the basis of this information, what would you predict for the real exchange rate (measured as bottles of vodka per TV) and the nominal exchange rate (measured as rubles per yuan)? Explain your reasoning. (*Hint:* For the real exchange rate, think about the link between scarcity and relative prices.)
+8\. Suppose China exports TVs and uses the yuan as its currency, whereas Russia exports vodka and uses the ruble. China has a stable money supply and slow, steady technological progress in TV production, while Russia has very rapid growth in the money supply and no technological progress in vodka production. On the basis of this information, what would you predict for the real exchange rate (measured as bottles of vodka per TV) and the nominal exchange rate (measured as rubles per yuan)? Explain your reasoning. (*Hint:* For the real exchange rate, think about the link between scarcity and relative prices.)
 
-9. Oceania is a small open economy. Suppose that a large number of foreign countries begin to subsidize investment by instituting an investment tax credit (while adjusting other taxes to hold their tax revenue constant), but Oceania does not institute such an investment subsidy.
+9\. Oceania is a small open economy. Suppose that a large number of foreign countries begin to subsidize investment by instituting an investment tax credit (while adjusting other taxes to hold their tax revenue constant), but Oceania does not institute such an investment subsidy.
 
-   a. What happens to world investment demand as a function of the world interest rate?
-   b. What happens to the world interest rate?
-   c. What happens to investment in Oceania?
-   d. What happens to Oceania’s trade balance?
-   e. What happens to Oceania’s real exchange rate?
+a. What happens to world investment demand as a function of the world interest rate?
 
-10. “Traveling in Mexico is much cheaper now than it was ten years ago,” says a friend. “Ten years ago, a dollar bought 10 pesos; this year, a dollar buys 15 pesos.” Is your friend right or wrong? Given that total inflation over this period was 25 percent in the United States and 100 percent in Mexico, has it become more or less expensive to travel in Mexico? Write your answer using a concrete example—such as an American hot dog versus a Mexican taco—that will convince your friend.
+b. What happens to the world interest rate?
 
-11. You read on a financial website that the nominal interest rate is 12 percent per year in Canada and 8 percent per year in the United States. Suppose that international capital flows equalize the real interest rates in the two countries and that purchasing-power parity holds.
+c. What happens to investment in Oceania?
 
-   a. Using the Fisher equation (discussed in Chapter 5), what can you infer about expected inflation in Canada and in the United States?
-   b. What can you infer about the expected change in the exchange rate between the Canadian dollar and the U.S. dollar?
-   c. A friend proposes a get-rich-quick scheme: borrow from a U.S. bank at 8 percent, deposit the money in a Canadian bank at 12 percent, and make a 4 percent profit. What’s wrong with this scheme?
+d. What happens to Oceania’s trade balance?
+
+e. What happens to Oceania’s real exchange rate?
+
+10\. “Traveling in Mexico is much cheaper now than it was ten years ago,” says a friend. “Ten years ago, a dollar bought 10 pesos; this year, a dollar buys 15 pesos.” Is your friend right or wrong? Given that total inflation over this period was 25 percent in the United States and 100 percent in Mexico, has it become more or less expensive to travel in Mexico? Write your answer using a concrete example—such as an American hot dog versus a Mexican taco—that will convince your friend.
+
+11\. You read on a financial website that the nominal interest rate is 12 percent per year in Canada and 8 percent per year in the United States. Suppose that international capital flows equalize the real interest rates in the two countries and that purchasing-power parity holds.
+
+a. Using the Fisher equation (discussed in Chapter 5), what can you infer about expected inflation in Canada and in the United States?
+
+b. What can you infer about the expected change in the exchange rate between the Canadian dollar and the U.S. dollar?
+
+c. A friend proposes a get-rich-quick scheme: borrow from a U.S. bank at 8 percent, deposit the money in a Canadian bank at 12 percent, and make a 4 percent profit. What’s wrong with this scheme?
 
 > For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
@@ -865,13 +900,18 @@ How different are large and small open economies? Certainly, policies affect the
 
 ## MORE PROBLEMS AND APPLICATIONS
 
-1. If a war broke out abroad, it would affect the U.S. economy in many ways. Use the model of the large open economy to examine each of the following effects of such a war. What happens in the United States to saving, investment, the trade balance, the interest rate, and the exchange rate? (To keep things simple, consider each of the following effects separately.)
+1\. If a war broke out abroad, it would affect the U.S. economy in many ways. Use the model of the large open economy to examine each of the following effects of such a war. What happens in the United States to saving, investment, the trade balance, the interest rate, and the exchange rate? (To keep things simple, consider each of the following effects separately.)
 
-   a. The U.S. government, fearing it may need to enter the war, increases its purchases of military equipment.
-   b. Other countries raise their demand for high-tech weapons, a major export of the United States.
-   c. The war makes U.S. firms uncertain about the future, and the firms delay some investment projects.
-   d. The war makes U.S. consumers uncertain about the future, and the consumers save more in response.
-   e. Americans become apprehensive about traveling abroad, so more of them spend their vacations in the United States.
-   f. Foreign investors seek a safe haven for their portfolios in the United States.
+a. The U.S. government, fearing it may need to enter the war, increases its purchases of military equipment.
 
-2. On September 21, 1995, "House Speaker Newt Gingrich threatened today to send the United States into default on its debt for the first time in the nation's history, to force the Clinton Administration to balance the budget on Republican terms" (*New York Times*, September 22, 1995, p. A1). That same day, the interest rate on 30-year U.S. government bonds rose from 6.46 to 6.55 percent, and the dollar fell in value from 102.7 to 99.0 yen. Use the model of the large open economy to explain this event.
+b. Other countries raise their demand for high-tech weapons, a major export of the United States.
+
+c. The war makes U.S. firms uncertain about the future, and the firms delay some investment projects.
+
+d. The war makes U.S. consumers uncertain about the future, and the consumers save more in response.
+
+e. Americans become apprehensive about traveling abroad, so more of them spend their vacations in the United States.
+
+f. Foreign investors seek a safe haven for their portfolios in the United States.
+
+2\. On September 21, 1995, "House Speaker Newt Gingrich threatened today to send the United States into default on its debt for the first time in the nation's history, to force the Clinton Administration to balance the budget on Republican terms" (*New York Times*, September 22, 1995, p. A1). That same day, the interest rate on 30-year U.S. government bonds rose from 6.46 to 6.55 percent, and the dollar fell in value from 102.7 to 99.0 yen. Use the model of the large open economy to explain this event.

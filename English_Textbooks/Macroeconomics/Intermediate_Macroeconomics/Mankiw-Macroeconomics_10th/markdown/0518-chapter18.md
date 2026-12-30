@@ -107,8 +107,9 @@ After a company issues equity, its shares are bought and sold on stock exchanges
 
 Some economists subscribe to the *efficient markets hypothesis*, according to which the market price of a company's stock is the rational valuation of the company's value, given current information about the company's business prospects. This hypothesis rests on two foundations:
 
-1. Each company listed on a major stock exchange is followed closely by many professional portfolio managers. Every day, these managers monitor news stories to judge the company's value. Their job is to buy a stock when its price falls below its value and to sell it when its price rises above its value.
-2. A stock's price is set by the equilibrium of supply and demand. At the market price, the number of shares being offered for sale equals the number of shares that people want to buy. That is, at the market price, the number of people who think the stock is overvalued balances the number of people who think it's undervalued. As judged by the typical person in the market, the stock must be fairly valued.
+1\. Each company listed on a major stock exchange is followed closely by many professional portfolio managers. Every day, these managers monitor news stories to judge the company's value. Their job is to buy a stock when its price falls below its value and to sell it when its price rises above its value.
+
+2\. A stock's price is set by the equilibrium of supply and demand. At the market price, the number of shares being offered for sale equals the number of shares that people want to buy. That is, at the market price, the number of people who think the stock is overvalued balances the number of people who think it's undervalued. As judged by the typical person in the market, the stock must be fairly valued.
 
 According to this theory, the stock market is *informationally efficient*: it reflects all available information about the asset's value. Stock prices change when information changes. When there is good news about a company's prospects, its stock price rises. When the company's prospects deteriorate, the price falls. But at any moment, the market price is the best guess of the company's value.
 
@@ -310,57 +311,81 @@ After a crisis, it is easy to lament the problems caused by the financial system
 
 ## QUICK QUIZ
 
-1. Forest is starting a lawn care business but needs to buy lawnmowers. He gets some money from Jenny, whom Forest will pay back over time with interest of 6 percent, and some money from Dan, whom Forest promises 10 percent of his future profits. In this case,
-   a. Jenny is a stockholder, and Forest is a bondholder.
-   b. Jenny is a stockholder, and Dan is a bondholder.
-   c. Dan is a stockholder, and Forest is a bondholder.
-   d. Dan is a stockholder, and Jenny is a bondholder.
+1\. Forest is starting a lawn care business but needs to buy lawnmowers. He gets some money from Jenny, whom Forest will pay back over time with interest of 6 percent, and some money from Dan, whom Forest promises 10 percent of his future profits. In this case,
 
-2. Putting your retirement saving in a mutual fund is better than putting it all in Netflix stock because doing so eliminates
-   a. adverse selection.
-   b. moral hazard.
-   c. systematic risk.
-   d. idiosyncratic risk.
+a. Jenny is a stockholder, and Forest is a bondholder.
 
-3. After selling shares in his new theater production to investors, Max Bialystock goes on vacation rather than working hard to ensure that the play is a success. This is an example of
-   a. adverse selection.
-   b. moral hazard.
-   c. diversification.
-   d. leverage.
+b. Jenny is a stockholder, and Dan is a bondholder.
 
-4. According to the efficient markets hypothesis,
-   a. actively managed mutual funds should provide higher returns than index funds.
-   b. excessive diversification can reduce a portfolio's return and increase its risk.
-   c. changes in stock prices are impossible to predict from public information.
-   d. stock prices are influenced by the irrational psychology of investors.
+c. Dan is a stockholder, and Forest is a bondholder.
 
-5. Because banks rely on leverage, a change in the value of a bank's assets leads to a proportionately larger change in the bank's
-   a. capital.
-   b. deposits.
-   c. liabilities.
-   d. reserves.
+d. Dan is a stockholder, and Jenny is a bondholder.
 
-6. A central bank typically acts as a lender of last resort when a bank
-   a. reports that its capital has fallen below zero.
-   b. has less in liquid assets than depositors want to withdraw.
-   c. stops lending because the environment is considered too risky.
-   d. decides to increase its holding of excess reserves.
+2\. Putting your retirement saving in a mutual fund is better than putting it all in Netflix stock because doing so eliminates
+
+a. adverse selection.
+
+b. moral hazard.
+
+c. systematic risk.
+
+d. idiosyncratic risk.
+
+3\. After selling shares in his new theater production to investors, Max Bialystock goes on vacation rather than working hard to ensure that the play is a success. This is an example of
+
+a. adverse selection.
+
+b. moral hazard.
+
+c. diversification.
+
+d. leverage.
+
+4\. According to the efficient markets hypothesis,
+
+a. actively managed mutual funds should provide higher returns than index funds.
+
+b. excessive diversification can reduce a portfolio's return and increase its risk.
+
+c. changes in stock prices are impossible to predict from public information.
+
+d. stock prices are influenced by the irrational psychology of investors.
+
+5\. Because banks rely on leverage, a change in the value of a bank's assets leads to a proportionately larger change in the bank's
+
+a. capital.
+
+b. deposits.
+
+c. liabilities.
+
+d. reserves.
+
+6\. A central bank typically acts as a lender of last resort when a bank
+
+a. reports that its capital has fallen below zero.
+
+b. has less in liquid assets than depositors want to withdraw.
+
+c. stops lending because the environment is considered too risky.
+
+d. decides to increase its holding of excess reserves.
 
 ## SUMMARY
 
-1. A central purpose of the financial system is to direct the resources of savers into the hands of borrowers who have investment projects to finance. Sometimes this task is done directly through the stock and bond markets. Sometimes it is done indirectly through financial intermediaries such as banks.
+1\. A central purpose of the financial system is to direct the resources of savers into the hands of borrowers who have investment projects to finance. Sometimes this task is done directly through the stock and bond markets. Sometimes it is done indirectly through financial intermediaries such as banks.
 
-2. Another purpose of the financial system is to allocate risk among market participants. The financial system allows individuals to reduce the risk they face through diversification.
+2\. Another purpose of the financial system is to allocate risk among market participants. The financial system allows individuals to reduce the risk they face through diversification.
 
-3. Financial arrangements are rife with asymmetric information. Because entrepreneurs know more about the inherent quality of their ventures than do those providing the financing, there is a problem of adverse selection. Because entrepreneurs know more about the decisions they make and actions they take, there is a problem of moral hazard. Financial institutions such as banks mitigate, but do not completely solve, the problems that arise from asymmetric information.
+3\. Financial arrangements are rife with asymmetric information. Because entrepreneurs know more about the inherent quality of their ventures than do those providing the financing, there is a problem of adverse selection. Because entrepreneurs know more about the decisions they make and actions they take, there is a problem of moral hazard. Financial institutions such as banks mitigate, but do not completely solve, the problems that arise from asymmetric information.
 
-4. Because the accumulation and allocation of capital are a source of economic growth, a well-functioning financial system is a key element of long-run economic prosperity.
+4\. Because the accumulation and allocation of capital are a source of economic growth, a well-functioning financial system is a key element of long-run economic prosperity.
 
-5. Crises in the financial system begin when a decline in asset prices, often after a speculative bubble, causes insolvency in some highly leveraged financial institutions. These insolvencies then lead to falling confidence in the overall system, which in turn causes depositors to withdraw funds and induces banks to reduce lending. The ensuing credit crunch reduces aggregate demand and leads to a recession, which, in a vicious circle, exacerbates the problem of rising insolvencies and falling confidence.
+5\. Crises in the financial system begin when a decline in asset prices, often after a speculative bubble, causes insolvency in some highly leveraged financial institutions. These insolvencies then lead to falling confidence in the overall system, which in turn causes depositors to withdraw funds and induces banks to reduce lending. The ensuing credit crunch reduces aggregate demand and leads to a recession, which, in a vicious circle, exacerbates the problem of rising insolvencies and falling confidence.
 
-6. Policymakers can respond to a financial crisis in three ways. First, they can use conventional monetary and fiscal policy to expand aggregate demand. Second, the central bank can provide liquidity by acting as a lender of last resort. Third, policymakers can use public funds to prop up the financial system.
+6\. Policymakers can respond to a financial crisis in three ways. First, they can use conventional monetary and fiscal policy to expand aggregate demand. Second, the central bank can provide liquidity by acting as a lender of last resort. Third, policymakers can use public funds to prop up the financial system.
 
-7. Preventing financial crises is not easy, but policymakers have tried to reduce the likelihood of future crises by focusing more on regulating shadow banks, by restricting the size of financial firms, by trying to limit excessive risk taking, by reforming the regulatory agencies that oversee the financial system, and by taking a more macroeconomic perspective when regulating financial institutions.
+7\. Preventing financial crises is not easy, but policymakers have tried to reduce the likelihood of future crises by focusing more on regulating shadow banks, by restricting the size of financial firms, by trying to limit excessive risk taking, by reforming the regulatory agencies that oversee the financial system, and by taking a more macroeconomic perspective when regulating financial institutions.
 
 ## KEY CONCEPTS
 
@@ -376,37 +401,45 @@ After a crisis, it is easy to lament the problems caused by the financial system
 
 ## QUESTIONS FOR REVIEW
 
-1. Explain the difference between debt finance and equity finance.
+1\. Explain the difference between debt finance and equity finance.
 
-2. What is the main advantage of holding a stock mutual fund rather than an individual stock?
+2\. What is the main advantage of holding a stock mutual fund rather than an individual stock?
 
-3. What are adverse selection and moral hazard? How do banks mitigate these problems?
+3\. What are adverse selection and moral hazard? How do banks mitigate these problems?
 
-4. How does the leverage ratio influence a financial institution's stability in response to bad economic news?
+4\. How does the leverage ratio influence a financial institution's stability in response to bad economic news?
 
-5. Explain how a financial crisis reduces the aggregate demand for goods and services.
+5\. Explain how a financial crisis reduces the aggregate demand for goods and services.
 
-6. What does it mean for a central bank to act as lender of last resort?
+6\. What does it mean for a central bank to act as lender of last resort?
 
-7. What are the pros and cons of using public funds to prop up a financial system in crisis?
+7\. What are the pros and cons of using public funds to prop up a financial system in crisis?
 
 ## PROBLEMS AND APPLICATIONS
 
-1. In each of the following cases, identify whether the problem is adverse selection or moral hazard and explain your answer. How might the problem be dealt with?
-   a. Rick has gotten a large advance to write a textbook. With the money in hand, he prefers spending his time sailing rather than sitting in his office working on the book.
-   b. Justin is trying to get a large advance to write a textbook. He knows, but publishers don't, that he did poorly on the writing portion of the SAT.
-   c. Mai is buying a life insurance policy. She knows that members of her family tend to die young.
-   d. Erich, who has a large life insurance policy, spends his vacation pursuing his favorite hobbies: skydiving, bungee jumping, and bullfighting.
+1\. In each of the following cases, identify whether the problem is adverse selection or moral hazard and explain your answer. How might the problem be dealt with?
 
-2. Nation A has a well-developed financial system, where resources flow to the capital investments with the highest marginal product. Nation B has a less-developed financial system that excludes some would-be investors.
-   a. Which nation would you expect to have a higher level of total factor productivity? Explain. (*Hint:* See the appendix to Chapter 9 for the definition of total factor productivity.)
-   b. Suppose the two nations have the same saving rate, depreciation rate, and rate of technological progress. According to the Solow growth model, how does output per worker, capital per worker, and the capital-output ratio compare in the two countries?
-   c. Assume the production function is Cobb–Douglas. Compare the real wage and the real rental price of capital in the two countries.
-   d. Who benefits from having a better-developed financial system?
+a. Rick has gotten a large advance to write a textbook. With the money in hand, he prefers spending his time sailing rather than sitting in his office working on the book.
 
-3. Some commentators argue that when a financial firm is rescued by the government in the midst of a financial crisis, the firm's equity holders should be wiped out, but the firm's creditors should be protected. Does this solve the moral hazard problem? Why or why not?
+b. Justin is trying to get a large advance to write a textbook. He knows, but publishers don't, that he did poorly on the writing portion of the SAT.
 
-4. In recent years, as described in this chapter, both the United States and Greece have experienced increases in government debt and significant economic downturns. In what ways were the two situations similar? In what ways were they different? Why did the two nations have different policy options at their disposal?
+c. Mai is buying a life insurance policy. She knows that members of her family tend to die young.
+
+d. Erich, who has a large life insurance policy, spends his vacation pursuing his favorite hobbies: skydiving, bungee jumping, and bullfighting.
+
+2\. Nation A has a well-developed financial system, where resources flow to the capital investments with the highest marginal product. Nation B has a less-developed financial system that excludes some would-be investors.
+
+a. Which nation would you expect to have a higher level of total factor productivity? Explain. (*Hint:* See the appendix to Chapter 9 for the definition of total factor productivity.)
+
+b. Suppose the two nations have the same saving rate, depreciation rate, and rate of technological progress. According to the Solow growth model, how does output per worker, capital per worker, and the capital-output ratio compare in the two countries?
+
+c. Assume the production function is Cobb–Douglas. Compare the real wage and the real rental price of capital in the two countries.
+
+d. Who benefits from having a better-developed financial system?
+
+3\. Some commentators argue that when a financial firm is rescued by the government in the midst of a financial crisis, the firm's equity holders should be wiped out, but the firm's creditors should be protected. Does this solve the moral hazard problem? Why or why not?
+
+4\. In recent years, as described in this chapter, both the United States and Greece have experienced increases in government debt and significant economic downturns. In what ways were the two situations similar? In what ways were they different? Why did the two nations have different policy options at their disposal?
 
 > To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 

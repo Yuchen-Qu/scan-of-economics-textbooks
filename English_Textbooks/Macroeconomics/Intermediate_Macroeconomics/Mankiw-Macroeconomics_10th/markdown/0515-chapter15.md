@@ -436,13 +436,19 @@ If $\theta_\pi$ is negative, then an increase in inflation increases the quantit
 
 An economy with $\theta_\pi < 0$ and an upward-sloping $DAD$ curve can run into some serious problems. In particular, inflation can become unstable. Suppose, for example, there is a positive shock to aggregate demand that lasts for only a single period. Normally, such an event would have only a temporary effect on the economy, and the inflation rate would over time return to its target (similar to the analysis illustrated in Figure 15-9). If $\theta_\pi < 0$, however, events unfold very differently:
 
-1. The positive demand shock increases output and inflation in the period in which it occurs.
-2. Because expectations are determined adaptively, higher inflation increases expected inflation.
-3. Because firms set their prices based in part on expected inflation, higher expected inflation leads to higher actual inflation in subsequent periods (even after the demand shock has dissipated).
-4. Higher inflation causes the central bank to raise the nominal interest rate. But because $\theta_\pi < 0$, the central bank increases the nominal interest rate by less than the increase in inflation, so the real interest rate declines.
-5. The lower real interest rate increases the quantity of goods and services demanded above the natural level of output.
-6. With output above its natural level, firms face higher marginal costs, and inflation rises yet again.
-7. The economy returns to step 2.
+1\. The positive demand shock increases output and inflation in the period in which it occurs.
+
+2\. Because expectations are determined adaptively, higher inflation increases expected inflation.
+
+3\. Because firms set their prices based in part on expected inflation, higher expected inflation leads to higher actual inflation in subsequent periods (even after the demand shock has dissipated).
+
+4\. Higher inflation causes the central bank to raise the nominal interest rate. But because $\theta_\pi < 0$, the central bank increases the nominal interest rate by less than the increase in inflation, so the real interest rate declines.
+
+5\. The lower real interest rate increases the quantity of goods and services demanded above the natural level of output.
+
+6\. With output above its natural level, firms face higher marginal costs, and inflation rises yet again.
+
+7\. The economy returns to step 2.
 
 The economy finds itself in a vicious circle of ever-higher inflation and expected inflation. Inflation spirals out of control.
 
@@ -478,53 +484,77 @@ The dynamic AD–AS model also yields some important lessons. It shows how vario
 
 ## QUICK QUIZ
 
-1. In the dynamic model of aggregate demand and aggregate supply presented in this chapter, the central bank
-   a. ensures that the money supply grows at a constant rate.
-   b. keeps the real interest rate at the natural rate of interest.
-   c. adjusts the nominal interest rate as conditions change.
-   d. uses discretion rather than a rule for monetary policy.
+1\. In the dynamic model of aggregate demand and aggregate supply presented in this chapter, the central bank
 
-2. In the long-run equilibrium of the dynamic model, the natural rate of interest equals the
-   a. inflation rate.
-   b. expected inflation rate.
-   c. nominal interest rate.
-   d. real interest rate.
+a. ensures that the money supply grows at a constant rate.
 
-3. An increase in the central bank's inflation target ______ the nominal interest rate in the short run but ______ the nominal interest rate in the long run.
-   a. increases, decreases
-   b. increases, leaves unchanged
-   c. decreases, increases
-   d. decreases, leaves unchanged
+b. keeps the real interest rate at the natural rate of interest.
 
-4. If the central bank responds aggressively to the output gap, a supply shock will have
-   a. a larger impact on inflation but a smaller impact on output.
-   b. a smaller impact on inflation but a larger impact on output.
-   c. a larger impact on both inflation and output.
-   d. a smaller impact on both inflation and output.
+c. adjusts the nominal interest rate as conditions change.
 
-5. When setting its policy parameters in the dynamic model, the central bank chooses between
-   a. a low inflation target and robust long-run growth.
-   b. stable inflation and stable output.
-   c. low inflation and low nominal interest rates.
-   d. a steep demand curve and a steep supply curve.
+d. uses discretion rather than a rule for monetary policy.
 
-6. According to the Taylor principle, to ensure the stability of inflation, the central bank should increase the nominal interest rate by ______ than 1 percentage point in response to a 1 percentage point increase in the ______.
-   a. more, output gap
-   b. more, inflation rate
-   c. less, output gap
-   d. less, inflation rate
+2\. In the long-run equilibrium of the dynamic model, the natural rate of interest equals the
+
+a. inflation rate.
+
+b. expected inflation rate.
+
+c. nominal interest rate.
+
+d. real interest rate.
+
+3\. An increase in the central bank's inflation target ______ the nominal interest rate in the short run but ______ the nominal interest rate in the long run.
+
+a. increases, decreases
+
+b. increases, leaves unchanged
+
+c. decreases, increases
+
+d. decreases, leaves unchanged
+
+4\. If the central bank responds aggressively to the output gap, a supply shock will have
+
+a. a larger impact on inflation but a smaller impact on output.
+
+b. a smaller impact on inflation but a larger impact on output.
+
+c. a larger impact on both inflation and output.
+
+d. a smaller impact on both inflation and output.
+
+5\. When setting its policy parameters in the dynamic model, the central bank chooses between
+
+a. a low inflation target and robust long-run growth.
+
+b. stable inflation and stable output.
+
+c. low inflation and low nominal interest rates.
+
+d. a steep demand curve and a steep supply curve.
+
+6\. According to the Taylor principle, to ensure the stability of inflation, the central bank should increase the nominal interest rate by ______ than 1 percentage point in response to a 1 percentage point increase in the ______.
+
+a. more, output gap
+
+b. more, inflation rate
+
+c. less, output gap
+
+d. less, inflation rate
 
 ## SUMMARY
 
-1. The dynamic model of aggregate demand and aggregate supply combines five economic relationships: an equation for the goods market, which relates quantity demanded to the real interest rate; the Fisher equation, which relates real and nominal interest rates; the Phillips curve equation, which determines inflation; an equation for expected inflation; and a rule for monetary policy, according to which the central bank sets the nominal interest rate as a function of inflation and output.
+1\. The dynamic model of aggregate demand and aggregate supply combines five economic relationships: an equation for the goods market, which relates quantity demanded to the real interest rate; the Fisher equation, which relates real and nominal interest rates; the Phillips curve equation, which determines inflation; an equation for expected inflation; and a rule for monetary policy, according to which the central bank sets the nominal interest rate as a function of inflation and output.
 
-2. The long-run equilibrium of the model is classical. Output and the real interest rate are at their natural levels, independent of monetary policy. The central bank's inflation target determines inflation, expected inflation, and the nominal interest rate.
+2\. The long-run equilibrium of the model is classical. Output and the real interest rate are at their natural levels, independent of monetary policy. The central bank's inflation target determines inflation, expected inflation, and the nominal interest rate.
 
-3. The dynamic $AD$–$AS$ model can be used to determine the immediate impact on the economy of any shock and can also be used to trace out the effects of the shock over time.
+3\. The dynamic $AD$–$AS$ model can be used to determine the immediate impact on the economy of any shock and can also be used to trace out the effects of the shock over time.
 
-4. Because the parameters of the monetary-policy rule influence the slope of the dynamic aggregate demand curve, they determine whether a supply shock has a greater effect on output or inflation. When choosing the parameters for monetary policy, a central bank faces a tradeoff between output variability and inflation variability.
+4\. Because the parameters of the monetary-policy rule influence the slope of the dynamic aggregate demand curve, they determine whether a supply shock has a greater effect on output or inflation. When choosing the parameters for monetary policy, a central bank faces a tradeoff between output variability and inflation variability.
 
-5. The dynamic $AD$–$AS$ model typically assumes that the central bank responds to a 1-percentage-point increase in inflation by increasing the nominal interest rate by more than 1 percentage point, so the real interest rate rises as well. If the central bank responds less vigorously to inflation, the economy becomes unstable. A shock can send inflation spiraling out of control.
+5\. The dynamic $AD$–$AS$ model typically assumes that the central bank responds to a 1-percentage-point increase in inflation by increasing the nominal interest rate by more than 1 percentage point, so the real interest rate rises as well. If the central bank responds less vigorously to inflation, the economy becomes unstable. A shock can send inflation spiraling out of control.
 
 ## KEY CONCEPTS
 
@@ -533,49 +563,61 @@ The dynamic AD–AS model also yields some important lessons. It shows how vario
 
 ## QUESTIONS FOR REVIEW
 
-1. On a carefully labeled graph, draw the dynamic aggregate supply curve. Explain why it has the slope it has.
+1\. On a carefully labeled graph, draw the dynamic aggregate supply curve. Explain why it has the slope it has.
 
-2. On a carefully labeled graph, draw the dynamic aggregate demand curve. Explain why it has the slope it has.
+2\. On a carefully labeled graph, draw the dynamic aggregate demand curve. Explain why it has the slope it has.
 
-3. A central bank has a new head, who decides to raise the target inflation rate from 2 to 3 percent. Using a graph of the dynamic $AD$–$AS$ model, show the effect of this change. What happens to the nominal interest rate immediately after the policy change and in the long run? Explain.
+3\. A central bank has a new head, who decides to raise the target inflation rate from 2 to 3 percent. Using a graph of the dynamic $AD$–$AS$ model, show the effect of this change. What happens to the nominal interest rate immediately after the policy change and in the long run? Explain.
 
-4. A central bank has a new head, who decides to increase the response of interest rates to inflation. How does this change in policy alter the response of the economy to a supply shock? Give both a graphical answer and a more intuitive economic explanation.
+4\. A central bank has a new head, who decides to increase the response of interest rates to inflation. How does this change in policy alter the response of the economy to a supply shock? Give both a graphical answer and a more intuitive economic explanation.
 
 ## PROBLEMS AND APPLICATIONS
 
-1. Derive the long-run equilibrium for the dynamic $AD$–$AS$ model. Assume there are no shocks to demand or supply ($\varepsilon_t=\nu_t=0$) and inflation has stabilized ($\pi_t=\pi_{t-1}$), and then use the five equations in Table 15-1 to derive the value of each variable in the model. Be sure to show each step you follow.
+1\. Derive the long-run equilibrium for the dynamic $AD$–$AS$ model. Assume there are no shocks to demand or supply ($\varepsilon_t=\nu_t=0$) and inflation has stabilized ($\pi_t=\pi_{t-1}$), and then use the five equations in Table 15-1 to derive the value of each variable in the model. Be sure to show each step you follow.
 
-2. Suppose the monetary-policy rule has the wrong natural rate of interest, and the central bank follows this rule:
+2\. Suppose the monetary-policy rule has the wrong natural rate of interest, and the central bank follows this rule:
 
    $$i_t=\pi_t+\rho'+\theta_\pi(\pi_t-\pi_t^*)+\theta_Y(Y_t-\bar Y_t),$$
 
    where $\rho'$ does not equal $\rho$, the natural rate of interest in the goods demand equation. The rest of the dynamic $AD$–$AS$ model is the same as in the chapter. Solve for the long-run equilibrium under this policy rule. Explain in words the intuition behind your solution.
 
-3. Explain in what way this statement makes sense: "If a central bank wants to achieve lower nominal interest rates, it has to raise the nominal interest rate."
+3\. Explain in what way this statement makes sense: "If a central bank wants to achieve lower nominal interest rates, it has to raise the nominal interest rate."
 
-4. The sacrifice ratio is the accumulated loss in output that results when the central bank lowers its target for inflation by 1 percentage point. For the parameters used in the text simulation (see the FYI box), what is the implied sacrifice ratio? Explain.
+4\. The sacrifice ratio is the accumulated loss in output that results when the central bank lowers its target for inflation by 1 percentage point. For the parameters used in the text simulation (see the FYI box), what is the implied sacrifice ratio? Explain.
 
-5. The text analyzes the case of a temporary shock to the demand for goods and services. Suppose, however, $\varepsilon_t$ were to increase permanently. What would happen to the economy over time? In particular, would the inflation rate return to its target in the long run? Why or why not? (*Hint:* It might be helpful to solve for the long-run equilibrium without the assumption that $\varepsilon_t$ equals zero.) How might the central bank alter its policy rule to deal with this issue?
+5\. The text analyzes the case of a temporary shock to the demand for goods and services. Suppose, however, $\varepsilon_t$ were to increase permanently. What would happen to the economy over time? In particular, would the inflation rate return to its target in the long run? Why or why not? (*Hint:* It might be helpful to solve for the long-run equilibrium without the assumption that $\varepsilon_t$ equals zero.) How might the central bank alter its policy rule to deal with this issue?
 
-6. Suppose a central bank does not satisfy the Taylor principle; in particular, assume that $\theta_\pi$ is slightly less than zero, so the nominal interest rate rises less than one for one with inflation. Use a graph similar to Figure 15-13 to analyze the impact of a supply shock. Does this analysis contradict or reinforce the Taylor principle as a guideline for the design of monetary policy?
+6\. Suppose a central bank does not satisfy the Taylor principle; in particular, assume that $\theta_\pi$ is slightly less than zero, so the nominal interest rate rises less than one for one with inflation. Use a graph similar to Figure 15-13 to analyze the impact of a supply shock. Does this analysis contradict or reinforce the Taylor principle as a guideline for the design of monetary policy?
 
-7. The text assumes that the natural rate of interest $\rho$ is a constant parameter. Suppose instead that it varies over time, so now it has to be written as $\rho_t$.
-   a. How would this change affect the equations for dynamic aggregate demand and dynamic aggregate supply?
-   b. How would a shock to $\rho_t$ affect output, inflation, the nominal interest rate, and the real interest rate?
-   c. Can you see any practical difficulties that a central bank might face if $\rho_t$ varied over time?
+7\. The text assumes that the natural rate of interest $\rho$ is a constant parameter. Suppose instead that it varies over time, so now it has to be written as $\rho_t$.
 
-8. Suppose people's expectations of inflation are subject to random shocks. That is, instead of being merely adaptive, expected inflation in period $t$, as seen in period $t-1$, is $E_{t-1}\pi_t=\pi_{t-1}+\eta_{t-1}$, where $\eta_{t-1}$ is a random shock. This shock is normally zero, but it deviates from zero when some event beyond past inflation causes expected inflation to change. Similarly, $E_t\pi_{t+1}=\pi_t+\eta_t$.
-   a. Derive both the dynamic aggregate demand ($DAD$) equation and the dynamic aggregate supply ($DAS$) equation in this slightly more general model.
-   b. Suppose the economy experiences an *inflation scare*. That is, in period $t$, for some reason people come to believe that inflation in period $t+1$ is going to be higher, so $\eta_t$ is greater than zero (for this period only). What happens to the $DAD$ and $DAS$ curves in period $t$? What happens to output, inflation, and nominal and real interest rates in that period? Explain.
-   c. What happens to the $DAD$ and $DAS$ curves in period $t+1$? What happens to output, inflation, and nominal and real interest rates in that period? Explain.
-   d. What happens to the economy in subsequent periods?
-   e. In what sense are inflation scares self-fulfilling?
+a. How would this change affect the equations for dynamic aggregate demand and dynamic aggregate supply?
 
-9. Use the dynamic $AD$–$AS$ model to solve for inflation as a function of only lagged inflation and supply and demand shocks. (Assume target inflation is constant.)
-   a. According to the equation you have derived, does inflation return to its target after a shock? Explain. (*Hint:* Look at the coefficient on lagged inflation.)
-   b. Suppose the central bank does not respond to changes in output but only to changes in inflation, so that $\theta_Y=0$. How, if at all, would this fact change your answer to part (a)?
-   c. Suppose the central bank does not respond to changes in inflation but only to changes in output, so that $\theta_\pi=0$. How, if at all, would this fact change your answer to part (a)?
-   d. Suppose the central bank does not follow the Taylor principle but instead raises the nominal interest rate only 0.8 percentage point for each percentage-point increase in inflation. In this case, what is $\theta_\pi$? How does a shock to demand or supply influence the path of inflation?
+b. How would a shock to $\rho_t$ affect output, inflation, the nominal interest rate, and the real interest rate?
+
+c. Can you see any practical difficulties that a central bank might face if $\rho_t$ varied over time?
+
+8\. Suppose people's expectations of inflation are subject to random shocks. That is, instead of being merely adaptive, expected inflation in period $t$, as seen in period $t-1$, is $E_{t-1}\pi_t=\pi_{t-1}+\eta_{t-1}$, where $\eta_{t-1}$ is a random shock. This shock is normally zero, but it deviates from zero when some event beyond past inflation causes expected inflation to change. Similarly, $E_t\pi_{t+1}=\pi_t+\eta_t$.
+
+a. Derive both the dynamic aggregate demand ($DAD$) equation and the dynamic aggregate supply ($DAS$) equation in this slightly more general model.
+
+b. Suppose the economy experiences an *inflation scare*. That is, in period $t$, for some reason people come to believe that inflation in period $t+1$ is going to be higher, so $\eta_t$ is greater than zero (for this period only). What happens to the $DAD$ and $DAS$ curves in period $t$? What happens to output, inflation, and nominal and real interest rates in that period? Explain.
+
+c. What happens to the $DAD$ and $DAS$ curves in period $t+1$? What happens to output, inflation, and nominal and real interest rates in that period? Explain.
+
+d. What happens to the economy in subsequent periods?
+
+e. In what sense are inflation scares self-fulfilling?
+
+9\. Use the dynamic $AD$–$AS$ model to solve for inflation as a function of only lagged inflation and supply and demand shocks. (Assume target inflation is constant.)
+
+a. According to the equation you have derived, does inflation return to its target after a shock? Explain. (*Hint:* Look at the coefficient on lagged inflation.)
+
+b. Suppose the central bank does not respond to changes in output but only to changes in inflation, so that $\theta_Y=0$. How, if at all, would this fact change your answer to part (a)?
+
+c. Suppose the central bank does not respond to changes in inflation but only to changes in output, so that $\theta_\pi=0$. How, if at all, would this fact change your answer to part (a)?
+
+d. Suppose the central bank does not follow the Taylor principle but instead raises the nominal interest rate only 0.8 percentage point for each percentage-point increase in inflation. In this case, what is $\theta_\pi$? How does a shock to demand or supply influence the path of inflation?
 
 > To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 

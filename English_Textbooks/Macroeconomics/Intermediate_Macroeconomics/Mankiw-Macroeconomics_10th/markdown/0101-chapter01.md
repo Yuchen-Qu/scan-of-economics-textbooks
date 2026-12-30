@@ -207,57 +207,75 @@ Part Five, “Topics in Macroeconomic Theory and Policy,” covers material to s
 
 ## QUICK QUIZ
 
-1. Recessions are periods of
+1\. Recessions are periods of
 
-   a. rising incomes.
-   b. falling incomes.
-   c. rising prices.
-   d. falling prices.
+a. rising incomes.
 
-2. The unemployment rate measures the fraction of the
+b. falling incomes.
 
-   a. adult population that has stopped looking for work.
-   b. adult population that is not working.
-   c. labor force that has stopped looking for work.
-   d. labor force that is not working.
+c. rising prices.
 
-3. In U.S. history, deflation
+d. falling prices.
 
-   a. is the norm.
-   b. is about as common as inflation.
-   c. is rare now but has occurred at times in the past.
-   d. has never occurred.
+2\. The unemployment rate measures the fraction of the
 
-4. Economists use models because they
+a. adult population that has stopped looking for work.
 
-   a. clarify our thinking.
-   b. show how exogenous variables influence endogenous variables.
-   c. are fun.
-   d. all of the above.
+b. adult population that is not working.
 
-5. Market-clearing models assume that prices are ________ and are best applied to understand the economy in the ________ run.
+c. labor force that has stopped looking for work.
 
-   a. flexible, long
-   b. flexible, short
-   c. sticky, long
-   d. sticky, short
+d. labor force that is not working.
 
-6. Microeconomics is
+3\. In U.S. history, deflation
 
-   a. the study of how macroeconomic data is constructed from individual observations.
-   b. useful for understanding the decisions behind macroeconomic relationships.
-   c. a separate field unrelated to macroeconomics.
-   d. a misspelling of the word macroeconomics.
+a. is the norm.
+
+b. is about as common as inflation.
+
+c. is rare now but has occurred at times in the past.
+
+d. has never occurred.
+
+4\. Economists use models because they
+
+a. clarify our thinking.
+
+b. show how exogenous variables influence endogenous variables.
+
+c. are fun.
+
+d. all of the above.
+
+5\. Market-clearing models assume that prices are ________ and are best applied to understand the economy in the ________ run.
+
+a. flexible, long
+
+b. flexible, short
+
+c. sticky, long
+
+d. sticky, short
+
+6\. Microeconomics is
+
+a. the study of how macroeconomic data is constructed from individual observations.
+
+b. useful for understanding the decisions behind macroeconomic relationships.
+
+c. a separate field unrelated to macroeconomics.
+
+d. a misspelling of the word macroeconomics.
 
 ## SUMMARY
 
-1. Macroeconomics is the study of the economy as a whole, including growth in incomes, changes in prices, and the rate of unemployment. Macroeconomists attempt both to explain economic events and to devise policies to improve economic performance.
+1\. Macroeconomics is the study of the economy as a whole, including growth in incomes, changes in prices, and the rate of unemployment. Macroeconomists attempt both to explain economic events and to devise policies to improve economic performance.
 
-2. To understand the economy, economists use models—theories that simplify reality in order to reveal how exogenous variables influence endogenous variables. The art in the science of economics lies in judging whether a model captures the important economic relationships for the matter at hand. Because no single model can answer all questions, macroeconomists use different models to look at different issues.
+2\. To understand the economy, economists use models—theories that simplify reality in order to reveal how exogenous variables influence endogenous variables. The art in the science of economics lies in judging whether a model captures the important economic relationships for the matter at hand. Because no single model can answer all questions, macroeconomists use different models to look at different issues.
 
-3. A key feature of a macroeconomic model is whether it assumes that prices are flexible or sticky. According to most macroeconomists, models with flexible prices describe the economy in the long run, whereas models with sticky prices offer a better description of the economy in the short run.
+3\. A key feature of a macroeconomic model is whether it assumes that prices are flexible or sticky. According to most macroeconomists, models with flexible prices describe the economy in the long run, whereas models with sticky prices offer a better description of the economy in the short run.
 
-4. Microeconomics is the study of how firms and individuals make decisions and how these decisionmakers interact. Because macroeconomic events arise from many microeconomic interactions, all macroeconomic models must be consistent with microeconomic foundations, even if those foundations are only implicit.
+4\. Microeconomics is the study of how firms and individuals make decisions and how these decisionmakers interact. Because macroeconomic events arise from many microeconomic interactions, all macroeconomic models must be consistent with microeconomic foundations, even if those foundations are only implicit.
 
 ## KEY CONCEPTS
 
@@ -269,21 +287,21 @@ Part Five, “Topics in Macroeconomic Theory and Policy,” covers material to s
 
 ## QUESTIONS FOR REVIEW
 
-1. Explain the difference between macroeconomics and microeconomics. How are these two fields related?
+1\. Explain the difference between macroeconomics and microeconomics. How are these two fields related?
 
-2. Why do economists build models?
+2\. Why do economists build models?
 
-3. What is a market-clearing model? When is it appropriate to assume that markets clear?
+3\. What is a market-clearing model? When is it appropriate to assume that markets clear?
 
 ## PROBLEMS AND APPLICATIONS
 
-1. List three macroeconomic issues that have been in the news lately.
+1\. List three macroeconomic issues that have been in the news lately.
 
-2. What do you think are the defining characteristics of a science? Do you think macroeconomics should be called a science? Why or why not?
+2\. What do you think are the defining characteristics of a science? Do you think macroeconomics should be called a science? Why or why not?
 
-3. Use the model of supply and demand to explain how a fall in the price of frozen yogurt would affect the price of ice cream and the quantity of ice cream sold. In your explanation, identify the exogenous and endogenous variables.
+3\. Use the model of supply and demand to explain how a fall in the price of frozen yogurt would affect the price of ice cream and the quantity of ice cream sold. In your explanation, identify the exogenous and endogenous variables.
 
-4. How often does the price you pay for a haircut change? What does your answer imply about the usefulness of market-clearing models for analyzing the market for haircuts?
+4\. How often does the price you pay for a haircut change? What does your answer imply about the usefulness of market-clearing models for analyzing the market for haircuts?
 
 > To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 

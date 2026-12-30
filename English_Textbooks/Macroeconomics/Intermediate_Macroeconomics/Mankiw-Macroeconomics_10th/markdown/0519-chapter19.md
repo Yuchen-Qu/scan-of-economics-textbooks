@@ -344,9 +344,11 @@ The benefit of owning capital is the revenue earned by renting it to the product
 
 The cost of owning capital is more complex. For each period of time that it rents out a unit of capital, the rental firm bears three costs:
 
-1. When a rental firm borrows to buy a unit of capital, it must pay interest on the loan. If $P_K$ is the purchase price of a unit of capital and $i$ is the nominal interest rate, then $iP_K$ is the interest cost. Notice that this interest cost would be the same even if the rental firm did not have to borrow: if the rental firm buys a unit of capital using cash on hand, it loses out on the interest it could have earned by depositing this cash in the bank. In either case, the interest cost equals $iP_K$.
-2. While the rental firm is renting out the capital, the price of capital can change. If the price of capital falls, the firm loses because the firm's asset has fallen in value. If the price of capital rises, the firm gains because the firm's asset has risen in value. The cost of this loss or gain is $-\Delta P_K$. (The minus sign is here because we are measuring costs, not benefits.)
-3. While the capital is rented out, it suffers wear and tear, called **depreciation**. If $\delta$ is the rate of depreciation—the fraction of capital's value lost per period because of wear and tear—then the dollar cost of depreciation is $\delta P_K$.
+1\. When a rental firm borrows to buy a unit of capital, it must pay interest on the loan. If $P_K$ is the purchase price of a unit of capital and $i$ is the nominal interest rate, then $iP_K$ is the interest cost. Notice that this interest cost would be the same even if the rental firm did not have to borrow: if the rental firm buys a unit of capital using cash on hand, it loses out on the interest it could have earned by depositing this cash in the bank. In either case, the interest cost equals $iP_K$.
+
+2\. While the rental firm is renting out the capital, the price of capital can change. If the price of capital falls, the firm loses because the firm's asset has fallen in value. If the price of capital rises, the firm gains because the firm's asset has risen in value. The cost of this loss or gain is $-\Delta P_K$. (The minus sign is here because we are measuring costs, not benefits.)
+
+3\. While the capital is rented out, it suffers wear and tear, called **depreciation**. If $\delta$ is the rate of depreciation—the fraction of capital's value lost per period because of wear and tear—then the dollar cost of depreciation is $\delta P_K$.
 
 The total cost of renting out a unit of capital for one period is therefore
 
@@ -492,63 +494,87 @@ In more advanced courses in macroeconomics, the modeling of expectations plays a
 
 ## QUICK QUIZ
 
-1. The Keynesian consumption function predicted that as the economy gets richer over time, the saving rate should \_\_\_\_\_\_\_\_, but the data assembled by Simon Kuznets showed instead that the saving rate \_\_\_\_\_\_\_\_.
-   a. increase, decreased
-   b. increase, was stable
-   c. decrease, increased
-   d. decrease, was stable
+1\. The Keynesian consumption function predicted that as the economy gets richer over time, the saving rate should \_\_\_\_\_\_\_\_, but the data assembled by Simon Kuznets showed instead that the saving rate \_\_\_\_\_\_\_\_.
 
-2. People who prefer smooth consumption over time should
-   a. base their consumption on current income rather than lifetime resources.
-   b. increase saving when current income falls below permanent income.
-   c. save more in response to transitory increases in income.
-   d. consume more of a temporary tax cut than permanent ones.
+a. increase, decreased
 
-3. Robert Hall's random-walk hypothesis suggests that a change in tax policy will have the largest effect on consumption when people
-   a. hear a lawmaker propose the change.
-   b. conclude that the policy is likely to occur.
-   c. observe the policy enacted into law.
-   d. see the change reflected in their paychecks.
+b. increase, was stable
 
-4. According to models of households with time-inconsistent preferences, people would like to commit themselves to \_\_\_\_\_\_\_\_ more in the future, but when the future arrives they are tempted to \_\_\_\_\_\_\_\_ more than they planned.
-   a. consume, save
-   b. consume, work
-   c. save, consume
-   d. save, work
+c. decrease, increased
 
-5. If, in a recession, employment and the real interest rate both decline, the marginal product of capital \_\_\_\_\_\_\_\_ and the cost of capital \_\_\_\_\_\_\_\_.
-   a. increases, increases
-   b. increases, decreases
-   c. decreases, increases
-   d. decreases, decreases
+d. decrease, was stable
 
-6. If investors come to expect that Congress will cut business taxes in the future, the impact today will be
-   a. higher Tobin's $q$ and more investment.
-   b. higher Tobin's $q$ and less investment.
-   c. lower Tobin's $q$ and more investment.
-   d. lower Tobin's $q$ and less investment.
+2\. People who prefer smooth consumption over time should
+
+a. base their consumption on current income rather than lifetime resources.
+
+b. increase saving when current income falls below permanent income.
+
+c. save more in response to transitory increases in income.
+
+d. consume more of a temporary tax cut than permanent ones.
+
+3\. Robert Hall's random-walk hypothesis suggests that a change in tax policy will have the largest effect on consumption when people
+
+a. hear a lawmaker propose the change.
+
+b. conclude that the policy is likely to occur.
+
+c. observe the policy enacted into law.
+
+d. see the change reflected in their paychecks.
+
+4\. According to models of households with time-inconsistent preferences, people would like to commit themselves to \_\_\_\_\_\_\_\_ more in the future, but when the future arrives they are tempted to \_\_\_\_\_\_\_\_ more than they planned.
+
+a. consume, save
+
+b. consume, work
+
+c. save, consume
+
+d. save, work
+
+5\. If, in a recession, employment and the real interest rate both decline, the marginal product of capital \_\_\_\_\_\_\_\_ and the cost of capital \_\_\_\_\_\_\_\_.
+
+a. increases, increases
+
+b. increases, decreases
+
+c. decreases, increases
+
+d. decreases, decreases
+
+6\. If investors come to expect that Congress will cut business taxes in the future, the impact today will be
+
+a. higher Tobin's $q$ and more investment.
+
+b. higher Tobin's $q$ and less investment.
+
+c. lower Tobin's $q$ and more investment.
+
+d. lower Tobin's $q$ and less investment.
 
 ## SUMMARY
 
-1. Keynes conjectured that the marginal propensity to consume is between zero and one, that the average propensity to consume falls as income rises, and that current income is the primary determinant of consumption. Studies of household data and short time-series confirmed Keynes's conjectures. Yet studies of long time-series found no tendency for the average propensity to consume to fall as income rises over time.
+1\. Keynes conjectured that the marginal propensity to consume is between zero and one, that the average propensity to consume falls as income rises, and that current income is the primary determinant of consumption. Studies of household data and short time-series confirmed Keynes's conjectures. Yet studies of long time-series found no tendency for the average propensity to consume to fall as income rises over time.
 
-2. Modigliani's life-cycle hypothesis emphasizes that income varies somewhat predictably over a person's life and that consumers use saving and borrowing to smooth their consumption over their lifetimes. According to this hypothesis, consumption depends on both income and wealth.
+2\. Modigliani's life-cycle hypothesis emphasizes that income varies somewhat predictably over a person's life and that consumers use saving and borrowing to smooth their consumption over their lifetimes. According to this hypothesis, consumption depends on both income and wealth.
 
-3. Friedman's permanent-income hypothesis emphasizes that individuals experience both permanent and transitory fluctuations in their income. Because consumers can save and borrow, and because they want to smooth their consumption, consumption does not respond much to transitory income. Instead, consumption depends primarily on permanent income.
+3\. Friedman's permanent-income hypothesis emphasizes that individuals experience both permanent and transitory fluctuations in their income. Because consumers can save and borrow, and because they want to smooth their consumption, consumption does not respond much to transitory income. Instead, consumption depends primarily on permanent income.
 
-4. Hall's random-walk hypothesis combines the permanent-income hypothesis with the assumption that consumers have rational expectations about future income. It implies that changes in consumption are unpredictable because consumers change their consumption only when they receive news about their lifetime resources.
+4\. Hall's random-walk hypothesis combines the permanent-income hypothesis with the assumption that consumers have rational expectations about future income. It implies that changes in consumption are unpredictable because consumers change their consumption only when they receive news about their lifetime resources.
 
-5. Laibson has suggested that psychological effects are important for understanding consumer behavior. In particular, because people have a strong desire for instant gratification, they may exhibit time-inconsistent behavior and end up saving too little.
+5\. Laibson has suggested that psychological effects are important for understanding consumer behavior. In particular, because people have a strong desire for instant gratification, they may exhibit time-inconsistent behavior and end up saving too little.
 
-6. The marginal product of capital determines the real rental price of capital. The real interest rate, the depreciation rate, and the relative price of capital goods determine the cost of capital. According to the neoclassical model, firms invest if the rental price is greater than the cost of capital, and they disinvest if the rental price is less than the cost of capital.
+6\. The marginal product of capital determines the real rental price of capital. The real interest rate, the depreciation rate, and the relative price of capital goods determine the cost of capital. According to the neoclassical model, firms invest if the rental price is greater than the cost of capital, and they disinvest if the rental price is less than the cost of capital.
 
-7. The federal tax code influences the incentive to invest. The corporate income tax discourages investment, and the investment tax credit—which has now been repealed in the United States—encourages it.
+7\. The federal tax code influences the incentive to invest. The corporate income tax discourages investment, and the investment tax credit—which has now been repealed in the United States—encourages it.
 
-8. An alternative way of expressing the neoclassical model is to state that investment depends on Tobin's $q$, the ratio of the market value of installed capital to its replacement cost. This ratio reflects the current and expected future profitability of capital. The higher $q$ is, the greater the market value of installed capital relative to its replacement cost and the greater the incentive to invest.
+8\. An alternative way of expressing the neoclassical model is to state that investment depends on Tobin's $q$, the ratio of the market value of installed capital to its replacement cost. This ratio reflects the current and expected future profitability of capital. The higher $q$ is, the greater the market value of installed capital relative to its replacement cost and the greater the incentive to invest.
 
-9. In contrast to the assumption of the neoclassical model, firms cannot always raise funds to finance investment. Financing constraints make investment sensitive to firms' current cash flow.
+9\. In contrast to the assumption of the neoclassical model, firms cannot always raise funds to finance investment. Financing constraints make investment sensitive to firms' current cash flow.
 
-10. The microeconomic models of consumption and investment emphasize that households and business managers are forward-looking. As a result, expectations matter, and policy influences the economy in part by changing expectations.
+10\. The microeconomic models of consumption and investment emphasize that households and business managers are forward-looking. As a result, expectations matter, and policy influences the economy in part by changing expectations.
 
 ## KEY CONCEPTS
 
@@ -562,23 +588,23 @@ In more advanced courses in macroeconomics, the modeling of expectations plays a
 
 ## QUESTIONS FOR REVIEW
 
-1. What were Keynes's three conjectures about the consumption function?
+1\. What were Keynes's three conjectures about the consumption function?
 
-2. Describe the evidence that was consistent with Keynes's conjectures and the evidence that was inconsistent with them.
+2\. Describe the evidence that was consistent with Keynes's conjectures and the evidence that was inconsistent with them.
 
-3. How do the life-cycle and permanent-income hypotheses resolve the seemingly contradictory pieces of evidence regarding consumption behavior?
+3\. How do the life-cycle and permanent-income hypotheses resolve the seemingly contradictory pieces of evidence regarding consumption behavior?
 
-4. Explain why changes in consumption are unpredictable if consumers obey the permanent-income hypothesis and have rational expectations.
+4\. Explain why changes in consumption are unpredictable if consumers obey the permanent-income hypothesis and have rational expectations.
 
-5. Give an example in which someone might exhibit time-inconsistent preferences.
+5\. Give an example in which someone might exhibit time-inconsistent preferences.
 
-6. In the neoclassical model of investment, under what conditions will firms find it profitable to add to their capital stock?
+6\. In the neoclassical model of investment, under what conditions will firms find it profitable to add to their capital stock?
 
-7. What is Tobin's $q$, and what does it have to do with investment?
+7\. What is Tobin's $q$, and what does it have to do with investment?
 
 ## PROBLEMS AND APPLICATIONS
 
-1. Albert and Franco both follow the life-cycle hypothesis: they smooth consumption as much as possible. They each live for five periods, the last two of which are retirement. Here are their incomes earned during each period:
+1\. Albert and Franco both follow the life-cycle hypothesis: they smooth consumption as much as possible. They each live for five periods, the last two of which are retirement. Here are their incomes earned during each period:
 
 ![Table 19-1](../images/chapter19/table19-1-life-cycle-incomes.png)
 
@@ -598,68 +624,85 @@ Period & Albert & Franco \\
 -->
 
 To keep things simple, assume that the interest rate is zero for both saving and borrowing and that the life span is perfectly predictable.
-   a. For each individual, compute consumption and saving in each period of life.
-   b. Compute each individual's wealth (i.e., their accumulated saving) at the beginning of each period, including period six.
-   c. Graph consumption, income, and wealth for each of them, with the period on the horizontal axis. Compare your graph to Figure 19-5.
-   d. Now suppose consumers cannot borrow, so wealth cannot be negative. How does that change your answers? Draw a new graph for part (c) if necessary.
+a. For each individual, compute consumption and saving in each period of life.
 
-2. Demographers predict that the fraction of the population that is elderly will increase over the next twenty years. What does the life-cycle model predict for the influence of this demographic change on the national saving rate?
+b. Compute each individual's wealth (i.e., their accumulated saving) at the beginning of each period, including period six.
 
-3. The chapter indicates that the elderly do not dissave as much as the life-cycle model predicts.
-   a. Describe the two possible explanations for this phenomenon.
-   b. One study found that elderly people who do not have children dissave at about the same rate as elderly people who do have children. What might this finding imply about the validity of the two explanations? Why might it be inconclusive?
+c. Graph consumption, income, and wealth for each of them, with the period on the horizontal axis. Compare your graph to Figure 19-5.
 
-4. Explain whether borrowing constraints increase or decrease the potency of fiscal policy to influence aggregate demand in each of the following cases:
-   a. A temporary tax cut
-   b. An announced future tax cut
+d. Now suppose consumers cannot borrow, so wealth cannot be negative. How does that change your answers? Draw a new graph for part (c) if necessary.
 
-5. Consider two savings accounts that pay the same interest rate. One account lets you take out your money on demand. The second requires that you give thirty days' advance notification before withdrawals.
-   a. Which account would you prefer? Why?
-   b. Can you imagine a person who might make the opposite choice? Explain.
-   c. What do these choices say about the theories of the consumption function discussed in this chapter?
+2\. Demographers predict that the fraction of the population that is elderly will increase over the next twenty years. What does the life-cycle model predict for the influence of this demographic change on the national saving rate?
 
-6. This problem uses calculus to compare two scenarios of consumer optimization.
-   a. Nina has the following utility function:
+3\. The chapter indicates that the elderly do not dissave as much as the life-cycle model predicts.
+
+a. Describe the two possible explanations for this phenomenon.
+
+b. One study found that elderly people who do not have children dissave at about the same rate as elderly people who do have children. What might this finding imply about the validity of the two explanations? Why might it be inconclusive?
+
+4\. Explain whether borrowing constraints increase or decrease the potency of fiscal policy to influence aggregate demand in each of the following cases:
+
+a. A temporary tax cut
+
+b. An announced future tax cut
+
+5\. Consider two savings accounts that pay the same interest rate. One account lets you take out your money on demand. The second requires that you give thirty days' advance notification before withdrawals.
+
+a. Which account would you prefer? Why?
+
+b. Can you imagine a person who might make the opposite choice? Explain.
+
+c. What do these choices say about the theories of the consumption function discussed in this chapter?
+
+6\. This problem uses calculus to compare two scenarios of consumer optimization.
+
+a. Nina has the following utility function:
 
 $$U = \ln(C_1) + \ln(C_2) + \ln(C_3).$$
 
 She starts with wealth of $120,000, earns no additional income, and faces a zero interest rate. How much does she consume in each of the three periods?
-   b. David is just like Nina, except he always gets extra utility from present consumption. From the perspective of period 1, his utility function is
+b. David is just like Nina, except he always gets extra utility from present consumption. From the perspective of period 1, his utility function is
 
 $$U = 2\ln(C_1) + \ln(C_2) + \ln(C_3).$$
 
 In period 1, how much does David decide to consume in each of the three periods? How much wealth does he have left after period 1?
-   c. When David enters period 2, his utility function is
+c. When David enters period 2, his utility function is
 
 $$U = \ln(C_1) + 2\ln(C_2) + \ln(C_3).$$
 
 How much does he consume in periods 2 and 3? How does your answer here compare to David's decision in part (b)?
-   d. If, in period 1, David were able to constrain the choices he can make in period 2, what would he do? Relate this example to one of the theories of consumption discussed in the chapter.
+d. If, in period 1, David were able to constrain the choices he can make in period 2, what would he do? Relate this example to one of the theories of consumption discussed in the chapter.
 
-7. Use the neoclassical model of investment to explain the impact of each of the following on the rental price of capital, the cost of capital, and investment.
-   a. Anti-inflationary monetary policy raises the real interest rate.
-   b. An earthquake destroys part of the capital stock.
-   c. Immigration of foreign workers increases the size of the labor force.
-   d. Advances in computer technology make production more efficient.
+7\. Use the neoclassical model of investment to explain the impact of each of the following on the rental price of capital, the cost of capital, and investment.
 
-8. Suppose the government levies a tax on oil companies equal to a proportion of the value of the company's oil reserves. (The government assures the firms that the tax is for one time only.) According to the neoclassical model, what effect will the tax have on investment by these firms? What if these firms face financing constraints?
+a. Anti-inflationary monetary policy raises the real interest rate.
 
-9. The IS–LM model developed in Chapters 11 and 12 assumes that investment depends only on the interest rate. Yet our theories of investment suggest that investment might also depend on national income: higher income might induce firms to invest more.
-   a. Explain why investment might depend on national income.
-   b. Suppose investment is determined by
+b. An earthquake destroys part of the capital stock.
+
+c. Immigration of foreign workers increases the size of the labor force.
+
+d. Advances in computer technology make production more efficient.
+
+8\. Suppose the government levies a tax on oil companies equal to a proportion of the value of the company's oil reserves. (The government assures the firms that the tax is for one time only.) According to the neoclassical model, what effect will the tax have on investment by these firms? What if these firms face financing constraints?
+
+9\. The IS–LM model developed in Chapters 11 and 12 assumes that investment depends only on the interest rate. Yet our theories of investment suggest that investment might also depend on national income: higher income might induce firms to invest more.
+
+a. Explain why investment might depend on national income.
+
+b. Suppose investment is determined by
 
 $$I = \bar{I} + aY,$$
 
 where $a$ is a parameter between zero and one, which measures the influence of national income on investment. With investment set this way, what are the fiscal-policy multipliers in the Keynesian-cross model? Explain.
-   c. Suppose investment depends on both income and the interest rate. That is, the investment function is
+c. Suppose investment depends on both income and the interest rate. That is, the investment function is
 
 $$I = \bar{I} + aY - br,$$
 
 where $a$ is a parameter between zero and one that measures the influence of national income on investment and $b$ is a parameter greater than zero that measures the influence of the interest rate on investment. Use the IS–LM model to consider the short-run impact of an increase in government purchases on national income $Y$, the interest rate $r$, consumption $C$, and investment $I$. How might this investment function alter the conclusions implied by the basic IS–LM model?
 
-10. When the stock market crashes, what influence does it have on investment, consumption, and aggregate demand? Why? How should the Federal Reserve respond? Why?
+10\. When the stock market crashes, what influence does it have on investment, consumption, and aggregate demand? Why? How should the Federal Reserve respond? Why?
 
-11. It is an election year, and the economy is in a recession. The opposition candidate campaigns on a platform of passing an investment tax credit, which would be effective next year after she takes office. What impact does this campaign promise have on economic conditions during the current year?
+11\. It is an election year, and the economy is in a recession. The opposition candidate campaigns on a platform of passing an investment tax credit, which would be effective next year after she takes office. What impact does this campaign promise have on economic conditions during the current year?
 
 > To access online learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 

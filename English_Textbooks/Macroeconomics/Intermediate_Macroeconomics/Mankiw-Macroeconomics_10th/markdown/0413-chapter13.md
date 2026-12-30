@@ -328,12 +328,17 @@ What sparked this firestorm? The problem began in the Asian banking systems. For
 
 International crises of confidence often involve a vicious circle that can amplify the problem. Here is a brief account about what happened in Asia:
 
-1. Problems in the banking system eroded international confidence in these economies.
-2. Loss of confidence raised risk premiums and interest rates.
-3. Rising interest rates, together with the loss of confidence, depressed the prices of stock and other assets.
-4. Falling asset prices reduced the value of collateral being used for bank loans.
-5. Reduced collateral increased default rates on bank loans.
-6. Greater defaults exacerbated problems in the banking system. Now return to step 1 to complete and continue the circle.
+1\. Problems in the banking system eroded international confidence in these economies.
+
+2\. Loss of confidence raised risk premiums and interest rates.
+
+3\. Rising interest rates, together with the loss of confidence, depressed the prices of stock and other assets.
+
+4\. Falling asset prices reduced the value of collateral being used for bank loans.
+
+5\. Reduced collateral increased default rates on bank loans.
+
+6\. Greater defaults exacerbated problems in the banking system. Now return to step 1 to complete and continue the circle.
 
 Some economists have used this vicious-circle argument to suggest that the Asian crisis was a self-fulfilling prophecy: bad things happened because people expected bad things to happen. Most economists, however, thought the political corruption of the banking system was a real problem, which was then compounded by this vicious circle of reduced confidence.
 
@@ -451,53 +456,77 @@ The U.S. economy has elements of both cases. Because the United States is large 
 
 ## QUICK QUIZ
 
-1. In the Mundell–Fleming model with a floating exchange rate, which of the following increases income?
-   a. an increase in the money supply
-   b. a decrease in the money supply
-   c. an increase in taxes
-   d. a decrease in taxes
+1\. In the Mundell–Fleming model with a floating exchange rate, which of the following increases income?
 
-2. In the Mundell–Fleming model with a fixed exchange rate, which of the following increases income?
-   a. an increase in the money supply
-   b. a decrease in the money supply
-   c. an increase in taxes
-   d. a decrease in taxes
+a. an increase in the money supply
 
-3. In the Mundell–Fleming model with a floating exchange rate, if a country restricts imports, the value of its currency will ______, while its net exports will ______.
-   a. rise, fall
-   b. rise, remain unchanged
-   c. fall, rise
-   d. fall, remain unchanged
+b. a decrease in the money supply
 
-4. A country with a fixed exchange rate can expand aggregate demand by ______ its currency, which would ______ net exports.
-   a. revaluing, increase
-   b. revaluing, decrease
-   c. devaluing, increase
-   d. devaluing, decrease
+c. an increase in taxes
 
-5. If a country has a floating exchange rate and some event leads people to believe that its currency will be worth less in the future, then today the interest rate in that country will ______, and its currency will ______.
-   a. increase, appreciate
-   b. increase, depreciate
-   c. decrease, appreciate
-   d. decrease, depreciate
+d. a decrease in taxes
 
-6. If an open economy has an independent monetary policy, it cannot have both
-   a. restricted capital flows and a floating exchange rate.
-   b. restricted capital flows and a fixed exchange rate.
-   c. free capital flows and a floating exchange rate.
-   d. free capital flows and a fixed exchange rate.
+2\. In the Mundell–Fleming model with a fixed exchange rate, which of the following increases income?
+
+a. an increase in the money supply
+
+b. a decrease in the money supply
+
+c. an increase in taxes
+
+d. a decrease in taxes
+
+3\. In the Mundell–Fleming model with a floating exchange rate, if a country restricts imports, the value of its currency will ______, while its net exports will ______.
+
+a. rise, fall
+
+b. rise, remain unchanged
+
+c. fall, rise
+
+d. fall, remain unchanged
+
+4\. A country with a fixed exchange rate can expand aggregate demand by ______ its currency, which would ______ net exports.
+
+a. revaluing, increase
+
+b. revaluing, decrease
+
+c. devaluing, increase
+
+d. devaluing, decrease
+
+5\. If a country has a floating exchange rate and some event leads people to believe that its currency will be worth less in the future, then today the interest rate in that country will ______, and its currency will ______.
+
+a. increase, appreciate
+
+b. increase, depreciate
+
+c. decrease, appreciate
+
+d. decrease, depreciate
+
+6\. If an open economy has an independent monetary policy, it cannot have both
+
+a. restricted capital flows and a floating exchange rate.
+
+b. restricted capital flows and a fixed exchange rate.
+
+c. free capital flows and a floating exchange rate.
+
+d. free capital flows and a fixed exchange rate.
 
 ## SUMMARY
 
-1. The Mundell–Fleming model is the IS–LM model for a small open economy. It takes the price level as given and shows what causes fluctuations in income and the exchange rate.
+1\. The Mundell–Fleming model is the IS–LM model for a small open economy. It takes the price level as given and shows what causes fluctuations in income and the exchange rate.
 
-2. The Mundell–Fleming model shows that fiscal policy does not influence aggregate income under floating exchange rates. A fiscal expansion causes the currency to appreciate, reducing net exports and offsetting the usual expansionary impact on aggregate income. Fiscal policy does influence aggregate income under fixed exchange rates.
+2\. The Mundell–Fleming model shows that fiscal policy does not influence aggregate income under floating exchange rates. A fiscal expansion causes the currency to appreciate, reducing net exports and offsetting the usual expansionary impact on aggregate income. Fiscal policy does influence aggregate income under fixed exchange rates.
 
-3. The Mundell–Fleming model shows that monetary policy does not influence aggregate income under fixed exchange rates. Any attempt to expand the money supply is futile because the money supply must adjust to ensure that the exchange rate stays at its announced level. Monetary policy does influence aggregate income under floating exchange rates.
+3\. The Mundell–Fleming model shows that monetary policy does not influence aggregate income under fixed exchange rates. Any attempt to expand the money supply is futile because the money supply must adjust to ensure that the exchange rate stays at its announced level. Monetary policy does influence aggregate income under floating exchange rates.
 
-4. If investors are wary of holding assets in a country, the interest rate in that country may exceed the world interest rate by a risk premium. According to the Mundell–Fleming model, if a country has a floating exchange rate, an increase in the risk premium causes the interest rate to rise and that country's currency to depreciate.
+4\. If investors are wary of holding assets in a country, the interest rate in that country may exceed the world interest rate by a risk premium. According to the Mundell–Fleming model, if a country has a floating exchange rate, an increase in the risk premium causes the interest rate to rise and that country's currency to depreciate.
 
-5. There are advantages to both floating and fixed exchange rates. Floating exchange rates leave monetary policymakers free to pursue objectives other than exchange-rate stability. Fixed exchange rates reduce some of the uncertainty in international business transactions, but they may be subject to speculative attack if international investors believe the central bank does not have sufficient foreign-currency reserves to defend the fixed exchange rate. When choosing an exchange-rate regime, policymakers are constrained by the fact that it is impossible for a nation to have free capital flows, a fixed exchange rate, and independent monetary policy.
+5\. There are advantages to both floating and fixed exchange rates. Floating exchange rates leave monetary policymakers free to pursue objectives other than exchange-rate stability. Fixed exchange rates reduce some of the uncertainty in international business transactions, but they may be subject to speculative attack if international investors believe the central bank does not have sufficient foreign-currency reserves to defend the fixed exchange rate. When choosing an exchange-rate regime, policymakers are constrained by the fact that it is impossible for a nation to have free capital flows, a fixed exchange rate, and independent monetary policy.
 
 ## KEY CONCEPTS
 
@@ -507,24 +536,27 @@ The U.S. economy has elements of both cases. Because the United States is large 
 
 ## QUESTIONS FOR REVIEW
 
-1. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when taxes are raised. What would happen if exchange rates were fixed rather than floating?
+1\. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when taxes are raised. What would happen if exchange rates were fixed rather than floating?
 
-2. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when the money supply is reduced. What would happen if exchange rates were fixed rather than floating?
+2\. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when the money supply is reduced. What would happen if exchange rates were fixed rather than floating?
 
-3. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when a quota on imported cars is removed. What would happen if exchange rates were fixed rather than floating?
+3\. In the Mundell–Fleming model with floating exchange rates, explain what happens to aggregate income, the exchange rate, and the trade balance when a quota on imported cars is removed. What would happen if exchange rates were fixed rather than floating?
 
-4. What are the advantages and disadvantages of floating exchange rates and fixed exchange rates?
+4\. What are the advantages and disadvantages of floating exchange rates and fixed exchange rates?
 
-5. Describe the impossible trinity.
+5\. Describe the impossible trinity.
 
 ## PROBLEMS AND APPLICATIONS
 
-1. Use the Mundell–Fleming model to predict what would happen to aggregate income, the exchange rate, and the trade balance under both floating and fixed exchange rates in response to each of the following shocks. Include an appropriate graph in your answer.
-   a. A fall in consumer confidence about the future induces consumers to spend less and save more.
-   b. The introduction of a stylish line of Toyotas makes some consumers prefer foreign cars over domestic cars.
-   c. The introduction of automatic teller machines reduces the demand for money.
+1\. Use the Mundell–Fleming model to predict what would happen to aggregate income, the exchange rate, and the trade balance under both floating and fixed exchange rates in response to each of the following shocks. Include an appropriate graph in your answer.
 
-2. **Work It Out** • A small open economy is described by the following equations:
+a. A fall in consumer confidence about the future induces consumers to spend less and save more.
+
+b. The introduction of a stylish line of Toyotas makes some consumers prefer foreign cars over domestic cars.
+
+c. The introduction of automatic teller machines reduces the demand for money.
+
+2\. **Work It Out** • A small open economy is described by the following equations:
 
    $$C=50+0.75(Y-T)$$
 
@@ -544,39 +576,48 @@ The U.S. economy has elements of both cases. Because the United States is large 
 
    $$r^{*}=5$$
 
-   a. Derive and graph the $IS^{*}$ and $LM^{*}$ curves.
-   b. Calculate the equilibrium exchange rate, income, and net exports.
-   c. Assume a floating exchange rate. Calculate what happens to the exchange rate, income, net exports, and the money supply if the government increases its spending by 50. Use a graph to explain what you find.
-   d. Now assume a fixed exchange rate. Calculate what happens to the exchange rate, income, net exports, and the money supply if the government increases its spending by 50. Use a graph to explain what you find.
+a. Derive and graph the $IS^{*}$ and $LM^{*}$ curves.
 
-3. A small open economy with a floating exchange rate is in recession with balanced trade. If policymakers want to reach full employment while maintaining balanced trade, what combination of monetary and fiscal policy should they choose? Use a graph and identify the effects of each policy.
+b. Calculate the equilibrium exchange rate, income, and net exports.
 
-4. The Mundell–Fleming model takes the world interest rate $r^{*}$ as an exogenous variable. Let's consider what happens when this variable changes.
-   a. What might cause the world interest rate to rise? (*Hint:* The world is a closed economy.)
-   b. If the economy has a floating exchange rate, what happens to aggregate income, the exchange rate, and the trade balance when the world interest rate rises?
-   c. If the economy has a fixed exchange rate, what happens to aggregate income, the exchange rate, and the trade balance when the world interest rate rises?
+c. Assume a floating exchange rate. Calculate what happens to the exchange rate, income, net exports, and the money supply if the government increases its spending by 50. Use a graph to explain what you find.
 
-5. Business executives and policymakers are often concerned about the competitiveness of American industry (the ability of U.S. industries to sell their goods profitably in world markets).
-   a. How would a change in the nominal exchange rate affect competitiveness in the short run when prices are sticky?
-   b. Suppose you wanted to make domestic industries more competitive but did not want to alter aggregate income. According to the Mundell–Fleming model, what combination of monetary and fiscal policies should you pursue? Use a graph and identify the effects of each policy.
+d. Now assume a fixed exchange rate. Calculate what happens to the exchange rate, income, net exports, and the money supply if the government increases its spending by 50. Use a graph to explain what you find.
 
-6. Suppose that higher income implies higher imports and thus lower net exports. That is, the net-exports function is
+3\. A small open economy with a floating exchange rate is in recession with balanced trade. If policymakers want to reach full employment while maintaining balanced trade, what combination of monetary and fiscal policy should they choose? Use a graph and identify the effects of each policy.
+
+4\. The Mundell–Fleming model takes the world interest rate $r^{*}$ as an exogenous variable. Let's consider what happens when this variable changes.
+
+a. What might cause the world interest rate to rise? (*Hint:* The world is a closed economy.)
+
+b. If the economy has a floating exchange rate, what happens to aggregate income, the exchange rate, and the trade balance when the world interest rate rises?
+
+c. If the economy has a fixed exchange rate, what happens to aggregate income, the exchange rate, and the trade balance when the world interest rate rises?
+
+5\. Business executives and policymakers are often concerned about the competitiveness of American industry (the ability of U.S. industries to sell their goods profitably in world markets).
+
+a. How would a change in the nominal exchange rate affect competitiveness in the short run when prices are sticky?
+
+b. Suppose you wanted to make domestic industries more competitive but did not want to alter aggregate income. According to the Mundell–Fleming model, what combination of monetary and fiscal policies should you pursue? Use a graph and identify the effects of each policy.
+
+6\. Suppose that higher income implies higher imports and thus lower net exports. That is, the net-exports function is
 
    $$NX=NX(e,\,Y).$$
 
    Examine the effects in a small open economy of a fiscal expansion on income and the trade balance under the following exchange-rate regimes.
-   a. A floating exchange rate
-   b. A fixed exchange rate
+a. A floating exchange rate
+
+b. A fixed exchange rate
 
    How does your answer compare to the results in Table 13-1?
 
-7. Suppose money demand depends on disposable income, so that the equation for the money market becomes
+7\. Suppose money demand depends on disposable income, so that the equation for the money market becomes
 
    $$M/P=L(r,\,Y-T).$$
 
    Analyze the short-run impact of a tax cut in a small open economy on the exchange rate and income under both floating and fixed exchange rates.
 
-8. Suppose that the price level relevant for money demand includes the price of imported goods and that the price of imported goods depends on the exchange rate. That is, the money market is described by
+8\. Suppose that the price level relevant for money demand includes the price of imported goods and that the price of imported goods depends on the exchange rate. That is, the money market is described by
 
    $$M/P=L(r,\,Y),$$
 
@@ -585,15 +626,21 @@ The U.S. economy has elements of both cases. Because the United States is large 
    $$P=\lambda P_{d}+(1-\lambda)P_{f}/e.$$
 
    Here, $P_{d}$ is the price of domestic goods, $P_{f}$ is the price of foreign goods measured in the foreign currency, and $e$ is the exchange rate. Thus, $P_{f}/e$ is the price of foreign goods measured in the domestic currency. The parameter $\lambda$ is the share of domestic goods in the price index $P$. Assume that the price of domestic goods $P_{d}$ and the price of foreign goods measured in foreign currency $P_{f}$ are sticky in the short run.
-   a. Suppose we graph the $LM^{*}$ curve for given values of $P_{d}$ and $P_{f}$ (instead of the usual $P$). Is this $LM^{*}$ curve still vertical? Explain.
-   b. What is the effect of expansionary fiscal policy under floating exchange rates in this model? Explain. Contrast with the standard Mundell–Fleming model.
-   c. Suppose political instability increases the country risk premium and, thereby, the interest rate. What are the effects on the exchange rate, the price level, and aggregate income in this model? Contrast with the standard Mundell–Fleming model.
+a. Suppose we graph the $LM^{*}$ curve for given values of $P_{d}$ and $P_{f}$ (instead of the usual $P$). Is this $LM^{*}$ curve still vertical? Explain.
 
-9. Use the Mundell–Fleming model to answer the following questions about the state of California (a small open economy).
-   a. What kind of exchange-rate system does California have with its major trading partners (Alabama, Alaska, Arizona, . . .)?
-   b. If California suffers from a recession, should the state government use monetary or fiscal policy to stimulate employment? Explain. (*Note:* For this question, assume that the state government can print dollar bills.)
-   c. If California prohibited the import of wines from the state of Washington, what would happen to income, the exchange rate, and the trade balance? Consider both the short-run and the long-run impacts.
-   d. Can you think of any important features of the Californian economy that are different from, say, the Canadian economy, making the Mundell–Fleming model less useful when applied to California than to Canada?
+b. What is the effect of expansionary fiscal policy under floating exchange rates in this model? Explain. Contrast with the standard Mundell–Fleming model.
+
+c. Suppose political instability increases the country risk premium and, thereby, the interest rate. What are the effects on the exchange rate, the price level, and aggregate income in this model? Contrast with the standard Mundell–Fleming model.
+
+9\. Use the Mundell–Fleming model to answer the following questions about the state of California (a small open economy).
+
+a. What kind of exchange-rate system does California have with its major trading partners (Alabama, Alaska, Arizona, . . .)?
+
+b. If California suffers from a recession, should the state government use monetary or fiscal policy to stimulate employment? Explain. (*Note:* For this question, assume that the state government can print dollar bills.)
+
+c. If California prohibited the import of wines from the state of Washington, what would happen to income, the exchange rate, and the trade balance? Consider both the short-run and the long-run impacts.
+
+d. Can you think of any important features of the Californian economy that are different from, say, the Canadian economy, making the Mundell–Fleming model less useful when applied to California than to Canada?
 
 > For any Work It Out problem, there is a worked-out solution and tutorial online for a similar problem. To access these solutions and other learning resources, visit SaplingPlus for *Macroeconomics*, 10e: [https://macmillanlearning.com/sapling](https://macmillanlearning.com/sapling).
 
@@ -665,25 +712,32 @@ This rule of thumb makes the simple models all the more valuable. Although they 
 
 ## MORE PROBLEMS AND APPLICATIONS
 
-1. Imagine that you run the central bank in a large open economy with a floating exchange rate. Your goal is to stabilize income, and you adjust the money supply accordingly. Under your policy, what happens to the money supply, the interest rate, the exchange rate, and the trade balance in response to each of the following shocks?
+1\. Imagine that you run the central bank in a large open economy with a floating exchange rate. Your goal is to stabilize income, and you adjust the money supply accordingly. Under your policy, what happens to the money supply, the interest rate, the exchange rate, and the trade balance in response to each of the following shocks?
 
-   a. The government raises taxes to reduce the budget deficit.
-   b. The government restricts the import of foreign cars.
+a. The government raises taxes to reduce the budget deficit.
 
-2. Over the past several decades, the economies of the world have become more financially integrated. That is, investors in all nations have become more willing and able to take advantage of financial opportunities abroad. Consider how this development affects the ability of monetary policy to influence the economy.
+b. The government restricts the import of foreign cars.
 
-   a. If investors become more willing and able to substitute foreign and domestic assets, what happens to the slope of the $CF$ function?
-   b. If the $CF$ function changes in this way, what happens to the slope of the $IS$ curve?
-   c. How does this change in the $IS$ curve affect the Fed's ability to control the interest rate?
-   d. How does this change in the $IS$ curve affect the Fed's ability to control national income?
+2\. Over the past several decades, the economies of the world have become more financially integrated. That is, investors in all nations have become more willing and able to take advantage of financial opportunities abroad. Consider how this development affects the ability of monetary policy to influence the economy.
 
-3. Suppose policymakers in a large open economy want to raise investment without changing income or the exchange rate.
+a. If investors become more willing and able to substitute foreign and domestic assets, what happens to the slope of the $CF$ function?
 
-   a. Is there any combination of domestic monetary and fiscal policies that would achieve this goal?
-   b. Is there any combination of domestic monetary, fiscal, and trade policies that would achieve this goal?
-   c. Is there any combination of monetary and fiscal policies at home and abroad that would achieve this goal?
+b. If the $CF$ function changes in this way, what happens to the slope of the $IS$ curve?
 
-4. This appendix considers the case of a large open economy with a floating exchange rate. Now suppose that a large open economy has a fixed exchange rate. That is, the central bank announces a target for the exchange rate and commits itself to adjusting the money supply to ensure that the equilibrium exchange rate equals the target.
+c. How does this change in the $IS$ curve affect the Fed's ability to control the interest rate?
 
-   a. Describe what happens to income, the interest rate, and the trade balance in response to a fiscal expansion, such as an increase in government purchases. Compare your answer to the case of a small open economy with a fixed exchange rate.
-   b. Describe what happens to income, the interest rate, and the trade balance if the central bank expands the money supply by buying bonds from the public. Compare your answer to the case of a small open economy with a fixed exchange rate.
+d. How does this change in the $IS$ curve affect the Fed's ability to control national income?
+
+3\. Suppose policymakers in a large open economy want to raise investment without changing income or the exchange rate.
+
+a. Is there any combination of domestic monetary and fiscal policies that would achieve this goal?
+
+b. Is there any combination of domestic monetary, fiscal, and trade policies that would achieve this goal?
+
+c. Is there any combination of monetary and fiscal policies at home and abroad that would achieve this goal?
+
+4\. This appendix considers the case of a large open economy with a floating exchange rate. Now suppose that a large open economy has a fixed exchange rate. That is, the central bank announces a target for the exchange rate and commits itself to adjusting the money supply to ensure that the equilibrium exchange rate equals the target.
+
+a. Describe what happens to income, the interest rate, and the trade balance in response to a fiscal expansion, such as an increase in government purchases. Compare your answer to the case of a small open economy with a fixed exchange rate.
+
+b. Describe what happens to income, the interest rate, and the trade balance if the central bank expands the money supply by buying bonds from the public. Compare your answer to the case of a small open economy with a fixed exchange rate.
