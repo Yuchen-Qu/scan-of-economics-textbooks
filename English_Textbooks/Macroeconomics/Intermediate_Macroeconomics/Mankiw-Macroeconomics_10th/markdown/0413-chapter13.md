@@ -235,6 +235,21 @@ The Mundell–Fleming model shows that the effect of almost any policy on a smal
 
 ![Table 13-1](../images/chapter13/table13-1.png)
 
+<!--
+\caption{The Mundell–Fleming Model: Summary of Policy Effects}
+\label{tab:mundell-fleming-summary-policy-effects}
+\begin{tabular}{lcccccc}
+\hline
+\multicolumn{7}{c}{EXCHANGE-RATE REGIME} \\ \hline
+& \multicolumn{3}{c}{FLOATING} & \multicolumn{3}{c}{FIXED} \\ \hline
+& \multicolumn{6}{c}{IMPACT ON:} \\ \hline
+Policy & $Y$ & $e$ & $NX$ & $Y$ & $e$ & $NX$ \\ \hline
+Fiscal expansion & 0 & $\uparrow$ & $\downarrow$ & $\uparrow$ & 0 & 0 \\ \hline
+Monetary expansion & $\uparrow$ & $\downarrow$ & $\uparrow$ & 0 & 0 & 0 \\ \hline
+Import restriction & 0 & $\uparrow$ & 0 & $\uparrow$ & 0 & $\uparrow$ \\ \hline
+\end{tabular}
+-->
+
 **Table 13-1 The Mundell–Fleming Model: Summary of Policy Effects**
 
 *Note:* This table shows the direction of impact of various economic policies on income $Y$, the exchange rate $e$, and the trade balance $NX$. A "↑" indicates that the variable increases; a "↓" indicates that it decreases; a "0" indicates no effect. Remember that the exchange rate is defined as the amount of foreign currency per unit of domestic currency (for example, 100 yen per dollar).

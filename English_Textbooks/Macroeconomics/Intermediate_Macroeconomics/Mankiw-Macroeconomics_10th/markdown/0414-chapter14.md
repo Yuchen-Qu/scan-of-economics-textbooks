@@ -337,13 +337,22 @@ The second question is, how much output was lost during this period? Table 14-1 
 
 **Table 14-1 Unemployment During the Volcker Disinflation**
 
-| Year | Unemployment Rate $u$ | Natural Rate $u^n$ | Cyclical Unemployment $u - u^n$ |
-|---|---|---|---|
-| 1982 | 9.7% | 6.0% | 3.7% |
-| 1983 | 9.6 | 6.0 | 3.6 |
-| 1984 | 7.5 | 6.0 | 1.5 |
-| 1985 | 7.2 | 6.0 | 1.2 |
-|  |  |  | Total 10.0% |
+![Table 14-1](../images/chapter14/table14-1-unemployment-volcker-disinflation.png)
+
+<!--
+\caption{Unemployment During the Volcker Disinflation}
+\label{tab:unemployment-volcker-disinflation}
+\begin{tabular}{lccc}
+\hline
+Year & Unemployment Rate $u$ & Natural Rate $u^{n}$ & Cyclical Unemployment $u-u^{n}$ \\
+\hline
+1982 & 9.7\% & 6.0\% & 3.7\% \\
+1983 & 9.6 & 6.0 & 3.6 \\
+1984 & 7.5 & 6.0 & 1.5 \\
+1985 & 7.2 & 6.0 & 1.2 \\ \hline
+\multicolumn{3}{c}{} & \multicolumn{1}{r}{Total 10.0\%} \\ \hline
+\end{tabular}
+-->
 
 Now we can compute the sacrifice ratio for this episode. We know that 20.0 percentage points of GDP were lost and that inflation fell by 6.1 percentage points. Hence, 20.0/6.1, or 3.3, percentage points of GDP were lost for each percentage-point reduction in inflation. The estimate of the sacrifice ratio from the Volcker disinflation is 3.3.
 

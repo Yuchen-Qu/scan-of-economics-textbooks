@@ -128,41 +128,58 @@ Blinder began by asking firm managers how often they changed prices. The answers
 
 **TABLE 10-1 The Frequency of Price Adjustment**
 
-*This table is based on answers to the question: How often do the prices of your most important products change in a typical year?*
+![Table 10-1](../images/chapter10/table10-1-frequency-price-adjustment.png)
 
-| Frequency | Percentage of Firms |
-|---|---|
-| Less than once | 10.2 |
-| Once | 39.3 |
-| 1.01 to 2 | 15.6 |
-| 2.01 to 4 | 12.9 |
-| 4.01 to 12 | 7.5 |
-| 12.01 to 52 | 4.3 |
-| 52.01 to 365 | 8.6 |
-| More than 365 | 1.6 |
-
-*Data from: Alan S. Blinder, "On Sticky Prices: Academic Theories Meet the Real World," in N. G. Mankiw, ed., Monetary Policy (Chicago: University of Chicago Press, 1994), 117–154, Table 4.1.*
+<!--
+\caption{The Frequency of Price Adjustment}
+\label{tab:frequency-price-adjustment}
+\begin{tabular}{lc}
+\hline
+Frequency & Percentage of Firms \\
+\hline
+Less than once & 10.2 \\
+Once & 39.3 \\
+1.01 to 2 & 15.6 \\
+2.01 to 4 & 12.9 \\
+4.01 to 12 & 7.5 \\
+12.01 to 52 & 4.3 \\
+52.01 to 365 & 8.6 \\
+More than 365 & 1.6 \\
+\hline
+\end{tabular}
+-->
 
 Blinder then asked the firm managers why they didn't change prices more often. In particular, he explained to the managers several economic theories of sticky prices and asked them to judge how well each of these theories described their firms. Table 10-2 summarizes the theories and ranks them by the percentage of managers who accepted each theory as an accurate description of their firms' pricing decisions. Notice that each of the theories was endorsed by some of the managers, but each was rejected by a large number as well. Perhaps different theories apply to different firms, depending on industry characteristics. Price stickiness may be a macroeconomic phenomenon without a single microeconomic explanation.
 
 **TABLE 10-2 Theories of Price Stickiness**
 
-| Theory and Brief Description | Percentage of Managers Who Accepted Theory |
-|---|---|
-| Coordination failure: Firms hold back on price changes, waiting for others to go first | 60.6 |
-| Cost-based pricing with lags: Price increases are delayed until costs rise | 55.5 |
-| Delivery lags, service, etc.: Firms prefer to vary other product attributes, such as delivery lags, service, and product quality | 54.8 |
-| Implicit contracts: Firms tacitly agree to stabilize prices, perhaps out of "fairness" to customers | 50.5 |
-| Nominal contracts: Prices are fixed by explicit contracts | 35.7 |
-| Costs of price adjustment: Firms incur costs of changing prices | 30.0 |
-| Procyclical elasticity: Demand curves become less elastic as they shift in | 29.7 |
-| Pricing points: Certain prices (like \$9.99) have special psychological significance | 24.0 |
-| Inventories: Firms vary inventory stocks instead of prices | 20.9 |
-| Constant marginal cost: Marginal cost is flat and markups are constant | 19.7 |
-| Hierarchical delays: Bureaucratic delays slow down decisions | 13.6 |
-| Judging quality by price: Firms fear customers will mistake price cuts for reductions in quality | 10.0 |
+![Table 10-2](../images/chapter10/table10-2a-theories-price-stickiness.png)
 
-*Data from: Alan S. Blinder, "On Sticky Prices: Academic Theories Meet the Real World," in N. G. Mankiw, ed., Monetary Policy (Chicago: University of Chicago Press, 1994), 117–154, Tables 4.3 and 4.4.*
+<!--
+\caption{Theories of Price Stickiness}
+\label{tab:theories-price-stickiness}
+\begin{tabular}{p{11.8cm} c}
+\hline
+Theory and Brief Description & Percentage of Managers Who Accepted Theory \\
+\hline
+\textbf{Coordination failure:}\newline Firms hold back on price changes, waiting for others to go first & 60.6 \\
+\textbf{Cost-based pricing with lags:}\newline Price increases are delayed until costs rise & 55.5 \\
+\textbf{Delivery lags, service, etc.:}\newline Firms prefer to vary other product attributes, such as delivery lags, service, and product quality & 54.8 \\
+\textbf{Implicit contracts:}\newline Firms tacitly agree to stabilize prices, perhaps out of ``fairness'' to customers & 50.5 \\
+\textbf{Nominal contracts:}\newline Prices are fixed by explicit contracts & 35.7 \\
+\textbf{Costs of price adjustment:}\newline Firms incur costs of changing prices & 30.0 \\
+\textbf{Procyclical elasticity:}\newline Demand curves become less elastic as they shift in & 29.7 \\
+\textbf{Pricing points:}\newline Certain prices (like \$9.99) have special psychological significance & 24.0 \\
+\textbf{Inventories:}\newline Firms vary inventory stocks instead of prices & 20.9 \\
+\textbf{Constant marginal cost:}\newline Marginal cost is flat and markups are constant & 19.7 \\
+\textbf{Hierarchical delays:}\newline Bureaucratic delays slow down decisions & 13.6 \\
+\textbf{Judging quality by price:}\newline Firms fear customers will mistake price cuts for reductions in quality & 10.0 \\
+\hline
+\end{tabular}
+-->
+
+![Table 10-2 (continued)](../images/chapter10/table10-2b-theories-price-stickiness.png)
+<!-- (continued; draft above) -->
 
 Among the dozen theories, coordination failure tops the list. According to Blinder, this is an important finding because it suggests that the inability of firms to coordinate price changes plays a key role in explaining price stickiness and, thus, short-run economic fluctuations. He writes, "The most obvious policy implication of the model is that more coordinated wage and price setting—somehow achieved—could improve welfare. But if this proves difficult or impossible, the door is opened to activist monetary policy to cure recessions."[3]
 
@@ -353,35 +370,45 @@ The second option, shown in Figure 10-15, is to expand aggregate demand to bring
 
 The most disruptive supply shocks in recent history were caused by OPEC, the Organization of the Petroleum Exporting Countries. OPEC is a *cartel*, which is an organization of suppliers that coordinate production levels and prices. In the early 1970s, OPEC's reduction in the supply of oil nearly doubled the world price. This increase in oil prices caused stagflation in most industrial countries. These statistics show what happened in the United States:
 
-| Year | Change in Oil Prices | Inflation Rate (CPI) | Unemployment Rate |
-|---|---|---|---|
-| 1973 | 11.0% | 6.2% | 4.9% |
-| 1974 | 68.0 | 11.0 | 5.6 |
-| 1975 | 16.0 | 9.1 | 8.5 |
-| 1976 | 3.3 | 5.8 | 7.7 |
-| 1977 | 8.1 | 6.5 | 7.1 |
+![Table 10-3](../images/chapter10/table10-3a-oil-price-statistics.png)
+
+<!-- No table number or title printed in the source; the number and title are transcribed.
+\caption{Oil Price Statistics}
+\label{tab:oil-price-statistics}
+\begin{tabular}{lccc}
+\hline
+Year & Change in Oil Prices & Inflation Rate (CPI) & Unemployment Rate \\
+\hline
+1973 & 11.0\% & 6.2\% & 4.9\% \\
+1974 & 68.0 & 11.0 & 5.6 \\
+1975 & 16.0 & 9.1 & 8.5 \\
+1976 & 3.3 & 5.8 & 7.7 \\
+1977 & 8.1 & 6.5 & 7.1 \\
+1978 & 9.4\% & 7.7\% & 6.1\% \\
+1979 & 25.4 & 11.3 & 5.8 \\
+1980 & 47.8 & 13.5 & 7.0 \\
+1981 & 44.4 & 10.3 & 7.5 \\
+1982 & -8.7 & 6.1 & 9.5 \\
+1983 & -7.1\% & 3.2\% & 9.5\% \\
+1984 & -1.7 & 4.3 & 7.4 \\
+1985 & -7.5 & 3.6 & 7.1 \\
+1986 & -44.5 & 1.9 & 6.9 \\
+1987 & 18.3 & 3.6 & 6.1 \\
+\hline
+\end{tabular}
+-->
 
 The 68 percent increase in the price of oil in 1974 was an adverse supply shock of major proportions. As we would expect, this shock led to both higher inflation and higher unemployment.
 
 A few years later, when the world economy had nearly recovered from the first OPEC recession, almost the same thing happened again. OPEC raised oil prices, causing further stagflation. Here are the statistics for the United States:
 
-| Year | Change in Oil Prices | Inflation Rate (CPI) | Unemployment Rate |
-|---|---|---|---|
-| 1978 | 9.4% | 7.7% | 6.1% |
-| 1979 | 25.4 | 11.3 | 5.8 |
-| 1980 | 47.8 | 13.5 | 7.0 |
-| 1981 | 44.4 | 10.3 | 7.5 |
-| 1982 | −8.7 | 6.1 | 9.5 |
+![Table 10-3](../images/chapter10/table10-3b-oil-price-statistics.png)
+<!-- (continued; draft above) -->
 
 The increases in oil prices in 1979, 1980, and 1981 again led to double-digit inflation and higher unemployment. In the mid-1980s, political turmoil among the Arab countries weakened OPEC's ability to restrain supplies of oil. Oil prices fell, reversing the stagflation of the 1970s and the early 1980s. Here's what happened:
 
-| Year | Changes in Oil Prices | Inflation Rate (CPI) | Unemployment Rate |
-|---|---|---|---|
-| 1983 | −7.1% | 3.2% | 9.5% |
-| 1984 | −1.7 | 4.3 | 7.4 |
-| 1985 | −7.5 | 3.6 | 7.1 |
-| 1986 | −44.5 | 1.9 | 6.9 |
-| 1987 | 18.3 | 3.6 | 6.1 |
+![Table 10-3](../images/chapter10/table10-3c-oil-price-statistics.png)
+<!-- (continued; draft above) -->
 
 In 1986 oil prices fell by nearly half. This favorable supply shock led to one of the lowest inflation rates experienced during that era and also to falling unemployment.
 

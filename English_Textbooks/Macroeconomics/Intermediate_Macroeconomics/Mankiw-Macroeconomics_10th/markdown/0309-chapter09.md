@@ -71,12 +71,25 @@ Table 9-1 shows how four key variables behave in the steady state with technolog
 
 **TABLE 9-1 Steady-State Growth Rates in the Solow Model with Technological Progress**
 
-| Variable | Symbol | Steady-State Growth Rate |
-|---|---|---|
-| Capital per effective worker | $k=K/(E\times L)$ | 0 |
-| Output per effective worker | $y=Y/(E\times L)=f(k)$ | 0 |
-| Output per worker | $Y/L=y\times E$ | $g$ |
-| Total output | $Y=y\times(E\times L)$ | $n+g$ |
+![Table 9-1](../images/chapter9/table9-1a-steady-state-growth-rates.png)
+
+<!--
+\caption{Steady-State Growth Rates in the Solow Model with Technological Progress}
+\label{tab:steady-state-growth-rates}
+\begin{tabular}{lcc}
+\hline
+Variable & Symbol & Steady-State Growth Rate \\
+\hline
+Capital per effective worker & $k=K/(E\times L)$ & 0 \\
+Output per effective worker & $y=Y/(E\times L)=f(k)$ & 0 \\
+Output per worker & $Y/L=y\times E$ & $g$ \\
+Total output & $Y=y\times(E\times L)$ & $n+g$ \\
+\hline
+\end{tabular}
+-->
+
+![Table 9-1 (continued)](../images/chapter9/table9-1b-steady-state-growth-rates.png)
+<!-- (continued; draft above) -->
 
 From this information, we can also infer what is happening to variables that are not expressed in units per effective worker. For instance, consider output per actual worker $Y/L=y\times E$. Because $y$ is constant in the steady state and $E$ is growing at rate $g$, output per worker must also be growing at rate $g$ in the steady state. Similarly, the economy's total output is $Y=y\times(E\times L)$. Because $y$ is constant in the steady state, $E$ is growing at rate $g$, and $L$ is growing at rate $n$, total output grows at rate $n+g$ in the steady state.
 
@@ -229,6 +242,8 @@ The debate over industrial policy will surely continue in the years to come. The
 ### Establishing the Right Institutions
 
 As we discussed earlier, economists who study international differences in the standard of living attribute some of these differences to the inputs of physical and human capital and some to the productivity with which these inputs are used. One reason nations may have different levels of production efficiency is that they have different institutions guiding the allocation of scarce resources. Creating the right institutions is important for ensuring that resources are allocated to their best use.
+
+![](../images/chapter9/fig9-photo-korea-from-space.png)
 
 *Jason Reed/Reuters/Newscom*
 
@@ -603,14 +618,28 @@ Having learned how to measure the sources of economic growth, we now look at the
 
 **TABLE 9-2 Accounting for Economic Growth in the United States**
 
-*SOURCES OF GROWTH (average percentage increase per year)*
+![Table 9-2](../images/chapter9/table9-2a-accounting-economic-growth.png)
 
-| Years | Output Growth | = | Capital | + | Labor | + | Total Factor Productivity |
-|---|---|---|---|---|---|---|---|
-| | $\Delta Y/Y$ | | $\alpha\,\Delta K/K$ | | $(1-\alpha)\,\Delta L/L$ | | $\Delta A/A$ |
-| 1948–2016 | 3.4 | | 1.3 | | 1.0 | | 1.1 |
-| 1948–1973 | 4.3 | | 1.3 | | 1.0 | | 1.9 |
-| 1973–2016 | 3.0 | | 1.2 | | 1.0 | | 0.7 |
+<!--
+\caption{Accounting for Economic Growth in the United States}
+\label{tab:accounting-economic-growth}
+\begin{tabular}{lccccccc}
+\multicolumn{8}{r}{SOURCES OF GROWTH} \\
+\hline
+Years & Output Growth & = & Capital & + & Labor & + & Total Factor Productivity \\
+ & $\Delta Y/Y$ & & $\alpha\Delta K/K$ & & $(1-\alpha)\Delta L/L$ & & $\Delta A/A$ \\
+\hline
+\multicolumn{8}{c}{(average percentage increase per year)} \\
+\hline
+1948--2016 & 3.4 & & 1.3 & & 1.0 & & 1.1 \\
+1948--1973 & 4.3 & & 1.3 & & 1.0 & & 1.9 \\
+1973--2016 & 3.0 & & 1.2 & & 1.0 & & 0.7 \\
+\hline
+\end{tabular}
+-->
+
+![Table 9-2 (continued)](../images/chapter9/table9-2b-accounting-economic-growth.png)
+<!-- (continued; draft above) -->
 
 *Data from: U.S. Department of Labor.* Data are for the non-farm business sector. Parts may not add to total due to rounding.
 

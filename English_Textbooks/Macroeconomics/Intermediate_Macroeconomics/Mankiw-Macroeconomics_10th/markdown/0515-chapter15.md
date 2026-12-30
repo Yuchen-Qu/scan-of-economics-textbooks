@@ -137,33 +137,42 @@ We have now looked at each piece of the dynamic AD–AS model. As a summary, Tab
 
 **Table 15-1 The Equations, Variables, and Parameters in the Dynamic AD–AS Model**
 
-|  |  |
-|---|---|
-| **Equations** |  |
-| $Y_t = \bar{Y}_t - \alpha(r_t - \rho) + \varepsilon_t$ | The demand for goods and services |
-| $r_t = i_t - E_t\pi_{t+1}$ | The Fisher equation |
-| $\pi_t = E_{t-1}\pi_t + \phi(Y_t - \bar{Y}_t) + \nu_t$ | The Phillips curve |
-| $E_t\pi_{t+1} = \pi_t$ | Adaptive expectations |
-| $i_t = \pi_t + \rho + \theta_\pi(\pi_t - \pi_t^*) + \theta_Y(Y_t - \bar{Y}_t)$ | The monetary-policy rule |
-| **Endogenous Variables** |  |
-| $Y_t$ | Output |
-| $\pi_t$ | Inflation |
-| $r_t$ | Real interest rate |
-| $i_t$ | Nominal interest rate |
-| $E_t\pi_{t+1}$ | Expected inflation |
-| **Exogenous Variables** |  |
-| $\bar{Y}_t$ | Natural level of output |
-| $\pi_t^*$ | Central bank's target for inflation |
-| $\varepsilon_t$ | Shock to the demand for goods and services |
-| $\nu_t$ | Shock to the Phillips curve (supply shock) |
-| **Predetermined Variable** |  |
-| $\pi_{t-1}$ | Previous period's inflation |
-| **Parameters** |  |
-| $\alpha$ | The responsiveness of the demand for goods and services to the real interest rate |
-| $\rho$ | The natural rate of interest |
-| $\phi$ | The responsiveness of inflation to output in the Phillips curve |
-| $\theta_\pi$ | The responsiveness of the nominal interest rate to inflation in the monetary-policy rule |
-| $\theta_Y$ | The responsiveness of the nominal interest rate to output in the monetary-policy rule |
+![Table 15-1](../images/chapter15/table15-1a-equations-variables-parameters.png)
+
+<!--
+\caption{The Equations, Variables, and Parameters in the Dynamic AD--AS Model}
+\label{tab:equations-variables-parameters-dynamic-ad-as}
+\begin{tabular}{ll}
+\hline
+\multicolumn{2}{l}{\textbf{Equations}} \\ \hline
+$Y_t = \bar{Y}_t - \alpha(r_t - \rho) + \varepsilon_t$ & The demand for goods and services \\
+$r_t = i_t - E_t\pi_{t+1}$ & The Fisher equation \\
+$\pi_t = E_{t-1}\pi_t + \phi(Y_t - \bar{Y}_t) + \nu_t$ & The Phillips curve \\
+$E_t\pi_{t+1} = \pi_t$ & Adaptive expectations \\
+$i_t = \pi_t + \rho + \theta_\pi(\pi_t - \pi_t^*) + \theta_Y(Y_t - \bar{Y}_t)$ & The monetary-policy rule \\ \hline
+\multicolumn{2}{l}{\textbf{Endogenous Variables}} \\ \hline
+$Y_t$ & Output \\
+$\pi_t$ & Inflation \\
+$r_t$ & Real interest rate \\
+$i_t$ & Nominal interest rate \\
+$E_t\pi_{t+1}$ & Expected inflation \\ \hline
+\multicolumn{2}{l}{\textbf{Exogenous Variables}} \\ \hline
+$\bar{Y}_t$ & Natural level of output \\
+$\pi_t^*$ & Central bank's target for inflation \\
+$\varepsilon_t$ & Shock to the demand for goods and services \\
+$\nu_t$ & Shock to the Phillips curve (supply shock) \\ \hline
+\multicolumn{2}{l}{\textbf{Predetermined Variable}} \\ \hline
+$\pi_{t-1}$ & Previous period's inflation \\ \hline
+\multicolumn{2}{l}{\textbf{Parameters}} \\ \hline
+$\alpha$ & The responsiveness of the demand for goods and services to the real interest rate \\
+$\rho$ & The natural rate of interest \\
+$\phi$ & The responsiveness of inflation to output in the Phillips curve \\
+$\theta_\pi$ & The responsiveness of the nominal interest rate to inflation in the monetary-policy rule \\
+$\theta_Y$ & The responsiveness of the nominal interest rate to output in the monetary-policy rule \\ \hline
+\end{tabular}
+-->
+
+![Table 15-1 continued](../images/chapter15/table15-1b-equations-variables-parameters.png)
 
 The model's five equations determine the paths of five endogenous variables: output $Y_t$, the real interest rate $r_t$, inflation $\pi_t$, expected inflation $E_t\pi_{t+1}$, and the nominal interest rate $i_t$. In any period, the five endogenous variables are influenced by the four exogenous variables in the equations as well as the previous period's inflation rate. Lagged inflation $\pi_{t-1}$ is called a *predetermined variable*. That is, it is a variable that was endogenous in the past but, because it is fixed by the time when we arrive in period $t$, it is essentially exogenous for the purposes of finding the current equilibrium.
 

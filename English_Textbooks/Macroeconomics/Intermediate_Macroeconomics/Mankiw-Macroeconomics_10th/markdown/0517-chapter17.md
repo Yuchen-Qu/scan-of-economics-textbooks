@@ -37,22 +37,32 @@ One way to judge the size of a government's debt is to compare it with the debt 
 
 **TABLE 17-1 How Indebted Are the World's Governments?**
 
-| Country | Government Debt as a Percentage of GDP |
-|---|---|
-| Greece | 149.1 |
-| Italy | 129.9 |
-| Japan | 125.5 |
-| Portugal | 104.7 |
-| Belgium | 96.5 |
-| United Kingdom | 91.8 |
-| Spain | 83.0 |
-| United States | 81.3 |
-| France | 79.0 |
-| Netherlands | 40.6 |
-| Germany | 39.9 |
-| Canada | 31.0 |
-| Switzerland | 5.5 |
-| Australia | −15.3 |
+![Table 17-1](../images/chapter17/table17-1a-how-indebted-world-governments.png)
+
+<!--
+\caption{How Indebted Are the World's Governments?}
+\label{tab:how-indebted-world-governments}
+\begin{tabular}{lr}
+\hline
+Country & Government Debt as a Percentage of GDP \\ \hline
+Greece & 149.1 \\
+Italy & 129.9 \\
+Japan & 125.5 \\
+Portugal & 104.7 \\
+Belgium & 96.5 \\
+United Kingdom & 91.8 \\
+Spain & 83.0 \\
+United States & 81.3 \\
+France & 79.0 \\
+Netherlands & 40.6 \\
+Germany & 39.9 \\
+Canada & 31.0 \\
+Switzerland & 5.5 \\
+Australia & $-15.3$ \\ \hline
+\end{tabular}
+-->
+
+![Table 17-1 continued](../images/chapter17/table17-1b-how-indebted-world-governments.png)
 
 *Data from:* OECD Economic Outlook. Data are net financial liabilities as a percentage of GDP for 2016.
 
@@ -263,6 +273,8 @@ Gauging the actual effects of this policy is difficult with aggregate data becau
 #### Future Generations
 
 Besides myopia and borrowing constraints, a third argument for the traditional view of government debt is that consumers expect the implied future taxes to fall not on them but on future generations. Suppose, for example, the government cuts taxes today, issues 30-year bonds to finance the budget deficit, and then raises taxes in 30 years to repay the loan. In this case, the government debt represents a transfer of wealth from the next generation of taxpayers (who face the tax hike) to the current generation of taxpayers (who receive the tax cut). This transfer raises the lifetime resources of the current generation, increasing their consumption. In essence, a debt-financed tax cut stimulates consumption because it gives the current generation the opportunity to consume at the expense of the next generation.
+
+![Cartoon: Mortgaging my future](../images/chapter17/fig17-cartoon-mortgaging-future.png)
 
 "What's this I hear about you adults mortgaging my future?"
 

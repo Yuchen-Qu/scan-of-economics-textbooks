@@ -191,24 +191,30 @@ Before turning to the explanations economists have proposed, look at Table 12-1,
 
 **TABLE 12-1 What Happened During the Great Depression?**
 
-| Year | Unemployment Rate (1) | Real GNP (2) | Consumption (2) | Investment (2) | Government Purchases (2) | Nominal Interest Rate (3) | Money Supply (4) | Price Level (5) | Inflation (6) | Real Money Balances (7) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1929 | 3.2 | 203.6 | 139.6 | 40.4 | 22.0 | 5.9 | 26.6 | 50.6 | — | 52.6 |
-| 1930 | 8.9 | 183.5 | 130.4 | 27.4 | 24.3 | 3.6 | 25.8 | 49.3 | −2.6 | 52.3 |
-| 1931 | 16.3 | 169.5 | 126.1 | 16.8 | 25.4 | 2.6 | 24.1 | 44.8 | −10.1 | 54.5 |
-| 1932 | 24.1 | 144.2 | 114.8 | 4.7 | 24.2 | 2.7 | 21.1 | 40.2 | −9.3 | 52.5 |
-| 1933 | 25.2 | 141.5 | 112.8 | 5.3 | 23.3 | 1.7 | 19.9 | 39.3 | −2.2 | 50.7 |
-| 1934 | 22.0 | 154.3 | 118.1 | 9.4 | 26.6 | 1.0 | 21.9 | 42.2 | 7.4 | 51.8 |
-| 1935 | 20.3 | 169.5 | 125.5 | 18.0 | 27.0 | 0.8 | 25.9 | 42.6 | 0.9 | 60.8 |
-| 1936 | 17.0 | 193.2 | 138.4 | 24.0 | 31.8 | 0.8 | 29.6 | 42.7 | 0.2 | 62.9 |
-| 1937 | 14.3 | 203.2 | 143.1 | 29.9 | 30.8 | 0.9 | 30.9 | 44.5 | 4.2 | 69.5 |
-| 1938 | 19.1 | 192.9 | 140.2 | 17.0 | 33.9 | 0.8 | 30.5 | 43.9 | −1.3 | 69.5 |
-| 1939 | 17.2 | 209.4 | 148.2 | 24.7 | 35.2 | 0.6 | 34.2 | 43.2 | −1.6 | 79.1 |
-| 1940 | 14.6 | 227.2 | 155.7 | 33.0 | 36.4 | 0.6 | 39.7 | 43.9 | 1.6 | 90.3 |
+![Table 12-1](../images/chapter12/table12-1-what-happened-great-depression.png)
 
-*Data from: Historical Statistics of the United States, Colonial Times to 1970, Parts I and II (Washington, DC: U.S. Department of Commerce, Bureau of Census, 1975).*
-
-*Note: (1) The unemployment rate is series D9. (2) Real GNP, consumption, investment, and government purchases are series F3, F48, F52, and F66, and are measured in billions of 1958 dollars. (3) The interest rate is the prime Commercial Paper rate, 4–6 months, series X445. (4) The money supply is series X414, currency plus demand deposits, measured in billions of dollars. (5) The price level is the GNP deflator (1958=100), series E1. (6) The inflation rate is the percentage change in the price level series. (7) Real money balances, calculated by dividing the money supply by the price level and multiplying by 100, are in billions of 1958 dollars.*
+<!--
+\caption{What Happened During the Great Depression?}
+\label{tab:what-happened-great-depression}
+\begin{tabular}{lcccccccccc}
+\hline
+Year & \makecell{Unemployment\\Rate (1)} & \makecell{Real\\GNP (2)} & \makecell{Consumption\\ (2)} & \makecell{Investment\\ (2)} & \makecell{Government\\Purchases (2)} & \makecell{Nominal Interest\\Rate (3)} & \makecell{Money\\Supply (4)} & \makecell{Price Level\\ (5)} & \makecell{Inflation\\ (6)} & \makecell{Real Money\\Balances (7)} \\
+\hline
+1929 & 3.2 & 203.6 & 139.6 & 40.4 & 22.0 & 5.9 & 26.6 & 50.6 & --- & 52.6 \\
+1930 & 8.9 & 183.5 & 130.4 & 27.4 & 24.3 & 3.6 & 25.8 & 49.3 & -2.6 & 52.3 \\
+1931 & 16.3 & 169.5 & 126.1 & 16.8 & 25.4 & 2.6 & 24.1 & 44.8 & -10.1 & 54.5 \\
+1932 & 24.1 & 144.2 & 114.8 & 4.7 & 24.2 & 2.7 & 21.1 & 40.2 & -9.3 & 52.5 \\
+1933 & 25.2 & 141.5 & 112.8 & 5.3 & 23.3 & 1.7 & 19.9 & 39.3 & -2.2 & 50.7 \\
+1934 & 22.0 & 154.3 & 118.1 & 9.4 & 26.6 & 1.0 & 21.9 & 42.2 & 7.4 & 51.8 \\
+1935 & 20.3 & 169.5 & 125.5 & 18.0 & 27.0 & 0.8 & 25.9 & 42.6 & 0.9 & 60.8 \\
+1936 & 17.0 & 193.2 & 138.4 & 24.0 & 31.8 & 0.8 & 29.6 & 42.7 & 0.2 & 62.9 \\
+1937 & 14.3 & 203.2 & 143.1 & 29.9 & 30.8 & 0.9 & 30.9 & 44.5 & 4.2 & 69.5 \\
+1938 & 19.1 & 192.9 & 140.2 & 17.0 & 33.9 & 0.8 & 30.5 & 43.9 & -1.3 & 69.5 \\
+1939 & 17.2 & 209.4 & 148.2 & 24.7 & 35.2 & 0.6 & 34.2 & 43.2 & -1.6 & 79.1 \\
+1940 & 14.6 & 227.2 & 155.7 & 33.0 & 36.4 & 0.6 & 39.7 & 43.9 & 1.6 & 90.3 \\
+\hline
+\end{tabular}
+-->
 
 ### The Spending Hypothesis: Shocks to the IS Curve
 

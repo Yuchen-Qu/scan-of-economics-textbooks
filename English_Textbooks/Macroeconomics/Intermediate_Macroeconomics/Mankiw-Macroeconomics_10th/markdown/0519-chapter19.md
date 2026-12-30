@@ -580,13 +580,22 @@ In more advanced courses in macroeconomics, the modeling of expectations plays a
 
 1. Albert and Franco both follow the life-cycle hypothesis: they smooth consumption as much as possible. They each live for five periods, the last two of which are retirement. Here are their incomes earned during each period:
 
-| Period | Albert | Franco |
-|---|---|---|
-| 1 | $100,000 | $40,000 |
-| 2 | 100,000 | 100,000 |
-| 3 | 100,000 | 160,000 |
-| 4 | 0 | 0 |
-| 5 | 0 | 0 |
+![Table 19-1](../images/chapter19/table19-1-life-cycle-incomes.png)
+
+<!-- No table number or title printed in the source; the number and title are transcribed.
+\caption{Income Earned During Each Period}
+\label{tab:life-cycle-incomes}
+\begin{tabular}{ccc}
+\hline
+Period & Albert & Franco \\
+\hline
+1 & \$100,000 & \$40,000 \\
+2 & 100,000 & 100,000 \\
+3 & 100,000 & 160,000 \\
+4 & 0 & 0 \\
+5 & 0 & 0 \\ \hline
+\end{tabular}
+-->
 
 To keep things simple, assume that the interest rate is zero for both saving and borrowing and that the life span is perfectly predictable.
    a. For each individual, compute consumption and saving in each period of life.
