@@ -642,11 +642,8 @@ $$
 
 Figure 18.AA.7(a) depicts a three-player game with nonempty core. In contrast, in Figure 18.AA.7(b) the core is empty. See Exercise 18.AA.1 for a set of necessary and sufficient conditions in the TU case for the nonemptiness of the core.
 
-![Figure 18.AA.7 (a)](../images/chapter18/fig18AA7a-nonempty-core.png)
-*Figure 18.AA.7 (a)　A TU-game with a nonempty core.*
-
-![Figure 18.AA.7 (b)](../images/chapter18/fig18AA7b-empty-core.png)
-*Figure 18.AA.7 (b)　A TU game with an empty core.*
+![Figure 18.AA.7](../images/chapter18/fig18AA7-core-nonempty-empty.png)
+*Figure 18.AA.7　(a) A TU-game with a nonempty core. (b) A TU game with an empty core.*
 
 **Exercise 18.AA.2:**　Show that any TU game with a nonempty core must satisfy: For any two coalitions $S,T\subset I$ such that $S\cap T=\emptyset$ and $S\cup T=I$, we have $v(S)+v(T)\le v(I)$.
 

@@ -42,13 +42,13 @@ markdown/
   0415-chapter15.md       # 第 15 章 General Equilibrium Theory: Some Examples（PDF 535–564，书页 515–544；已完成 15.A–15.E + References + Exercises）
   0416-chapter16.md       # 第 16 章 Equilibrium and Its Basic Welfare Properties（PDF 565–597，书页 545–577；全章已完成）
   0417-chapter17.md       # 第 17 章 The Positive Theory of Equilibrium（PDF 598–671，书页 578–651；全章已完成：17.A–17.I、附录 A–B、References、Exercises，26 图）
- 0418-chapter18.md       # 第 18 章 Some Foundations for Competitive Equilibria（PDF 672–706，书页 652–686；已完成：18.A–18.E、附录 A、REFERENCES、EXERCISES，共 20 题、22 图、脚注 1–33）
+ 0418-chapter18.md       # 第 18 章 Some Foundations for Competitive Equilibria（PDF 672–706，书页 652–686；已完成：18.A–18.E、附录 A、REFERENCES、EXERCISES，共 20 题、21 图、脚注 1–33）
  0419-chapter19.md       # 第 19 章 General Equilibrium Under Uncertainty（PDF 707–751，书页 687–731；已完成：19.A–19.H、REFERENCES、EXERCISES，共 31 题、8 图、脚注 1–49）
  0420-chapter20.md       # 第 20 章 Equilibrium and Time（PDF 752–806，书页 732–786；已完成：20.A–20.I、REFERENCES、EXERCISES，共 42 题、21 图、脚注 1–44）
  0500-part5-opening.md   # PART FIVE 扉页导言（PDF 807–808，书页 787–788）
  0521-chapter21.md       # 第 21 章 Social Choice Theory（PDF 809–836，书页 789–816；已完成：21.A–21.E、REFERENCES、EXERCISES，共 24 题、8 图、脚注 1–15）
  0522-chapter22.md       # 第 22 章 Elements of Welfare Economics and Axiomatic Bargaining（PDF 837–876，书页 817–856；已完成：22.A–22.F、REFERENCES、EXERCISES，共 38 题、27 图、脚注 1–32）
- 0523-chapter23.md       # 第 23 章 Incentives and Mechanism Design（PDF 877–945，书页 857–925；已完成：23.A–23.F、Appendix A/B、REFERENCES、EXERCISES，共 43 题、8 图、脚注 1–62）
+ 0523-chapter23.md       # 第 23 章 Incentives and Mechanism Design（PDF 877–945，书页 857–925；已完成：23.A–23.F、Appendix A/B、REFERENCES、EXERCISES，共 43 题、8 图＋2 张偏好序表截图、脚注 1–62）
   0600-math-appendix.md   # MATHEMATICAL APPENDIX（PDF 946–990，书页 926–970；已完成：扉页与导言、M.A–M.N + REFERENCES，PDF 946–990）
 images/
   preface/              # 前言符号约定表（1 张整框截图，无编号无表题）
@@ -68,12 +68,12 @@ images/
   chapter15/            # 第 15 章正文插图（已完成 24 张：15.B.1–15.B.14、15.C.1–15.C.3、15.D.1–15.D.7）
   chapter16/            # 第 16 章正文插图（已录 15 张：16.C.1、16.D.1–16.D.6、16.E.1–16.E.4、16.F.1、16.G.1–16.G.2、16.AA.1，共 15 张）
   chapter17/            # 第 17 章正文插图（已录 26 张：17.C.1–17.C.2、17.D.1–17.D.6、17.E.1–17.E.5、17.F.1–17.F.3、17.G.1、17.H.1–17.H.3、17.I.1–17.I.2、17.AA.1–17.AA.2、17.BB.1–17.BB.2）
-  chapter18/            # 第 18 章正文插图（已录 22 张：18.B.1–18.B.3、18.C.1–18.C.4、18.D.1–18.D.6、18.AA.1–18.AA.8）
+  chapter18/            # 第 18 章正文插图（已录 21 张：18.B.1–18.B.3、18.C.1–18.C.4、18.D.1–18.D.6、18.AA.1–18.AA.8）
   chapter19/            # 第 19 章正文插图（已录 8 张：19.B.1–19.B.2、19.C.1–19.C.2、19.D.1、19.E.1–19.E.2、19.G.1）
   chapter20/            # 第 20 章正文插图（已录 21 张：20.C.1–20.C.2、20.D.1、20.E.1–20.E.3、20.F.1–20.F.7、20.G.1、20.H.1–20.H.6、20.I.1）
   chapter21/            # 第 21 章正文插图（已录 8 张：21.D.1–21.D.8）
   chapter22/            # 第 22 章正文插图（已录 27 张：22.B.1–22.B.9、22.C.1–22.C.7、22.D.1–22.D.2、22.E.1–22.E.9，其中 22.B.1/B.2、B.3/B.4、B.8/B.9、22.C.1/C.2、C.4/C.5、22.E.3/E.4、E.7/E.8 原书左右并排分裁；22.C.3 为原书单幅三面板 (a)(b)(c)，整幅保留；22.F 无编号插图）
-  chapter23/            # 第 23 章正文插图（8 张：23.B.1 Edgeworth box 与 Walrasian 均衡；23.C.1 弱偏好反转矩阵表；23.C.2 单交叉性质下的偏好反转；23.C.3 单调性与分配不变；23.F.1/F.2/F.3 最优机制三图；23.BB.1 偏好与结果图）
+  chapter23/            # 第 23 章正文插图（8 张：23.B.1 Edgeworth box 与 Walrasian 均衡；23.C.1 弱偏好反转矩阵表；23.C.2 单交叉性质下的偏好反转；23.C.3 单调性与分配不变；23.F.1/F.2/F.3 最优机制三图；23.BB.1 偏好与结果图）＋2 张偏好序表整框截图（Example 23.B.1 三列、习题 23.C.8 四列，无框线）
    math-appendix/        # 数学附录插图（已录 31 张：M.B.1 齐次函数水平集；M.C.1 凹/严格凹双面板；M.C.2 严格凸；M.C.3 切线在图像上方；M.C.4 拟凹水平集双面板；M.C.5 梯度与 (x′−x) 成锐角；M.E.1 局部可解方程双面板(a)(b)；M.E.2 (M.E.2) 被违反的切点；M.F.1 连续/间断函数双面板；M.F.2 相对 X 的开集与闭集双面板；M.F.3 最大化子存在性的连续性与紧性双面板；M.G.1 凸/非凸集合双面板(a)(b)；M.G.2 非凸集与其凸包；M.G.3 凸集的极点；M.G.4 超平面与半空间；M.G.5 分离超平面定理；M.G.6 支撑超平面定理；M.H.1 闭图与上半连续双面板(a)(b)；M.H.2 上下半连续双面板(a)(b)；M.H.3 连续对应；M.I.1 不动点定理双面板(a)(b)；M.I.2 不动点定理双面板(a)(b)；M.I.3 Tarski 不动点（p974 左图）；M.J.1 局部极大/极小（p974 右图）；M.K.1 约束品级条件的必要性；M.K.2 Kuhn–Tucker 条件的必要性；M.K.3 拟凸约束下的全局极大（p982 左图）；M.K.4 (M.K.9) 的必要性（p982 右图）；M.L.1 包络定理（p985 顶部整幅，含 v(·) 上包络与四条 f(x;·) 曲线）；M.M.1 线性规划（原书 p987 左图，primal 可行域与最优解 x̄=(1,2)）；M.M.2 对偶规划（原书 p987 右侧双面板，λ 平面可行域与 λ̄=(2/5,1/5)）；M.N 无编号插图）
 ```
 

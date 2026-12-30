@@ -65,11 +65,20 @@ The problem faced by the agents is that the $\theta_i$'s are not publicly observ
 
 **Example 23.B.1:** *An Abstract Social Choice Setting.* In the most abstract case, we are given a set $X$ and, for each agent $i$, a set $\mathscr{R}_i$ of possible rational preference orderings on $X$. To consider a very simple example, suppose that $X=\{x,y,z\}$ and that $I=2$. Suppose also that agent 1 has one possible type, so that $\Theta_1=\{\bar\theta_1\}$, and that agent 2 has two possible types, so that $\Theta_2=\{\theta'_2,\theta''_2\}$. The agents' possible preference orderings $\mathscr{R}_1=\{\succcurlyeq_1(\bar\theta_1)\}$ and $\mathscr{R}_2=\{\succcurlyeq_2(\theta'_2),\succcurlyeq_2(\theta''_2)\}$ are given by
 
-| $\succcurlyeq_1(\bar\theta_1)$ | $\succcurlyeq_2(\theta'_2)$ | $\succcurlyeq_2(\theta''_2)$ |
-|---|---|---|
-| $x$ | $z$ | $y$ |
-| $y$ | $y$ | $x$ |
-| $z$ | $x$ | $z$ |
+<!-- No table number or title printed in the source; the agents' possible preference orderings are set in three columns (Example 23.B.1). -->
+![Preference orderings in Example 23.B.1](../images/chapter23/fig23B1-preference-ordering.png)
+
+<!--
+\caption{Preference orderings of the agents' possible types (Example 23.B.1; no table number or title in the source)}
+\label{tab:23B1-preference-ordering}
+\begin{tabular}{c c c}
+$\succcurlyeq_1(\bar\theta_1)$ & $\succcurlyeq_2(\theta'_2)$ & $\succcurlyeq_2(\theta''_2)$ \\
+\cline{1-1}\cline{2-2}\cline{3-3}
+$x$ & $z$ & $y$ \\
+$y$ & $y$ & $x$ \\
+$z$ & $x$ & $z$ \\
+\end{tabular}
+-->
 
 [A higher positioned alternative is strictly preferred to a lower positioned one; so, for example, $x\succ_1(\bar\theta_1)y\succ_1(\bar\theta_1)z$.]
 
@@ -519,6 +528,17 @@ The idea behind this preference reversal characterization of the social choice f
 
 ![Figure 23.C.1](../images/chapter23/fig23C1-revelation-matrix.png)
 *Figure 23.C.1 For agent 1 to find truth telling to be his dominant strategy, he must experience a weak preference reversal between outcomes $f(\theta'_1, \theta_2)$ and $f(\theta''_1, \theta_2)$ when his type changes from $\theta'_1$ to $\theta''_1$, for each possible value of $\theta_2$.*
+
+<!--
+\caption{Outcomes $f(\theta_1,\theta_2)$ of the social choice function for each type profile (Figure 23.C.1)}
+\label{tab:23C1-revelation-matrix}
+\begin{tabular}{cc|c|c|c|}
+\multicolumn{2}{c}{} & \multicolumn{3}{c}{$\theta_2$} \\
+\multicolumn{2}{c}{} & \multicolumn{1}{c}{$\theta'_2$} & \multicolumn{1}{c}{$\theta''_2$} & \multicolumn{1}{c}{$\theta'''_2$} \\ \cline{3-5}
+\multirow{2}{*}{$\theta_1$} & $\theta'_1$ & $f(\theta'_1,\theta'_2)$ & $f(\theta'_1,\theta''_2)$ & $f(\theta'_1,\theta'''_2)$ \\ \cline{3-5}
+ & $\theta''_1$ & $f(\theta''_1,\theta'_2)$ & $f(\theta''_1,\theta''_2)$ & $f(\theta''_1,\theta'''_2)$ \\ \cline{3-5}
+\end{tabular}
+-->
 
 ![Figure 23.C.2](../images/chapter23/fig23C2-single-crossing.png)
 *Figure 23.C.2 The weak preference reversal property of Proposition 23.C.2 when preferences satisfy the single-crossing property.*
@@ -1948,13 +1968,22 @@ where $x\,F_p(\cdot)\,y$ means “$x\,F(\cdot)\,y$ and not $y\,F(\cdot)\,x$.” 
 
 **23.C.8**$^{\mathrm{A}}$　Suppose that $I=2$, $X=\{a,b,c,d,e\}$, $\Theta_1=\{\theta'_1,\theta''_1\}$, and $\Theta_2=\{\theta'_2,\theta''_2\}$, and that the agents' possible preferences are ($a$–$b$ means that alternatives $a$ and $b$ are indifferent):
 
-| $\succcurlyeq_1(\theta'_1)$ | $\succcurlyeq_1(\theta''_1)$ | $\succcurlyeq_2(\theta'_2)$ | $\succcurlyeq_2(\theta''_2)$ |
-|---|---|---|---|
-| $a$–$b$ | $a$ | $a$–$b$ | $a$ |
-| $c$ | $b$ | $c$ | $b$ |
-| $d$ | $d$ | $d$ | $d$ |
-| $e$ | $c$ | $e$ | $c$ |
-|  | $e$ |  | $e$ |
+<!-- No table number or title printed in the source; the agents' possible preferences are set in four columns (Exercise 23.C.8; $a$–$b$ means $a$ and $b$ are indifferent). -->
+![Preference orderings in Exercise 23.C.8](../images/chapter23/fig23C8-preference-ordering.png)
+
+<!--
+\caption{Preference orderings of the agents' possible types (Exercise 23.C.8; no table number or title in the source; $a$--$b$ means $a$ and $b$ are indifferent)}
+\label{tab:23C8-preference-ordering}
+\begin{tabular}{c c c c}
+$\succcurlyeq_1(\theta'_1)$ & $\succcurlyeq_1(\theta''_1)$ & $\succcurlyeq_2(\theta'_2)$ & $\succcurlyeq_2(\theta''_2)$ \\
+\hline
+$a$--$b$ & $a$ & $a$--$b$ & $a$ \\
+$c$ & $b$ & $c$ & $b$ \\
+$d$ & $d$ & $d$ & $d$ \\
+$e$ & $c$ & $e$ & $c$ \\
+ & $e$ &  & $e$ \\
+\end{tabular}
+-->
 
 Consider the social choice function
 
