@@ -51,6 +51,28 @@ transcribed: "2026-12-28"
 
 ![表 2—1](../images/chapter02/tab2-1-total-expenditure.png)
 
+<!--
+\begin{table}[htbp]
+\caption{总支出的构成}
+\label{tab:tab2-1-total-expenditure}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.0cm}|p{9.0cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{2}{3.0cm}{\centering 消费（C）} & 指当期用于商品和服务消费上的支出，由耐用品、非耐用品和服务的支出构成，但不包括购买住宅的支出 \\
+\hline
+\multirow{3}{3.0cm}{\centering 投资（I）} & 指由于增加或更换资本资产所产生的支出，主要包括固定资产投资和存货投资。投资的变动常常大于 GDP 或消费，它的一些构成因素也常常会导致经济周期 \\
+\hline
+\multirow{2}{3.0cm}{\centering 政府购买支出（G）} & 指各级政府部门对产品和劳务的购买支出，政府转移支付、公债利息等不计入 GDP \\
+\hline
+\multirow{1}{3.0cm}{\centering 净出口（NX）} & 指出口（X）与进口（M）的差额（$X-M$） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 2—1　总支出的构成*
 
 ### 考点二：名义GDP、实际GDP和价格指数 ★★★★
@@ -343,6 +365,32 @@ GDP＝115000＋15000＋60000＝19（万美元）。
 
 ![表 2—2](../images/chapter02/tab2-2-output-prices-year1-year2.png)
 
+<!--
+\begin{table}[htbp]
+\caption{第一年和第二年的产量和价格}
+\label{tab:tab2-2-output-prices-year1-year2}
+\begin{center}
+\begin{tabular}{ccc}
+\hline
+\multicolumn{3}{c}{第一年} \\
+\hline
+产品 & 产量 & 价格 \\
+\hline
+计算机 & 20 & \$1000 \\
+面包 & 10000 & \$1.00 \\
+\hline
+\multicolumn{3}{c}{第二年} \\
+\hline
+产品 & 产量 & 价格 \\
+\hline
+计算机 & 25 & \$1500 \\
+面包 & 12000 & \$1.10 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 2—2　第一年和第二年的产量和价格*
 
 （a）第一年的名义GDP＝20×1000＋10000×1＝30000（美元）；
@@ -399,6 +447,32 @@ $$g_c=\sqrt{g_1 g_2}=1.23496$$
 
 ![表 2—3](../images/chapter02/tab2-3-quality-adjusted-prices.png)
 
+<!--
+\begin{table}[htbp]
+\caption{质量调整后第一年和第二年的产量和价格}
+\label{tab:tab2-3-quality-adjusted-prices}
+\begin{center}
+\begin{tabular}{ccc}
+\hline
+\multicolumn{3}{c}{第一年} \\
+\hline
+产品 & 产量 & 价格 \\
+\hline
+第一年计算机 & 20 & \$1000 \\
+面包 & 10000 & \$1.00 \\
+\hline
+\multicolumn{3}{c}{第二年} \\
+\hline
+产品 & 产量 & 价格 \\
+\hline
+第一年计算机 & 50 & \$750 \\
+面包 & 12000 & \$1.10 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 2—3　第一年和第二年新的产量和价格*
 
 ①计算机定义的改变并不影响名义GDP的计算。
@@ -446,6 +520,32 @@ $$g_c=\sqrt{g_1 g_2}=2.0075$$
 解：价格和产量数据如表2-4所示。
 
 ![表 2—4](../images/chapter02/tab2-4-broccoli-cauliflower.png)
+
+<!--
+\begin{table}[htbp]
+\caption{花椰菜与西兰花产量和价格}
+\label{tab:tab2-4-broccoli-cauliflower}
+\begin{center}
+\begin{tabular}{ccc}
+\hline
+\multicolumn{3}{c}{第一年} \\
+\hline
+产品 & 产量（百万磅） & 价格（每磅） \\
+\hline
+花椰菜 & 500 & \$0.50 \\
+西兰花 & 300 & \$0.80 \\
+\hline
+\multicolumn{3}{c}{第二年} \\
+\hline
+产品 & 产量（百万磅） & 价格（每磅） \\
+\hline
+花椰菜 & 400 & \$0.60 \\
+西兰花 & 350 & \$0.85 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 2—4　第一年和第二年的产量和价格*
 

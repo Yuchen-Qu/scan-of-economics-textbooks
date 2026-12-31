@@ -31,6 +31,27 @@ transcribed: "2026-12-28"
 
 ![表 8—1](../images/chapter08/tab8-1-income-output-paths.png)
 
+<!--
+\begin{table}[htbp]
+\caption{索洛模型中贫富国家劳均收入和总产出长期变化路径}
+\label{tab:tab8-1-income-output-paths}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.2cm}|>{\centering\arraybackslash}m{5.3cm}|p{5.2cm}|}
+\hline
+要点 & 劳均收入 & 总产出 \\
+\hline
+初始状态 & 富国高于穷国 & 富国高于穷国 \\
+\hline
+\multirow{4}{2.8cm}[0pt]{\centering 长期稳定状态} & \multirow{4}{5.0cm}[0pt]{\centering 穷国和富国收入差距缩小，最终收敛于相同的劳均水平} & 若富国和穷国有相同的劳动力 \\
+ & & 增长率，它们的长期总产出增长 \\
+ & & 率将相同，总产出的增长路径在 \\
+ & & 长期将一样 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 8—1　索洛模型中贫富国家劳均收入和总产出长期变化路径*
 
 **4．各国劳均收入的差异**
@@ -183,6 +204,28 @@ c．产出的增长率
 
 ![表 8—2](../images/chapter08/tab8-2-policy-welfare-effects.png)
 
+<!--
+\begin{table}[htbp]
+\caption{经济政策福利效应分析}
+\label{tab:tab8-2-policy-welfare-effects}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|p{6.3cm}|p{6.3cm}|}
+\hline
+要点 & \multicolumn{2}{c|}{具体内容} \\
+\hline
+经济政策 & 降低 $u$（工作时间） & 提高 $b$（人力资本积累技术的效率） \\
+\hline
+政策效应 & \multicolumn{2}{p{12.6cm}|}{提高消费增长率} \\
+\hline
+\multirow{1}{2.4cm}[-36pt]{\centering 效应分析} & 如图 8-5 所示，当 $u$ 下降时，典型消费者面临着取舍：初期减少消费，使消费以更高的速度增加，以至消费最终会高于较高水平 $u$ 时的消费 & 如图 8-5 所示，监管成本的存在表示了消费水平的降低，因为用于商品生产的劳动转而用于政府的监管活动了。因此，$b$ 提高虽然会使消费增长率提高，但在第一时期，消费会下降 \\
+\hline
+缺点 & 可能会产生近期成本 & 会产生实际的资源成本 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 8—2　经济政策福利效应分析*
 
 ![图 8—5](../images/chapter08/fig8-5-u-decline-consumption-path.png)
@@ -196,6 +239,27 @@ c．产出的增长率
 如表8-3所示，由于两国b、z和u都相同，因此它们的消费增长率均为 $b(1-u)-1$，这表明收入消费曲线的斜率相同（见图8-6），两国在收入和消费上会永远存在差距，不会发生趋同。
 
 ![表 8—3](../images/chapter08/tab8-3-income-consumption-no-convergence.png)
+
+<!--
+\begin{table}[htbp]
+\caption{内生增长模型中贫富国家收入和消费发展（其他条件均相同）}
+\label{tab:tab8-3-income-consumption-no-convergence}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.3cm}|>{\centering\arraybackslash}m{5.2cm}|p{5.2cm}|}
+\hline
+要点 & 劳均收入 & 总产出 \\
+\hline
+初始状态 & 富国高于穷国 & 富国高于穷国 \\
+\hline
+\multirow{4}{2.8cm}[0pt]{\centering 长期稳定状态} & \multirow{4}{5.0cm}[0pt]{\centering 穷国和富国收入差距缩小，最终收敛于相同的劳均水平} & 若富国和穷国有相同的劳动力 \\
+ & & 增长率，它们的长期总产出增长 \\
+ & & 率将相同，总产出的增长路径在 \\
+ & & 长期将一样 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 8—3　内生增长模型中贫富国家收入和消费发展（其他条件均相同）*
 
@@ -503,11 +567,62 @@ $$\max(C_r+C_p)=z_ruH_r+z_puH_p+\rho uH_r(z_p-z_r)+\theta uH_p(z_r-z_p)$$
 
 ![表 8—4](../images/chapter08/tab8-4-consumption-output-human-capital.png)
 
+<!--
+\begin{table}[htbp]
+\caption{总消费、总资本、人力资本量变化情况}
+\label{tab:tab8-4-consumption-output-human-capital}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{3.6cm} >{\centering\arraybackslash}p{2.0cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.8cm}}
+\hline
+ &  & 总消费 & 总产出 & 人力资本量 \\
+\hline
+$u=0.7$，$s=0.05$ & 第 0 期 & 70.00 & 70.00 & 100.00 \\
+ & 第 1 期 & 73.50 & 73.50 & 105.00 \\
+ & 第 2 期 & 77.18 & 77.18 & 110.25 \\
+ & 第 3 期 & 81.03 & 81.03 & 115.76 \\
+ & 第 4 期 & 85.09 & 85.09 & 121.55 \\
+ & 第 5 期 & 89.34 & 89.34 & 127.63 \\
+ & 第 6 期 & 93.81 & 93.81 & 134.01 \\
+ & 第 7 期 & 98.50 & 98.50 & 140.71 \\
+ & 第 8 期 & 103.42 & 103.42 & 147.75 \\
+ & 第 9 期 & 108.59 & 108.59 & 155.13 \\
+ & 第 10 期 & 114.02 & 114.02 & 162.89 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 8—4　总消费、总资本、人力资本量变化情况*
 
 （b）在第11期，u 和 s 均发生变化，最后恢复，同样依据生产方程 $C=Y=zuH$ 及资本运动方程 $H'=b(1-u-s)H$，代入相应时期的数据计算，可计算到第11期到第20期总消费、总产出和人力资本量如表8-5。
 
 ![表 8—5](../images/chapter08/tab8-5-consumption-output-human-capital.png)
+
+<!--
+\begin{table}[htbp]
+\caption{总消费、总资本、人力资本量变化情况}
+\label{tab:tab8-5-consumption-output-human-capital}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{3.6cm} >{\centering\arraybackslash}p{2.0cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.8cm}}
+\hline
+ &  & 总消费 & 总产出 & 人力资本量 \\
+\hline
+$u=0.6$，$s=0.15$ & 第 11 期 & 102.62 & 102.62 & 171.03 \\
+$u=0.7$，$s=0.05$ & 第 12 期 & 125.71 & 125.71 & 179.59 \\
+ & 第 13 期 & 132.00 & 132.00 & 188.56 \\
+ & 第 14 期 & 138.60 & 138.60 & 197.99 \\
+ & 第 15 期 & 145.52 & 145.52 & 207.89 \\
+ & 第 16 期 & 152.80 & 152.80 & 218.29 \\
+ & 第 17 期 & 160.44 & 160.44 & 229.20 \\
+ & 第 18 期 & 168.46 & 168.46 & 240.66 \\
+ & 第 19 期 & 176.89 & 176.89 & 252.70 \\
+ & 第 20 期 & 185.73 & 185.73 & 265.33 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 8—5　总消费、总资本、人力资本量变化情况*
 
@@ -515,11 +630,61 @@ $$\max(C_r+C_p)=z_ruH_r+z_puH_p+\rho uH_r(z_p-z_r)+\theta uH_p(z_r-z_p)$$
 
 ![表 8—6](../images/chapter08/tab8-6-consumption-output-human-capital.png)
 
+<!--
+\begin{table}[htbp]
+\caption{总消费、总资本、人力资本量变化情况}
+\label{tab:tab8-6-consumption-output-human-capital}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{3.6cm} >{\centering\arraybackslash}p{2.0cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.8cm}}
+\hline
+ &  & 总消费 & 总产出 & 人力资本量 \\
+\hline
+$u=0.6$，$s=0.05$ & 第 11 期 & 143.67 & 143.67 & 239.45 \\
+ & 第 12 期 & 211.19 & 211.19 & 351.99 \\
+ & 第 13 期 & 310.45 & 310.45 & 517.42 \\
+ & 第 14 期 & 456.37 & 456.37 & 760.61 \\
+ & 第 15 期 & 670.86 & 670.86 & 1118.10 \\
+ & 第 16 期 & 986.16 & 986.16 & 1643.60 \\
+ & 第 17 期 & 1449.66 & 1449.66 & 2416.10 \\
+ & 第 18 期 & 2131.00 & 2131.00 & 3551.66 \\
+ & 第 19 期 & 3132.57 & 3132.57 & 5220.94 \\
+ & 第 20 期 & 4604.87 & 4604.87 & 7674.79 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 8—6　总消费、总资本、人力资本量变化情况*
 
 （d）在第11期至第20期，u 和 s 均发生变化，依据生产方程 $C=Y=zuH$ 及资本运动方程 $H'=b(1-u-s)H$，代入相应时期的数据计算，可计算到第11期到第20期总消费、总产出和人力资本量如表8-7。
 
 ![表 8—7](../images/chapter08/tab8-7-consumption-output-human-capital.png)
+
+<!--
+\begin{table}[htbp]
+\caption{总消费、总资本、人力资本量变化情况}
+\label{tab:tab8-7-consumption-output-human-capital}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{3.6cm} >{\centering\arraybackslash}p{2.0cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.6cm} >{\centering\arraybackslash}p{2.8cm}}
+\hline
+ &  & 总消费 & 总产出 & 人力资本量 \\
+\hline
+$u=0.6$，$s=0.10$ & 第 11 期 & 123.14 & 123.14 & 205.24 \\
+ & 第 12 期 & 155.16 & 155.16 & 258.60 \\
+ & 第 13 期 & 195.50 & 195.50 & 325.84 \\
+ & 第 14 期 & 246.34 & 246.34 & 410.56 \\
+ & 第 15 期 & 310.38 & 310.38 & 517.30 \\
+ & 第 16 期 & 391.08 & 391.08 & 651.80 \\
+ & 第 17 期 & 492.76 & 492.76 & 821.27 \\
+ & 第 18 期 & 620.88 & 620.88 & 1034.80 \\
+ & 第 19 期 & 782.31 & 782.31 & 1303.85 \\
+ & 第 20 期 & 985.71 & 985.71 & 1642.85 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 8—7　总消费、总资本、人力资本量变化情况*
 

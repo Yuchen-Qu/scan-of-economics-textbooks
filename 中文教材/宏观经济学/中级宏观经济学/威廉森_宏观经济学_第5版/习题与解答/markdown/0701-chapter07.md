@@ -147,6 +147,46 @@ $zf(l)$ 为劳均生产函数，它描述了对于每一劳均土地l，每个�
 
 ![表 7—1](../images/chapter07/tab7-1-malthus-steady-state-summary.png)
 
+
+<!--
+\begin{table}[h]
+\caption{马尔萨斯模型稳态的动态分析总结}
+\label{tab:tab7-1-malthus-steady-state-summary}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\centering\arraybackslash}m{1.6cm}|>{\centering\arraybackslash}m{2.8cm}|>{\centering\arraybackslash}m{8.5cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.4cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{1.6cm}|}{时期} & \multicolumn{1}{|>{\centering\arraybackslash}m{2.8cm}|}{变量} & \multicolumn{1}{|>{\centering\arraybackslash}m{8.5cm}|}{状态} \\
+\hline
+\multirow{6}{2.4cm}{\centering 全要素生产率提高} & \multirow{3}{1.6cm}{\centering 短期} & 劳均土地 & 不变 \\
+\cline{3-4}
+ & & 人口数量 & 不变 \\
+\cline{3-4}
+ & & 劳均消费 & 提高 \\
+\cline{2-4}
+ & \multirow{3}{1.6cm}{\centering 长期} & 劳均土地 & 降低 \\
+\cline{3-4}
+ & & 人口数量 & 提高 \\
+\cline{3-4}
+ & & 劳均消费 & 不变 \\
+\hline
+\multirow{6}{2.4cm}{\centering 人口控制政策} & \multirow{3}{1.6cm}{\centering 短期} & 劳均土地 & 不变 \\
+\cline{3-4}
+ & & 人口数量 & 不变 \\
+\cline{3-4}
+ & & 劳均消费 & 不变 \\
+\cline{2-4}
+ & \multirow{3}{1.6cm}{\centering 长期} & 劳均土地 & 提高 \\
+\cline{3-4}
+ & & 人口数量 & 降低 \\
+\cline{3-4}
+ & & 劳均消费 & 提高 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
+
 *表 7—1　马尔萨斯模型稳态的动态分析总结*
 
 **4．马尔萨斯经济增长模型的适用性**
@@ -322,6 +362,44 @@ b．市场会在当期消费与储蓄之间进行权衡，除非政府能够有�
 （5）索洛模型稳态的动态分析总结（见表 7-2）
 
 ![表 7—2](../images/chapter07/tab7-2-solow-steady-state-summary.png)
+
+
+<!--
+\begin{table}[h]
+\caption{索洛模型稳态的动态分析总结}
+\label{tab:tab7-2-solow-steady-state-summary}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\centering\arraybackslash}m{1.6cm}|>{\centering\arraybackslash}m{2.8cm}|>{\raggedright\arraybackslash}m{8.5cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.4cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{1.6cm}|}{时期} & \multicolumn{1}{|>{\centering\arraybackslash}m{2.8cm}|}{变量} & \multicolumn{1}{|>{\raggedright\arraybackslash}m{8.5cm}|}{状态} \\
+\hline
+\multirow{5}{2.4cm}{\centering 储蓄率提高} & 短期 & 各总量增长率 & 提高，高于原人口增长率 $n$ \\
+\cline{3-4}
+ & \multirow{4}{1.6cm}{\centering 长期} & 劳均资本 & 提高 \\
+\cline{3-4}
+ & & 劳均产出 & 提高 \\
+\cline{3-4}
+ & & 劳均消费 & 视黄金律水平而定 \\
+\cline{3-4}
+ & & 各总量增长率 & 不变，为原人口增长率 $n$ \\
+\hline
+\multirow{3}{2.4cm}{\centering 劳动力增长率提高} & \multirow{3}{1.6cm}{\centering 长期} & 劳均资本 & 降低 \\
+\cline{3-4}
+ & & 劳均产出 & 降低 \\
+\cline{3-4}
+ & & 各总量增长率 & 提高，为新人口增长率 $n'$ \\
+\hline
+\multirow{3}{2.4cm}{\centering 全要素生产率提高} & \multirow{3}{1.6cm}{\centering 长期} & 劳均资本 & 提高 \\
+\cline{3-4}
+ & & 劳均产出 & 提高 \\
+\cline{3-4}
+ & & 各总量增长率 & 提高，为新全要素生产率 $z'$＋原人口增长率 $n$ \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 
 *表 7—2　索洛模型稳态的动态分析总结*
 
@@ -661,6 +739,33 @@ $$s=\frac{(n+d)k_{gr}^*}{zf(k_{gr}^*)}$$
 
 ![表 7—3](../images/chapter07/tab7-3-saving-rate-change.png)
 
+<!--
+\begin{table}[h]
+\caption{储蓄率变动后各指标变化情况}
+\label{tab:tab7-3-saving-rate-change}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{1.8cm}>{\centering\arraybackslash}m{2.2cm}>{\centering\arraybackslash}m{3.6cm}>{\centering\arraybackslash}m{3.6cm}>{\centering\arraybackslash}m{3.6cm}}
+\hline
+ &  & 劳均资本（$k$） & 人均收入（$y$） & 人均消费（$c$） \\
+\hline
+$s=0.2$ &  & 3.3058 & 1.8182 & 1.4545 \\
+$s=0.4$ & 第 1 年 & 3.6658 & 1.9146 & 1.1488 \\
+ & 第 2 年 & 4.0248 & 2.0062 & 1.2037 \\
+ & 第 3 年 & 4.3810 & 2.0931 & 1.2559 \\
+ & 第 4 年 & 4.7328 & 2.1755 & 1.3053 \\
+ & 第 5 年 & 5.0790 & 2.2537 & 1.3522 \\
+ & 第 6 年 & 5.4183 & 2.3277 & 1.3966 \\
+ & 第 7 年 & 5.7501 & 2.3979 & 1.4388 \\
+ & 第 8 年 & 6.0735 & 2.4645 & 1.4787 \\
+ & 第 9 年 & 6.3881 & 2.5275 & 1.5165 \\
+ & 第 10 年 & 6.6933 & 2.5871 & 1.5523 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
+
 *表 7—3　储蓄率变动后各指标变化情况*
 
 ⅱ．稳态下 $s'zf(k'^*)=(n+d)k'^*$，代入数据可得 $0.4×1×(k'^*)^{0.5}=(0.01+0.1)k'^*$；
@@ -757,6 +862,34 @@ $y=k^{0.3}$，$c=(1-s)y$，$i=y-c$，储蓄 $=sy$，可逐步计算出此后每�
 
 ![表 7—4](../images/chapter07/tab7-4-tfp-recovery.png)
 
+<!--
+\begin{table}[h]
+\caption{全要素生产率变动后各指标变化情况}
+\label{tab:tab7-4-tfp-recovery}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{1.8cm}>{\centering\arraybackslash}m{2.0cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}}
+\hline
+ &  & 人均消费 & 人均投资 & 人均储蓄 & 人均产出 \\
+\hline
+$z=1$ & 第 0 期 & 1.0767 & 0.2692 & 0.2692 & 1.3459 \\
+$z=0.9$ & 第 1 期 & 1.0735 & 0.2684 & 0.2684 & 1.3418 \\
+$z=1$ & 第 2 期 & 1.0737 & 0.2684 & 0.2684 & 1.3421 \\
+ & 第 3 期 & 1.0739 & 0.2685 & 0.2685 & 1.3424 \\
+ & 第 4 期 & 1.0741 & 0.2685 & 0.2685 & 1.3426 \\
+ & 第 5 期 & 1.0743 & 0.2686 & 0.2686 & 1.3429 \\
+ & 第 6 期 & 1.0745 & 0.2686 & 0.2686 & 1.3431 \\
+ & 第 7 期 & 1.0746 & 0.2687 & 0.2687 & 1.3433 \\
+ & 第 8 期 & 1.0748 & 0.2687 & 0.2687 & 1.3435 \\
+ & 第 9 期 & 1.0749 & 0.2687 & 0.2687 & 1.3436 \\
+ & 第 10 期 & 1.0750 & 0.2688 & 0.2688 & 1.3438 \\
+ & \ldots & \ldots & \ldots & \ldots & \ldots \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
+
 *表 7—4　全要素生产率变动后各指标变化情况*
 
 （c）当全要素生产率在第一期由1降为0.9，并一直保持，经济会发生一系列的变动，依据
@@ -767,15 +900,73 @@ $y=k^{0.3}$，$c=(1-s)y$，$i=y-c$，储蓄 $=sy$，可逐步计算出此后每�
 
 ![表 7—5](../images/chapter07/tab7-5-tfp-persistent.png)
 
+<!--
+\begin{table}[h]
+\caption{全要素生产率变动后各指标变化情况}
+\label{tab:tab7-5-tfp-persistent}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{1.8cm}>{\centering\arraybackslash}m{2.0cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}>{\centering\arraybackslash}m{2.9cm}}
+\hline
+ &  & 人均消费 & 人均投资 & 人均储蓄 & 人均产出 \\
+\hline
+$z=1$ & 第 0 期 & 1.0767 & 0.2692 & 0.2692 & 1.3459 \\
+$z=0.9$ & 第 1 期 & 1.0735 & 0.2684 & 0.2684 & 1.3418 \\
+ & 第 2 期 & 1.0705 & 0.2676 & 0.2676 & 1.3381 \\
+ & 第 3 期 & 1.0676 & 0.2669 & 0.2669 & 1.3345 \\
+ & 第 4 期 & 1.0650 & 0.2662 & 0.2662 & 1.3312 \\
+ & 第 5 期 & 1.0625 & 0.2656 & 0.2656 & 1.3282 \\
+ & 第 6 期 & 1.0602 & 0.2651 & 0.2651 & 1.3253 \\
+ & 第 7 期 & 1.0581 & 0.2645 & 0.2645 & 1.3226 \\
+ & 第 8 期 & 1.0561 & 0.2640 & 0.2640 & 1.3201 \\
+ & 第 9 期 & 1.0543 & 0.2636 & 0.2636 & 1.3178 \\
+ & 第 10 期 & 1.0525 & 0.2631 & 0.2631 & 1.3157 \\
+ & \ldots & \ldots & \ldots & \ldots & \ldots \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
+
 *表 7—5　全要素生产率变动后各指标变化情况*
 
 （d）索洛模型中经济变量的变动一般会引起经济偏离原有的稳态，并逐渐收敛到新的稳态；但是经济从（a）、（b）、（c）的结果可知，经济向新的稳态收敛的速度一般非常慢，收敛过程一般长达数十年，因此影响经济的因素对经济的作用效果有限。
 
 **13.** 分析下列数据：
 
-<!-- 题13 题面数据表：原书未编表号、无表题，为题13「分析下列数据」所附原始数据（Y、K、N，1995—2007）。 -->
+<!-- 题13 题面数据表：原书未编表号、无表题，为题13「分析下列数据」所附原始数据（Y、K、N，1995—2007）；底稿表题「题 13 原始数据（1995—2007）」为转录拟写。 -->
 
 ![题13 题面数据](../images/chapter07/tab7-data-y-k-n-1995-2007.png)
+
+<!--
+\begin{table}[h]
+\caption{题 13 原始数据（1995—2007）}
+\label{tab:tab7-data-y-k-n-1995-2007}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{2.2cm}>{\centering\arraybackslash}m{4.6cm}>{\centering\arraybackslash}m{4.6cm}>{\centering\arraybackslash}m{4.6cm}}
+\hline
+\multirow{2}{*}{年度} & $\hat{Y}$ & $\hat{K}$ & $\hat{N}$ \\
+ & （10 亿 2005 年美元） & （10 亿 2005 年美元） & （百万美元） \\
+\hline
+1995 & 9~086.0 & 31~438.0 & 124.9 \\
+1996 & 9~425.8 & 32~338.4 & 126.7 \\
+1997 & 9~845.9 & 33~307.7 & 129.6 \\
+1998 & 10~274.7 & 34~428.0 & 131.5 \\
+1999 & 10~770.7 & 35~679.0 & 133.5 \\
+2000 & 11~216.4 & 36~999.0 & 136.9 \\
+2001 & 11~337.5 & 38~164.0 & 136.9 \\
+2002 & 11~543.1 & 39~233.9 & 136.5 \\
+2003 & 11~836.4 & 40~322.6 & 137.7 \\
+2004 & 12~246.9 & 41~471.4 & 139.2 \\
+2005 & 12~623.0 & 42~609.9 & 141.7 \\
+2006 & 12~958.5 & 43~836.6 & 144.4 \\
+2007 & 13~206.4 & 44~949.2 & 146.1 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 
 （a）计算1995～2007年每年的索洛残差。
 
@@ -785,11 +976,91 @@ $y=k^{0.3}$，$c=(1-s)y$，$i=y-c$，储蓄 $=sy$，可逐步计算出此后每�
 
 ![表 7—6](../images/chapter07/tab7-6-solow-residual.png)
 
+<!--
+\begin{table}[h]
+\caption{1995～2007年的索洛残差}
+\label{tab:tab7-6-solow-residual}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.2cm}|>{\centering\arraybackslash}m{3.6cm}|>{\centering\arraybackslash}m{3.6cm}|>{\centering\arraybackslash}m{3.0cm}|>{\centering\arraybackslash}m{3.0cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.2cm}|}{年度} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{$\hat{Y}$} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{$\hat{K}$} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.0cm}|}{$\hat{N}$} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.0cm}|}{$\hat{z}$} \\
+\hline
+1995 & 9086.0 & 31438.0 & 124.9 & 9.942 \\
+\hline
+1996 & 9425.8 & 32338.4 & 126.7 & 10.227 \\
+\hline
+1997 & 9845.9 & 33307.7 & 129.6 & 10.306 \\
+\hline
+1998 & 10274.7 & 34428.0 & 131.5 & 10.529 \\
+\hline
+1999 & 10770.7 & 35679.0 & 133.5 & 10.791 \\
+\hline
+2000 & 11216.4 & 36999.0 & 136.9 & 10.915 \\
+\hline
+2001 & 11337.5 & 38164.0 & 136.9 & 10.910 \\
+\hline
+2002 & 11543.1 & 39233.9 & 136.5 & 11.018 \\
+\hline
+2003 & 11836.4 & 40322.6 & 137.7 & 11.125 \\
+\hline
+2004 & 12246.9 & 41471.4 & 139.2 & 11.316 \\
+\hline
+2005 & 12623.0 & 42609.9 & 141.7 & 11.420 \\
+\hline
+2006 & 12958.5 & 43836.6 & 144.4 & 11.465 \\
+\hline
+2007 & 13206.4 & 44949.2 & 146.1 & 11.493 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
+
 *表 7—6　1995～2007年的索洛残差*
 
 （b）然后，计算表格中每一个变量的变化率，如表7-7所示。
 
 ![表 7—7](../images/chapter07/tab7-7-growth-rates.png)
+
+<!--
+\begin{table}[h]
+\caption{1996～2007年产出、资本、就业和全要素生产率增长率}
+\label{tab:tab7-7-growth-rates}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.0cm}|>{\centering\arraybackslash}m{3.7cm}|>{\centering\arraybackslash}m{3.7cm}|>{\centering\arraybackslash}m{3.7cm}|>{\centering\arraybackslash}m{3.7cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.0cm}|}{年度} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.7cm}|}{$\Delta\hat{Y}/\hat{Y}$（\%）} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.7cm}|}{$\Delta\hat{K}/\hat{K}$（\%）} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.7cm}|}{$\Delta\hat{N}/\hat{N}$（\%）} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.7cm}|}{$\Delta\hat{z}/\hat{z}$（\%）} \\
+\hline
+1996 & 3.74 & 2.86 & 1.44 & 1.75 \\
+\hline
+1997 & 4.46 & 3.00 & 2.29 & 1.87 \\
+\hline
+1998 & 4.36 & 3.36 & 1.47 & 2.16 \\
+\hline
+1999 & 4.83 & 3.63 & 1.52 & 2.49 \\
+\hline
+2000 & 4.14 & 3.70 & 2.55 & 1.14 \\
+\hline
+2001 & 1.08 & 3.15 & 0.00 & $-0.04$ \\
+\hline
+2002 & 1.81 & 2.80 & $-0.29$ & 0.99 \\
+\hline
+2003 & 2.54 & 2.77 & 0.88 & 0.97 \\
+\hline
+2004 & 3.47 & 2.85 & 1.09 & 1.72 \\
+\hline
+2005 & 3.07 & 2.75 & 1.80 & 0.91 \\
+\hline
+2006 & 2.66 & 2.88 & 1.91 & 0.39 \\
+\hline
+2007 & 1.91 & 2.54 & 1.18 & 0.24 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 
 *表 7—7　1996～2007年产出、资本、就业和全要素生产率增长率*
 

@@ -87,6 +87,31 @@ b．无差异曲线凸向原点。该特性源于消费者喜欢其消费束具�
 
 ![表 4—1](../images/chapter04/tab4-1-dividend-tax-wage-effects.png)
 
+<!--
+\begin{table}[htbp]
+\caption{实际股息和税收变化以及实际工资变化对典型消费者的影响}
+\label{tab:tab4-1-dividend-tax-wage-effects}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.0cm}|p{11.5cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{2}{3.0cm}[-35pt]{\centering 实际股息和税收变化的影响} & ①纯收入效应。如图 4-4 所示，消费者最初的最优消费束是 H 点，当 $\pi-T$ 增加时，预算约束线会向外平移。因为消费和闲暇都是正常品，所以两者同时增加。 \\
+ & ②消费增幅与收入增幅的比较。当实际税收减少，收入增幅为图 4-4 中的 AF 的距离，但消费增幅 $C_2-C_1$ 却小于 AF。这是因为工资收入下降导致的收入减少小于非工资收入的增加，所以消费必定会增加 \\
+\hline
+\multirow{7}{3.0cm}{\centering 实际工资变化的影响} & 以实际工资增加时为例进行说明，如图 4-5 所示。实际工资增加，会 \\
+ & 使闲暇变得比消费品更昂贵，消费者会选择增加消费减少闲暇。因此 \\
+ & 替代效应是消费增加、闲暇减少，所以劳动供给增加。由于消费和闲 \\
+ & 暇都是正常品，当实际工资增加时，收入效应会使消费者消费更多的 \\
+ & 消费品和闲暇。由于替代效应和收入效应对消费的作用方向相同，所 \\
+ & 以消费必定增加。但是两者对闲暇的作用方向相反，所以闲暇的变化 \\
+ & 无法确定 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 4—1　实际股息和税收变化以及实际工资变化对典型消费者的影响*
 
 ![图 4—4](../images/chapter04/fig4-4-increase-pi-minus-T.png)
@@ -148,6 +173,29 @@ $$C=\dfrac{a(wh+\pi-T)}{a+w}$$
 （2）生产函数的重要特性（见表4-2）
 
 ![表 4—2](../images/chapter04/tab4-2-production-function-properties.png)
+
+<!--
+\begin{table}[htbp]
+\caption{生产函数的重要特性}
+\label{tab:tab4-2-production-function-properties}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.8cm}|p{8.8cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{2}{2.8cm}{\centering 规模收益不变} & 规模收益不变意味着对于任意常量 $x>0$，都有：\\
+ & $zF(xK,xN^{\mathrm{d}})=xzF(K,N^{\mathrm{d}})$ \\
+\hline
+\multirow{2}{2.8cm}{\centering 边际产量为正} & 当资本投入或劳动投入增加时，产出会增加，\\
+ & 即边际劳动产量和边际资本产量都为正 \\
+\hline
+\multirow{2}{2.8cm}{\centering 边际报酬递减} & 边际劳动产量会随劳动力数量的增加而下降；\\
+ & 边际资本产量会随资本量的增加而下降 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 4—2　生产函数的重要特性*
 

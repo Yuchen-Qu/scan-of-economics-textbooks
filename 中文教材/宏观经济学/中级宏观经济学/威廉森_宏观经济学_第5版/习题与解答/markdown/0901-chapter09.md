@@ -21,6 +21,36 @@ transcribed: "2026-12-28"
 
 ![表 9-1](../images/chapter09/tab9-1-basic-assumptions.png)
 
+<!--
+\begin{table}[h]
+\caption{基本假设}
+\label{tab:tab9-1-basic-assumptions}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}p{11.2cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{11.2cm}|}{基本假设} \\
+\hline
+数量 & N 个消费者，且数量足够多 \\
+\hline
+时期 & 一生被划分为当期和未来 \\
+\hline
+\multirow{1}{2.6cm}[-19pt]{\centering 收入} & ①每一期收入完全外生。\\
+ & ②不用取舍劳动-闲暇。\\
+ & ③初始资产为零 \\
+\hline
+\multirow{1}{2.6cm}[-18pt]{\centering 借贷行为} & ①储蓄为正，为贷方；储蓄为负，为借方。\\
+ & ②购买的金融资产均为无风险债券（利息收入稳定）。\\
+ & ③贷款实际利率＝借款实际利率 \\
+\hline
+\multirow{1}{2.6cm}[-9pt]{\centering 当期预算约束} & 当期消费＋当期储蓄＝当期可支配收入，即：$c+s=y-t$（t 为当期税收）（9.1） \\
+\hline
+\multirow{1}{2.6cm}[-9pt]{\centering 未来预算约束} & 未来消费＝未来可支配收入＋当期储蓄本息，即：$c'=y'-t'+(1+r)s$（t' 为未来税收，r 为实际利率）（9.2） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 9—1　基本假设*
 
 （2）消费者的一生预算约束
@@ -67,6 +97,27 @@ c．当期消费和未来消费都是正常品。
 
 ![表 9-2](../images/chapter09/tab9-2-optimal-consumption-choice.png)
 
+<!--
+\begin{table}[h]
+\caption{消费者的最优消费选择}
+\label{tab:tab9-2-optimal-consumption-choice}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}p{5.7cm}|>{\raggedright\arraybackslash}p{5.7cm}|}
+\hline
+\multirow{2}{2.6cm}{\centering 要点} & \multicolumn{1}{>{\centering\arraybackslash}m{5.7cm}|}{作为贷方的消费者} & \multicolumn{1}{>{\centering\arraybackslash}m{5.7cm}|}{作为借方的消费者} \\
+ & \multicolumn{1}{>{\centering\arraybackslash}p{5.7cm}|}{（如图 9-3 所示）} & \multicolumn{1}{>{\centering\arraybackslash}p{5.7cm}|}{（如图 9-4 所示）} \\
+\hline
+\multirow{1}{2.6cm}{\centering 最优消费组合的位置} & 最优消费组合 A 位于禀赋点 E 的左侧 & 最优消费组合 A 位于禀赋点 E 的右侧 \\
+\hline
+\multirow{1}{2.6cm}[-20pt]{\centering 最优消费组合的选取原则} & 当期消费对未来消费的边际替代率＝用未来消费衡量的当期消费的相对价格，即：$MRS_{c,c'}=1+r$（9.6） & \\
+\hline
+消费者借贷行为 & 储蓄，$s=y-t-c^*$（即 BD 段） & 借款，$-s=c^*-y+t$（即 DB 段） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 9—2　消费者的最优消费选择*
 
 ![图 9-3](../images/chapter09/fig9-3-lender-consumer.png)
@@ -80,6 +131,29 @@ c．当期消费和未来消费都是正常品。
 （5）当期收入增加和未来收入增加对消费者行为的影响（见表9-3）
 
 ![表 9-3](../images/chapter09/tab9-3-current-future-income-increase.png)
+
+<!--
+\begin{table}[h]
+\caption{当期收入增加和未来收入增加对消费者行为的影响}
+\label{tab:tab9-3-current-future-income-increase}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\raggedright\arraybackslash}p{5.8cm}|>{\raggedright\arraybackslash}p{5.8cm}|}
+\hline
+\multirow{2}{2.4cm}{\centering 要点} & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{当期收入增加} & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{未来收入增加} \\
+ & \multicolumn{1}{>{\centering\arraybackslash}p{5.8cm}|}{（如图 9-5 所示）} & \multicolumn{1}{>{\centering\arraybackslash}p{5.8cm}|}{（如图 9-6 所示）} \\
+\hline
+\multirow{1}{2.4cm}[-36pt]{\centering 图形描述} & 消费者当期收入从 $y_1$ 增至 $y_2$，预算约束线向右平移 $y_2-y_1$ 的距离；当期消费的增幅小于当期收入的增幅，$AF<AD$；最优消费选择由 A 变为 B & 消费者未来收入从 $y_1'$ 增至 $y_2'$，预算约束线向右平移 $y_2'-y_1'$ 的距离；未来消费的增幅小于未来收入的增幅，$AF<AD$；最优消费选择由 A 变为 B \\
+\hline
+\multirow{1}{2.4cm}[-9pt]{\centering 影响} & 当期消费、当期储蓄、未来消费均增加 & 当期消费和未来消费增加，但当期储蓄减少 \\
+\hline
+总消费的平滑倾向 & \multicolumn{2}{>{\raggedright\arraybackslash}p{11.6cm}|}{消费者倾向于根据一生的总收入来平滑两期的消费，相对于总收入的变化，总消费的变化幅度更小} \\
+\hline
+总消费变化幅度过大的经验解释 & \multicolumn{2}{>{\raggedright\arraybackslash}p{11.6cm}|}{①信贷市场缺陷使消费者面临的贷款利率高于存款利率，削弱消费者平滑消费的能力；②消费者的个人消费受宏观经济的影响，经济衰退时下降，经济繁荣时上升} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 9—3　当期收入增加和未来收入增加对消费者行为的影响*
 
@@ -95,6 +169,24 @@ c．当期消费和未来消费都是正常品。
 
 ![表 9-4](../images/chapter09/tab9-4-temporary-permanent-income.png)
 
+<!--
+\begin{table}[h]
+\caption{收入的暂时性增加和永久性增加对消费者行为的影响}
+\label{tab:tab9-4-temporary-permanent-income}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\raggedright\arraybackslash}p{5.8cm}|>{\raggedright\arraybackslash}p{5.8cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{暂时性收入变化} & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{永久性收入变化} \\
+\hline
+\multirow{1}{2.4cm}[-44pt]{\centering 图形描述} & 当期收入从 $y_1$ 增至 $y_2$，预算约束线由 AB 向右平移至 DE；最优消费组合从 H 点变为 J 点，当期消费的增幅 $c_2-c_1$ 小于当期收入的增幅 $y_2-y_1$（如图 9-7 所示） & 当期收入和未来收入都等量增加，有 $y_2'-y_1'=y_2-y_1$；预算约束线向右平移至 FG；最优消费组合为 K 点；当期消费从 H 点增至 J 点，再从 J 点增至 K 点（如图 9-7 所示） \\
+\hline
+\multirow{1}{2.4cm}[-9pt]{\centering 影响} & 当期储蓄增加，消费增幅小于收入增幅 & 当期储蓄不一定增加，当期消费增幅至少不会小于收入增幅 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 9—4　收入的暂时性增加和永久性增加对消费者行为的影响*
 
 ![图 9-7](../images/chapter09/fig9-7-temporary-permanent-income.png)
@@ -104,6 +196,27 @@ c．当期消费和未来消费都是正常品。
 （7）实际利率提高对消费者行为的影响（见表9-5）
 
 ![表 9-5](../images/chapter09/tab9-5-real-rate-increase.png)
+
+<!--
+\begin{table}[h]
+\caption{实际利率提高对消费者行为的影响}
+\label{tab:tab9-5-real-rate-increase}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\raggedright\arraybackslash}p{5.8cm}|>{\raggedright\arraybackslash}p{5.8cm}|}
+\hline
+\multirow{2}{2.4cm}{\centering 要点} & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{对贷方消费者的影响} & \multicolumn{1}{>{\centering\arraybackslash}m{5.8cm}|}{对借方消费者的影响} \\
+ & \multicolumn{1}{>{\centering\arraybackslash}p{5.8cm}|}{（如图 9-8 所示）} & \multicolumn{1}{>{\centering\arraybackslash}p{5.8cm}|}{（如图 9-9 所示）} \\
+\hline
+\multirow{1}{2.4cm}[-9pt]{\centering 图形描述} & 实际利率提高使预算约束线绕禀赋点旋转，变得更加陡峭 & 实际利率提高使预算约束线绕禀赋点旋转，变得更加陡峭 \\
+\hline
+\multirow{1}{2.4cm}[-27pt]{\centering 效应分解} & ①替代效应为 AD，使未来消费增加、当期消费减少；②收入效应为 DB，使当期消费和未来消费都增加 & ①替代效应为 AD，使未来消费增加、当期消费减少；②收入效应为 DB，使当期消费和未来消费都减少 \\
+\hline
+\multirow{1}{2.4cm}[-18pt]{\centering 影响} & 未来消费一定增加；若替代效应大于收入效应，当期消费减少，储蓄增加；反之亦然 & 当期消费减少，储蓄增加；若替代效应大于收入效应，未来消费增加；反之亦然 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 9—5　实际利率提高对消费者行为的影响*
 
@@ -118,6 +231,31 @@ c．当期消费和未来消费都是正常品。
 **2．政府行为分析**（见表9-6）
 
 ![表 9-6](../images/chapter09/tab9-6-government-behavior.png)
+
+<!--
+\begin{table}[h]
+\caption{政府行为分析}
+\label{tab:tab9-6-government-behavior}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.8cm}|>{\raggedright\arraybackslash}p{11.0cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{11.0cm}|}{具体内容} \\
+\hline
+\multirow{1}{2.8cm}[-27pt]{\centering 基本假设} & ①政府购买的数量完全外生给定，当期购买为 G、未来购买为 $G'$；\\
+ & ②当期税收总量为 T，每一消费者当期纳税 t，$T=Nt$；\\
+ & ③未来税收总量为 $T'$，$T'=Nt'$；\\
+ & ④政府可以在当期发行债券，实际利率为 r \\
+\hline
+当期预算约束 & 政府支出＝税收＋发行债券，即：$G=T+B$（9.7） \\
+\hline
+\multirow{1}{2.8cm}[-9pt]{\centering 未来预算约束} & 未来政府购买＋政府当期发行的债券的本息＝未来税收，即：$G'+(1+r)B=T'$（9.8） \\
+\hline
+\multirow{1}{2.8cm}[-9pt]{\centering 现值预算约束} & 政府购买的现值＝税收的现值，即：$G+G'/(1+r)=T+T'/(1+r)$（9.9） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 9—6　政府行为分析*
 
@@ -178,6 +316,28 @@ $$c+c'/(1+r)=y+y'/(1+r)-[G+G'/(1+r)]/N \quad (9.16)$$
 （3）改变税收时间安排的效应分析（见表9-7）
 
 ![表 9-7](../images/chapter09/tab9-7-tax-timing.png)
+
+<!--
+\begin{table}[h]
+\caption{改变税收时间安排的效应分析}
+\label{tab:tab9-7-tax-timing}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.8cm}|>{\raggedright\arraybackslash}p{11.0cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{11.0cm}|}{效应分析} \\
+\hline
+均衡消费 & 消费者的一生财富不变，均衡消费也不变 \\
+\hline
+实际利率 & 总消费不变，信贷市场仍出清，利率也不变 \\
+\hline
+私人储蓄 & $S^p=Y-T-C$，若增加当期税收，会减少当期私人储蓄 \\
+\hline
+政府储蓄 & $S^g=T-G$，若增加当期税收，会等量增加政府储蓄 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 9—7　改变税收时间安排的效应分析*
 
@@ -428,6 +588,26 @@ $$\Delta s=\Delta y-\Delta t-\Delta c$$
 表9-8总结了对实际利率提高效应的讨论。
 
 ![表 9-8](../images/chapter09/tab9-8-rate-increase-lender-borrower.png)
+
+<!--
+\begin{table}[h]
+\caption{实际利率提高对借贷方的影响}
+\label{tab:tab9-8-rate-increase-lender-borrower}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\centering\arraybackslash}m{5.7cm}|>{\centering\arraybackslash}m{5.7cm}|}
+\hline
+ & 对贷方 & 对借方 \\
+\hline
+当期消费 & ？ & 减少 \\
+\hline
+未来消费 & 增加 & ？ \\
+\hline
+当期储蓄 & ？ & 增加 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 9—8　实际利率提高对借贷方的影响*
 

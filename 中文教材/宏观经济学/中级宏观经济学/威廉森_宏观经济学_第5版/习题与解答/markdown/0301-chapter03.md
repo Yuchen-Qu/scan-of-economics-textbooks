@@ -43,6 +43,26 @@ transcribed: "2026-12-28"
 
 ![表 3—1](../images/chapter03/tab3-1-co-movement-types.png)
 
+<!--
+\begin{table}[htbp]
+\caption{单个宏观经济变量与实际GDP的联动}
+\label{tab:tab3-1-co-movement-types}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|p{10.0cm}|}
+\hline
+\multicolumn{1}{|c|}{类型} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{1}{2.6cm}{\centering 顺周期} & 一个经济变量的趋势偏离和实际 GDP 的趋势偏离正相关 \\
+\hline
+\multirow{1}{2.6cm}{\centering 逆周期} & 一个经济变量的趋势偏离和实际 GDP 的趋势偏离负相关 \\
+\hline
+\multirow{1}{2.6cm}{\centering 非周期} & 既不顺周期，也不逆周期 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 3—1　单个宏观经济变量与实际GDP的联动*
 
 **3．相关系数**
@@ -52,6 +72,26 @@ transcribed: "2026-12-28"
 **4．经济变量之间关系的规律性（见表3-2）**
 
 ![表 3—2](../images/chapter03/tab3-2-leading-lagging-synchronous.png)
+
+<!--
+\begin{table}[htbp]
+\caption{经济变量之间关系的规律性}
+\label{tab:tab3-2-leading-lagging-synchronous}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|p{10.0cm}|}
+\hline
+\multicolumn{1}{|c|}{变量} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{3}{2.6cm}{\centering 先行变量} & 先行变量是指有助于预测实际 GDP 的未来走向的宏观经济变量。先行变量能给预测者提供有价值的信息，尤其是用来预测总体经济活动中的拐点 \\
+\hline
+\multirow{1}{2.6cm}{\centering 滞后变量} & 滞后变量是指可以根据实际 GDP 预测某一宏观经济变量未来走向的变量 \\
+\hline
+\multirow{1}{2.6cm}{\centering 同步变量} & 指既不先于实际 GDP 变动也不滞后于实际 GDP 变动的宏观经济变量 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 3—2　经济变量之间关系的规律性*
 
@@ -64,6 +104,34 @@ transcribed: "2026-12-28"
 通过对经济周期事实的讨论，经济周期事实总结见表3-3。
 
 ![表 3—3](../images/chapter03/tab3-3-business-cycle-facts.png)
+
+<!--
+\begin{table}[htbp]
+\caption{经济周期事实总结}
+\label{tab:tab3-3-business-cycle-facts}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.37cm}|>{\centering\arraybackslash}m{2.26cm}|>{\centering\arraybackslash}m{2.15cm}|>{\centering\arraybackslash}m{2.39cm}|>{\centering\arraybackslash}m{4.42cm}|}
+\hline
+\multicolumn{1}{|c|}{类别} & \multicolumn{1}{c|}{指标} & \multicolumn{1}{c|}{周期性} & \multicolumn{1}{c|}{先行/滞后} & \multicolumn{1}{c|}{相对于 GDP 的可变性} \\
+\hline
+\multirow{2}{3.37cm}{\centering GDP 的构成} & 消费 & 顺周期 & 同步 & 较小 \\
+\cline{2-5}
+ & 投资 & 顺周期 & 同步 & 较大 \\
+\hline
+\multirow{2}{3.37cm}{\centering 名义变量} & 价格水平 & 逆周期 & 同步 & 较小 \\
+\cline{2-5}
+ & 货币供给 & 顺周期 & 先行 & 较小 \\
+\hline
+\multirow{3}{3.37cm}[-10pt]{\centering 劳动力市场变量} & 就业 & 顺周期 & 滞后 & 较小 \\
+\cline{2-5}
+ & 实际工资 & 顺周期 & 不确定 & 不确定 \\
+\cline{2-5}
+ & 平均劳动生产率 & 顺周期 & 同步 & 较小 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 3—3　经济周期事实总结*
 

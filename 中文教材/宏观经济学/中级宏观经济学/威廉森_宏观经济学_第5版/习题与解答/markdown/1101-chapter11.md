@@ -17,6 +17,30 @@ transcribed: "2026-12-28"
 
 ![表 11-1](../images/chapter11/tab11-1-basic-analysis.png)
 
+<!--
+\begin{table}[h]
+\caption{基本分析}
+\label{tab:tab11-1-basic-analysis}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{10.4cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{10.4cm}|}{具体内容} \\
+\hline
+基本假设 & ①典型消费者每一时期的时间 $h$ 被划分为工作时间和闲暇时间；\newline ②$w$ 为当期实际工资，$w'$ 为未来实际工资，$r$ 为实际利率，消费者当期和未来向政府缴纳一次总付税 $T$ 和 $T'$；\newline ③$w$、$w'$、$r$、$T$ 和 $T'$ 均给定，消费者为价格接受者 \\
+\hline
+当期预算约束 & 实际工资收入 $w(h-l)$，股息收入 $\pi$，纳税 $T$，当期可支配收入 $w(h-l)+\pi-T$，当期预算约束为：$C+S^P=w(h-l)+\pi-T$（11.1） \\
+\hline
+未来预算约束 & 实际工资收入 $w'(h-l')$，股息收入 $\pi'$，纳税 $T'$，当期储蓄本息 $(1+r)S^P$，未来预算约束为：$C'=w'(h-l')+\pi'-T'+(1+r)S^P$（11.2） \\
+\hline
+一生预算约束 & $\displaystyle C+\frac{C'}{1+r}=w(h-l)+\pi-T+\frac{w'(h-l')+\pi'-T'}{1+r}$（11.3） \\
+\hline
+最优消费选择 & ①闲暇对消费的边际替代率等于当期实际工资：$MRS_{l,c}=w$（11.4）；\newline ②未来闲暇对未来消费的边际替代率等于未来实际工资：$MRS_{l',c'}=w'$（11.5）；\newline ③当期消费对未来消费的边际替代率等于用未来消费衡量的当期消费的相对价格：$MRS_{C,c'}=1+r$（11.6） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 11—1　基本分析*
 
 **2．当期劳动供给**
@@ -24,6 +48,26 @@ transcribed: "2026-12-28"
 （1）影响劳动供给的因素（见表11-2）
 
 ![表 11-2](../images/chapter11/tab11-2-labor-supply-factors.png)
+
+<!--
+\begin{table}[h]
+\caption{影响劳动供给的因素}
+\label{tab:tab11-2-labor-supply-factors}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\centering\arraybackslash}m{3.2cm}|>{\raggedright\arraybackslash}m{7.4cm}|}
+\hline
+因素 & \multicolumn{1}{>{\centering\arraybackslash}m{3.2cm}|}{作用结果} & \multicolumn{1}{>{\centering\arraybackslash}m{7.4cm}|}{原因} \\
+\hline
+当期实际工资增加 & 当期劳动供给可能增加 & 实际工资变化对闲暇的时间具有作用相反的收入效应和替代效应，收入效应对闲暇时间的影响为正，替代效应的影响为负；若替代效应大于收入效应，随着实际工资增加，劳动供给增加；反之，劳动供给减少 \\
+\hline
+实际利率提高 & 当期劳动供给增加 & 若实际利率 $r$ 提高，会导致当期闲暇的价格与未来闲暇的价格之比提高；假定替代效应大于收入效应，消费者倾向于提高当期劳动供给 \\
+\hline
+一生财富增加 & 当期劳动供给减少 & 当一生财富增加，收入效应使当期劳动供给会减少 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—2　影响劳动供给的因素*
 
@@ -40,6 +84,24 @@ transcribed: "2026-12-28"
 （1）影响当期消费需求的因素（见表11-3）
 
 ![表 11-3](../images/chapter11/tab11-3-consumption-demand-factors.png)
+
+<!--
+\begin{table}[h]
+\caption{影响当期消费需求的因素}
+\label{tab:tab11-3-consumption-demand-factors}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.4cm}|>{\centering\arraybackslash}m{3.2cm}|>{\raggedright\arraybackslash}m{7.4cm}|}
+\hline
+因素 & \multicolumn{1}{>{\centering\arraybackslash}m{3.2cm}|}{作用结果} & \multicolumn{1}{>{\centering\arraybackslash}m{7.4cm}|}{原因} \\
+\hline
+一生财富增加 & 当期消费需求增加 & 典型消费者的当期消费品需求随着收入的增加而增加；但收入每增加一单位，消费的增加不到一单位，即边际消费倾向 MPC 小于 1 \\
+\hline
+实际利率提高 & 当期消费需求减少 & 未来消费的成本提高，若替代效应大于收入效应，那么当期消费品的需求会因消费的跨期替代而下降 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—3　影响当期消费需求的因素*
 
@@ -112,6 +174,30 @@ $$V=\pi+\frac{\pi'}{1+r} \quad (11.12)$$
 **3．典型企业的投资决策（见表11-4）**
 
 ![表 11-4](../images/chapter11/tab11-4-investment-decision.png)
+
+<!--
+\begin{table}[h]
+\caption{典型企业的投资决策}
+\label{tab:tab11-4-investment-decision}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{10.4cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{10.4cm}|}{具体内容} \\
+\hline
+边际投资成本 & 企业因当期进行 1 单位资本投资而放弃的利润现值 $V$：$\mathrm{MC}(I)=1$（11.13） \\
+\hline
+边际投资收益 & 企业因当期增加 1 单位投资所增加的利润现值 $V$：$MB(I)=\dfrac{MP'_K+1-d}{1+r}$（11.14） \\
+\hline
+最优投资原则 & 企业会一直投资，直到边际投资收益等于边际投资成本：$MB(I)=\mathrm{MC}(I)$，即：$\dfrac{MP'_K+1-d}{1+r}=1$（11.15）；$MP'_K-d=r$（11.16） \\
+\hline
+最优投资曲线 & 在初始资本量 $K$ 既定的情况下，最优投资曲线就是企业的净边际资本产量，是投资的函数 \\
+\hline
+最优投资曲线的变动 & ①若未来全要素生产率 $z$ 提高，最优投资曲线右移；\newline ②若当期资本存量 $K$ 降低，最优投资曲线右移（如图 11-4 所示） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—4　典型企业的投资决策*
 
@@ -191,6 +277,24 @@ $$G+\frac{G'}{1+r}=T+\frac{T'}{1+r} \quad (11.18)$$
 
 ![表 11-5](../images/chapter11/tab11-5-output-supply-shift.png)
 
+<!--
+\begin{table}[h]
+\caption{产出供给曲线的移动}
+\label{tab:tab11-5-output-supply-shift}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{5.4cm}|>{\raggedright\arraybackslash}m{5.0cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{5.4cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{5.0cm}|}{产出供给曲线的移动方向} \\
+\hline
+一生财富减少 & 通过收入效应减少消费者的当期闲暇，劳动供给增加（如图 11-9（a）所示），总产出增加（如图 11-9（b）所示） & 产出供给曲线右移（如图 11-9（c）所示） \\
+\hline
+全要素生产率或资本存量提高 & 生产函数曲线上移（如图 11-10（b）所示），边际劳动产量增加，劳动需求曲线右移（如图 11-10（a）所示），总产出增加 & 产出供给曲线右移（如图 11-10（c）所示） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 11—5　产出供给曲线的移动*
 
 ![图 11-9](../images/chapter11/fig11-9-wealth-decline-output-supply.png)
@@ -232,6 +336,30 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 （3）产出需求曲线的移动（见表11-6）
 
 ![表 11-6](../images/chapter11/tab11-6-output-demand-shift.png)
+
+<!--
+\begin{table}[h]
+\caption{产出需求曲线的移动}
+\label{tab:tab11-6-output-demand-shift}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.4cm}|>{\centering\arraybackslash}m{3.4cm}|>{\centering\arraybackslash}m{6.2cm}|}
+\hline
+变动因素 & \multicolumn{1}{>{\centering\arraybackslash}m{3.4cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{6.2cm}|}{产出需求曲线的移动方向} \\
+\hline
+税收现值降低 & \multirow{3}{3.4cm}{\centering 消费品需求提高} & \multirow{5}{6.2cm}{\centering 产出需求曲线右移} \\
+\cline{1-1}
+未来收入提高 &  &  \\
+\cline{1-1}
+当期政府购买提高（如图 11-13 所示） &  &  \\
+\cline{1-2}
+未来全要素生产率提高 & \multirow{2}{3.4cm}{\centering 企业投资需求提高} &  \\
+\cline{1-1}
+当期资本存量降低 &  &  \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—6　产出需求曲线的移动*
 
@@ -279,6 +407,26 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 
 ![表 11-7](../images/chapter11/tab11-7-gov-spending-equilibrium.png)
 
+<!--
+\begin{table}[h]
+\caption{政府购买暂时性增加的均衡效应分析}
+\label{tab:tab11-7-gov-spending-equilibrium}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.9cm}|>{\raggedright\arraybackslash}m{7.1cm}|>{\raggedright\arraybackslash}m{4.7cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{7.1cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{4.7cm}|}{均衡效应} \\
+\hline
+对产出量和实际利率 & ①由政府购买暂时性增加，税收现值也会增加，典型消费者的一生财富减少，闲暇减少，工作增加，图 11-15（a）中的劳动供给曲线从 $N_1^s(r_1)$ 右移至 $N_2^s(r_2)$，图 11-15（b）中的产出供给曲线从 $Y_1^s$ 右移至 $Y_2^s$； & ①均衡产出提高；\newline ②均衡利率提高 \\
+\cline{1-1}\cline{3-3}
+对当期消费和投资 & ②消费品需求因消费者的一生财富减少而下降 $\mathrm{MPC}\cdot\Delta G$，而政府购买的消费品需求增加 $\Delta G$。 & 当期消费和投资均降低 \\
+\cline{1-1}\cline{3-3}
+对就业和实际工资 & 综合税收的增加效应和乘数效应，产出需求曲线右移的幅度为政府支出的增量。如图 11-15（b）所示，产出需求曲线从 $Y_1^d$ 右移至 $Y_2^d$。 & ①均衡就业提高；\newline ②实际工资降低 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 11—7　政府购买暂时性增加的均衡效应分析*
 
 ![图 11-15（a）](../images/chapter11/fig11-15a-gov-spending-supply.png)
@@ -293,6 +441,26 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 
 ![表 11-8](../images/chapter11/tab11-8-capital-stock-decline.png)
 
+<!--
+\begin{table}[h]
+\caption{当期资本存量下降的均衡效应}
+\label{tab:tab11-8-capital-stock-decline}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.9cm}|>{\raggedright\arraybackslash}m{7.2cm}|>{\raggedright\arraybackslash}m{3.9cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{7.2cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{3.9cm}|}{均衡效应} \\
+\hline
+对产出量和实际利率 & \multirow{3}{7.2cm}{①当期资本存量从 $K_1$ 降为 $K_2$，减少了当期边际劳动产量，图 11-16（a）中的当期劳动需求曲线从 $N_1^d$ 左移至 $N_2^d$，图 11-16（b）中的产出供给曲线从 $Y_1^s$ 左移至 $Y_2^s$；\newline ②当期资本存量减少会增加企业的投资，未来边际资本产量将提高，图 11-16（b）中的产出需求曲线从 $Y_1^d$ 右移至 $Y_2^d$。} & ①均衡产出不确定，视产出供给效应和产出需求效应的大小而定；\newline ②均衡利率提高 \\
+\cline{1-1}\cline{3-3}
+对当期消费和投资 &  & ①当期消费降低；\newline ②当期投资降低，但随投资收益率提高，投资最终会提高 \\
+\cline{1-1}\cline{3-3}
+对就业和实际工资 &  & ①均衡就业不确定；\newline ②实际工资降低 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 11—8　当期资本存量下降的均衡效应*
 
 ![图 11-16](../images/chapter11/fig11-16-capital-stock-decline.png)
@@ -304,6 +472,28 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 **1．当期全要素生产率提高的均衡效应分析（见表11-9）**
 
 ![表 11-9](../images/chapter11/tab11-9-tfp-increase.png)
+
+<!--
+\begin{table}[h]
+\caption{当期全要素生产率提高的均衡效应分析}
+\label{tab:tab11-9-tfp-increase}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.9cm}|>{\raggedright\arraybackslash}m{6.8cm}|>{\raggedright\arraybackslash}m{4.0cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{6.8cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{4.0cm}|}{均衡效应} \\
+\hline
+对产出量和实际利率 & \multirow{4}{6.8cm}{①当期全要素生产率提高，对于每一劳动投入量，边际劳动产量增加，图 11-17（a）中的劳动需求曲线右移，图 11-17（b）中的产出供给曲线从 $Y_1^s$ 右移至 $Y_2^s$；\newline ②实际利率下降会导致当期闲暇增加，使得图 11-17（a）中的劳动供给曲线从 $N_1^s(r_1)$ 左移至 $N_2^s(r_2)$。} & ①均衡产出提高；\newline ②均衡利率降低 \\
+\cline{1-1}\cline{3-3}
+对当期消费和投资 &  & 当期投资和消费需求均提高 \\
+\cline{1-1}\cline{3-3}
+对就业和实际工资 &  & ①均衡就业不确定（一般会提高）；\newline ②实际工资提高 \\
+\cline{1-1}\cline{3-3}
+对平均劳动生产率 &  & 只要 $N$ 没有过度增加，平均劳动生产率 $Y/N$ 一般会提高（如图 11-18 所示） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—9　当期全要素生产率提高的均衡效应分析*
 
@@ -322,6 +512,26 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 **2．未来全要素生产率提高的均衡效应分析（见表11-10）**
 
 ![表 11-10](../images/chapter11/tab11-10-future-tfp.png)
+
+<!--
+\begin{table}[h]
+\caption{未来全要素生产率提高的均衡效应分析}
+\label{tab:tab11-10-future-tfp}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.9cm}|>{\raggedright\arraybackslash}m{6.4cm}|>{\raggedright\arraybackslash}m{4.3cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{6.4cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{4.3cm}|}{均衡效应} \\
+\hline
+对产出量和实际利率 & \multirow{3}{6.4cm}[-40pt]{①未来全要素生产率提高意味着典型企业的未来边际资本产量将提高，因此企业希望在当期增加投资，这会增加当期的商品需求，使得图 11-19（b）中的产出需求曲线右移；\newline ②实际利率提高使图 11-19（a）中劳动供给曲线右移至 $N_2^s(r_2)$。} & ①均衡产出提高；\newline ②均衡利率提高 \\
+\cline{1-1}\cline{3-3}
+对当期消费和投资 &  & ①当期消费不确定，实际利率提高使其降低，当期收入和未来预期收入的增加使其提高；\newline ②投资一定会提高，因为初始经济冲击对投资会产生积极影响，虽然利率提高在一定程度上会降低投资 \\
+\cline{1-1}\cline{3-3}
+对就业和实际工资 &  & ①均衡就业提高；\newline ②实际工资降低 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—10　未来全要素生产率提高的均衡效应分析*
 
@@ -376,6 +586,28 @@ $$Y^d=C^d(r)+I^d(r)+G \quad (11.19)$$
 （2）部门冲击的均衡效应分析（见表11-11）
 
 ![表 11-11](../images/chapter11/tab11-11-sector-shock.png)
+
+<!--
+\begin{table}[h]
+\caption{部门冲击的均衡效应分析}
+\label{tab:tab11-11-sector-shock}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{5.6cm}|>{\raggedright\arraybackslash}m{4.8cm}|}
+\hline
+影响因素 & \multicolumn{1}{>{\centering\arraybackslash}m{5.6cm}|}{传导渠道} & \multicolumn{1}{>{\centering\arraybackslash}m{4.8cm}|}{均衡效应} \\
+\hline
+对产出量和实际利率 & \multirow{4}{5.6cm}{①部门冲击使图 11-21（a）中的劳动供给曲线从 $N_1^s(r_1)$ 左移至 $N_2^s(r_1)$，移动的垂直距离是楔子 $a_s$；\newline ②部门冲击使图 11-21（a）中的劳动需求曲线从 $N_1^d$ 左移至 $N_2^d$，移动的垂直距离是楔子 $a_d$；\newline ③因此，图 11-21（b）中的产出供给曲线也向左移动。} & ①均衡产出降低；\newline ②均衡利率提高 \\
+\cline{1-1}\cline{3-3}
+对当期消费和投资 &  & 当期投资和消费需求均降低 \\
+\cline{1-1}\cline{3-3}
+对就业和实际工资 &  & ①均衡就业降低；\newline ②工资可能上升也可能降低，取决于劳动供给和劳动需求的弹性 \\
+\cline{1-1}\cline{3-3}
+对平均劳动生产率 &  & 由 $AB$ 的斜率提高到 $AD$ 的斜率（如图 11-22 所示） \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—11　部门冲击的均衡效应分析*
 
@@ -705,6 +937,32 @@ b．全要素生产率下降时，只要 $N$ 下降得不是太多，平均劳�
 
 ![题2 附表](../images/chapter11/tab11-t2-coconut-production.png)
 
+<!--
+\begin{table}[h]
+\caption{未来在产椰子树与未来椰子产量}
+\label{tab:tab11-t2-coconut-production}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{5.2cm}>{\centering\arraybackslash}m{5.2cm}}
+\hline
+未来在产椰子树 & 未来椰子产量 \\
+\hline
+15 & 155 \\
+16 & 162 \\
+17 & 168 \\
+18 & 173 \\
+19 & 177 \\
+20 & 180 \\
+21 & 182 \\
+22 & 183.8 \\
+23 & 184.8 \\
+24 & 185.2 \\
+25 & 185.4 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 <!-- 原书未编表号、无表题，标题为转录拟写 -->
 
 *题2 附表　未来在产椰子树与未来椰子产量*
@@ -729,6 +987,32 @@ b．全要素生产率下降时，只要 $N$ 下降得不是太多，平均劳�
 
 ![表 11-12](../images/chapter11/tab11-12-future-marginal-product.png)
 
+<!--
+\begin{table}[h]
+\caption{未来边际资本产量}
+\label{tab:tab11-12-future-marginal-product}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{3.6cm}>{\centering\arraybackslash}m{3.6cm}>{\centering\arraybackslash}m{3.6cm}}
+\hline
+未来在产椰子树 & 未来产量 & 边际产量 \\
+\hline
+15 & 155.0 & — \\
+16 & 162.0 & 7 \\
+17 & 168.0 & 6 \\
+18 & 173.0 & 5 \\
+19 & 177.0 & 4 \\
+20 & 180.0 & 3 \\
+21 & 182.0 & 2 \\
+22 & 183.8 & 1.8 \\
+23 & 184.8 & 1.0 \\
+24 & 185.2 & 0.4 \\
+25 & 185.4 & 0.2 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 11—12　未来边际资本产量*
 
 这些数据在图11-34中标出：
@@ -750,6 +1034,32 @@ $$V=\pi+\frac{\pi'}{1+r}=Y-I+\frac{Y'+(1-d)K'}{1+r}$$
 （d）净边际资本产量是 $MP_K'-d=MP_K'-0.1$，对于每一给定未来椰子树数量，根据这一公式计算的结果也在表11-13中给出。
 
 ![表 11-13](../images/chapter11/tab11-13-net-marginal-product.png)
+
+<!--
+\begin{table}[h]
+\caption{净边际资本产量}
+\label{tab:tab11-13-net-marginal-product}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{2.8cm}>{\centering\arraybackslash}m{2.4cm}>{\centering\arraybackslash}m{3.4cm}>{\centering\arraybackslash}m{2.6cm}>{\centering\arraybackslash}m{2.8cm}}
+\hline
+未来椰子树数量 & 未来产出 & 需要投资的树的数量 & 利润现值 $V$ & 净边际资本产量 \\
+\hline
+15 & 155.0 & $-3$ & 267.25 & — \\
+16 & 162.0 & $-2$ & 270.20 & 6.9 \\
+17 & 168.0 & $-1$ & 279.65 & 5.9 \\
+18 & 173.0 & 0 & 274.60 & 4.9 \\
+19 & 177.0 & 1 & 276.05 & 3.9 \\
+20 & 180.0 & 2 & 277.00 & 2.9 \\
+21 & 182.0 & 3 & 277.45 & 1.9 \\
+22 & 183.8 & 4 & 277.80 & 1.7 \\
+23 & 184.8 & 5 & 277.75 & 0.9 \\
+24 & 185.2 & 6 & 277.50 & 0.3 \\
+25 & 185.4 & 7 & 276.95 & 0.1 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 11—13　净边际资本产量*
 

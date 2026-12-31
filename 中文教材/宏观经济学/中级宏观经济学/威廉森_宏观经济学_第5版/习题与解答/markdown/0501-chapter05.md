@@ -149,6 +149,32 @@ $$P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)>P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)$$
 
 ![表 5—1](../images/chapter05/tab5-1-inefficiency-causes.png)
 
+<!--
+\begin{table}[htbp]
+\caption{社会无效率的原因及后果}
+\label{tab:tab5-1-inefficiency-causes}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|p{13.0cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{5}{2.6cm}{\centering 原因} & ①外部性。外部性导致私人成本偏离社会成本，竞争性均衡无法达到帕累托最 \\
+ & 优。 \\
+ & ②扭曲性税收。税收的存在导致帕累托最优所需的等式不成立，从而竞争性均 \\
+ & 衡不是帕累托最优，第一福利定理不成立。 \\
+ & ③垄断力量。企业为了扩大利润会限制产量，使生产低于社会最优水平 \\
+\hline
+\multirow{5}{2.6cm}{\centering 后果} & ①在研究大多数宏观经济问题时，对无效率建模，会给模型带来混乱，更难以 \\
+ & 进行分析。 \\
+ & ②政府管制可以抵消这些无效率的负效应，但是不受管制的市场常常会产生 \\
+ & 具有效率的结果，而且政府管制所增加的成本有时会超过矫正私人市场失灵所 \\
+ & 获得的收益 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 5—1　社会无效率的原因及后果*
 
 **3．使用模型的方法**
@@ -164,6 +190,30 @@ $$P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)>P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)$$
 **1．政府购买增加的影响（见表5-2）**
 
 ![表 5—2](../images/chapter05/tab5-2-gov-purchase-effect.png)
+
+<!--
+\begin{table}[htbp]
+\caption{政府购买增加的影响}
+\label{tab:tab5-2-gov-purchase-effect}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{4.1cm}|p{6.1cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{3}{4.1cm}{\centering 对消费和闲暇的影响} & 政府购买增加必定会等量增加税收， \\
+ & 消费者可支配收入减少，因此会减少 \\
+ & 消费和闲暇 \\
+\hline
+\multirow{2}{4.1cm}{\centering 对就业和产量的影响} & 当政府增加购买，闲暇减少，就业就 \\
+ & 会增加，进而产量也会增加 \\
+\hline
+\multirow{2}{4.1cm}{\centering 对实际工资的影响} & 当政府增加购买，均衡就业就会上升， \\
+ & 从而实际工资下降 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 5—2　政府购买增加的影响*
 
@@ -183,6 +233,29 @@ $$P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)>P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)$$
 
 ![表 5—3](../images/chapter05/tab5-3-business-cycle-facts.png)
 
+<!--
+\begin{table}[htbp]
+\caption{重要的经济周期事实}
+\label{tab:tab5-3-business-cycle-facts}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{5.2cm}|p{4.5cm}|}
+\hline
+\multicolumn{1}{|c|}{事实} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{4}{5.2cm}{\centering 就业是顺周期的} & 当政府支出增加时，总产出 \\
+ & 和就业会增加，消费和实际 \\
+ & 工资会下降。因此该事实与 \\
+ & 模型预测是相符的 \\
+\hline
+\multirow{3}{5.2cm}{\centering 消费和实际工资是顺周期的} & 模型预期消费和实际工资 \\
+ & 是逆周期的，这个事实与模 \\
+ & 型预测是不符的 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 5—3　重要的经济周期事实*
 
 ### 考点五：用模型分析全要素生产率 z 的变化 ★★★
@@ -190,6 +263,33 @@ $$P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)>P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)$$
 **1．全要素生产率提高所带来的影响（见表5-4）**
 
 ![表 5—4](../images/chapter05/tab5-4-tfp-increase-effect.png)
+
+<!--
+\begin{table}[htbp]
+\caption{全要素生产率提高所带来的影响}
+\label{tab:tab5-4-tfp-increase-effect}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.0cm}|p{11.2cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{具体内容} \\
+\hline
+\multirow{5}{3.0cm}{\centering 竞争性均衡效应} & $z$ 的提高使生产函数曲线向上移动，提高每单位劳动投入的边际产 \\
+ & 量，如图 5-7 所示。也会使图 5-8 中的生产可能性边界由 AB 移至 \\
+ & AD，竞争性均衡由 F 点变为 H 点。因此产出和消费会增加，实际 \\
+ & 工资也会增加，而闲暇变动是不确定的。由于就业 $N=h-l$，所以 \\
+ & 就业的变动也不确定 \\
+\hline
+\multirow{6}{3.0cm}{\centering 收入效应和替代效应} & $z$ 提高的效应可分为替代效应和收入效应。如图 5-9 所示，当 $z$ 提 \\
+ & 高，会引起 PPF 曲线向右移动。替代效应由 A 点到 D 点的移动表 \\
+ & 示，收入效应则由 D 点到 B 点的移动表示。 \\
+ & ①替代效应：消费增加，闲暇减少，因此工作时间增加。 \\
+ & ②收入效应：消费和闲暇都增加。 \\
+ & ③总效应：消费一定增加，闲暇的变化不确定 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 5—4　全要素生产率提高所带来的影响*
 
@@ -312,6 +412,30 @@ $$P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)>P_X^*(X_A^0+X_B^0)+P_Y^*(Y_A^0+Y_B^0)$$
 决定最优政府支出数量 $G^{*}$ 的因素主要有 Y、q 以及消费者对私人物品和公共物品的偏好。GDP 增加和政府效率提高产生的影响见表5-5。
 
 ![表 5—5](../images/chapter05/tab5-5-gdp-increase-efficiency-effect.png)
+
+<!--
+\begin{table}[htbp]
+\caption{GDP 增加和政府效率提高产生的影响}
+\label{tab:tab5-5-gdp-increase-efficiency-effect}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.0cm}|p{11.1cm}|}
+\hline
+\multicolumn{1}{|c|}{要点} & \multicolumn{1}{c|}{影响} \\
+\hline
+\multirow{3}{3.0cm}{\centering GDP 增加的影响} & 如图 5-16 所示，当 GDP 从 $Y_1$ 增加到 $Y_2$ 时，生产可能性边界向 \\
+ & 右平移。由于私人物品和公共物品都是正常品，所以均衡点变为 B \\
+ & 点，最优政府支出数量将增加 \\
+\hline
+\multirow{5}{3.0cm}{\centering 政府效率提高的影响} & ①如图 5-17 所示，当 $q$ 从 $q_1$ 提高到 $q_2$ 时，生产可能性边界从 \\
+ & $PPF_1$ 向右移至 $PPF_2$ 并变得更加平缓，最优政府支出数量将增加， \\
+ & 但私人支出可能增加也可能减少。 \\
+ & ②原因分析：收入效应使 C 和 G 都增加，替代效应则使 C 减少、 \\
+ & G 增加，因此最终 G 一定会增加，而 C 可能增加也可能减少 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 5—5　GDP 增加和政府效率提高产生的影响*
 

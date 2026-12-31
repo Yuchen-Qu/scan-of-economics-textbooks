@@ -17,11 +17,53 @@ transcribed: "2026-12-28"
 
 ![表 12-1](../images/chapter12/tab12-1-money-functions.png)
 
+<!--
+\begin{table}[h]
+\caption{货币的职能}
+\label{tab:tab12-1-money-functions}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{12.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{职能} & \multicolumn{1}{|>{\centering\arraybackslash}m{12.4cm}|}{具体内容} \\
+\hline
+价值贮藏 & 指货币暂时离开流通领域，作为独立的价值形态和社会财富的一般代表被储存起来的职能。价值储藏手段自发调节了流通中的货币量，把现在的购买力变成未来购买力 \\
+\hline
+记账单位 & 指以货币作为尺度来表现和衡量其他一切商品价值大小的职能，是货币的最基本、最重要的职能。衡量商品价值的货币本身也是商品，同样具有价值 \\
+\hline
+交换媒介 & 指在流通过程中，用货币购买所需产品和服务以实现商品价值的职能。货币充当计价单位职能是它作为交换媒介职能的前提，而货币的交换媒介职能是计价单位职能的进一步发展 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 12—1　货币的职能*
 
 **2．货币供给的衡量（见表12-2）**
 
 ![表 12-2](../images/chapter12/tab12-2-money-supply-measure.png)
+
+<!--
+\begin{table}[h]
+\caption{货币供给的衡量}
+\label{tab:tab12-2-money-supply-measure}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{5.4cm}|>{\raggedright\arraybackslash}m{5.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{金融资产的流动性由高到低} & \multicolumn{1}{|>{\centering\arraybackslash}m{5.4cm}|}{美国} & \multicolumn{1}{|>{\centering\arraybackslash}m{5.4cm}|}{中国} \\
+\hline
+通货 & \multicolumn{1}{|>{\centering\arraybackslash}m{5.4cm}|}{$C$} & \multicolumn{1}{|>{\centering\arraybackslash}m{5.4cm}|}{$M_0$} \\
+\hline
+狭义货币供应量 & $M_1=C+$活期存款$+$旅行支票$+$其他可签发支票的存款 & $M_1=M_0+$企业活期存款$+$机关团体部队存款$+$农村存款$+$个人持有的信用卡类存款 \\
+\hline
+广义货币供应量 & $M_2=M_1+$货币市场共同基金余额$+$储蓄存款$+$小额定期存款 & $M_2=M_1+$城乡居民储蓄存款$+$企业存款中具有定期性质的存款$+$信托类存款$+$其他存款 \\
+\hline
+金融创新的货币供应量 & $M_3=M_2+$大额定期存款$+$回购协定$+$欧洲美元$+$只为机构服务的货币市场共同基金余额 & $M_3=M_2+$金融债券$+$商业票据$+$大额可转让定期存单 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 12—2　货币供给的衡量*
 
@@ -68,6 +110,27 @@ $$1+r=\frac{\frac{1+R}{P'}}{\frac{1}{P}}=\frac{1+R}{\frac{P'}{P}}=\frac{1+R}{1+i
 （2）通货与支票、借记卡和信用卡间的三个重要差异（见表12-3）
 
 ![表 12-3](../images/chapter12/tab12-3-payment-method-differences.png)
+
+<!-- 原书无列名表头行，横幅下直接为数据行 -->
+<!--
+\begin{table}[h]
+\caption{通货与支票、借记卡和信用卡间的三个重要差异}
+\label{tab:tab12-3-payment-method-differences}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\centering\arraybackslash}m{3.6cm}|>{\centering\arraybackslash}m{3.4cm}|>{\centering\arraybackslash}m{2.6cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{支付手段代表的负债方} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.4cm}|}{负债的利息支付} & \multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{交易成本} \\
+\hline
+通货 & 美联储的负债 & 不需要支付利息 & 较低 \\
+\hline
+借记卡、支票 & 私人银行的负债 & 需要支付利息 & 高于通货 \\
+\hline
+信用卡 & 使用者的负债 & 需要支付利息 & 高于通货 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 12—3　通货与支票、借记卡和信用卡间的三个重要差异*
 
@@ -163,6 +226,26 @@ $$PG+(1+R^-)B^-=PT+B+M-M^-$$
 
 ![表 12-4](../images/chapter12/tab12-4-money-supply-increase-effect.png)
 
+<!--
+\begin{table}[h]
+\caption{货币供给增加的影响}
+\label{tab:tab12-4-money-supply-increase-effect}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{6.4cm}|>{\raggedright\arraybackslash}m{5.0cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{市场} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.4cm}|}{对曲线的影响} & \multicolumn{1}{|>{\centering\arraybackslash}m{5.0cm}|}{对变量的影响} \\
+\hline
+当期劳动市场（如图 12-6（a）所示） & 劳动供给曲线 $N^s$、劳动需求曲线 $N^d$ 无影响 & 就业人数 $N$、实际工资 $w$ 无影响 \\
+\hline
+当期商品市场（如图 12-6（b）所示） & 商品供给曲线 $Y^s$、商品需求曲线 $Y^d$ 无影响 & 产出 $Y$、实际利率 $r$ 无影响 \\
+\hline
+当期货币市场（如图 12-6（c）所示） & 货币需求曲线 $M^d$ 不变，货币供给曲线 $M^s$ 向右移动 & 价格水平 $P$ 上涨，货币供给 $M$ 增加 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 12—4　货币供给增加的影响*
 
 ![图 12-6(a)](../images/chapter12/fig12-6a-labor-market-neutrality.png)
@@ -201,6 +284,30 @@ $$PG+(1+R^-)B^-=PT+B+M-M^-$$
 
 ![表 12-5](../images/chapter12/tab12-5-credit-card-demand-supply-causes.png)
 
+<!--
+\begin{table}[h]
+\caption{信用卡服务的供给曲线和需求曲线变化的原因}
+\label{tab:tab12-5-credit-card-demand-supply-causes}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{4.2cm}|>{\raggedright\arraybackslash}m{6.0cm}|>{\centering\arraybackslash}m{3.6cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{4.2cm}|}{原因} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.0cm}|}{影响方式} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{对货币需求的影响} \\
+\hline
+新的信息技术的出现 & 降低了消费者获取银行账户的成本 & 减少货币需求 \\
+\hline
+新的金融工具的出现 & 降低了银行业务成本 & 减少货币需求 \\
+\hline
+政府管制的放松 & 降低银行业务成本 & 减少货币需求 \\
+\hline
+可感知的银行风险的增加 & 增加消费者和企业对通货的需求 & 增加货币需求 \\
+\hline
+银行系统所处环境的变化 & 交易量剧增或者大型银行倒闭 & 增加货币需求 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 12—5　信用卡服务的供给曲线和需求曲线变化的原因*
 
 ### 考点五：货币短期非中性——弗里德曼-卢卡斯货币意外模型 ★★★★★
@@ -228,6 +335,28 @@ $$PG+(1+R^-)B^-=PT+B+M-M^-$$
 **2．货币意外模型的货币政策含义（见表12-6）**
 
 ![表 12-6](../images/chapter12/tab12-6-policy-implications-surprise.png)
+
+<!--
+\begin{table}[h]
+\caption{货币意外模型的货币政策含义}
+\label{tab:tab12-6-policy-implications-surprise}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{6.4cm}|>{\raggedright\arraybackslash}m{6.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.4cm}|}{货币增长率目标制} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.4cm}|}{利率目标制} \\
+\hline
+政策的实施方式 & 认为货币供给的波动要对经济中大多数重大的波动负责，应该按照一个稳定的比率增加货币供给 & 认为可以通过增加货币的供给来应对货币需求增加的冲击，抵消利率的上升 \\
+\hline
+对货币市场的影响 & ①货币需求曲线从 $PL_1(Y_1,r_1)$ 向右移至 $PL_2(Y_1,r_1)$，价格水平 $P$ 会下降。\newline ②实际利率 $r$ 上升又导致货币需求曲线 $PL(Y,r)$ 向左移动，最终导致价格水平 $P$ 下降，如图 12-10（a）所示 & 为了让实际利率 $r$ 保持不变，中央银行采取紧缩的货币政策，把货币供给从 $M_1$ 减少到 $M_2$。这将会降低价格水平 $P$，如图 12-11（a）所示 \\
+\hline
+对劳动市场的影响 & ①名义工资 $W$ 会随之下降，所以，当工人掌握的是不完全的信息时，会认为他们的实际工资 $w$ 会降低，导致劳动供给曲线 $N^s$ 向左移动。\newline ②实际利率 $r$ 上升又导致劳动供给曲线 $N^s$ 向右移动，最终导致就业 $N$ 下降，实际工资 $w$ 上升，如图 12-10（b）所示 & ①全要素生产率提高，使得劳动需求曲线从 $N_1^d$ 移动至 $N_2^d$。\newline ②价格水平 $P$ 的下降，造成名义工资水平 $W$ 下降，使得劳动供给曲线从 $N_1^s(r_1)$ 向左移至 $N_2^s(r_1)$，就业保持为 $N_1$，实际工资 $w$ 上升，如图 12-11（b）所示 \\
+\hline
+对商品市场的影响 & 当期就业的下降使产出供给曲线会从 $Y_1^s$ 向左移至 $Y_2^s$，使得实际利率 $r$ 上升，如图 12-10（c）所示 & ①当期就业的增加使产出供给曲线从 $Y_1^s$ 向右移至 $Y_2^s$，将会造成当期产出 $Y$ 增加，实际利率 $r$ 下降。\newline ②为了让实际利率 $r$ 保持不变，中央银行采取紧缩的货币政策，最终导致产出供给曲线因劳动需求曲线的移动而向回移至 $Y_1^s$，总产出 $Y$ 和实际利率 $r$ 没有变化，如图 12-11（c）所示 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 12—6　货币意外模型的货币政策含义*
 
@@ -273,6 +402,26 @@ $$PG+(1+R^-)B^-=PT+B+M-M^-$$
 
 ![表 12-7](../images/chapter12/tab12-7-other-monetary-policy-rules.png)
 
+<!--
+\begin{table}[h]
+\caption{其他货币政策规则}
+\label{tab:tab12-7-other-monetary-policy-rules}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{3.8cm}|>{\centering\arraybackslash}m{3.4cm}|>{\centering\arraybackslash}m{3.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{政策规则} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.8cm}|}{中央银行政策} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.4cm}|}{当实际值高于目标值时} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.4cm}|}{当实际值低于目标值时} \\
+\hline
+通货膨胀目标制 & 宣布通货膨胀目标 & 采取紧缩的货币政策 & 采取宽松的货币政策 \\
+\hline
+泰勒规则 & 指导政策利率短期目标（产出缺口、通胀缺口） & 提高名义利率 & 降低名义利率 \\
+\hline
+名义 GDP 目标制 & 确定名义 GDP 目标 & 降低货币增长速度 & 提高货币增长速度 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 12—7　其他货币政策规则*
 
 ### 考点八：零下限与量化宽松 ★★
@@ -314,6 +463,24 @@ $$PG+(1+R^-)B^-=PT+B+M-M^-$$
 （2）事实上理论表明，量化宽松无关紧要。假定短期利率为零且存在流动性陷阱，采取量化宽松政策的影响如表12-8 所示。
 
 ![表 12-8](../images/chapter12/tab12-8-quantitative-easing.png)
+
+<!--
+\begin{table}[h]
+\caption{量化宽松政策}
+\label{tab:tab12-8-quantitative-easing}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{4.6cm}|>{\raggedright\arraybackslash}m{3.0cm}|>{\raggedright\arraybackslash}m{6.0cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{4.6cm}|}{具体行动} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.0cm}|}{实质} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.0cm}|}{影响} \\
+\hline
+当美联储发行外在货币以购买短期政府债券时 & 发行通货和准备金 & 由于短期政府债券和通货、准备金一样不产生利息，量化宽松政策失效 \\
+\hline
+当美联储发行外在货币以购买长期政府债券时 & 将短期债券转换成长期债券 & 导致私人部门持有的长期债券将减少，持有的短期债券将增加，但私人部门可以抵消这种变化 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 12—8　量化宽松政策*
 

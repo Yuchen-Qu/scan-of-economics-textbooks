@@ -77,6 +77,28 @@ $$C+G+\frac{C'+G'}{1+r}=Y+\frac{Y'}{1+r}$$
 
 ![表 15-1](../images/chapter15/tab15-1-current-account-surplus-factors.png)
 
+<!--
+\begin{table}[h]
+\caption{影响经常账户盈余的主要因素}
+\label{tab:tab15-1-current-account-surplus-factors}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{13.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{影响因素} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.4cm}|}{影响过程及结果} \\
+\hline
+当期收入 & 当期收入增加，经常账户盈余会随之提高。当期收入增加会增加当期消费和未来消费，不过当期消费的增加小于当期收入的增加，导致经常账户盈余增加 \\
+\hline
+未来收入 & 未来收入增加，经常账户盈余会随之下降。就单个消费者来看，未来收入增加会增加当期消费和未来消费，减少储蓄 \\
+\hline
+税收 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①在其他条件保持不变的条件下，税收变化对经常账户盈余没有影响。\newline ②若存在着大量的信贷市场缺陷，当期税收的变化会影响当期消费，从而影响经常账户盈余} \\
+\hline
+实际利率 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①$CA<0$，实际利率上升会增加 $CA$。整个国家要从世界其他地区借款，$r$ 提高会减少 $C+G$，经常账户盈余增加。\newline ②$CA>0$，实际利率上升对 $CA$ 的影响不确定。如果单个消费者是净贷方，$r$ 提高可能增加 $C+G$ 也可能减少 $C+G$，取决于收入效应和替代效应的相对大小} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 15—1　影响经常账户盈余的主要因素*
 
 **3．信贷市场缺陷与违约**
@@ -172,6 +194,24 @@ b．若国内总需求在世界实际利率条件下小于国内商品供给，�
 其中在当期全要素生产率提高的情况下，实际利率是由世界市场决定的，因而本国经济中的全要素生产率提高对实际利率不会产生影响。不过，不同国家的全要素生产率通常都会同时提高，因为生产技术的变化常常会扩散到世界各国。因此，国内全要素生产率的提高，常常伴随着世界利率的下降和国内消费与投资的增加。
 
 ![表 15-2](../images/chapter15/tab15-2-current-future-tfp-ca.png)
+
+<!--
+\begin{table}[h]
+\caption{当期和未来全要素生产率提高对经常账户的影响}
+\label{tab:tab15-2-current-future-tfp-ca}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{13.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{全要素生产率变化} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.4cm}|}{对经常账户的影响} \\
+\hline
+当期全要素生产率提高 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①当期全要素生产率提高，会使产出供给曲线右移。总产出增加，经常账户盈余增加。\newline ②国内消费会因实际收入增加而增加，但鉴于实际利率不变，故对投资没有影响} \\
+\hline
+未来全要素生产率提高 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①典型企业会预料到未来边际资本产出增加，使得投资品的需求增加。\newline ②典型消费者预期到未来收入的增加，这增加当期消费品的需求，使产出需求曲线右移。\newline ③经常账户盈余相应下降，从而使国内生产的商品的需求等于供给。均衡中，总产出保持不变，经常账户盈余下降} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 15—2　当期和未来全要素生产率提高对经常账户的影响*
 

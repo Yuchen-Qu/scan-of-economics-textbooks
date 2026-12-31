@@ -149,6 +149,24 @@ $$c\le y-t+pH/(1+r) \quad (10.8)$$
 
 ![表 10-1](../images/chapter10/tab10-1-collateral-value-decline.png)
 
+<!--
+\begin{table}[h]
+\caption{抵押品价值下降的影响}
+\label{tab:tab10-1-collateral-value-decline}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{5.6cm}|>{\raggedright\arraybackslash}m{5.6cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{5.6cm}|}{抵押约束式对消费者有约束力的情况} & \multicolumn{1}{>{\centering\arraybackslash}m{5.6cm}|}{抵押约束式对消费者没有约束力的情况} \\
+\hline
+\multirow{1}{2.6cm}[-9pt]{\centering 图形描述} & 禀赋点是 $E$，最初预算约束线是 $ABD$，最优消费组合为 $B$；抵押品价值下降后预算约束线变成 $FGH$，最优消费组合变为 $G$ 点（如图 10-4 所示） & 抵押品价值下降，消费者将选择 $F$ 点和 $G$ 点之间的某一点（不包括 $G$ 点）（如图 10-4 所示） \\
+\hline
+\multirow{1}{2.6cm}{\centering 影响} & 抵押品价值下降不会引起未来消费发生变化，但使当期消费下降，下降的幅度等于抵押品价值减少的数量 & 不受约束的消费者可以通过减少当期和未来的消费，平滑抵押品价值下降导致的财富减少的影响 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 10—1　抵押品价值下降的影响*
 
 ![图 10-4](../images/chapter10/fig10-4-limited-commitment-collateral.png)
@@ -186,6 +204,24 @@ $$t=b/(1+n) \quad (10.11)$$
 （2）模型分析（见表10-2）
 
 ![表 10-2](../images/chapter10/tab10-2-payg-social-security-analysis.png)
+
+<!--
+\begin{table}[h]
+\caption{模型分析}
+\label{tab:tab10-2-payg-social-security-analysis}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{5.6cm}|>{\raggedright\arraybackslash}m{5.6cm}|}
+\hline
+要点 & \multicolumn{1}{>{\centering\arraybackslash}m{5.6cm}|}{对于在时期 T 是老年人的消费者（图 10-5）} & \multicolumn{1}{>{\centering\arraybackslash}m{5.6cm}|}{对于在时期 T 及以后出生的消费者（图 10-6）} \\
+\hline
+\multirow{1}{2.6cm}{\centering 图形描述} & 有社会保障计划使年轻时的可支配收入为 $y$，老年时的可支配收入提高为 $y'+b$，禀赋点为 $E_2$；最优消费组合从 $H$ 点变为 $J$ 点，消费者的境况得到改善 & ①若 $n>r$，有社会保障计划，年轻时的可支配收入为 $y-t=y-b/(1+n)$，老年时的可支配收入为 $y'+b$，禀赋点移至 $E_2$；最优消费组合从 $H$ 点变为 $J$ 点，消费者境况得到改善；\par\medskip ②若 $n<r$，则预算约束线内移，消费者的境况变差 \\
+\hline
+\multirow{1}{2.6cm}{\centering 总结} & \multicolumn{2}{>{\raggedright\arraybackslash}m{11.2cm}|}{①社会保障计划对消费者的境况的影响取决于 $we$ 的增减，即取决于 $n$ 和 $r$ 的大小；②当 $n>r$ 时，社会保障使每个人的境况都改善，否则当期老年人境况的改善，是以牺牲当期年轻人和以后每一代人的利益为代价的；③要想现收现付制社会保障能够同时提高当代消费者和后代消费者的福利，就需要社会保障制度的“收益率”足够高，且要随着人口增长率 $n$ 的提高而提高} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 10—2　模型分析*
 

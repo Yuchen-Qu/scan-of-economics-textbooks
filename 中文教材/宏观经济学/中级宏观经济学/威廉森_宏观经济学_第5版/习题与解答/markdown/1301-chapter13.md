@@ -35,6 +35,28 @@ transcribed: "2026-12-28"
 
 ![表 13-1](../images/chapter13/tab13-1-tfp-continuous-increase-effects.png)
 
+<!--
+\begin{table}[h]
+\caption{全要素生产率持续提高的影响}
+\label{tab:tab13-1-tfp-continuous-increase-effects}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{6.6cm}|>{\raggedright\arraybackslash}m{6.6cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{当期全要素生产率 $z$ 提高} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{未来全要素生产率 $z'$ 提高} \\
+\hline
+对劳动力市场的影响 & 增加每一数量劳动投入量的边际劳动产量，导致劳动需求曲线由 $N_1^d$ 向右移至 $N_2^d$，当期劳动力 $N$ 增加，如图 13-1（a）所示 & 实际利率 $r$ 下降，劳动供给曲线会从 $N^s(r_1)$ 左移至 $N^s(r_2)$，均衡就业会从 $N_1$ 升至 $N_2$，当期实际工资会从 $w_1$ 升至 $w_2$，如图 13-1（a）所示 \\
+\hline
+对商品市场的影响 & 产出供给曲线由 $Y_1^s$ 右移至 $Y_2^s$，产出 $Y$ 增加，实际利率 $r$ 下降，如图 13-1（b）所示 & 投资品需求和消费者的收入预期增加，导致产出需求曲线由 $Y_1^d$ 右移至 $Y_2^d$，产出 $Y$ 增加，实际利率 $r$ 上升，如图 13-1（b）所示 \\
+\hline
+对货币市场的影响 & \multicolumn{2}{|>{\raggedright\arraybackslash}m{13.2cm}|}{产出 $Y$ 增加，实际利率 $r$ 下降，名义货币需求曲线从 $PL(Y_1, r_1)$ 右移至 $PL(Y_2, r_2)$，价格水平会从 $P_1$ 降为 $P_2$，如图 13-1（c）所示} \\
+\hline
+对平均劳动生产率的影响 & \multicolumn{2}{|>{\raggedright\arraybackslash}m{13.2cm}|}{初始就业和初始产出分别是 $N_1$ 和 $Y_1$，平均劳动生产率是 $AB$ 的斜率 $Y_1/N_1$。在当期和未来全要素生产率提高后，就业会增至 $N_2$，产出会增至 $Y_2$，平均劳动生产率是 $AD$ 的斜率 $Y_2/N_2$。因此，平均劳动生产率提高，如图 13-2 所示} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 13—1　全要素生产率持续提高的影响*
 
 ![图 13-1(a)](../images/chapter13/fig13-1a-tfp-labor-market.png)
@@ -201,6 +223,28 @@ $$a=BL(Y,r)/M+k(r)$$
 
 ![表 13-2](../images/chapter13/tab13-2-financial-liquidity-insufficient.png)
 
+<!--
+\begin{table}[h]
+\caption{金融流动性不足}
+\label{tab:tab13-2-financial-liquidity-insufficient}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{13.2cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.2cm}|}{具体内容} \\
+\hline
+商品市场 & 沿用货币跨期模型进行分析，产出需求曲线向下倾斜，则名义政府生息债券量 $B$ 增加将使产出需求曲线向右移动，同时 $M$ 增加将使该曲线向左移动。金融危机期间函数 $k(r)$ 的反向移动会降低投资品的需求，使产出需求曲线从 $Y_1^d$ 向左移至 $Y_2^d$，总产出从 $Y_1$ 下降到 $Y_2$，实际利率从 $r_1$ 跌至 $r_2$，如图 13-10（b）所示 \\
+\hline
+劳动市场 & 由于实际利率 $r$ 下跌，劳动供给曲线从 $N^s(r_1)$ 向左移至 $N^s(r_2)$。就业从 $N_1$ 下降至 $N_2$，实际工资从 $w_1$ 上升至 $w_2$。由于实际收入 $w$ 下降，实际利率 $r$ 也会下跌，货币需求可能增加也可能减少，如图 13-10（a）所示 \\
+\hline
+货币市场 & 货币需求是增加的，在这种情况下，价格水平下跌，但理论上，货币需求可能减少，在这种情况下，价格水平可能上升，如图 13-10（c）所示 \\
+\hline
+消费与投资 & 实际利率 $r$ 下降会增加消费和投资。可是，由于初始冲击往往会降低投资支出，投资会下降。而实际收入下降通常会减少消费，所以消费可能增加也可能减少 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 13—2　金融流动性不足*
 
 ![图 13-10](../images/chapter13/fig13-10-financial-liquidity-drop-output.png)
@@ -334,6 +378,28 @@ $$a=\frac{M^r+B}{P}+k(r)=\frac{(M^r+B)L(Y,r)}{M^C}+k(r)$$
 答：协调失效模型与典型经济周期的经验数据拟合得很好。如表13-3所示。
 
 ![表 13-3](../images/chapter13/tab13-3-coordination-failure-forecast.png)
+
+<!--
+\begin{table}[h]
+\caption{经验数据与协调失效模型的预测}
+\label{tab:tab13-3-coordination-failure-forecast}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{3.4cm}>{\centering\arraybackslash}m{4.4cm}>{\centering\arraybackslash}m{4.4cm}}
+\hline
+\multicolumn{1}{>{\centering\arraybackslash}m{3.4cm}}{变量} & \multicolumn{1}{>{\centering\arraybackslash}m{4.4cm}}{经验数据} & \multicolumn{1}{>{\centering\arraybackslash}m{4.4cm}}{模型} \\
+\hline
+消费 & 顺周期 & 顺周期 \\
+投资 & 顺周期 & 顺周期 \\
+价格水平 & 逆周期 & 逆周期 \\
+货币供给 & 顺周期 & 顺周期 \\
+就业 & 顺周期 & 顺周期 \\
+实际工资 & 顺周期 & 顺周期 \\
+平均劳动生产率 & 顺周期 & 顺周期 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 13—3　经验数据与协调失效模型的预测*
 

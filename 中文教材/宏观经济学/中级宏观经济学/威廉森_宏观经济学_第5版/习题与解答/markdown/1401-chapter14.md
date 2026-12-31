@@ -91,6 +91,26 @@ transcribed: "2026-12-28"
 
 ![表 14-1](../images/chapter14/tab14-1-stabilization-policy-rationale.png)
 
+<!--
+\begin{table}[h]
+\caption{新凯恩斯主义主张稳定政策的理论依据}
+\label{tab:tab14-1-stabilization-policy-rationale}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\raggedright\arraybackslash}m{6.6cm}|>{\raggedright\arraybackslash}m{6.6cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{货币政策} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{财政政策} \\
+\hline
+政策举例 & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{增加货币供给 $M$} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.6cm}|}{增加政府支出 $G$} \\
+\hline
+稳定作用 & 增加货币供给使得利率下降，产出增加，在短期能立即消除产出缺口，恢复经济效率，如图 14-3 所示 & 增加适量的政府支出，使得产出供给曲线和产出需求曲线均向右移，在利率水平不变的情况下消除产出缺口，恢复经济效率，如图 14-4 所示 \\
+\hline
+区别 & \multicolumn{2}{|>{\raggedright\arraybackslash}m{13.2cm}|}{①财政政策干预要求产出变化更大才能恢复效率状态；\newline ②货币政策干预强调私人支出，财政政策更强调公共支出} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 14—1　新凯恩斯主义主张稳定政策的理论依据*
 
 ![图 14-3](../images/chapter14/fig14-3-monetary-stabilization.png)
@@ -200,6 +220,28 @@ transcribed: "2026-12-28"
 答：表14-2给出了利率目标波动情况下新凯恩斯主义模型的预测与第3章考察的经验数据特征的相符情况。该模型的一些特征显然与经验数据相吻合。例如，当利率目标降低、货币供给增加时，产出就增加，这与经验数据中货币是顺周期的事实一致。同样，当利率目标降低时，引起投资和消费增加，故投资$I$和消费$C$是顺周期的，这与经验数据表现一致。进一步说，利率目标降低，引起就业和实际工资增加，故就业和实际工资是顺周期的，经验数据所示的情形亦如此。
 
 ![表 14-2](../images/chapter14/tab14-2-model-vs-business-cycle-facts.png)
+
+<!--
+\begin{table}[h]
+\caption{经验数据与中央银行利率目标波动情况下的新凯恩斯主义模型预测}
+\label{tab:tab14-2-model-vs-business-cycle-facts}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}m{3.4cm}>{\centering\arraybackslash}m{4.4cm}>{\centering\arraybackslash}m{4.4cm}}
+\hline
+\multicolumn{1}{>{\centering\arraybackslash}m{3.4cm}}{变量} & \multicolumn{1}{>{\centering\arraybackslash}m{4.4cm}}{经验数据} & \multicolumn{1}{>{\centering\arraybackslash}m{4.4cm}}{模型} \\
+\hline
+消费 & 顺周期 & 顺周期 \\
+投资 & 顺周期 & 顺周期 \\
+价格水平 & 逆周期 & 非周期 \\
+货币供给 & 顺周期 & 顺周期 \\
+就业 & 顺周期 & 顺周期 \\
+实际工资 & 顺周期 & 顺周期 \\
+平均劳动生产率 & 顺周期 & 逆周期 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 14—2　经验数据与中央银行利率目标波动情况下的新凯恩斯主义模型预测*
 

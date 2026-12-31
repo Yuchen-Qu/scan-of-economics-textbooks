@@ -31,6 +31,24 @@ transcribed: "2026-12-28"
 
 ![表 17-1](../images/chapter17/tab17-1-exchange-solutions.png)
 
+<!--
+\begin{table}[h]
+\caption{实现交易的解决办法}
+\label{tab:tab17-1-exchange-solutions}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{13.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{办法} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.4cm}|}{具体内容} \\
+\hline
+使用商品货币 & 让商品 1 充当商品货币。第二类人接受商品 1，尽管他不消费它。第二类人持有商品 1，直到用商品 1 与第一类人交换商品 2。如图 17-2 所示 \\
+\hline
+引入第四种商品，即不兑现纸币 & 可能的均衡交易模式如图 17-3 所示。图中，当第一类人与第二类人相遇时，第二类人用货币购买商品 2；当第一类人与第三类人相遇时，第一类人用货币购买商品 1；当第三类人与第二类人相遇时，第三类人用货币购买商品 3。货币顺时针流通，而商品逆时针流通 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 17—1　实现交易的解决办法*
 
 ![图 17-2](../images/chapter17/fig17-2-goods1-commodity-money.png)
@@ -60,6 +78,24 @@ $$\frac{M'}{M}=\frac{P'L(Y',r'+i')}{PL(Y,r+i)}$$
 （2）$x$提高所带来的一系列影响（见表17-2）
 
 ![表 17-2](../images/chapter17/tab17-2-x-increase-effects.png)
+
+<!--
+\begin{table}[h]
+\caption{x 提高所带来的一系列影响}
+\label{tab:tab17-2-x-increase-effects}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{13.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.4cm}|}{具体内容} \\
+\hline
+x 提高对劳动供给和当期消费品需求的影响 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①典型消费者实现最优时，当期消费品对于未来消费品的边际替代率为：$MRS_{c,c'}=1+r$。当期闲暇对未来消费品的边际替代率为：$MRS_{L,c'}=P_w/P'$，其中 $P_w$ 为名义工资。因此当期闲暇对当期消费的边际替代率为：$MRS_{L,c}=P_w/[P'(1+r)]$。\newline ②根据费雪关系式有：$MRS_{L,c}=w/(1+R)=P_w/[P'(1+r)]$，$R$ 为名义利率。根据 $R=r+i$，在实际利率 $r$ 和实际工资 $w$ 给定时，假定替代效应大于收入效应，则提高通货膨胀率 $i$ 会导致用闲暇替代消费。\newline ③因此，$x$ 提高通过用闲暇替代消费，会减少劳动供给，并且减少当期消费品的需求} \\
+\hline
+x 提高对产出、实际利率、就业和实际工资的影响 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{13.4cm}|}{①由于 $x$ 提高会减少劳动供给，并且减少当期消费品的需求，所以劳动供给曲线向左移动、产出供给曲线向左移动和产出需求曲线向左移动。\newline ②最终产出下降、实际工资增加、就业减少，而实际利率的变化不确定。为简化起见，这里说明的是实际利率保持不变的情形，如图 17-4 所示} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 17—2　$x$提高所带来的一系列影响*
 

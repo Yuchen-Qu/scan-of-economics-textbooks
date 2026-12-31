@@ -37,6 +37,26 @@ transcribed: "2026-12-28"
 
 ![表 16-1](../images/chapter16/tab16-1-hard-pegs.png)
 
+<!--
+\begin{table}[h]
+\caption{实行硬钉住的方式}
+\label{tab:tab16-1-hard-pegs}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.2cm}|>{\raggedright\arraybackslash}m{7.4cm}|>{\raggedright\arraybackslash}m{6.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.2cm}|}{方式} & \multicolumn{1}{|>{\centering\arraybackslash}m{7.4cm}|}{内容} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.4cm}|}{评价} \\
+\hline
+美元化 & 使用他国货币作为本国的交换媒介 & 一国（地区）不能通过印钞来为政府支出筹资 \\
+\hline
+建立货币局 & 集权机构以某一特定的固定汇率把本币兑换成外币，并可以买卖生息资产以实现这些兑换 & 一国（地区）能够保持其征收铸币税的能力 \\
+\hline
+各国签署实行共同货币的多边协定 & 如欧洲货币联盟，其共同货币是欧元 & 货币联盟国能够有统一的章程规定 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 16—1　实行硬钉住的方式*
 
 （2）软钉住涉及对固定汇率或汇率目标区间的不同承诺程度
@@ -117,6 +137,26 @@ transcribed: "2026-12-28"
 
 ![表 16-2](../images/chapter16/tab16-2-world-real-interest-rate-rise.png)
 
+<!--
+\begin{table}[h]
+\caption{浮动汇率制下，世界实际利率提高的影响}
+\label{tab:tab16-2-world-real-interest-rate-rise}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{13.4cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{受影响的变量} & \multicolumn{1}{|>{\centering\arraybackslash}m{13.4cm}|}{影响结果} \\
+\hline
+吸收和经常账户 & 国内总吸收 $C+I+G$ 可能上升也可能下降，但吸收的增幅小于国内产出的增幅，因而经常账户盈余增加 \\
+\hline
+产出 & 经常账户盈余增加，会使产出需求曲线右移，典型消费者对闲暇的跨期替代增加了劳动供给，实际产出增加 \\
+\hline
+消费和投资 & 实际利率提高，会导致国内消费和投资支出下降，但当期收入增加又会导致消费增加，因此消费可能上升也可能下降 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 16—2　浮动汇率制下，世界实际利率提高的影响*
 
 ![图 16-4（a）](../images/chapter16/fig16-4a-output-consumption-investment.png)
@@ -142,6 +182,24 @@ transcribed: "2026-12-28"
 表16-3说明了固定汇率制下国外冲击对一国经济的影响。在固定汇率制下，国内的货币政策不能独立自主，以至国内中央银行被迫将世界通货膨胀率本地化，国内经济不能免受国外名义冲击的影响。图16-5和图16-6分别表示了国外名义冲击和实际冲击的影响。需要注意的是，固定汇率制可以使国内价格水平免受国外实际冲击的影响。虽然在浮动汇率制下也能产生相同的结果，但这需要国内中央银行采取相机抉择措施，而不是固定汇率制下的自动反应。
 
 ![表 16-3](../images/chapter16/tab16-3-foreign-shocks.png)
+
+<!--
+\begin{table}[h]
+\caption{固定汇率制下国外冲击的影响}
+\label{tab:tab16-3-foreign-shocks}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{7.4cm}|>{\raggedright\arraybackslash}m{6.0cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{国外冲击类型} & \multicolumn{1}{|>{\centering\arraybackslash}m{7.4cm}|}{影响机制} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.0cm}|}{影响结果} \\
+\hline
+国外名义冲击\newline（如国外价格水平提高） & \multicolumn{1}{|>{\raggedright\arraybackslash}m{7.4cm}|}{①货币需求曲线右移，汇率下降；\newline ②政府为维持汇率，在外汇市场上用本币兑换外币，国内货币供给增加} & 根据 $P=eP^*$，国内价格水平与国外价格水平同比例上涨 \\
+\hline
+国外实际冲击\newline（如世界实际利率上升） & \multicolumn{1}{|>{\raggedright\arraybackslash}m{7.4cm}|}{①假定实际收入增加对货币需求的影响远大于实际利率上升的影响，名义货币需求曲线右移；\newline ②货币供给会增加，以便与货币需求增加相一致，国内价格水平保持不变} & 实际产出增加，投资下降，消费可能增加也可能下降，经常账户盈余增加 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 16—3　固定汇率制下国外冲击的影响*
 
@@ -197,6 +255,26 @@ b．在购买力平价下，本币降值对实际汇率不会产生影响。
 
 ![表 16-4](../images/chapter16/tab16-4-capital-controls.png)
 
+<!--
+\begin{table}[h]
+\caption{资本管制的影响}
+\label{tab:tab16-4-capital-controls}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.6cm}|>{\raggedright\arraybackslash}m{6.7cm}|>{\raggedright\arraybackslash}m{6.7cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{3.6cm}|}{要点} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.7cm}|}{浮动汇率制} & \multicolumn{1}{|>{\centering\arraybackslash}m{6.7cm}|}{固定汇率制} \\
+\hline
+全要素生产率下降的负冲击影响\newline（无资本管制） & 如图 16-8（a）所示，产出供给曲线和需求曲线左移，经常账户盈余下降，实际产出下降，消费下降；如图 16-8（b）所示，名义货币需求向左移动，汇率贬值 & 如图 16-9 所示，货币供给下降幅度大，外汇储备会减少，耗尽现有的外汇储备是一个潜在的问题 \\
+\hline
+全要素生产率下降的负冲击影响\newline（有资本管制） & 资本管制会减缓因这类经济冲击造成的产出、经常账户盈余[见图 16-8（a）]和名义汇率[见图 16-8（b）]的总量波动 & 货币供给降幅减小，如图 16-9 所示，外汇储备减少的数量比较小，政府能更好地维持固定汇率 \\
+\hline
+评价 & \multicolumn{2}{|>{\raggedright\arraybackslash}m{13.4cm}|}{资本管制的代价仍是损失经济效率，但从总体上看会增加福利} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 16—4　资本管制的影响*
 
 ![图 16-8](../images/chapter16/fig16-8-capital-controls-floating-tfp.png)
@@ -230,6 +308,24 @@ b．在购买力平价下，本币降值对实际汇率不会产生影响。
 **3．不同汇率制度下新凯恩斯模型的财政政策和货币政策实施效应（见表16-5）**
 
 ![表 16-5](../images/chapter16/tab16-5-fiscal-monetary-policy-regimes.png)
+
+<!--
+\begin{table}[h]
+\caption{不同汇率制度下新凯恩斯模型的财政政策和货币政策实施效应}
+\label{tab:tab16-5-fiscal-monetary-policy-regimes}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.6cm}|>{\centering\arraybackslash}m{3.4cm}|>{\raggedright\arraybackslash}m{11.0cm}|}
+\hline
+\multicolumn{1}{|>{\centering\arraybackslash}m{2.6cm}|}{汇率制度} & \multicolumn{1}{|>{\centering\arraybackslash}m{3.4cm}|}{政策效果} & \multicolumn{1}{|>{\centering\arraybackslash}m{11.0cm}|}{具体分析} \\
+\hline
+浮动汇率制 & 货币政策有效，财政政策无效 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{11.0cm}|}{①浮动汇率制下，政府增加货币供给，可以使名义利率上升，从而影响实际利率，增加净出口需求，如图 16-11（b）所示，产出增加，图 16-11（a）中的产出缺口被消除；\newline ②浮动汇率制下，财政政策不能削减产出缺口，实际产出由图 16-12（b）中的货币供给决定，增加政府支出只能等量排挤净出口，如图 16-12（a）所示} \\
+\hline
+固定汇率制 & 货币政策无效，财政政策有效 & \multicolumn{1}{|>{\raggedright\arraybackslash}m{11.0cm}|}{①固定汇率制下，实施财政政策如增加政府支出，可以使产出需求曲线和产出供给曲线右移，如图 16-13（a）所示，从而消除产出缺口；\newline ②如图 16-13（b）所示，固定汇率制下，由于货币供给要服务于固定的汇率，因此货币政策无效} \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 16—5　不同汇率制度下新凯恩斯模型的财政政策和货币政策实施效应*
 

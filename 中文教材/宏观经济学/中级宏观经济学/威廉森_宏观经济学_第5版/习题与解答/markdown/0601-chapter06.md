@@ -19,6 +19,27 @@ transcribed: "2026-12-28"
 
 ![表 6—1](../images/chapter06/tab6-1-labor-market-indicators.png)
 
+<!--
+\begin{table}[htbp]
+\caption{失业率、参与率和就业-人口比率的定义和特征}
+\label{tab:tab6-1-labor-market-indicators}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.1cm}|>{\centering\arraybackslash}m{2.7cm}|p{8.7cm}|}
+\hline
+\multicolumn{1}{|c|}{指标} & \multicolumn{1}{c|}{定义} & \multicolumn{1}{c|}{特征} \\
+\hline
+\multirow{2}{3.1cm}{\centering 失业率} & \multirow{2}{2.7cm}{\centering $U/Q$} & 是逆周期变量。当实际 GDP 变高时，失业率往往变 \\
+ &  & 低；反之也成立 \\
+\hline
+参与率 & $Q/N$ & 是顺周期变量，但要比实际 GDP 的变化稳定 \\
+\hline
+就业-人口比率 & $(Q-U)/N$ & 同参与率相比，就业-人口比率更像周期性变量 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
+
 *表 6—1　失业率、参与率和就业-人口比率的定义和特征*
 
 **2．职位空缺率与贝弗里奇曲线**
@@ -152,6 +173,26 @@ $$em\left(\frac{1}{j},1\right)=\frac{k}{(1-a)(z-b)}$$
 **4．总结（见表 6-2）**
 
 ![表 6—2](../images/chapter06/tab6-2-summary.png)
+
+<!--
+\begin{table}[htbp]
+\caption{总结}
+\label{tab:tab6-2-summary}
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{3.4cm}|>{\centering\arraybackslash}m{2.2cm}|>{\centering\arraybackslash}m{1.5cm}|>{\centering\arraybackslash}m{1.6cm}|>{\centering\arraybackslash}m{1.5cm}|>{\centering\arraybackslash}m{1.6cm}|}
+\hline
+要点 & 劳动力市场紧张度 & 劳动力规模 & 失业率 & 职位空缺率 & 总产出 \\
+\hline
+失业保险救济金增加 & 下降 & 不确定 & 上升 & 下降 & 不确定 \\
+\hline
+生产率提高 & 上升 & 增加 & 下降 & 上升 & 增加 \\
+\hline
+匹配效率下降 & 下降 & 减少 & 上升 & 不变 & 减少 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+-->
 
 *表 6—2　总结*
 
